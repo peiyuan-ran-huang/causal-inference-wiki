@@ -1,6 +1,6 @@
 # Causal inference wiki: reader edition
 
-This is the public reader edition of a personal wiki on causal inference methods in epidemiology: target trial emulation, instrumental variables and Mendelian randomization, g-methods, mediation, triangulation and causal graphs. It is shared with colleagues and peers to collect corrections and suggestions.
+This is the public reader edition of a wiki on causal inference methods in epidemiology: e.g., target trial emulation, instrumental variables and Mendelian randomization, g-methods, mediation, triangulation, causal graphs, etc. It is shared with colleagues and peers to collect corrections and suggestions. The wiki's design draws mainly on Andrej Karpathy's [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) and Google Cloud's [Open Knowledge Format (OKF)](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing).
 
 In short:
 

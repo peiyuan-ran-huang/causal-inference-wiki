@@ -1,0 +1,36 @@
+name: Suggest a source
+description: Suggest a paper, a book chapter or other material that this wiki could add.
+body:
+  - type: textarea
+    id: citation
+    attributes:
+      label: Citation
+      description: Authors, title, journal or publisher, and year.
+    validations:
+      required: true
+  - type: input
+    id: identifier
+    attributes:
+      label: DOI, PubMed ID or link
+      description: Optional.
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the wiki
+      description: Optional.
+    validations:
+      required: false
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Target trial emulation
+        - Instrumental variables and Mendelian randomization
+        - G-methods and weighting
+        - Mediation
+        - Triangulation
+        - Causal graphs
+        - Other

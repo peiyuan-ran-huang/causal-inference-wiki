@@ -1,0 +1,151 @@
+---
+title: "Instrumental variable estimation for a time-varying treatment and a time-to-event outcome via structural nested cumulative failure time models"
+type: source
+tags:
+  - MR
+  - IV
+  - time-varying
+  - time-to-event
+  - SNCFTM
+  - g-estimation
+  - structural-nested-models
+  - target-trial-emulation
+  - per-protocol
+  - causal-inference
+  - observational
+created: 2026-06-16
+last_updated: 2026-06-16
+status: cross-verified
+audit_scope: facts-only
+audited_on: 2026-06-16
+audited_by: opus-confirming-ci-audit-v1
+cross_model_verified_by: codex(gpt-5.5)
+cross_model_verified_on: 2026-06-22
+sources:
+  - shi2021instrumentalvariableestimation
+citation_key: shi2021instrumentalvariableestimation
+study_design: methods-paper
+doi: 10.1186/s12874-021-01449-w
+paradigm: Robins
+estimand: per-protocol
+---
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+
+**Original source:** [doi:10.1186/s12874-021-01449-w](https://doi.org/10.1186/s12874-021-01449-w)
+
+# Instrumental variable estimation for a time-varying treatment and a time-to-event outcome via structural nested cumulative failure time models
+
+**Shi J, Swanson SA, Kraft P, Rosner B, De Vivo I, Hernán MA.** *BMC Medical Research Methodology* 2021;21:258. doi:10.1186/s12874-021-01449-w (Open Access, CC BY 4.0). (Harvard T.H. Chan School of Public Health / The CAUSALab.) Keywords: Mendelian randomization, instrumental variable, structural nested models, g-estimation.
+
+> **Notes on classification.** `paradigm: Robins` — the method is **g-estimation of structural nested cumulative failure time models (SNCFTMs)** (Robins's g-methods; SNCFTMs from Picciotto, Hernán, Page, Young & Robins 2012, ref 10; Hernán & Robins *What If*, ref 11), adapted to IV estimation. `estimand: per-protocol` — the applied MR estimand is explicitly framed within a **target-trial emulation** as the **per-protocol effect** (the effect that would be observed under full adherence to a *static* treatment strategy — here "never drink" vs "always ½ drink per day"), computed as marginal cumulative-risk contrasts; the **intention-to-treat** analogue is discussed but dismissed for MR ("of little interest because of the low adherence to the assigned strategies"), so this is scalar, not co-primaried. The simulation evaluates the average causal effect of a sustained strategy on cumulative risk — the same quantity, mapped here to **ATE** (the paper itself does not use that term).
+
+## TL;DR
+
+Many IV / MR studies have **time-varying treatments** (alcohol, lipids, smoking) and **time-to-event (failure-time) outcomes**, but conventional IV methods are built for time-fixed treatments and IV methods for failure-time outcomes are uncommon. This paper adapts **g-estimation of structural nested cumulative failure time models (SNCFTMs)** — previously used under sequential exchangeability ("all confounders measured") — to the **IV** setting, replacing sequential exchangeability with the **three IV conditions + a homogeneity assumption**, under a **rare-failure** assumption. A SNCFTM models the **ratio of two conditional mean counterfactual cumulative risks** at time *k* under two treatment strategies that differ only at an earlier time *m*, via a **blip function** γ_k(Ā_m; ψ); under IV the blip cannot depend on the instrument (homogeneity ⇒ no Z×A product term). The g-estimate ψ̂ (solved by Newton–Raphson, bootstrap CIs) is converted to **marginal cumulative risks** under static strategies by "blipping down/up", and the method extends to **inverse-probability-of-censoring (IPC) weighting** and **case-control** data (with unknown sampling fractions). Validated in simulations (IV estimates ≈ confounding-adjusted, larger variance; ≈ g-formula when the outcome is rare) and illustrated by a **target-trial emulation** (using MR / IV estimation) of alcohol intake → endometrial cancer in the **Nurses' Health Study** — which gave very wide CIs and frequent non-convergence, underscoring that informative MR of this kind needs much larger samples.
+
+## Background
+
+IVs consistently estimate an average causal effect under unmeasured confounding; in RCTs, randomization-as-IV gives the **per-protocol** effect, and in observational studies MR uses genetic variants as proposed IVs. But IV treatments (lipids, smoking, alcohol) are often **time-varying** and outcomes are often **failure times**, while conventional IV methods handle time-fixed treatments and rarely handle failure-time outcomes — a goal/method mismatch. The authors' prior work extended **g-estimation of structural *mean* models** to time-varying MR (ref 5, the sibling paper); others used **structural nested accelerated failure time** models (which need *artificial censoring* — statistically inefficient and numerically difficult, because the estimating equations are not differentiable) and **structural nested cumulative survival** models (which compare only *static* strategies). **SNCFTMs** (ref 10) overcome both limitations; this paper adapts SNCFTM g-estimation — originally requiring **sequential exchangeability** (all time-varying confounders measured) under a **rare-failure** assumption — to instead use **IV-type assumptions**.
+
+## Methods
+
+### Notation and identifying assumptions
+
+Time intervals *k* = 0,…,K+1; time-fixed instrument *Z* (e.g., germline variants); treatment Ā_k and outcome indicator Y_k; counterfactual Y_k^g under treatment strategy *g*. The **three IV conditions** (formal): (1) instrument–treatment association; (2) the instrument affects the outcome **only through the treatment**; (3) **no shared causes** of instrument and outcome — (2)+(3) together imply exchangeability between the instrument and the counterfactual outcome. The three conditions are generally **insufficient for a point estimate**, so a **fourth homogeneity assumption** is added: *Z* does not modify the effect of A_k on Y_{k+1} on the **multiplicative scale** (this precludes a product term between Z and the treatment in the model).
+
+### SNCFTM and g-estimation with an IV
+
+A SNCFTM models the **ratio of two conditional mean counterfactual cumulative risks** at time *k* under the strategies (Ā_m, **0**) and (Ā_{m−1}, **0**) — differing only at time *m* — among individuals free of the outcome through *m*, via a **blip function** γ_k(Ā_m, Z; ψ) ("the conditional effect of a blip of treatment at time *m* on the outcome at time *k*"). Because the homogeneity assumption forbids Z in the blip, γ_k(Ā_m, Z; ψ) = γ_k(Ā_m; ψ). The paper uses the blip function
+
+exp(γ_k(Ā_m; ψ)) = 1 + (exp(ψ A_m) − 1)/(k − m),
+
+where ψ = 0 is no effect, ψ < 0 a protective effect, ψ > 0 a harmful effect, and the effect of A_m diminishes as time since *m* increases. ψ is **g-estimated** by solving E[U(ψ†; Z)] = 0 (Newton–Raphson), with **bootstrap** CIs. The g-estimate ψ̂ is mapped to **marginal cumulative risks** under static strategies: "**blipping down**" recovers the never-treat risk E[Y_k^0]; "**blipping up**" gives the always-treat risk (assuming no effect-measure modification of treatment by time-varying covariates on the multiplicative scale). Extensions: **inverse-probability-of-censoring weights** for selection bias from loss to follow-up; **case-control** data (only cases contribute to the estimating-equation sum, so ψ and marginal risks are estimable even with **unknown sampling fractions**, provided E[Z | Y_m = 0] is correctly estimated in the full cohort or in representative controls).
+
+## Identification
+
+The SNCFTM identifies the marginal cumulative-risk contrast of static treatment strategies (the per-protocol effect) when: (1)–(3) the three IV conditions hold for the instrument; (4) the **homogeneity** assumption holds (Z does not modify the treatment effect on the multiplicative scale, so the blip excludes Z); and (5) the **rare-failure** assumption holds — the expected conditional counterfactual risks must lie in [0,1], which the unspecified-blip SNCFTM does not itself enforce, so it "should only be used with rare outcomes" (a key limitation). Weaker variants are possible by including instrument–outcome confounders/effect-modifiers in the "covariate history" (conditional rather than marginal exchangeability for Z).
+
+## Results
+
+### Simulation
+
+25,000 individuals (also 10,000 / 50,000), three causal-diagram scenarios (Fig. 1: (i) time-fixed treatment + outcome; (ii) time-fixed treatment + time-varying outcome; (iii) time-varying treatment + outcome), with a causal instrument *Z*; binary variables; instrument–exposure strength α_ZA = 0.25 (also 0.10, 0.45); baseline constant hazards λ = 5/10/25%. Three g-estimation approaches were compared: (1) adjusting for confounder *L*; (2) using the IV *Z*; (3) neither. Findings (Table 1, λ = 5%): **IV estimates were similar to the confounding-adjusted estimates**, but with **larger variance** (and a further efficiency loss in the nested case-control sample); the **unadjusted** estimates were **very biased** (bias 0.23–0.27). Marginal risk differences/ratios were similar between the SNCFTM and **g-formula** approaches; as the baseline hazard increased, the SNCFTM **overestimated** risk differences/ratios relative to the g-formula (consistent with the rare-failure requirement).
+
+### Application — alcohol intake and endometrial cancer (Nurses' Health Study)
+
+An MR **target-trial emulation** comparing the static strategies "**never drink**" vs "**always ½ drink per day**" (standard drink = 14 g ethanol) on incident endometrial cancer, age 45 to 72, using NHS observational data. Eligibility: women 45–48 y, no cancer history (except non-melanoma skin), no alcoholism, intact uterus. Instrument: a **weighted allele score of 23 SNPs** genome-wide-significant for alcohol intake (excluding smoking-associated variants), treated as randomly assigned. **33,426 eligible women**; genetic data available for **6,462** (the Discussion states 6,492; 219 developed endometrial cancer). The allele-score–alcohol correlation was ≈ **0.06**; per-SD odds ratios for endometrial cancer ranged **0.82–1.24** over follow-up. The model **converged in only 831 of 1,000 bootstrap samples**; ψ̂ = **0.039** (95% CI −0.450, 5.902). The estimated marginal cumulative risk of endometrial cancer (age 45–72; the Discussion writes "age 45 to 75" — a second minor internal inconsistency) was **4.0%** under "never drink" vs **4.3%** under "always ½ drink per day" — risk difference **0.3 percentage points** (95% CI −2.7, 97.8) and risk ratio **1.06** (95% CI 0.31, 44.5). The very wide CIs and non-convergence "preclude us from making any substantive conclusions" and show that informative MR of this kind needs much larger samples. (A prior NHS Cox analysis reported an adjusted rate ratio of **0.88**, 95% CI 0.71–1.09, for moderate drinkers [5.0–14.9 g/day] vs non-drinkers.)
+
+## Figures
+
+Vector diagrams/plots; recorded by caption (Convention 11).
+
+### Figure 1 (p.5) — causal diagrams
+*Causal diagrams depicting the relationship between a time-fixed instrument and (i) a time-fixed exposure and outcome; (ii) a time-fixed exposure and a time-varying outcome; (iii) a time-varying exposure and outcome.* Source: Shi et al. (2021), p.5.
+
+### Figure 2 (p.6) — simulation ψ̂ distributions
+*Distributions of psi estimates across 1000 iterations using different g-estimation approaches under different data-generating mechanisms with λ = 5%.* (Box plots: hinges = 25th/75th percentile; whiskers to 1.5×IQR; median line; mean = diamond.) Source: Shi et al. (2021), p.6.
+
+### Figure 3 (p.9) — application estimating equation + cumulative risks
+*Plots of (A) the quadratic form of the estimating equation against possible ψ values and (B) the observed marginal cumulative risks and the marginal cumulative risks under the "never drink" and the "always ½ drink per day" strategies.* Source: Shi et al. (2021), p.9.
+
+### Table 1 (p.7)
+*Mean, standard deviation (SD), bias and mean squared error (MSE) of psi estimates using different g-estimation approaches under different data-generating mechanisms* (confounding-adjusted vs IV vs IV-nested-case-control vs unadjusted, by scenario and under/not-under the null).
+
+(Supplementary: S1 time-varying-instrument extension; Supplementary Figures 1–4; Supplementary Tables 1–4.)
+
+## Limitations
+
+Author-stated limitations:
+
+1. **Rare-outcome restriction** — SNCFTMs should only be used with **rare** failures, because the expected conditional counterfactual risks must lie in [0,1] but the unspecified blip function does not impose that bound; if the rare-failure assumption fails, estimates may be invalid. The observed marginal risks (4.2%) support the assumption here.
+2. **Imprecision / non-convergence** — the application's CIs were very wide and the model failed to converge in some bootstrap samples, precluding substantive conclusions; informative MR of this design needs samples much larger than 6,462 women (219 cancers) and/or stronger instruments.
+3. **Three analytic simplifications** — (a) assumed IV condition (2) held in the presence of selection over follow-up and into the analytical sample; (b) only **one-dimensional parameter** models (multi-dimensional models with L₀×treatment or L_m×treatment product terms — needed for weaker homogeneity or dynamic strategies — were not used; dynamic-strategy blipping-up for time-varying covariates is undeveloped); (c) assumed **marginal** exchangeability for Z rather than conditional exchangeability.
+4. **Static-strategy only** — the SNCFTM compares **static** strategies ("always ½ drink/day regardless of contraindications"), whereas the target trial's per-protocol effect involves a **dynamic** strategy ("…unless a contraindication arises"); the analysis implicitly assumes contraindication incidence is low enough not to alter the estimate materially.
+
+## Connections
+
+- [src-shi-2021-mr-repeated-measures-smm](src-shi-2021-mr-repeated-measures-smm.md) — the **sibling paper** (ref 5): same authors, the **continuous/additive** analogue using structural *mean* models + g-estimation; this paper is the **failure-time / cumulative-risk** counterpart using SNCFTMs.
+- [src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models](src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models.md) — g-estimation of structural nested models is the estimation machinery; SNCFTMs are the cumulative-failure-time member of that family.
+- [src-hernan-2020-what-if-ch17-causal-survival-analysis](src-hernan-2020-what-if-ch17-causal-survival-analysis.md) — causal (failure-time) survival analysis; SNCFTMs target cumulative failure risk under sustained strategies.
+- [src-hernan-2020-what-if-ch16-instrumental-variable-estimation](src-hernan-2020-what-if-ch16-instrumental-variable-estimation.md) — the IV-estimation foundation (three IV conditions + homogeneity, per-protocol effect) extended here to time-varying treatments and failure-time outcomes.
+- [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — the application is an explicit **target-trial emulation** (ITT vs per-protocol; static strategies) of alcohol → endometrial cancer.
+- [src-sanderson-2022-mendelian-randomization-primer](src-sanderson-2022-mendelian-randomization-primer.md) — the MR primer; this paper operationalizes the primer's "MR estimates a sustained/lifetime effect" point for failure-time outcomes.
+- Referenced in prose (no page yet): **Picciotto, Hernán, Page, Young & Robins 2012** (SNCFTM origin, ref 10); **Hernán & Robins 2006** "epidemiologist's dream" (ref 1) + **What If** (ref 11); **Swanson et al. 2017** "Nature as a trialist?" (ref 2); **Robins 1993** structural nested AFT (ref 6); **Tchetgen Tchetgen et al. 2015** / **Martinussen et al. 2017** structural nested cumulative survival models (refs 7–8); **Swanson 2019** selection-bias-in-IV (ref 18). R code: github.com/joy-shi1/sncftms.
+
+## Common confusions
+
+Related distinctions:
+
+- **ITT vs Per-protocol** — the paper's target-trial emulation makes this distinction central: the **intention-to-treat** analogue (effect of being *assigned* a genetic-score level) is "of little interest" for MR because adherence to the assigned strategy is low (26.8% vs 2.9% across score levels); MR therefore estimates an observational analogue of the **per-protocol** effect (effect under *full adherence* to a sustained static strategy), which the SNCFTM marginal-risk computation targets.
+- **Identification vs Estimation** — the IV + homogeneity + rare-failure conditions govern *identification* of the marginal cumulative-risk contrast; **g-estimation of the SNCFTM** (estimating equation solved by Newton–Raphson, bootstrap CIs, blipping down/up) is the *estimation* layer. The estimating equation can be numerically *computed* even where identification (e.g., the rare-failure bound) is doubtful.
+- **Conditional vs Marginal effect measure** — the blip parameter ψ is a *conditional* multiplicative effect (within levels of treatment history and instrument), which is then converted by blipping down/up into *marginal* cumulative risks (and their difference/ratio) under each static strategy — the quantities with a "natural interpretation for causal inference".
+
+## Quotes
+
+> "A SNCFTM models the ratio of two conditional mean counterfactual outcomes at time k under two treatment strategies which differ only at an earlier time m." (Abstract — Methods)
+
+> "Here we describe an adaptation of this use of SNCFTMs that, under the same rare failure assumption, replaces the sequential exchangeability assumption with IV-type assumptions." (Introduction)
+
+> "SNCFTMs with an instrument are necessarily non-saturated because the fourth condition of homogeneity (i.e., the effect of A_m on Y_k is constant across levels of Z among both the treated and the untreated) implies the absence of product terms between the instrument Z and the treatment A_m." (Methods — G-estimation)
+
+> "This is the reason why most MR studies estimate an observational analogue of the per-protocol effect rather than an observational analogue of the intention-to-treat effect." (Methods — Target trial emulation)
+
+> "The large variability of our estimate shows that informative MR analyses will ultimately require sample sizes much larger than ours—6492 women with genetic data, of whom only 219 developed endometrial cancer over follow-up—and/or stronger instruments." (Discussion)
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
+
+## Open Questions
+
+1. The method requires a **rare-failure** assumption (counterfactual risks in [0,1], not enforced by the blip) and breaks for common outcomes; the SNCFTM overestimated risk contrasts vs the g-formula as the baseline hazard rose. For which exposure–outcome questions is "rare" rare enough, and can a bound-respecting blip parameterization extend SNCFTM-IV to non-rare failure-time outcomes?
+2. The applied MR converged in only 831/1,000 bootstraps with enormous CIs (RR 1.06, 95% CI 0.31–44.5). Beyond "larger samples / stronger instruments", what diagnostics distinguish genuine null-ish effects from estimating-equation pathology (multiple/absent roots) in SNCFTM-IV?
+3. The SNCFTM compares only **static** strategies, but the target trial's per-protocol effect is **dynamic** ("…unless contraindicated"). What is the magnitude of bias from approximating a dynamic per-protocol strategy by a static one, and when must the (undeveloped) dynamic-strategy blipping-up be implemented?
+4. The Results report 6,462 women with genetic data while the Discussion states 6,492 — a minor internal inconsistency in the source; which is correct, and does it affect the 219-case count or the reported estimates? (Transcribed both here; flagged for the reader.)
+
+<details>
+<summary>Maintenance history</summary>
+
+- 2026-06-21 — [hardening-sweep] (full-80 batch5, audit-only — status stays ai-verified): 1 nomenclature-fidelity fix. §Figures supplementary-contents note "eFigures 1–4; eTables 1–4" → "Supplementary Figures 1–4; Supplementary Tables 1–4" — the BMC source consistently names these "Supplementary Figure/Table" throughout (in-text citations + the Additional file 1 description), never the JAMA-family "e" prefix. Beyond-cosmetic (label terms) → page appended to `cross-verify-queue.md` (stale-reverify); GPT /cross-verify deferred to the end-of-run phase. Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch5.md`.
+
+</details>

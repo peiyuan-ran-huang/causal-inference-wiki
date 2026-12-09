@@ -1,0 +1,136 @@
+---
+title: "Evidence Triangulation in Health Research"
+type: source
+tags:
+  - triangulation
+  - MR
+  - IV
+  - DAG
+  - confounding
+  - selection-bias
+  - negative-controls
+  - quantitative-bias-analysis
+created: 2026-06-07
+last_updated: 2026-06-12
+status: cross-verified
+audit_scope: facts-only
+audited_on: 2026-06-10
+audited_by: fable5-reverify-v1
+cross_model_verified_by: codex(gpt-5.5)
+cross_model_verified_on: 2026-06-22
+sources:
+  - gutierrez2025evidencetriangulationhealth
+citation_key: gutierrez2025evidencetriangulationhealth
+study_design: methods-paper
+doi: 10.1007/s10654-024-01194-6
+---
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+
+**Original source:** [doi:10.1007/s10654-024-01194-6](https://doi.org/10.1007/s10654-024-01194-6)
+
+# Evidence Triangulation in Health Research
+
+## TL;DR
+Gutierrez, Glymour & Davey Smith (*European Journal of Epidemiology*, 2025) introduce evidence triangulation as a systematic framework for evaluating causal claims by integrating findings from diverse study designs that rest on different assumptions, so that consistent results across complementary approaches strengthen causal conclusions. The paper delineates biases due to confounding, measurement, and selection; reviews specific triangulation approaches (instrumental variables, Mendelian randomization, negative controls, cross-context comparisons, quantitative bias analysis); and illustrates the framework using the example of estimating the effects of alcohol use on dementia.
+
+## Background
+The health effects of alcohol consumption have been investigated for over a century, yet findings remain contested. Low-to-moderate alcohol consumption is favorably associated with several health outcomes, including dementia, but these observational findings are vulnerable to confounding, reverse causation, and selection bias. A large-scale RCT could in principle adjudicate contested interpretations, but such a trial faces "huge practical, ethical, financial, and time-scale challenges" (p. 743). The termination of the NIH- and industry-funded Moderate Alcohol and Cardiovascular Health (MACH) trial illustrated many of these difficulties. Even if the trial had been completed, it would, at best, have answered only one narrow piece of the overall question. Complementary study designs are therefore required, and a systematic approach to integrating results from disparate designs is needed.
+
+The paper builds on the foundational triangulation framework of Lawlor, Tilling & Davey Smith (2016), as well as the broader causal inference literature including work on DAGs (Greenland, Pearl & Robins, 1999; Digitale, Martin & Glymour, 2022), instrumental variables (Greenland, 2000; Angrist, Imbens & Rubin, 1996), Mendelian randomization (Sanderson et al., 2022; Davey Smith & Ebrahim, 2003), negative controls (Lipsitch, Tchetgen Tchetgen & Cohen, 2010), and quantitative bias analysis (Lash et al., 2014).
+
+## Methods
+This is a methods essay, not an empirical study. Its structure proceeds as follows:
+
+1. **Definition of evidence triangulation**: a systematic framework for evaluating causal claims based on integrating findings from diverse samples and study designs, where the central tenet is to identify the most important weaknesses for any given study approach and complement findings with studies that do not share these weaknesses.
+
+2. **Delineation of biases**: the paper uses DAGs to represent three categories of bias that triangulation must address: (a) confounding bias (unmeasured confounders, poorly measured confounders, adjustment for downstream variables); (b) measurement bias (differential and non-differential measurement error, reverse causation from subclinical disease); (c) selection bias (selective survival, differential recruitment). These are illustrated in Figure 1 using the alcohol-dementia example (panels A-F).
+
+3. **Specific triangulation approaches** (Box 2): grouped into methods that summarize across similar studies (meta-analysis, stratified meta-analysis), methods that use instrumental variables instead of confounder control (policy-based IVs, Mendelian randomization), and tools to assess and quantify bias (negative controls, cross-context comparisons, quantitative bias analysis).
+
+4. **Quantitative vs qualitative triangulation** (Figure 2): a schematic decision flow for assessing comparability of estimates. The paper distinguishes situations where quantitative combination is feasible (same estimand, same exposure/outcome definition, comparable populations) from situations requiring qualitative comparison (consistency of direction, bounding of effects).
+
+5. **Remaining challenges**: cherry-picking and HARKing, pre-registration of triangulation protocols, measurement crosswalks, data accessibility, and honest reporting of bias magnitudes.
+
+## Identification
+The paper discusses several identification strategies and their respective assumptions, always in the context of how triangulation exploits the complementarity of these assumption sets:
+
+**Confounder-control methods** (multivariable regression, stratification, propensity scores, inverse probability weighting): rely on having all confounders accurately measured, modeled, and adjusted for. Causal inferences also rest on assumptions about measurement and selection.
+
+**Randomized controlled trials**: randomization ensures exchangeability across groups -- "treatment assignment is statistically unrelated to the outcomes people would potentially have under either treatment" (p. 744). However, ideal randomized trials assume full adherence to treatment, perfect blinding, and no differential loss to follow-up after randomization. Even RCT evidence may be affected by selection or other biases.
+
+**Instrumental variable methods** (including MR): the most critical assumption in IV methods is usually that the IV has no reason to be associated with the outcome other than through its association with the exposure. The assumptions for IV analyses are described as "identical to the assumptions for RCTs", with randomization conceptualized as an ideal IV. IV methods can identify causal effects despite unmeasured confounding of the treatment-outcome association, but have less statistical power than conventional analyses.
+
+**Negative controls**: exposures or outcomes for which the confounding structure is likely similar to that in the original study but for which causal effects are implausible. They can detect the presence of residual confounding, recall bias, and other analytic flaws, including reverse causation and selection bias. **Positive controls** are used in the context of a well-established non-null causal association with the exposure or outcome, which should be identified by any reliable method being used for effect identification or estimation.
+
+**Cross-context comparisons**: leverage multiple populations where the confounders of concern in one population are either irrelevant or expected to induce an opposite direction of bias in another population. If the association is causal, it should persist across populations; if not causal, the association should vary.
+
+**Sibling designs**: comparisons within sibships (twin studies, discordant sibling designs) avoid confounding by factors shared between siblings, even if unmeasured.
+
+The paper does not present a formal identification analysis of its own; rather, it surveys how different approaches carry different identifying assumptions, and how triangulation exploits the non-overlap of these assumption sets to strengthen causal conclusions.
+
+## Results
+This is a methods essay; no empirical estimates are presented. The paper's normative contributions include: a systematic framework for evaluating causal claims by integrating findings from diverse study designs; a delineation of bias categories (confounding, measurement, selection) using DAGs; a taxonomy of specific triangulation approaches (Box 2); and a schematic decision flow for assessing the feasibility of quantitative vs qualitative triangulation (Figure 2).
+
+## Figures
+
+Two figures were extracted from the source PDF via `extract-figures.py` (Docling 2.94.0) and visually verified against their captions. Docling over-extracted 20 image regions; 18 were sub-2 KB layout fragments of the text Boxes and were dropped during curation (recorded in `manifest.json`). Figure 1 is a vector multi-panel DAG figure for which Docling returned a null caption, so its full panel-by-panel legend was hand-transcribed verbatim from the PDF text layer (de-hyphenated); Figure 2's caption auto-matched at Tier 1.
+
+### Figure 1 (page 8)
+*[Figure omitted from the reader edition; see the original source.]* Figure 1
+*Fig. 1 Directed acyclic graphs for common biases in the estimated association between alcohol consumption and dementia. The panel headings A through F correspond to the scenarios depicted in each panel. The directed acyclic graphs presented in panels A through F represent assumed data structures that could lead to biased associations between alcohol consumption and dementia. A The direct arrows from unknown confounders U to alcohol consumption and to dementia indicate that they share an unmeasured common cause (e.g., lifestyle, genetics) that cannot be conditioned on; this factor leads to residual confounding bias. This is denoted by the missing box around U indicating a lack of statistical control for U. B The direct arrows from known "true" confounders C to alcohol consumption and to dementia indicate that they share a common cause; however, C* represents the inaccurately measured value of C. The backdoor path from alcohol consumption to dementia via C cannot be fully blocked by conditioning on the measured C* leading to measurement bias. This is denoted by the box around C* indicating statistical control. C Adjustment for downstream variables caused by alcohol consumption, such as other behaviors or health conditions, can introduce bias if the variable adjusted for is a collider influenced by the exposure and the outcome. D Alcohol consumption is ascertained by interviewing study participants, and the presence of dementia may affect the ability to recall alcohol consumption. Therefore, one would expect an arrow from dementia to the error in the exposure measurement (UE). This resulting differential measurement error in the exposure can be an example of recall bias influencing the measured alcohol consumption. Non-differential measurement error (UY) is expected to occur if, for example, dementia cases are identified from electronic medical records, where data entry errors occur randomly and are unrelated to the true value of the exposure, alcohol consumption. As a result, one would expect arrows pointing from the true value of the outcome, dementia, and from UY, influencing the measured dementia. E Subclinical disease changes in dementia neuropathology may influence changes in alcohol consumption and will certainly be linked to subsequent dementia risk. This form of residual confounding is sometimes referred to as reverse causation, as it would appear that dementia risk *causes* changes in alcohol use. F The effect of alcohol consumption is harmful overall but appears beneficial at older ages because of selection or survival bias, e.g., most people who drink alcohol who are susceptible to developing dementia due to their alcohol consumption and genetic risk of dementia do so by a specific age threshold, and thus this age group of older adults without dementia at study baseline is depleted of participants who drink alcohol and would be susceptible to dementia due to their genetic risk. Source: Gutierrez, Glymour & Davey Smith (2025), European Journal of Epidemiology.*
+
+### Figure 2 (page 10)
+*[Figure omitted from the reader edition; see the original source.]* Figure 2
+*Fig. 2 Schematic for how to assess comparability of estimates when contrasting or combining results from different studies. Source: Gutierrez, Glymour & Davey Smith (2025), European Journal of Epidemiology.*
+
+## Limitations
+The paper states the following limitations and remaining challenges:
+
+- Evidence triangulation may inadvertently share the same biases in both direction and magnitude across different approaches: "if, however, all presumed biases consistently operate in the same direction and with similar magnitudes across various study designs, triangulation may not necessarily increase confidence in the robustness of the findings" (p. 754).
+- The methodology of quantitative triangulation is "very much a work in progress" (p. 752), with methods for formally combining findings from heterogeneous sources still in development.
+- Inconsistencies in populations, measurement instruments, study design, or analytic procedures may render quantitative synthesis impossible, forcing reliance on qualitative comparison.
+- There is a risk of cherry-picking and HARKing when many analyses can be conducted across different study designs; the balance of advantages and downsides of pre-registration for triangulation exercises is "not well characterized at present" (p. 753).
+- Health research data sets "have historically originated predominantly from high-income countries and overrepresent socially advantaged individuals" (p. 754), limiting opportunities for cross-context comparisons.
+- Confirmation bias can affect interpretation of triangulation results; the paper acknowledges that "stories are deceptively easy to weave from preliminary or ambiguous findings" (p. 749).
+
+## Connections
+- [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) -- the paper discusses confounding as a central category of bias that triangulation addresses, using DAGs to represent shared common causes of exposure and outcome.
+- [src-hernan-2020-what-if-ch8-selection-bias](src-hernan-2020-what-if-ch8-selection-bias.md) -- selection bias (including collider stratification, selective survival) is discussed as a key bias category, with Figure 1 panels C and F depicting collider and survival bias.
+- [src-hernan-2020-what-if-ch9-measurement-bias-and-noncausal-diagrams](src-hernan-2020-what-if-ch9-measurement-bias-and-noncausal-diagrams.md) -- measurement bias (differential and non-differential) is discussed as a bias category, with Figure 1 panel D depicting recall bias.
+- [src-hernan-2020-what-if-ch16-instrumental-variable-estimation](src-hernan-2020-what-if-ch16-instrumental-variable-estimation.md) -- IV estimation is a core triangulation approach; the paper discusses how IV assumptions differ from confounder-control assumptions.
+- [src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects](src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md) -- DAGs are presented as valuable tools for guiding evidence triangulation (Box 1).
+- [src-lawlor-2017-triangulation-aetiological-epidemiology](src-lawlor-2017-triangulation-aetiological-epidemiology.md) -- the paper explicitly builds on Lawlor, Tilling & Davey Smith (2016) as the foundational triangulation framework (reference [5]); evidence triangulation is defined as integrating findings from diverse study designs that rest on different assumptions.
+- triangulation (depends-on) -- forward-ref to the concept page for evidence triangulation (not yet created).
+- negative-controls (uses) -- negative controls are discussed as a specific triangulation tool for detecting residual confounding.
+- quantitative-bias-analysis (uses) -- quantitative bias analysis is discussed as a tool for correcting estimates within the triangulation framework.
+- [collider](../concepts/collider.md) -- collider stratification is discussed in Box 1 and Figure 1 as a source of selection bias.
+
+## Common confusions
+- **Confounding vs Selection bias** (Disambiguation Dictionary) -- this paper devotes substantial attention to distinguishing these as separate bias categories within the triangulation framework. Confounding arises from shared common causes of exposure and outcome (Figure 1 panels A-B), while selection bias arises from conditioning on a shared effect or from differential survival/enrollment (Figure 1 panels C, F). The paper emphasizes that different triangulation approaches address these distinct bias sources differently: confounder-control methods address confounding but not selection bias, while cross-context comparisons and sibling designs can help with both.
+- **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) -- the paper's discussion of quantitative triangulation feasibility (Figure 2) hinges on whether studies address the same target estimand. The paper notes that "studies of essentially the same research question may focus on different causal estimands (e.g., the effect in the entire population versus the effect in a subgroup) or on different statistical estimands (e.g., the odds ratio versus a risk ratio)" (p. 749), and that failure to recognize estimand differences can undermine quantitative synthesis.
+- **Identification vs Estimation** (Disambiguation Dictionary) -- relevant because the paper discusses how different study designs carry different identifying assumptions, and triangulation exploits the non-overlap of these assumption sets. The paper uses the phrase "effect identification or estimation" (p. 749) when describing what positive controls should detect, distinguishing between the identification conditions underlying each approach and the statistical estimation procedures applied within them.
+
+## Quotes
+> "The central tenet of evidence triangulation is to identify the most important weaknesses for any given study approach (and for each specific study applying that approach) and, if necessary, to identify which new sources of evidence that do not share these weaknesses are required." (p. 743)
+
+> "A common concern about evidence triangulation is that such an approach will uncover clear divergencies. Perhaps we ought not look under the rock because we may find a nest of troublesome snakes? This head-in-the-sand approach is antithetical to science." (p. 754)
+
+> "[W]hen results are consistent across studies that rest on different assumptions, and for which biases should be unrelated, the conclusions are on much sturdier ground." (p. 743)
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+## Open Questions
+- How does the "evidence factors" framework (Rosenbaum, 2021) relate to formal quantitative triangulation? The paper mentions it briefly as a way to legitimately combine two independent estimates from the same study but does not elaborate.
+- The paper notes that pre-registration for triangulation exercises has uncertain trade-offs. What would a pre-registered triangulation protocol look like in practice?
+- How should triangulation handle situations where different approaches share the same biases in both direction and magnitude, potentially giving false confidence in consistency?
+
+<details>
+<summary>Maintenance history</summary>
+
+- 2026-06-07 — [figures-backfill]: Extracted figures from the source PDF via `extract-figures.py` (Docling 2.94.0) into `source-figures/gutierrez-2025-evidence-triangulation/`; added the `## Figures` section + `figures_manifest:`. Docling over-extracted 20 image regions (mostly layout fragments of the text Boxes, 18 of them sub-2KB with no caption); the 2 real figures — Figure 1 (panels A-F, alcohol/dementia bias DAGs, 156 KB) and Figure 2 (schematic for assessing estimate comparability, 320 KB, Docling-captioned at Tier 1) — were identified by visual inspection and kept; the 18 fragments were dropped during curation (recorded in `manifest.json` `curation_note`). Figure 1's caption returned null from Docling (vector multi-panel figure), so the full panel-by-panel legend was hand-transcribed verbatim from the PDF text layer (de-hyphenated). Both images visually verified against captions and the PDF. Content augmentation only — `status` stays `audit-passed` (`audit_scope`/`audited_on`/`audited_by` preserved); `last_updated` set to 2026-06-07.
+- 2026-06-10 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 5 fixes applied: GUT-D6-01 page locator (p. 746)->(p. 744) for RCT exchangeability quote; GUT-D7-01 manifest Figure 1 caption_tier 1->null and caption_quality high->low-needs-review to match hand-transcription provenance; GUT-D7-02 restored italic *causes* in Figure 1 caption panel E; GUT-D3-01 removed 'sibling designs' from Box 2 taxonomy parenthetical (not a named Box 2 row); GUT-D6-02 page locator (p. 750)->(p. 749) for estimand quote. 1 fix skipped: GUT-D8-01 references.bib Davey Smith compound surname (out of scope per rules). status unchanged (audit-passed); audited_on/audited_by refreshed.
+- 2026-06-21 — [hardening-sweep] (full-80 batch4, audit-only — status stays ai-verified): clean. 1 visual finder candidate triaged → refuted: §Quotes blockquote "…evidence triangulation is that such an approach will uncover clear divergencies" — the finder claimed the source omits "that", but the source (p.754 Conclusion) reads "is **that** such an approach", so the wiki is verbatim-correct. No fix. Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch4.md`.
+
+</details>
+

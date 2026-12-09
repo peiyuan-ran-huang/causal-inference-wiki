@@ -113,7 +113,8 @@ A case attribution is relative to the mechanisms, the represented variables and 
 - How should a modeler rank candidate contingencies by normality for a particular attribution question?
 - Which choices of intermediate variables affect the attribution, and which preserve it?
 
-## __ingest_review
+<details>
+<summary>AI ingest self-check</summary>
 
 - Q1 yes. Chapter claims are grounded in printed page, figure or equation locators. The AC3 source comparison is explicitly attributed.
 - Q2 yes. The abstract examples, probabilities and scope qualifiers are grounded in the chapter. The 2005 primary comparison checks the cited AC3 condition.
@@ -123,3 +124,5 @@ A case attribution is relative to the mechanisms, the represented variables and 
 - Q6 yes. The existential and universal tests, the role of actual values and the subset checks are explicit.
 - Q7 yes. Causal classifications are qualified by their structural model and criterion.
 - Q8 yes. No canonical row was found in the current index.
+
+</details>

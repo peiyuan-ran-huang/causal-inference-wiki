@@ -140,10 +140,10 @@ Two calibration caveats stop the family map from over-predicting bias. First, an
 
 Related distinctions:
 
-- **Confounding vs Selection bias (Disambiguation row 7).** The family's defining boundary (§4): common cause versus conditioned-on common effect; conditioning removes the former bias and creates the latter; randomization protects against the former only (Ch 8, §8.3).
-- **d-separation vs Statistical independence (Disambiguation row 9).** The §1 mechanism is stated at the graph level (d-separation); that an opened collider path produces an *observed* association in data is the faithfulness-mediated consequence (Ch 6, Fine Point 6.2; developed on [collider](../concepts/collider.md)).
+- **Confounding vs Selection bias.** The family's defining boundary (§4): common cause versus conditioned-on common effect; conditioning removes the former bias and creates the latter; randomization protects against the former only (Ch 8, §8.3).
+- **d-separation vs Statistical independence.** The §1 mechanism is stated at the graph level (d-separation); that an opened collider path produces an *observed* association in data is the faithfulness-mediated consequence (Ch 6, Fine Point 6.2; developed on [collider](../concepts/collider.md)).
 - **Collider-stratification bias vs Collider bias** (candidate row; not yet a Dictionary row). The same structural pitfall named for different conditioning actions — stratification/selection versus the broader usage that includes covariate adjustment; see the paired treatment on [collider-stratification-bias](../pitfalls/collider-stratification-bias.md) and [collider-bias](../pitfalls/collider-bias.md).
-- **Overadjustment vs Collider bias (Disambiguation row 17).** Structurally opposite failure modes of adjusting for the "wrong" variable: mediator adjustment removes a genuine path, collider adjustment opens a spurious one (Ch 18, §18.2; §5 above).
+- **Overadjustment vs Collider bias.** Structurally opposite failure modes of adjusting for the "wrong" variable: mediator adjustment removes a genuine path, collider adjustment opens a spurious one (Ch 18, §18.2; §5 above).
 
 ## Personal Notes
 

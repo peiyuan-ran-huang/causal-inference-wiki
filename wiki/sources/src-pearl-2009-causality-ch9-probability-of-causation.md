@@ -140,7 +140,8 @@ Pearl (2009), p. 293, on the consistency identity relating PN, PS and PNS.
 
 - At the first audit, verify the printed-versus-recalculated results in Eqs. (9.45)–(9.47), the state label preceding Eq. (9.39), the conditioning in the susceptibility interpretation on p. 300, and the response-function count and parity displays on p. 306.
 
-## __ingest_review
+<details>
+<summary>AI ingest self-check</summary>
 
 - Q1 yes. Definitions, assumptions, example inputs, and source discrepancies have printed-page or section locators.
 - Q2 yes. Arithmetic and enumeration are marked as deductions from the displayed data or formulas.
@@ -150,3 +151,5 @@ Pearl (2009), p. 293, on the consistency identity relating PN, PS and PNS.
 - Q6 yes. Retained the reference populations, positivity, joint versus marginal exogeneity, and qualification for combining data.
 - Q7 yes. The observational ERR is labeled separately from the counterfactual target.
 - Q8 yes. No canonical row was found in the current index.
+
+</details>

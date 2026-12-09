@@ -122,7 +122,8 @@ ADA = adalimumab, ETA = etanercept, IFX = infliximab, GOL = golimumab, ABT = aba
 - How sensitive is the second-line prediction to modelling the outcome definition and study design separately for registry and randomized evidence?
 - How would a protocol with explicit alternative switching rules and measurements of time-varying confounders change the target contrast?
 
-## __ingest_review
+<details>
+<summary>AI ingest self-check</summary>
 
 Q1 Source-grounding: yes. Article and supplement locators supplied.
 Q2 Out-of-source: yes. Author analyses and open methodological questions are distinguished.
@@ -132,3 +133,5 @@ Q5 Quantitative fidelity: yes. Arm sizes and table values were checked. Trial co
 Q6 Negation and qualification: yes. Registry outcome, sparse evidence and predicted effects retain source qualifications.
 Q7 Causal language: yes. The authors' stated contrast is scoped to the emulations and the clinical caveat is retained.
 Q8 Cross-page conflict: yes. No conflict found in the linked method, assumption and estimand pages.
+
+</details>

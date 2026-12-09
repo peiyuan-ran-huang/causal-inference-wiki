@@ -162,7 +162,8 @@ Prior (a–b) and posterior (c–d) distributions for Joe's counterfactual query
 - The author errata entries on pp. 267–272 concern the sign, index, assignment symbol and ACE labels. The p. 271 ratio also uses $`0.610`$ while the displayed uptake cells sum to $`0.612`$. Confirm the intended reporting precision if using the ETT numerically. The Table 8.2 counts give $`0.758`$ when used directly in Eq. (8.20).
 - Check how the denominator discrepancy on p. 280 relates to the implementation behind Figure 8.9. The printed class list, the recomputed large-sample bounds and the ratio implied by those classes agree. The sampler code underlying the figure was not inspected.
 
-## __ingest_review
+<details>
+<summary>AI ingest self-check</summary>
 
 - Q1 yes. Chapter statements have page, equation, figure or table locators.
 - Q2 yes. Calculations from the displayed cells and class mappings are marked as derived.
@@ -172,3 +173,5 @@ Prior (a–b) and posterior (c–d) distributions for Joe's counterfactual query
 - Q6 yes. The model restrictions and one-sided uptake condition accompany their respective conclusions.
 - Q7 yes. Descriptive comparisons and causal contrasts preserve their respective interpretation.
 - Q8 yes. The live index lists no canonical pages.
+
+</details>

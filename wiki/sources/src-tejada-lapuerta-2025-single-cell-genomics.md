@@ -88,7 +88,8 @@ Box 2 gives an order-of-magnitude illustration of about $`10^8`$ possible pairwi
 - How can a learned latent variable be anchored to a measurable biological process (pp. 803–804)?
 - What temporal coverage is needed to recover a specific kinetic mechanism from destructive snapshots (pp. 805–806)?
 
-## __ingest_review
+<details>
+<summary>AI ingest self-check</summary>
 
 Q1 Source-grounding: yes. The default model, intervention assumptions, three challenges, and figure and box locators were checked against the journal PDF.
 Q2 Out-of-source material: yes. Wiki links and open questions are editorial. The unordered-pair calculation is marked as a wiki check.
@@ -98,3 +99,5 @@ Q5 Quantitative fidelity: yes. Box 2 numbers and the displayed expression were c
 Q6 Negation and qualifications: yes. Acyclicity and independent noise refer to the default SCM. Generalization depends on the scope of mechanism stability and predictive validation.
 Q7 Causal and associational wording: yes. Held-out prediction and biological validation serve distinct evidentiary purposes. Figure schematics and Box 2 are illustrations.
 Q8 Canonical conflict check: yes. The acyclicity discussion aligns with the DAG concept page and scopes the feedback example to a dynamical model. The Box 2 discrepancy is internal to the article.
+
+</details>

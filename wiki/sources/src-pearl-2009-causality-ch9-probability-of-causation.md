@@ -95,19 +95,17 @@ ERR here is $`1-P(Y=1\mid X=0)/P(Y=1\mid X=1)`$, as in Eq. (9.22) and the local 
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.011).
+
 Both raw crops were checked against the Cambridge PDF. All three tables are transcribed in Results.
 
 ### Figure 9.1 (printed p. 298, PDF p. 16)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.1
-
-*The two-path structural example used to distinguish necessity from sufficiency. Source: Pearl (2009), Causality, Chapter 9, p. 298.*
+*The two-path structural example used to distinguish necessity from sufficiency. Source: Pearl (2009), Causality, Chapter 9, p. 298.* (figure not shown)
 
 ### Figure 9.2 (printed p. 301, PDF p. 19)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.2
-
-*Structural model of radiation and leukemia with enabling factors, other causes and the common factors W. Source: Pearl (2009), Causality, Chapter 9, p. 301.*
+*Structural model of radiation and leukemia with enabling factors, other causes and the common factors W. Source: Pearl (2009), Causality, Chapter 9, p. 301.* (figure not shown)
 
 ## Limitations
 
@@ -134,11 +132,11 @@ Both raw crops were checked against the Cambridge PDF. All three tables are tran
 
 Pearl (2009), p. 293, on the consistency identity relating PN, PS and PNS.
 
-## Personal Notes
-
 ## Open Questions
 
 - At the first audit, verify the printed-versus-recalculated results in Eqs. (9.45)–(9.47), the state label preceding Eq. (9.39), the conditioning in the susceptibility interpretation on p. 300, and the response-function count and parity displays on p. 306.
+
+## Personal Notes
 
 <details>
 <summary>AI ingest self-check</summary>

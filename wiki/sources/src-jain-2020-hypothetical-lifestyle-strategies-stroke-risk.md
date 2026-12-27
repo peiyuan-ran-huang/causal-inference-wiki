@@ -106,10 +106,13 @@ Footnotes: observed risk of total stroke 4.45% (2349 events, 1,314,936 person-ye
 ## Figures
 
 ### Figure (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure
+![Figure](../source-figures/jain-2020-hypothetical-lifestyle-strategies-stroke-risk/raw/fig-01-page-3.png)
+
 *Figure. Participant selection, Nurses' Health Study. CABG indicates coronary artery bypass graft; and MI, myocardial infarction. Source: Jain, Suemoto, Rexrode, Manson, Robins, Hernán & Danaei (2020), Stroke 51(5):1381–1387, doi:10.1161/STROKEAHA.119.026761, p. 1383.*
 
+*Figure from Jain et al. (2020), [original source](https://doi.org/10.1161/STROKEAHA.119.026761). Reproduced under CC BY-NC-ND.*
 
+<!-- Page numbering: the heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 1380). Docling ground truth (raw/) holds 1 crop, fig-01, the participant-selection Figure; the manifest gives it the Tier-3 page-adjacency label "Table 1" (the adjacent table on the same page), left unedited (Convention 11); the caption here is transcribed from the PDF text layer ("Figure. Participant selection ..."). The article's only figure is unnumbered ("Figure"); "Figure I" in the text belongs to the online Data Supplement. Flowchart, from the crop: 121,739 women enrolled in 1976; 92,150 women; 89,482 alive in 1986; 68,746 alive and meeting inclusion criteria in 1986; 9,019 with missing or implausible covariate data; 59,727 eligible at baseline in 1986. Table 2 checked against the PDF p. 4 render; Tables 3 and 4 values from the text layer (rows aligned in this PDF). Figure-label inventory: 1 article figure (unnumbered) and 4 table labels in the text layer, plus Data Supplement references; the figure was extracted. -->
 
 ## Limitations
 
@@ -155,14 +158,32 @@ Source-internal differences, recorded as printed and not reconciled: the abstrac
 
 > Because none of our participants followed the combined nondietary and dietary strategies over the entire follow-up (Tables 3 and 4), the estimated risks under these strategies should be interpreted more cautiously as they partly rely on model extrapolation. (p. 1386)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The joint nondietary strategy lowered ischemic but raised the point estimate for hemorrhagic stroke (risk ratio 1.37, CI including 1); is the exercise component (1.35) the source, and is this a model artefact of few events?
 - Which of the source-internal differences (2.4% vs 2.5%; g/d vs g/wk alcohol; 24-y vs 26-year headers) reflect the analysis actually run?
 - How much do the combined-strategy estimates depend on extrapolation beyond observed lifestyle patterns?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, tables and the Figure; Data Supplement content cited only as the main text reports it; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections not cited by the paper are labelled (Dickerman 2018, Chiu 2021); refs 29 and 41 are vault pages and are named as refs.
+3. Term-drift: yes. Checked against "Exposure effect vs Intervention effect" (the paper estimates risks under specified interventions on lifestyle), "SUTVA (the compound) vs Consistency + no-interference" (multiple-mechanism interventions such as weight loss), "Conditional vs Marginal effect measure" (population risk ratios). The paper's "effect" and "associated with" are both kept where used.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Table 2 checked against the PDF p. 4 render; Tables 3-4 values from the text layer (rows align; render of p. 4 confirms the layout). Flowchart from the crop. Source-internal differences recorded as printed in ## Limitations.
+6. Negation & qualification fidelity: yes. Kept: "has not been estimated", "did not reduce", "cannot be compared", "cannot rule out", "cannot be guaranteed, but it seems plausible", "appeared to have little or no effect", "did not materially change", "did not result in lower risks", "partly rely on model extrapolation", "may not be transportable", "up to 25%".
+7. Causal vs associational language: yes. "estimated to reduce" (the g-formula estimates) and "was associated with" (the fish/hemorrhagic and nut sentences) kept as the paper words them.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design observational: a cohort analysis with the parametric g-formula under hypothetical interventions; the paper does not use the term target trial (0 hits in the text layer) and specifies no trial protocol, so TTE is not assigned; TTE is the alternative if the audit reads hypothetical sustained interventions as an implicit emulation.
+- paradigm Robins: paradigm is OPTIONAL for observational; the estimator is Robins' parametric g-formula (refs 30, 43 Robins 1986/1987; threshold interventions ref 29); no DAG or potential-outcome notation. Recorded rather than omitted because the method is the paper's central claim. hybrid not indicated.
+- estimand omitted: the contrast is population risk under sustained hypothetical strategies vs the natural course; no enum value is named or fits.
+-->

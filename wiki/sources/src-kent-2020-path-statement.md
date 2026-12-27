@@ -14,7 +14,7 @@ tags:
   - reporting-guideline
   - EBM
 created: 2026-06-25
-last_updated: 2026-06-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
@@ -29,7 +29,7 @@ doi: 10.7326/M18-3667
 paradigm: Rubin
 estimand: CATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.7326/M18-3667](https://doi.org/10.7326/M18-3667)
 
@@ -90,6 +90,15 @@ The Statement comprises **four sets of guidance** with supporting worked example
 
 CER = control event rate; TER = treatment event rate. (Table 1 is the basis of the risk-modeling rationale: because these effect measures are arithmetic functions of CER, the absolute risk difference "will generally vary across risk strata even if the relative risk is the same.")
 
+## Figures
+
+### Figure 1 (author manuscript, p. 19)
+![Figure 1](../source-figures/kent-2020-path-statement/curated/fig-01-page-19.png)
+
+*Figure 1. Schematized and Actual Risk-based Heterogeneous Treatment Effects*
+
+*Figure from Kent et al. (2020), [original source](https://doi.org/10.7326/M18-3667). © its authors or publisher; not covered by this repository's licence.*
+
 ## Limitations
 The authors are explicit about the Statement's scope and bounds:
 
@@ -121,10 +130,7 @@ The authors are explicit about the Statement's scope and bounds:
 
 > "Risk modeling relies on the mathematical dependency of treatment effect on the control event rate (CER) (Table 1), an observable proxy for outcome risk." (p. 4)
 
-
-
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
+<!-- Page numbers refer to the PMC author-manuscript pagination shown in the PDF (Health Research Alliance Author Manuscript); the journal version is Ann Intern Med. 2020;172(1):35–45. -->
 
 ## Open Questions
 These are the Statement's own stated future directions / research priorities (not the ingestor's):
@@ -134,3 +140,23 @@ These are the Statement's own stated future directions / research priorities (no
 - **Infrastructure and translation**: research is needed "to better integrate clinical prediction into practice, to understand how to individualize clinical practice guidelines, … to establish new models of data ownership to facilitate data pooling, and to re-engineer the clinical research infrastructure to support substantially larger clinically-integrated trials sufficiently powered to determine HTE."
 - **Machine-learning / data-driven approaches**: "As experience grows, we anticipate stronger methodological and evidentiary guidance" for these more flexible modeling methods.
 
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+<!--
+Tier-1 light review (8 questions): yes / no / unsure(reason)
+Q1 source-grounding: yes — every claim traces to the Kent et al. 2020 PATH Statement text (PMC author manuscript) and its Tables/Figures/Boxes; companion E&E and What If chapters appear only as Connections wikilinks, not as content sources.
+Q2 out-of-source: yes (clean) — no outside knowledge introduced; the CATE estimand label and Rubin paradigm tag are mappings of the source's own potential-outcomes / individualized-treatment-effect language onto the vault enums, flagged below.
+Q3 term-drift: yes — terminology consistent with the Disambiguation Dictionary (effect modification vs interaction; conditional vs marginal; causal vs surrogate effect modifier).
+Q4 common-confusions: yes — ## Common confusions cites Effect modification vs Interaction, Conditional vs Marginal effect measure, and Causal vs Surrogate effect modifier.
+Q5 quantitative-fidelity: yes — N=1810; ~8-fold; OR 0.75; 1% absolute harm; ~7% average risk; C-statistic 0.75; mu=-3/sigma=1; 16 experts; five 2-hour + one 4-hour meeting; two webinars 2019; consensus mean>4 & SD<=1; 1 df; Table 1 (CER-TER; 1-TER/CER; [TER/(1-TER)]/[CER/(1-CER)]) and Table 2 Equations 1-4 copied verbatim from the PDF (text-layer OCR garbled the tables; reconstructed by reading PDF pp. 21-22).
+Q6 negation/qualification: yes — preserved "without a term for treatment assignment", "avoid modeling on the control arm only", "should not rely solely on", "should not be conflated with", "inherently unobservable", "did not reach consensus".
+Q7 causal-vs-associational: yes — kept the source's potential-outcomes and "treatment effect" language; did not upgrade prediction/prognosis to causation; preserved the distinction between predictive HTE and causal interaction.
+Q8 cross-page-conflict: no conflict — consistent with the canonical effect-modification (What If Ch4) and interaction (Ch5) pages and the Disambiguation Dictionary; no ## Knowledge Conflict block needed.
+mantra-hedges:
+ - estimand: CATE — the paper never writes "CATE"; it uses "HTE" / "differential absolute treatment effect" / "individualized predictions of treatment effect". CATE is the correct enum mapping (treatment effect conditional on patient covariates, E[Y(1)-Y(0)|X]) but is the ingestor's label, not the source's term. confidence capped at medium.
+ - paradigm: Rubin — grounded in the source's explicit "expected potential outcome(s)" wording and its invocation of the unobservability of individual treatment effects (fundamental problem of causal inference); flagged as a light/secondary commitment since PATH is primarily a clinical-prediction / EBM guidance document, not a causal-paradigm statement.
+ - PMID not asserted — a PubMed title search did not cleanly return the M18-3667 record; only the authoritative DOI (10.7326/M18-3667, confirmed on the PDF) is recorded to avoid an unverified PMID.
+ - Page numbers are PMC author-manuscript pages (PDF), not journal pages 35–45 — noted inline in ## Quotes.
+audit-fix (blind fresh-context, 2026-06-25): findings C=0/M=0/m=0; applied=0; residual=0.
+-->

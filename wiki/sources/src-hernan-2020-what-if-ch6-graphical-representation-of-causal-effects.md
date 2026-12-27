@@ -130,77 +130,61 @@ No effect sizes (other than the causal risk ratio 1 and associational risk ratio
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 6.1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.1
-*Figure 6.1. Source: Hernán & Robins (2020), What If Ch6, p.75.*
+*Figure 6.1. Source: Hernán & Robins (2020), What If Ch6, p.75.* (figure not shown)
 
 ### Figure 6.2 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.2
-*Figure 6.2. Source: Hernán & Robins (2020), What If Ch6 Graphical Representation Of Causal Effects, p.76.*
+*Figure 6.2. Source: Hernán & Robins (2020), What If Ch6 Graphical Representation Of Causal Effects, p.76.* (figure not shown)
 
 ### Figure 6.3 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.3
-*Figure 6.3. Source: Hernán & Robins (2020), What If Ch6, p.78.*
+*Figure 6.3. Source: Hernán & Robins (2020), What If Ch6, p.78.* (figure not shown)
 
 ### Figure 6.4 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.4
-*Figure 6.4. Source: Hernán & Robins (2020), What If Ch6, p.79.*
+*Figure 6.4. Source: Hernán & Robins (2020), What If Ch6, p.79.* (figure not shown)
 
 ### Figure 6.5 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.5
-*Figure 6.5. Source: Hernán & Robins (2020), What If Ch6, p.80.*
+*Figure 6.5. Source: Hernán & Robins (2020), What If Ch6, p.80.* (figure not shown)
 
 ### Figure 6.6 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.6
-*Figure 6.6. Source: Hernán & Robins (2020), What If Ch6, p.80.*
+*Figure 6.6. Source: Hernán & Robins (2020), What If Ch6, p.80.* (figure not shown)
 
 ### Figure 6.7 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.7
-*Figure 6.7. Source: Hernán & Robins (2020), What If Ch6, p.81.*
+*Figure 6.7. Source: Hernán & Robins (2020), What If Ch6, p.81.* (figure not shown)
 
 ### Figure 6.8 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.8
-*Figure 6.8. Source: Hernán & Robins (2020), What If Ch6, p.81.*
+*Figure 6.8. Source: Hernán & Robins (2020), What If Ch6, p.81.* (figure not shown)
 
 ### Figure 6.9 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.9
-*Figure 6.9. Source: Hernán & Robins (2020), What If Ch6, p.81.*
+*Figure 6.9. Source: Hernán & Robins (2020), What If Ch6, p.81.* (figure not shown)
 
 ### Figure 6.10 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.10
-*Figure 6.10. Source: Hernán & Robins (2020), What If Ch6, p.84.*
+*Figure 6.10. Source: Hernán & Robins (2020), What If Ch6, p.84.* (figure not shown)
 
 ### Figure 6.11 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.11
-*Figure 6.11. Source: Hernán & Robins (2020), What If Ch6, p.85.*
+*Figure 6.11. Source: Hernán & Robins (2020), What If Ch6, p.85.* (figure not shown)
 
 ### Figure 6.12 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.12
-*Figure 6.12. Source: Hernán & Robins (2020), What If Ch6, p.87.*
+*Figure 6.12. Source: Hernán & Robins (2020), What If Ch6, p.87.* (figure not shown)
 
 ### Figure 6.13 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.13
-*Figure 6.13. Source: Hernán & Robins (2020), What If Ch6, p.87.*
+*Figure 6.13. Source: Hernán & Robins (2020), What If Ch6, p.87.* (figure not shown)
 
 ### Figure 6.14 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.14
-*Figure 6.14. Source: Hernán & Robins (2020), What If Ch6, p.87.*
+*Figure 6.14. Source: Hernán & Robins (2020), What If Ch6, p.87.* (figure not shown)
 
 ### Figure 6.15 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.15
-*Figure 6.15. Source: Hernán & Robins (2020), What If Ch6, p.87.*
+*Figure 6.15. Source: Hernán & Robins (2020), What If Ch6, p.87.* (figure not shown)
 
 ### Figure 6.16 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.16
-*Figure 6.16. Source: Hernán & Robins (2020), What If Ch6, p.87.*
+*Figure 6.16. Source: Hernán & Robins (2020), What If Ch6, p.87.* (figure not shown)
 
 ### Figure 6.17 (page 14)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.17
-*Figure 6.17. Source: Hernán & Robins (2020), What If Ch6, p.88.*
+*Figure 6.17. Source: Hernán & Robins (2020), What If Ch6, p.88.* (figure not shown)
 
 ### Figure 6.18 (page 14)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.18
-*Figure 6.18. Source: Hernán & Robins (2020), What If Ch6, p.88.*
+*Figure 6.18. Source: Hernán & Robins (2020), What If Ch6, p.88.* (figure not shown)
 
 ## Limitations
 
@@ -257,10 +241,6 @@ Per Tier 1 Q4 (CLAUDE.md §Workflow rules) and the §Disambiguation Dictionary:
 
 > "[...] valid causal graphs such as Figure 6.12 fail to distinguish between the above three different qualitative types of effect modification by $`V`$." (p. 87, §6.6; source's leading "That is, " omitted)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **SWIG vs SCM-DAG mapping clarity** (deferred to Chapter 7): the textbook introduces SWIGs (Richardson and Robins 2013, per Hernán-Robins's attribution) in §6.1 as a graph type that unifies counterfactual and graphical approaches by including counterfactuals on the graph, but defers detail to Chapter 7. The page's `paradigm: hybrid` tag will likely tighten once SWIG-vs-classic-DAG distinction is page-explicit (Chapter 7 ingest).
@@ -269,6 +249,10 @@ Per Tier 1 Q4 (CLAUDE.md §Workflow rules) and the §Disambiguation Dictionary:
 - **Discovery limits with unmeasured confounders** (Fine Point 6.3): the textbook acknowledges that the $`Z, A, Y`$ discovery example breaks if there is an unmeasured common cause $`U_3`$ of $`A`$ and $`Y`$. What is the state of the art for partial discovery under suspected unmeasured-confounder structures? — Peters et al. (2017) referenced.
 - **Dose-finding-trial argument (Fine Point 6.4) generalisation**: the four-arm factorial dose-finding trial provides empirical evidence for well-defined counterfactuals on a state $`A`$ under faithfulness. Does the argument generalise to non-state interventions where the assigned target and the observed value can come apart (e.g., compliance issues, partial adherence)?
 - **CLAUDE.md `paradigm` classification for chapter pages mixing Pearl + Robins traditions**: ch6 is paradigm-hybrid by design — DAG + d-separation are conventionally Pearl-school; NPSEM / FFRCISTG / SWIG are Robins-school. The vault's `paradigm: hybrid` tag is consistent with ch2 / ch3 / ch4 / ch5 / ch11 but defers the principled classification to Phase 1.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

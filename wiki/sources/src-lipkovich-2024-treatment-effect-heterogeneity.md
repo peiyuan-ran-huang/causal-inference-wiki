@@ -77,176 +77,193 @@ Sequential-BATTing selected `pansspos > 20` (91.4% of the sample). The naïve me
 This section displays 43 image segments from automated extraction. The source contains 15 numbered figures. The labels below include nine direct matches and seven page-adjacency assignments. The latter can repeat or refer to tables, and Figures 10–15 have no matching labels in the manifest. Page numbers below refer to the PDF.
 
 ### Unlabeled figure 0 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 0
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.1.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.1.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 1
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.1.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.1.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 2
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.5.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.5.* (logo, banner or icon, not shown)
 
 ### FIGURE 1 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 1
-*FIGURE 1 Typology of HTE evaluation methods. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.7.*
+*FIGURE 1 Typology of HTE evaluation methods. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.7.* (logo, banner or icon, not shown)
 
 ### FIGURE 1 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 1
+![FIGURE 1](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-05-page-7.png)
+
 *[adjacency-matched page 7, reused]: FIGURE 1 Typology of HTE evaluation methods. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.7.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 5 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 5
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.11.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.11.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 6 (page 17)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 6
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.17.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.17.* (logo, banner or icon, not shown)
 
 ### TABLE 1 (page 19)
-*[Figure omitted from the reader edition; see the original source.]* TABLE 1
-*[adjacency-matched page 19]: TABLE 1 Baseline covariates in the schizophrenia case study. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.19.*
+*[adjacency-matched page 19]: TABLE 1 Baseline covariates in the schizophrenia case study. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.19.* (logo, banner or icon, not shown)
 
 ### FIGURE 2 (page 20)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2
-*FIGURE 2 Ranking of the baseline covariates in the schizophrenia case study based on variable importance scores from Causal Forest with 10 000 trees. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.20.*
+*FIGURE 2 Ranking of the baseline covariates in the schizophrenia case study based on variable importance scores from Causal Forest with 10 000 trees. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.20.* (logo, banner or icon, not shown)
 
 ### FIGURE 2 (page 20)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2
+![FIGURE 2](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-10-page-20.png)
+
 *[adjacency-matched page 20, reused]: FIGURE 2 Ranking of the baseline covariates in the schizophrenia case study based on variable importance scores from Causal Forest with 10 000 trees. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.20.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 3 (page 20)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 3
+![FIGURE 3](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-11-page-20.png)
+
 *FIGURE 3 Estimated CATE for changes in PANSS total from baseline to Day 42 against the time since diagnosis (diagyears, in the first row) and patient's age (age, in the second row) for the selected approaches in the schizophrenia case study. Larger negative values of CATE indicates superiority of the experimental treatment over control. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.20.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 4 (page 21)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 4
-*FIGURE 4 Estimated coefficients from OWL in the schizophrenia case study. See Figure 5 for the resulting probability of assignment to the active treatment. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.21.*
+*FIGURE 4 Estimated coefficients from OWL in the schizophrenia case study. See Figure 5 for the resulting probability of assignment to the active treatment. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.21.* (logo, banner or icon, not shown)
 
 ### FIGURE 5 (page 21)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 5
+![FIGURE 5](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-13-page-21.png)
+
 *[adjacency-matched page 21]: FIGURE 5 Estimated probability of assignment to the recommended active treatment as estimated by OWL in the schizophrenia trial. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.21.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 5 (page 21)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 5
+![FIGURE 5](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-14-page-21.png)
+
 *FIGURE 5 Estimated probability of assignment to the recommended active treatment as estimated by OWL in the schizophrenia trial. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.21.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 6 (page 22)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 6
-*FIGURE 6 Variable importance plot for the application of the Adaptive SIDEScreen to the case study. The dotted vertical line indicates the threshold for maximal VI score = E 0 (VI max )+ 1S0(VI max ) computed from 1000 reference data sets. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.22.*
+*FIGURE 6 Variable importance plot for the application of the Adaptive SIDEScreen to the case study. The dotted vertical line indicates the threshold for maximal VI score = E 0 (VI max )+ 1S0(VI max ) computed from 1000 reference data sets. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.22.* (logo, banner or icon, not shown)
 
 ### FIGURE 7 (page 22)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 7
+![FIGURE 7](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-16-page-22.png)
+
 *[adjacency-matched page 22]: FIGURE 7 Subgroups identified using the CAPITAL method in the schizophrenia trial. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.22.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 7 (page 22)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 7
+![FIGURE 7](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-17-page-22.png)
+
 *FIGURE 7 Subgroups identified using the CAPITAL method in the schizophrenia trial. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.22.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 17 (page 23)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 17
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.23.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.23.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 18 (page 25)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 18
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.25.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.25.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 19 (page 27)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 19
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.27.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.27.* (logo, banner or icon, not shown)
 
 ### FIGURE 8 (page 29)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 8
-*FIGURE 8 The plot of PAPE(p) (Population Average Prescriptive Effect) as a function of budget constraint p (maximum proportion treated) for the clinical trial example obtained by Causal Forest with 10-fold cross-validation. The vertical axis reflects the reduction in the PANSS total score from baseline at Day 42 (positive values indicating clinical improvement). The red curve represents the value of the ITR under a given budget p, and the black line represents the value of a random regimen assigning the proportion of p patients to the experimental treatment. The dashed vertical line corresponds to the proportion treated under the optimal rule I(Δ( X ̂ ( X) > 0) with no budget constraint. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.29.*
+*FIGURE 8 The plot of PAPE(p) (Population Average Prescriptive Effect) as a function of budget constraint p (maximum proportion treated) for the clinical trial example obtained by Causal Forest with 10-fold cross-validation. The vertical axis reflects the reduction in the PANSS total score from baseline at Day 42 (positive values indicating clinical improvement). The red curve represents the value of the ITR under a given budget p, and the black line represents the value of a random regimen assigning the proportion of p patients to the experimental treatment. The dashed vertical line corresponds to the proportion treated under the optimal rule I(Δ( X ̂ ( X) > 0) with no budget constraint. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.29.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 21 (page 29)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 21
+![Unlabeled figure 21](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-22-page-29.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.29.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 9 (page 32)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 9
-*FIGURE 9 Application of the bias correction method of Guo and He 186 to selecting the best subgroup from 20 candidate subgroups in the clinical trial example. The filled circle and triangle indicate the naïve point estimates of treatment difference and the lower 95% confidence limit, respectively for the best identified subgroup (gender = 'female'). The open circles and triangles indicate the bias-corrected estimates for tuning parameter (r) varying from 0.05 to 0.5. The value of 0.5 corresponds to the bootstrap estimate without modification. The cross-validation suggested selecting r = 0 . 05. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.32.*
+*FIGURE 9 Application of the bias correction method of Guo and He 186 to selecting the best subgroup from 20 candidate subgroups in the clinical trial example. The filled circle and triangle indicate the naïve point estimates of treatment difference and the lower 95% confidence limit, respectively for the best identified subgroup (gender = 'female'). The open circles and triangles indicate the bias-corrected estimates for tuning parameter (r) varying from 0.05 to 0.5. The value of 0.5 corresponds to the bootstrap estimate without modification. The cross-validation suggested selecting r = 0 . 05. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.32.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 23 (page 32)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 23
+![Unlabeled figure 23](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-24-page-32.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.32.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 24 (page 33)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 24
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.33.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.33.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 25 (page 33)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 25
+![Unlabeled figure 25](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-26-page-33.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.33.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 26 (page 34)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 26
+![Unlabeled figure 26](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-27-page-34.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.34.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 3 (page 35)
-*[Figure omitted from the reader edition; see the original source.]* Table 3
-*[adjacency-matched page 35]: Table 3 summarizes results that are visualized in Figures 13–15 . [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.35.*
+*[adjacency-matched page 35]: Table 3 summarizes results that are visualized in Figures 13–15 . [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.35.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 28 (page 36)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 28
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.36.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.36.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 29 (page 36)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 29
+![Unlabeled figure 29](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-30-page-36.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.36.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### TABLE 3 (page 37)
-*[Figure omitted from the reader edition; see the original source.]* TABLE 3
-*[adjacency-matched page 37]: TABLE 3 Performance of simulation scenarios, 100 runs per scenario. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.37.*
+*[adjacency-matched page 37]: TABLE 3 Performance of simulation scenarios, 100 runs per scenario. [via page-adjacency heuristic; verify]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.37.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 31 (page 38)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 31
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.38.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.38.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 32 (page 38)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 32
+![Unlabeled figure 32](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-33-page-38.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.38.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 33 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 33
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.39.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.39.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 34 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 34
+![Unlabeled figure 34](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-35-page-39.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.39.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 35 (page 40)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 35
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.40.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.40.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 36 (page 40)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 36
+![Unlabeled figure 36](../source-figures/lipkovich-2024-treatment-effect-heterogeneity/raw/fig-37-page-40.png)
+
 *[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.40.*
 
+*Figure from Lipkovich et al. (2024), [original source](https://doi.org/10.1002/sim.10167). © its authors or publisher; not covered by this repository's licence.*
+
 ### Unlabeled figure 37 (page 41)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 37
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.41.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.41.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 38 (page 43)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 38
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.43.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.43.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 39 (page 45)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 39
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.45.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.45.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 40 (page 47)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 40
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.47.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.47.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 41 (page 48)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 41
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.48.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.48.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 42 (page 49)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 42
-*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.49.*
+*[no caption extracted]. Source: Lipkovich, Svensson, Ratitch, and Dmitrienko (2024), Modern approaches for evaluating treatment effect heterogeneity from clinical trials and observational data, p.49.* (logo, banner or icon, not shown)
 
 ## Limitations
 
@@ -271,11 +288,21 @@ This section displays 43 image segments from automated extraction. The source co
 
 > Uncertainty of the entire subgroup search strategy needs to be accounted for. (p. 4392)
 
-## Personal Notes
-
 ## Open Questions
 
 - How sensitive are comparisons between the discussed methods to overlap, the chosen base learners, and the metric used to evaluate subgroup discovery?
 - How should the treatment policy balance a treatment budget with the added requirement that the rule be interpretable?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. The source PDF, Data S1 README and R header support the stated methods and examples.
+Q2 Out-of-source: yes. The connections point to related pages and supply no new paper results.
+Q3 Term-drift: yes. ITE, CATE, confounders and effect modifiers are distinguished.
+Q4 Common confusions: yes. The page covers contrast definition and the boundary between exploratory output and inference.
+Q5 Quantitative fidelity: yes. Case-study and simulation values were read from the cited text or Tables 2 and 3 on rendered pages.
+Q6 Negation and qualification: yes. Scope, data origin, overlap, power of inference, and benchmark definitions are preserved.
+Q7 Causal and associational language: yes. Causal contrasts retain their identification conditions and the worked findings are synthetic.
+Q8 Cross-page conflict: yes. Pass on the conflict check. No conflict found in the related indexed concepts and linked sources.
+-->

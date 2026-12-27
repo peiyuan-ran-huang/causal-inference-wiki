@@ -60,87 +60,69 @@ In §11.1.1 Pearl separates quantities defined by a joint distribution from quan
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.013).
+
 Labels and panels were matched to the publisher PDF. Descriptions below are editorial paraphrases. One raw image combines Figures 11.10 and 11.11. The raw images and the extractor manifest retain the original output, including missing or incorrect automated captions for Figures 11.4, 11.5, 11.14, and 11.16(a). The Docling CLI version probe timed out.
 
 ### Figure 11.1 (printed p. 335, PDF p. 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.1
-*An unconditioned path with a collider at $`t`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 335.*
+*An unconditioned path with a collider at $`t`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 335.* (figure not shown)
 
 ### Figure 11.2 (printed p. 336, PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.2
-*Conditioning on the circled noncolliders blocks the corresponding path segments. Source: Pearl (2009), Causality, Ch. 11, printed p. 336.*
+*Conditioning on the circled noncolliders blocks the corresponding path segments. Source: Pearl (2009), Causality, Ch. 11, printed p. 336.* (figure not shown)
 
 ### Figure 11.3 (printed p. 336, PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.3
-*Conditioning on $`p`$ opens the collider at $`t`$ on the path from $`s`$ to $`y`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 336.*
+*Conditioning on $`p`$ opens the collider at $`t`$ on the path from $`s`$ to $`y`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 336.* (figure not shown)
 
 ### Figure 11.4 (printed p. 339, PDF p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.4
-*A directed chain with the disturbances shown explicitly. Source: Pearl (2009), Causality, Ch. 11, printed p. 339.*
+*A directed chain with the disturbances shown explicitly. Source: Pearl (2009), Causality, Ch. 11, printed p. 339.* (figure not shown)
 
 ### Figure 11.5 (printed p. 339, PDF p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.5
-*The chain with a measured descendant $`Z`$ of the intermediate node $`S_1`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 339.*
+*The chain with a measured descendant $`Z`$ of the intermediate node $`S_1`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 339.* (figure not shown)
 
 ### Figure 11.6 (printed p. 341, PDF p. 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.6
-*A common cause $`C`$ and a downstream variable $`F`$ in the effect-estimation graph. Source: Pearl (2009), Causality, Ch. 11, printed p. 341.*
+*A common cause $`C`$ and a downstream variable $`F`$ in the effect-estimation graph. Source: Pearl (2009), Causality, Ch. 11, printed p. 341.* (figure not shown)
 
 ### Figure 11.7 (printed p. 343, PDF p. 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.7
-*Two sketches of variables representing the treatment-specific outcomes for the separation argument. Source: Pearl (2009), Causality, Ch. 11, printed p. 343.*
+*Two sketches of variables representing the treatment-specific outcomes for the separation argument. Source: Pearl (2009), Causality, Ch. 11, printed p. 343.* (figure not shown)
 
 ### Figure 11.8 (printed p. 345, PDF p. 15)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.8
-*One graph with two admissible sets and another with no admissible subset of the given covariates. Source: Pearl (2009), Causality, Ch. 11, printed p. 345.*
+*One graph with two admissible sets and another with no admissible subset of the given covariates. Source: Pearl (2009), Causality, Ch. 11, printed p. 345.* (figure not shown)
 
 ### Figure 11.9 (printed p. 347, PDF p. 17)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.9
-*A competing model with an additional independence implication and different admissible sets. Source: Pearl (2009), Causality, Ch. 11, printed p. 347.*
+*A competing model with an additional independence implication and different admissible sets. Source: Pearl (2009), Causality, Ch. 11, printed p. 347.* (figure not shown)
 
 ### Figures 11.10 and 11.11 (printed p. 353, PDF p. 23)
-*[Figure omitted from the reader edition; see the original source.]* Figures 11.10 and 11.11
-*The combined image shows the collider example above and the nondescendant $`S`$ example below. Source: Pearl (2009), Causality, Ch. 11, printed p. 353.*
+*The combined image shows the collider example above and the nondescendant $`S`$ example below. Source: Pearl (2009), Causality, Ch. 11, printed p. 353.* (figure not shown)
 
 ### Figure 11.12 (printed p. 354, PDF p. 24)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.12
-*The graph for the corrected Example 11.3.3. Source: Pearl (2009), Causality, Ch. 11, printed p. 354.*
+*The graph for the corrected Example 11.3.3. Source: Pearl (2009), Causality, Ch. 11, printed p. 354.* (figure not shown)
 
 ### Figure 11.13 (printed p. 356, PDF p. 26)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.13
-*The direct path $`c`$ and the mediated path with coefficients $`a`$ and $`b`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 356.*
+*The direct path $`c`$ and the mediated path with coefficients $`a`$ and $`b`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 356.* (figure not shown)
 
 ### Figure 11.14 (printed p. 369, PDF p. 39)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.14
-*The homework model with a disturbance association on each adjacent pair. Source: Pearl (2009), Causality, Ch. 11, printed p. 369.*
+*The homework model with a disturbance association on each adjacent pair. Source: Pearl (2009), Causality, Ch. 11, printed p. 369.* (figure not shown)
 
 ### Figure 11.15 (printed p. 372, PDF p. 42)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.15
-*Alternative linear diagrams for the covariance-fit discussion. Source: Pearl (2009), Causality, Ch. 11, printed p. 372.*
+*Alternative linear diagrams for the covariance-fit discussion. Source: Pearl (2009), Causality, Ch. 11, printed p. 372.* (figure not shown)
 
 ### Figure 11.16(a) (printed p. 381, PDF p. 51)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.16(a)
-*The tree when gender is known before the decision. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.*
+*The tree when gender is known before the decision. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.* (figure not shown)
 
 ### Figure 11.16(b) (printed p. 381, PDF p. 51)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.16(b)
-*The tree for the blood-pressure story, with the original leaf labels. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.*
+*The tree for the blood-pressure story, with the original leaf labels. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.* (figure not shown)
 
 ### Figure 11.16(c) (printed p. 381, PDF p. 51)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.16(c)
-*The compressed tree for the blood-pressure story. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.*
+*The compressed tree for the blood-pressure story. Source: Pearl (2009), Causality, Ch. 11, printed p. 381.* (figure not shown)
 
 ### Figure 11.17 (printed p. 383, PDF p. 53)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.17
-*Different causal graphs for the decision and the variable $`F`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 383.*
+*Different causal graphs for the decision and the variable $`F`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 383.* (figure not shown)
 
 ### Figure 11.18 (printed p. 394, PDF p. 64)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.18
-*Three hypothetical worlds share exogenous variables. Source: Pearl (2009), Causality, Ch. 11, printed p. 394.*
+*Three hypothetical worlds share exogenous variables. Source: Pearl (2009), Causality, Ch. 11, printed p. 394.* (figure not shown)
 
 ### Figure 11.19 (printed p. 394, PDF p. 64)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.19
-*The graph used to justify the counterfactual separation with $`W_{x^*}=W`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 394.*
+_The graph used to justify the counterfactual separation with $`W_{x^*}=W`$. Source: Pearl (2009), Causality, Ch. 11, printed p. 394._ (figure not shown)
 
 ## Limitations
 
@@ -170,12 +152,23 @@ Labels and panels were matched to the publisher PDF. Descriptions below are edit
 
 > "The two conditions are compared in the following examples." (p. 352)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which steps in the policy derivation still work when the interventional histories are only partially observed?
 - Which additional restriction or measurement would distinguish the rival homework SEMs with the least experimental burden?
 - In an application of Eq. (11.42), what evidence would justify treating the observed and experimental probabilities as referring to a common population?
 
+## Personal Notes
 
+
+<!--
+
+- Q1 yes. Substantive claims follow the publisher chapter and the author errata, with named primary-source checks at the two attribution points in Limitations.
+- Q2 yes. The algebra and tree arithmetic are labeled as derivations from the printed material. The wider sequential-criterion dispute is attributed to the source cited by Pearl in the revised example.
+- Q3 yes. The terminology keeps identification, estimation, conditional independence, and the different counterfactual and interventional queries distinct.
+- Q4 yes. Common confusions separates balancing, admissibility, timing, and causal relationships.
+- Q5 yes. Checked Eqs. (11.28), (11.41)–(11.43), the 16 response types, decision-tree arithmetic, and p. 397's two expressions. The two arithmetic or algebraic discrepancies are located explicitly.
+- Q6 yes. The scope of sequential and linear results, the support in adjustment formulas, and the population bounds are qualified.
+- Q7 yes. Observational, interventional, and counterfactual quantities are distinguished, including in the material attributed to readers.
+- Q8 yes. The live index check found no canonical status rows and did find draft rows using the same status-column pattern.
+-->

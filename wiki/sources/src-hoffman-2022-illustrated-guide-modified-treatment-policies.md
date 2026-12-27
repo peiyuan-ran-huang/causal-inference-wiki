@@ -10,7 +10,7 @@ tags:
   - time-varying-confounding
   - observational
 created: 2026-06-25
-last_updated: 2026-07-22
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
@@ -24,7 +24,7 @@ study_design: methods-paper
 url: https://www.khstats.com/blog/lmtp/lmtp.html
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-22, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www.khstats.com/blog/lmtp/lmtp.html)
 
@@ -84,6 +84,36 @@ The `lmtp` software is stated to handle (p. 7, verbatim list): Cross-sectional o
 - "How would drug overdose numbers change if Naloxone access laws were implemented one year later?"
 - "How would length of intubation for intubated COVID-19 patients change if patients who never received steroids were given a standard dose of steroids upon intubation? (Death of other causes is a competing risk and discharge is an informative loss to follow up.)"
 
+## Figures
+
+### Unnumbered figure 1 (print-to-PDF p. 1)
+![Unnumbered figure 1](../source-figures/hoffman-2022-illustrated-guide-modified-treatment-policies/curated/unnumbered-fig-01-page-1.png)
+
+*Unnumbered figure 1. Causal interventions: definitions + examples with U.S. air pollution data*
+
+*Figure from Hoffman (2022), [original source](https://www.khstats.com/blog/lmtp/lmtp.html). © its authors or publisher; not covered by this repository's licence.*
+
+### Unnumbered figure 2 (print-to-PDF p. 4)
+![Unnumbered figure 2](../source-figures/hoffman-2022-illustrated-guide-modified-treatment-policies/curated/unnumbered-fig-02-page-4.png)
+
+*Unnumbered figure 2. A graphical example of a static intervention on the pollution measurement of Air Quality Index (AQI).*
+
+*Figure from Hoffman (2022), [original source](https://www.khstats.com/blog/lmtp/lmtp.html). © its authors or publisher; not covered by this repository's licence.*
+
+### Unnumbered figure 3 (print-to-PDF p. 5)
+![Unnumbered figure 3](../source-figures/hoffman-2022-illustrated-guide-modified-treatment-policies/curated/unnumbered-fig-03-page-5.png)
+
+*Unnumbered figure 3. An example of a naturally observed exposure of AQI in the US (left) and what it would look like under a hypothetical dynamic intervention in which all urban counties have an AQI of 40 and rural counties have an AQI of 20 (right).*
+
+*Figure from Hoffman (2022), [original source](https://www.khstats.com/blog/lmtp/lmtp.html). © its authors or publisher; not covered by this repository's licence.*
+
+### Unnumbered figure 4 (print-to-PDF p. 6)
+![Unnumbered figure 4](../source-figures/hoffman-2022-illustrated-guide-modified-treatment-policies/curated/unnumbered-fig-04-page-6.png)
+
+*Unnumbered figure 4. An example of a naturally observed exposure of AQI in the US (left) and what it would look like under a hypothetical modified treatment policy in which all observations have an AQI exposure 20% less than what was actually observed (right).*
+
+*Figure from Hoffman (2022), [original source](https://www.khstats.com/blog/lmtp/lmtp.html). © its authors or publisher; not covered by this repository's licence.*
+
 ## Limitations
 The post does not contain a formal limitations section; the following are scope statements made by the source itself (explicit paraphrase):
 
@@ -127,13 +157,13 @@ Forward-refs (⚠ MVI-advisory; not-yet-built / concurrent sibling-batch pages, 
 
 > "Time-dependent confounders are variables which change over time, affect the likelihood of both future exposure and the outcome, and are affected by previous exposure." (p. 7)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - This is **Part 1** (motivation). The promised later posts — covering the formal MTP/LMTP estimand, identification conditions, the estimation procedure, and worked `R` (`lmtp`) examples — are the natural next ingestion targets and would let a dedicated `method` / `estimand` page be written.
 - The MTP estimand `E[Y(d)]` (outcome under a policy `d` that depends on the observed treatment) and its identification assumptions are not formally stated here; building those would require the Díaz et al. JASA paper rather than this tutorial.
 - How LMTP's accommodation of time-dependent confounders relates to the established g-methods (g-formula, IP weighting, g-estimation; *What If* Part III) is asserted but not developed in Part 1.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

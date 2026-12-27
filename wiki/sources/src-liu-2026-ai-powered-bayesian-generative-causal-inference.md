@@ -125,24 +125,33 @@ The text highlights the Sun et al. dataset: RMSE "reduced ... by half, from 0.07
 ## Figures
 
 ### Figure 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/liu-2026-ai-powered-bayesian-generative-causal-inference/raw/fig-16-page-3.png)
+
 *Figure 1. Illustration of CausalBGM framework. (A) The typical causal diagram in the observational study where the treatment, outcome, and covariates are observed variables. (B) An overview of CausalBGM model where variables are in rectangles and functions are in circles with incoming arrows indicating inputs to the function and outgoing arrows indicating outputs. G, H, and F represent generative models for covariates, treatment, and outcome variables, respectively. E represents the encoding function that creates circularity and is used for initialization purpose only. E is removed in CausalBGM during the model training. Source: Liu & Wong (2026), J Am Stat Assoc 121(554):976–987, doi:10.1080/01621459.2026.2654227, p. 977.*
+
+*Figure from Liu and Wong (2026), [original source](https://doi.org/10.1080/01621459.2026.2654227). Reproduced under CC BY.*
 
 Panel content read from the crop: in A, $`V`$ (covariates, high-D) points to both $`X`$ and $`Y`$ and $`X`$ points to $`Y`$; in B, latent boxes $`Z_2`$, $`Z_0`$, $`Z_1`$, $`Z_3`$ feed $`H`$ (from $`Z_2`$, $`Z_0`$) to $`X`$, and $`F`$ (from $`X`$, $`Z_0`$, $`Z_1`$) to $`Y`$; $`G`$ maps the latent block to $`V`$, and the dashed red arrow from $`V`$ through $`E`$ back to the latent block is the initialization-only encoder.
 
 ### Figure 2 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/liu-2026-ai-powered-bayesian-generative-causal-inference/raw/fig-21-page-8.png)
+
 *Figure 2. The performance of CausalBGM and baseline methods (Reg, DML with Lasso or neural network, and CausalEGM) under continuous treatment settings across three benchmark datasets. (A) Sun et al. dataset. (B) Hirano and Imbens dataset. (C) Colangelo and Lee dataset. The red curves represent the ground truth, while the blue curves indicate the estimated average dose-response of different methods with 95% confidence intervals based on 10 independent runs. Source: Liu & Wong (2026), J Am Stat Assoc 121(554):976–987, doi:10.1080/01621459.2026.2654227, p. 982.*
 
+*Figure from Liu and Wong (2026), [original source](https://doi.org/10.1080/01621459.2026.2654227). Reproduced under CC BY.*
+
 ### Figure 3 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/liu-2026-ai-powered-bayesian-generative-causal-inference/raw/fig-24-page-11.png)
+
 *Figure 3. Posterior interval analysis of CausalBGM using Imbens et al. dataset. (A) The calibration of empirical coverage rate at different treatment values (x = 0.2, 0.5, 1, 1.5, 2, 2.5). (B) The marginal density plot of treatment value x. Vertical dotted lines with different colors represent different treatment values (x = 0.2, 0.5, 1, 1.5, 2, 2.5) (C) The distribution of interval lengths at different significant levels α = 0.01, 0.05, 0.1. (D)–(F) The coverage indicator plots of CausalBGM at different significant levels α = 0.01, 0.05, 0.1 where the horizontal line indicates the truth average dose-response value at x = 2, the "covered" intervals are marked in green, and "missed" intervals are marked in red. Source: Liu & Wong (2026), J Am Stat Assoc 121(554):976–987, doi:10.1080/01621459.2026.2654227, p. 985.*
+
+*Figure from Liu and Wong (2026), [original source](https://doi.org/10.1080/01621459.2026.2654227). Reproduced under CC BY.*
 
 In the crop the truth value at $`x = 2`$ is drawn as a vertical dashed line at 2.074 in panels D–F (the caption says "horizontal"), and the axis labels print "Empirical coverate rate" and "Nomimal coverage rate".
 
 The supplement's two figures (SI Figure 1, scalability in sample size and number of covariates, SI p. 12; SI Figure 2, running time, SI p. 13) were not extracted; Docling ran on the main PDF only.
 
-
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, i.e. the main PDF's page index; the main PDF's p. 1 is a Taylor & Francis cover sheet, so printed page = PDF index + 974, and captions and body locators use the printed page. Docling ground truth (raw/) holds 26 crops: 3 figure crops (fig-16 = Figure 1, fig-21 = Figure 2, fig-24 = Figure 3) and 23 items of publisher furniture, preserved in raw/ and excluded from this view: the PDF p. 1 cover sheet's seven link icons (fig-01 to fig-07: open-access padlock, supplementary-material document, calendar, edit, bar chart, search, Crossmark) and its Taylor & Francis logo (fig-08); on PDF p. 2 the Taylor & Francis by informa logo (fig-09), the "Check for updates" badge (fig-10), an ORCID iD glyph (fig-11) and three small circular glyphs at the foot of the page (fig-12 document, fig-13 envelope, fig-14 card); the journal's running-header logo on PDF pp. 3, 4, 5, 6, 8, 11, 12 and 13 (fig-15, fig-17, fig-18, fig-19, fig-20, fig-23, fig-25, fig-26); and the PDF p. 10 running header "984 [logo] Q. LIU AND W. HUNG WONG" (fig-22). The manifest attaches the Tier-1 captions of Figures 1, 2 and 3 to the header logos fig-15, fig-20 and fig-23, gives fig-22 the Tier-3 label "Table 2" and Table 2's caption, and gives the real Figure 3 crop fig-24 the Tier-3 label "Table 3" and Table 3's caption; fig-16 and fig-21 have no caption. The manifest is left unedited (Convention 11). All 26 crops were opened (23 via a labelled contact sheet). Captions are transcribed from the PDF and checked against the renders of PDF pp. 3, 8 and 11. Tables 1-3 were extracted by Docling as tables (not copied to the manifest) and are transcribed in ## Results from the renders of PDF pp. 9, 10 and 11 (Table 2 in part). Figure-label inventory: 3 figure labels (Figures 1-3) and 3 table labels (Tables 1-3) in the main text; all 3 figures extracted. -->
 
 ## Limitations
 
@@ -196,14 +205,29 @@ The supplement's two figures (SI Figure 1, scalability in sample size and number
 
 > These results align with standard causal theory: CausalBGM cannot eliminate bias caused by truly unmeasured confounding without additional assumptions or auxiliary information. (SI p. 19)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - Eq. (3) identifies $`\mu(x)`$ given the true $`Z_0`$, while the fitted $`Z_0`$ is identifiable at best up to transformations (SI Appendix H); does the identification argument carry over to the learned representation, and under what conditions?
 - The ITE posterior conditions on each unit's observed outcome through Eq. (10); how does that relate to the "true ITE" each benchmark supplies, and to the vault's ITE-versus-CATE distinction?
 - No positivity (overlap) assumption is stated; how does CausalBGM behave where $`Z_0`$ values have little support under one treatment, given that its cited reference D'Amour et al. (2021) is titled on overlap with high-dimensional covariates?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite the main article (printed pages) or the online supplement CausalBGM_SI.pdf (SI printed pages); sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries the paper does not cite (Feuerriegel 2024, STA640 Ch 3.2 and Ch 4.1, Mesinovic 2026, the conditional-exchangeability and positivity assumption pages) are labelled as vault links; STA640 Ch 10 is linked through the paper's cited Li, Ding and Mealli (2023). Cited works without a vault page (CausalEGM 2024, D'Amour 2021) are named in prose only.
+3. Term-drift: yes. Checked against the Disambiguation rows "Individual treatment effect (ITE) vs Conditional average treatment effect (CATE)" and "Identification vs Estimation" (handoff requirement for the first ML causal estimators in the vault), and against "Identifiability vs Identifying assumption". The paper's "ITE" is kept as its term with the Eq. (15)/(10) mechanics described and the ITE/CATE question in ## Common confusions; the paper separates identification (Sec. 2.1, SI App. A) from estimation (Secs. 2.2-2.3) but uses "identifiability" in a second sense (latent-model identifiability, p. 986, SI App. H), recorded in ## Identification and ## Common confusions.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Tables 1 and 3 transcribed from the renders of PDF pp. 9 and 11; Table 2 cells from the PDF p. 10 render (the text layer scrambles Table 2's columns); the 37.1%, 2.4-fold, 2.3-fold and five Table 3 percentages checked by arithmetic against the rendered cells. SI Tables 2-5 checked against renders of SI pp. 10, 15, 17, 19. SI Table 1 (ACIC ufids, treated percentages, true ATEs) not transcribed.
+6. Negation & qualification fidelity: yes. Kept: "cannot generally be directly identified", "cannot eliminate bias caused by truly unmeasured confounding without additional assumptions or auxiliary information", "remains poorly understood", "may lead to an underestimation", "slightly lower performance".
+7. Causal vs associational language: yes. The paper's causal-effect and "unbiased estimation" wording is attributed to the paper; benchmark results are reported as error metrics against simulated truths.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter: study_design methods-paper. No paradigm field: potential-outcome notation and assumption, but a structural-equation identification proof and a model-architecture causal diagram; the paper makes no paradigm claim and the candidates (Rubin / hybrid) do not resolve from the text, so none is assigned (RECOMMENDED, not required). No estimand field: the stated primary target is the ADRF and the headline target the ITE, neither in the enum; ATE is a secondary binary-treatment target. Locator rendering: main PDF pp. 3-12 rendered (printed 977-986); SI pp. 1-3, 10-11, 14-19 rendered; main p. 976 (abstract, introduction), p. 987 and the SI's remaining pages from the text layer.
+-->

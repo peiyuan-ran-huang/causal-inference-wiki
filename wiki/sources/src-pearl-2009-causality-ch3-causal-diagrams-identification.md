@@ -3,7 +3,7 @@ title: "Causality — Chapter 3: Causal diagrams and the identification of causa
 type: source
 tags: [DAG, identification, confounding, intervention, do-calculus]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -67,7 +67,9 @@ A causal graph supplies assumptions about which mechanisms stay in place when tr
 
 ## Figures
 
-Printed page locators in the Cambridge Core PDF. The descriptions summarize the diagrams. Docling extraction is deferred.
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.005).
+
+Printed page locators in the Cambridge Core PDF. The descriptions summarize the diagrams.
 
 | Figure | Page | Content |
 |---|---:|---|
@@ -80,6 +82,33 @@ Printed page locators in the Cambridge Core PDF. The descriptions summarize the 
 | 3.7 | 90 | Bow, instrumental-variable and bowless nonidentifying graphs |
 | 3.8 | 92 | Identifying graphs |
 | 3.9 | 94 | Nonidentifying graphs |
+
+### Figure 3.1 (printed p. 67, PDF p. 3)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 67.* (figure not shown)
+
+### Figure 3.2 (printed p. 71, PDF p. 7)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 71.* (figure not shown)
+
+### Figure 3.3 (printed p. 75, PDF p. 11)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 75.* (figure not shown)
+
+### Figure 3.4 (printed p. 80, PDF p. 16)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 80.* (figure not shown)
+
+### Figure 3.5 (printed p. 81, PDF p. 17)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 81.* (figure not shown)
+
+### Figure 3.6 (printed p. 87, PDF p. 23)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 87.* (figure not shown)
+
+### Figure 3.7 (printed p. 90, PDF p. 26)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 90.* (figure not shown)
+
+### Figure 3.8 (printed p. 92, PDF p. 28)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 92.* (figure not shown)
+
+### Figure 3.9 (printed p. 94, PDF p. 30)
+*Source: Pearl (2009), Causality, Ch. 3, printed p. 94.* (figure not shown)
 
 ## Limitations
 
@@ -105,11 +134,21 @@ Printed page locators in the Cambridge Core PDF. The descriptions summarize the 
 
 > "the bulk of those assumptions must be substantiated from domain knowledge" (p. 95, §3.6.1).
 
-## Personal Notes
-
 ## Open Questions
 
 - For the two graphs in Figures 3.9(e) and 3.9(h), which measurements and interventions are sufficient to use the surrogate-experiment argument in §3.4.4?
 - How does the sequential back-door criterion in Chapter 4 replace the stage-specific condition stated on p. 103 for the graphs the book considers?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Traced the graphical criteria, intervention semantics and results to their definitions, equations and figures.
+- Q2 yes. Kept the chapter's worked examples and delimited the postscript's model class and query type.
+- Q3 yes. Distinguished d-separation from distributional independence and identification from estimation.
+- Q4 yes. Distinguished setting from observation and the roles of sets in the two adjustment formulas.
+- Q5 yes. Checked Table 3.1, Eq. 3.30, all nine figure locators and the errata page mapping against the PDFs.
+- Q6 yes. Preserved the support conditions, the Rule 3 nonancestor restriction and the scope of Theorem 3.6.1.
+- Q7 yes. Kept conditional and interventional probabilities distinct and labeled the smoking example hypothetical.
+- Q8 yes. No conflict with a canonical page surfaced in the indexed wiki.
+-->

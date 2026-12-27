@@ -115,35 +115,53 @@ Table 1's footnote explains that the social-deprivation analysis has a slightly 
 ## Figures
 
 ### Fig. 1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-04-page-2.png)
+
 *Fig. 1 | Association between recombinant shingles vaccine and risk of dementia within 6 years of vaccination. a, Proportion (in %) of each vaccine being received, showing the step change that occurred in October 2017. The exposure windows used in the primary analysis are shown in gray, and the restricted exposure windows that were used in a robustness analysis are shown in dark gray. b, Curves representing the Kaplan–Meier estimates of the cumulative incidence of dementia diagnosis in the 3 months to 6 years after shingles vaccination in the primary analysis (n = 103,837 in each cohort). c, Curve representing the time-varying hazard ratio (HR) for the risk of dementia in the primary analysis (HR < 1 indicates a lower risk of dementia in those who received the vaccine after October 2017); n = 103,837 in each cohort. d, Curves representing the Kaplan–Meier estimates of the cumulative incidence for herpes zoster infection (n = 103,837 in each cohort). e,f, Curves representing the Kaplan–Meier estimates of the cumulative incidence of dementia among women (e) and men (f) (n = 54,846 in each cohort for females, and n = 43,990 for males). The RMTL ratio, the P value (obtained using the z-test defined in the SurvRM2 package in R, two-sided and not corrected for multiple comparisons) for the association and the additional time that affected people lived diagnosis-free are reported above each figure. The exact P values are 2.9 × 10⁻¹⁵ (b), 4.3 × 10⁻⁴¹ (d) and 2.3 × 10⁻¹⁵ (e). Shaded areas in b–f represent 95% CIs of the cumulative incidences (b,d–f) or the time-varying HR (c). Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, p. 2778.*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
+
 ### Extended Data Fig. 1 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 1a
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 1b
+![Extended Data Fig. 1a](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-05-page-9.png)
+![Extended Data Fig. 1b](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-06-page-9.png)
+
 *Extended Data Fig. 1 | Kaplan-Meier curves for secondary outcomes in the 3 months-6 years after shingles vaccination in the primary analysis. The curves represent the Kaplan-Meier estimates of the cumulative incidence of death (a) and the composite outcome of death or dementia (b). Shaded areas around curves represent 95% confidence intervals. n = 103,837 in each cohort. P-values were obtained using the z-test defined in the SurvRM2 package in R, two-sided and not corrected for multiple comparisons. The exact p-values for (B) is 3.8×10⁻⁷. Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, Extended Data (PDF p. 9).*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
+
 ### Extended Data Fig. 2 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 2a
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 2b
+![Extended Data Fig. 2a](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-07-page-10.png)
+![Extended Data Fig. 2b](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-08-page-10.png)
+
 *Extended Data Fig. 2 | Results for the negative control outcome. (a) Curves representing the Kaplan-Meier estimates of the cumulative incidence of the negative control outcome in the 3 months-6 years after shingles vaccination. n = 103,837 in each cohort. The p-value was obtained using the z-test defined in the SurvRM2 package in R, two-sided and not corrected for multiple comparisons. (b) Curve representing the time-varying hazard ratio for the negative control outcome (n = 103,837 in each cohort). Shaded areas in A and B represent 95% confidence intervals. Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, Extended Data (PDF p. 10).*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
+
 ### Extended Data Fig. 3 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 3
+![Extended Data Fig. 3](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-09-page-11.png)
+
 *Extended Data Fig. 3 | Kaplan-Meier curves showing the cumulative incidence of outcomes in the 3 months-6 years after shingles vaccination. (a-h) Results for dementia in the different robustness analyses. In (A), the results correspond to the coarsened exact matching with pairwise alignment of follow-up horizons. (i) Results for the incidence of herpes zoster infection. The ratio of restricted mean time lost (RMTL), the p-value for the association, and the additional time lived diagnosis-free among affected people are reported above each figure. Curves in all panels represent the Kaplan-Meier estimates of the cumulative incidence of the corresponding outcome. Shaded areas in all panels represent 95% confidence intervals. See Supplementary Tables 5–9 for baseline characteristics. The number of individuals in each cohort was respectively (A) 82102, (B) 100532, (C) 110062, (D) 66998, (E) 82102, (F) 20243, (G) 54846, (H) 43990, (I) 103837. P-values were obtained using the z-test defined in the SurvRM2 package in R (except for (A) where it was obtained using bootstrap with 1000 repetitions and is reported as <0.001 because all bootstrap replicates of the ratio of RMTL were below 1), two-sided and not corrected for multiple comparisons. The exact p-values are (B) 7.5×10⁻¹⁶, (C) 1.4×10⁻¹⁴, (D) 1.5×10⁻¹⁷, (E) 1.6×10⁻¹¹, (G) 2.3×10⁻¹⁵, and (I) 4.3×10⁻⁴¹. Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, Extended Data (PDF p. 11).*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
+
 ### Extended Data Fig. 4 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 4a
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 4b
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 4c
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 4d
+![Extended Data Fig. 4a](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-10-page-12.png)
+![Extended Data Fig. 4b](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-12-page-12.png)
+![Extended Data Fig. 4c](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-11-page-12.png)
+![Extended Data Fig. 4d](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-13-page-12.png)
+
 *Extended Data Fig. 4 | Kaplan-Meier curves for the comparisons between shingles vaccines and two other vaccines: influenza and Tdap. (a-b) Comparison with the recombinant shingles vaccine. (c-d) Comparison with live shingles vaccine. The ratio of restricted mean time lost (RMTL), the number of patients in each cohort, the bootstrap p-value for the association, and the additional time lived diagnosis-free among people affected are reported above each figure. Curves in all panels represent the Kaplan-Meier estimates of the cumulative incidence of the corresponding outcome. Shaded areas in all panels represent 95% confidence intervals. Baseline characteristics for these comparisons are provided in Supplementary Tables 11–14. The number of individuals in each cohort was respectively (A) 209031, (B) 98353, (C) 41466, and (D) 64035. P-values were obtained using the z-test defined in the SurvRM2 package in R, two-sided and not corrected for multiple comparisons. The exact p-values are (A) 1.4×10⁻⁶⁷, (B) 2.6×10⁻⁵³, (C) 1.2×10⁻⁶, and (D) 2.1×10⁻⁹. Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, Extended Data (PDF p. 12).*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
+
 ### Extended Data Fig. 5 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Extended Data Fig. 5
+![Extended Data Fig. 5](../source-figures/taquet-2024-recombinant-shingles-vaccine-dementia/raw/fig-14-page-13.png)
+
 *Extended Data Fig. 5 | Time-varying hazard ratios (HR). Each curve represents the value of the HR from 3 months to 6 years post-vaccination. In (A), the results correspond to the coarsened exact matching with pairwise alignment of follow-up horizons. A HR < 1 indicates the risk is lower in those vaccinated predominantly with the recombinant vaccine. The shaded areas around the curves represent 95% CI. The number of individuals in each cohort was respectively (A) 82102, (B) 100532, (C) 110062, (D) 66998, (E) 82102, (F) 20243, (G) 54846, (H) 43990, (I) 103837. Source: Taquet, Dercon, Todd & Harrison (2024), Nat Med 30:2777–2781, doi:10.1038/s41591-024-03201-5, Extended Data (PDF p. 13).*
 
+*Figure from Taquet et al. (2024), [original source](https://doi.org/10.1038/s41591-024-03201-5). Reproduced under CC BY.*
 
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, i.e. the PDF page index. Nature prints page numbers only on PDF pp. 1-5 (2777-2781), so captions and body locators use the printed page there ("p. 2778") and the PDF index elsewhere (Methods PDF pp. 6-8, Extended Data PDF pp. 9-13). Supplementary Information locators are its own printed page numbers (printed page = supplement PDF index minus 1). Docling ground truth (raw/) holds 14 crops: 11 figure crops covering Fig. 1 and Extended Data Figs. 1-5, plus 3 page-1 items of page furniture, preserved in raw/ and excluded from this view: fig-01 the Open-access badge, fig-02 the author superscript "1,2" with the e-mail envelope glyph, fig-03 the Crossmark "Check for updates" badge. Fig. 1 is one crop (fig-04), with no Docling caption. Extended Data Figs. 1 and 2 are each split into panels a/b (fig-05/06, fig-07/08); Extended Data Fig. 4 is split into four crops in the order fig-10 = A, fig-11 = C, fig-12 = B, fig-13 = D (identified from the PDF p. 12 render; the fig-10 to fig-13 crops omit the panel titles); Extended Data Figs. 3 and 5 are one crop each. The manifest's Tier-3 page-adjacency labels drop the "Extended Data" prefix: fig-05/06 carry "Fig. 1", fig-09 "Fig. 3" and fig-10 to fig-13 "Fig. 4", colliding with main-text numbering, while fig-07/08 and fig-14 have no label; the manifest is left unedited (Convention 11). Fig. 1's caption is checked against the PDF p. 2 render and Extended Data Fig. 4's against the PDF p. 12 render; the other Extended Data captions are from the PDF text layer (PDF pp. 9, 10, 11, 13 not rendered), with panel-letter case transcribed as printed. Table 1 was extracted by Docling as a table (not copied to the manifest) and is transcribed in ## Results from the p. 2779 render. Figure-label inventory: 6 figure labels (Fig. 1, Extended Data Figs. 1-5) and 1 table label (Table 1) in the text layer; all 6 figures extracted. -->
 
 ## Limitations
 
@@ -194,14 +212,29 @@ Source-internal inconsistencies, recorded as printed and not reconciled: the pri
 
 > We reasoned that outcomes that are less likely to be affected by such covariation are those that are not typically associated with dementia and that almost invariably require medical attention. (Supplementary Note 2, Suppl. p. 3)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The primary contrast is defined by vaccination period rather than vaccine received; how should the 2–5% who received the non-predominant vaccine affect reading the result as a recombinant-vs-live comparison, beyond the predominant-vaccine analysis?
 - The text and Table 1 print different CIs for the primary RMTL ratio and the 164-day figure, and four Extended Data panels differ from Table 1; which set comes from the final analysis run?
 - The negative control outcome was chosen as one the authors reasoned is "less likely to be affected by" dementia-related differences in recording (Suppl. p. 3); is it also driven by the social and economic factors that Supplementary Note 1 names as possible residual confounders of vaccine choice?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite the main article (printed pages), Methods / Extended Data (PDF pages) or a Supplementary Note / Table (Suppl. printed pages); sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries the paper does not cite (Lipsitch 2010, Nunez 2025, Craig 2025, Acton 2023, STA640 ch11, vault comparison/concept pages) are labelled as vault links. Eyting 2023 (ref 3) and Jackson 2006 (ref 8) have no vault page and are named in prose only.
+3. Term-drift: yes. Checked against the Disambiguation row "Confounding vs Selection bias": the paper calls healthy-vaccinee bias a selection bias where the vault's Lipsitch page classes the Jackson example as confounding; the paper's term is kept and the divergence is in ## Common confusions. Also checked "ATE vs ATT" (the primary estimand is the ATC, stated as the paper's) and, as forward context for batch_10 P4/P5, the paper's overlap-subpopulation use of "conditional average treatment effect" against "Individual treatment effect (ITE) vs Conditional average treatment effect (CATE)"; recorded as the paper's usage, not adjudicated.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Table 1 transcribed from the p. 2779 render (the pdftotext layer shifts every Table 1 value up one row). Main-text numbers checked against renders of PDF pp. 1-4, 6-7; Extended Data panel values against the fig-05 to fig-14 crops and the PDF p. 12 render; Supplementary Note 2 and Supplementary Tables 1 (Number and Age rows) and 4 against supplement renders (printed pp. 2, 3, 5, 9). Supplementary Table 10 and Note 3 numbers from the pdftotext layer only. Source-internal inconsistencies recorded as printed in ## Limitations, not reconciled.
+6. Negation & qualification fidelity: yes. Kept: "causality cannot be demonstrated", "absence of obvious residual confounding" alongside Supplementary Note 1's "there may well be residual confounding", "delays, rather than prevents" with "was not robustly observed across analyses", "except for frontotemporal and Lewy body dementia", "(but not vice versa)", diagnosis-free not disease-free, multiple doses not investigated.
+7. Causal vs associational language: yes. The paper's "is associated with" headline is kept; its "protective effect", "estimand" and "average treatment effect" wording appears as the paper's own, quoted or attributed.
+8. Cross-page conflict: no conflict with an existing canonical page; the Lipsitch classification difference is a terminology divergence, not a factual contradiction; no ## Knowledge Conflict block.
+
+Frontmatter: study_design observational (the paper: "This study is observational"; the natural-experiment wording is the authors' framing and the enum has no such value). No paradigm field (OPTIONAL for observational; no paradigm claim, no DAG). No estimand field: the paper states the primary estimand is "the average treatment effect in the controls" (ATC, not in the enum; writing ATT would misstate it) and the influenza/Tdap estimands "conditional average treatment effects" in its own overlap-subpopulation sense; both claims are recorded verbatim in ## Identification for the audit session.
+-->

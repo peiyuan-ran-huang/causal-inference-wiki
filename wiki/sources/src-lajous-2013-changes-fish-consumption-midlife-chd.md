@@ -129,10 +129,13 @@ Women, fatal CHD (Table 3): no intervention 1.7%, 0 fish 1.9%; ≥5 servings/wee
 ## Figures
 
 ### Figure 1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/lajous-2013-changes-fish-consumption-midlife-chd/raw/fig-02-page-2.png)
+
 *Figure 1. Flowchart for selection of study participants from the Health Professionals Follow-Up Study, 1990–2008, and the Nurses' Health Study, 1986–2008. CVD, cardiovascular disease; MI, myocardial infarction. Source: Lajous, Willett, Robins, Young, Rimm, Mozaffarian & Hernán (2013), American Journal of Epidemiology 178(3):382–391, doi:10.1093/aje/kws478, p. 383.*
 
+*Figure from Lajous et al. (2013), [original source](https://doi.org/10.1093/aje/kws478). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: the heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 381). Docling ground truth (raw/) holds 2 crops: fig-01 (page 1) is the journal's AJE logo, publisher furniture with no caption, excluded here; fig-02 is Figure 1 (Tier-1 caption). Flowchart, from the crop: HPFS 51,529 men enrolled in 1986; 14,470 did not respond to 1986 or 1990 dietary assessment and 15 did not report birth year or height; 37,046 men; 779 died before 1990; 36,267 men alive in 1990; 432 had MI before 1990; 36,835 men alive and free of MI in 1990 (as printed); 6,300 had CVD, diabetes or cancer before 1990; 30,523; 4,726 had missing data or implausible energy intake; 25,797 eligible men. NHS 121,701 women enrolled in 1976; 55,009 did not respond to 1984 or 1986 dietary assessment and 319 did not report birth year or height; 66,373; 92 died before 1986; 66,281; 6 had MI before 1986; 66,275; 9,653 had CVD, diabetes or cancer before 1986; 56,622; 2,850 missing data or implausible energy intake; 53,772 eligible women. Tables 2-4 checked against the PDF pp. 5, 7, 8 renders; Table 4's text layer is column-scrambled and was transcribed from the render only. Figure-label inventory: 1 article figure label (Figure 1) plus Web Figures 1-3 (online only) and 4 table labels; 1 article figure extracted, no shortfall. -->
 
 ## Limitations
 
@@ -178,14 +181,32 @@ Source-internal differences, recorded as printed and not reconciled: the text gi
 
 > The parametric g-formula allowed us to explicitly specify hypothetical interventions to evaluate the effectiveness of dietary changes over long periods. (p. 389)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - Does the women's benefit concentrate among those eating fewer than 2 servings/week in 1984 (0.81 vs 1.03, P for heterogeneity = 0.12), as a change-in-midlife reading would predict?
 - Which of the source-internal differences (7.9 vs 8.0, the fatal-CHD CI, 1,865 vs 1,891 and 823 vs 830 cases) reflect the analysis actually run?
 - Would an explicit target trial specification change any analytic choice here (e.g. the start of follow-up after the second dietary questionnaire)?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-07, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, Tables 2-4 and Figure 1; Web material cited only as the text reports it; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections not cited by the paper are labelled (Jain 2020, Chiu 2025); refs 18 and 20 are vault pages and are named as refs.
+3. Term-drift: yes. Checked against "Exposure effect vs Intervention effect" (risks under specified interventions), "SUTVA (the compound) vs Consistency + no-interference" (different fish types and cooking methods), "Censoring vs Competing event" (non-CHD deaths as competing risks), "Conditional vs Marginal effect measure" (population risk ratios). The paper's "effect" and "associated" kept where used.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Tables 2-4 checked against the PDF pp. 5, 7, 8 renders (Table 4 transcribed from the render only); flowchart from the crop. Source-internal differences recorded as printed in ## Limitations.
+6. Negation & qualification fidelity: yes. Kept: "may lower CHD risk in women but not in men", "did not decrease", "did not materially change", "nearly hold", "None of these observational analyses attempted", "may be of concern", "could be consistent with", "the absence of gross model misspecification under no intervention", "data not shown".
+7. Causal vs associational language: yes. "may lower", "estimated a 15% reduction", "reduces the risk of CHD in women but not in men" (summary) and the observational studies' "associated" kept as worded.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design observational: the paper does not use the term target trial (0 hits in the text layer) and lays out no trial protocol, so TTE is not assigned, matching batch items 5 and 6. Unlike items 5 and 6, it has explicit emulation wording: "We emulated such a trial by using observational data" (p. 387) and "our estimates can be interpreted as arising from a randomized experiment in which participants were randomly assigned and adhered to the above interventions" (p. 385). TTE is therefore a stronger alternative here than for items 5 and 6 and is left to the audit.
+- paradigm Robins: OPTIONAL for observational; the estimator is Robins' parametric g-formula (refs 5, 6 Taubman 2009 and Robins and Hernán 2009); Robins is a co-author; no DAG or potential-outcome notation; hybrid not indicated.
+- estimand omitted: the contrasts are population risks under sustained threshold interventions vs no intervention and vs no fish; no enum value is named or fits.
+-->

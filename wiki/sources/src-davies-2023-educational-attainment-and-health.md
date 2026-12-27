@@ -67,6 +67,7 @@ The editorial does not use the term target trial.
 
 No results of its own. As reported from the linked study (p. 1): participants in the oldest cohort with only primary school education "had 83% (95% confidence interval 58% to 111%) higher risk of death than people who had an education level of college or above"; "around 40% of the differences in mortality could be explained by measured socioeconomic, lifestyle, or metabolic factors", with other socioeconomic factors (e.g. being a farmer, lower income) contributing most, while cardiovascular and diabetes-related metabolic factors "explained little of the inequalities in mortality by education attainment" (p. 1). The editorial's reading: the findings "suggest that socioeconomic factors are important mediators of this association—curiously, more important than clinical risk factors" (p. 2).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped. Figure-label inventory (pdftotext -layout): 0 figure labels and 0 table labels in this 2-page editorial; Docling skipped. -->
 ## Limitations
 
 - An editorial: its account of the linked study (ref 3) is a secondary description, and its methodological concerns are not tested.
@@ -103,13 +104,32 @@ Source-internal points, recorded as printed: the sentence "If this confounding i
 
 > This combined body of evidence can inform policy: from description to causal understanding and evidence based translation. (p. 2)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - Which modern causal mediation methods (refs 12–14: Vansteelandt et al. 2012, Daniel et al. 2011 gformula, VanderWeele 2016) would the linked study need for exposure-induced mediator-outcome confounders, and what would they estimate?
 - How would sampling weights for differential participation by age be constructed in a cohort of this kind?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-07, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Every claim cites p. 1 or p. 2 of the editorial; the linked study is described only through the editorial; sources: holds the one citation_key.
+2. Out-of-source: yes. Concept and method links are to the editorial's own topics; refs 11 and 16 are vault pages and are named as refs.
+3. Term-drift: yes. Checked against "Confounding vs Selection bias", "Over-adjustment (for a mediator) vs Collider bias", "Collider bias via covariate adjustment vs via sample selection" (the editorial covers both "selects or adjusts"), "Mediator vs Collider", "Mediator vs Confounder". "intermediate confounding" kept as the editorial's term.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. The 83% (58% to 111%), around 40%, 1940-1979, fewer than 4%, 1972 checked against pdftotext -enc UTF-8 output.
+6. Negation & qualification fidelity: yes. Kept: "could be simply due to", "is not easy", "may be difficult", "highly likely", "if such factors have been measured", "even without an association in the population", "explained little", "curiously". The printed "If this confounding is dealt with, mediation analyses can be biased" is transcribed as printed and flagged in ## Limitations rather than corrected.
+7. Causal vs associational language: yes. The editorial's "associate", "linked", "explained" and "mediators" kept; no causal upgrade of the linked study's findings.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design commentary: a commissioned BMJ editorial on a linked study; no data of its own.
+- paradigm omitted: OPTIONAL for commentary; the editorial draws on confounding, mediation, natural experiments and collider bias without committing to one framework; no enum value is a clean fit.
+- estimand omitted: no estimand is named; the indirect effect and proportion mediated are discussed in general terms.
+- Backlog cluster triangulation-synthesis: the editorial cites triangulation (ref 11) as one route among several; it is not itself a triangulation study.
+-->

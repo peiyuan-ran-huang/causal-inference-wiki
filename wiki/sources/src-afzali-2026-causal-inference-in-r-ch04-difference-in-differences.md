@@ -142,12 +142,23 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `did_model <- lm(readmission ~ treated + time + treated:time + age, data = data)` (§Application: Evaluating a Telemedicine Program in Healthcare > R Implementation > chunk 4 (L158))
 
-## Personal Notes
-
 ## Open Questions
 
 - Which true effect is intended, the prose's -3% (L70, L190) or the code's -5 (L87)?
 - Should the pre-trend plot and placebo test use the same clinics as the analysis data (L113–121 against L91–97)?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 04-DID.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code (built-in -5, parallel trends by construction, separately simulated pre-period, age unlinked to treatment).
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary row ATE vs ATT; the ATT target is the chapter's own and the note is in ## Common confusions.
+Q4 common confusions: yes. Four entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; the prose -3% and the code -5 are both quoted as printed; no run output is cited.
+Q6 negation and qualification: yes. "untestable directly", "requires caution" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

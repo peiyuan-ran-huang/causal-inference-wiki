@@ -75,6 +75,7 @@ The authors describe these categories and safeguards as illustrative and specifi
 | AI-system and representation risks | Distorted embeddings, generative errors in phenotypes or rules, nondeterministic outputs, differences between training and deployment, sensitivity to inputs or prompts | AI-derived data representations can change undetected even when causal assumptions appear to hold | Human checks against reference standards, model and prompt versioning, repeatability testing, external validation, reproducible pipelines and audit trails |
 | Validation, transparency, and governance failure | Inadequate robustness testing or validation, post hoc optimization, selective reporting, opaque governance, lack of reference-trial benchmarking | Lower credibility, reproducibility and regulatory confidence | Prespecified validation criteria, independent replication, transparent reporting, provenance and version documentation, reference-evidence benchmarking |
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The examples span tools explored in other health research settings and potential applications to TTE at different stages of development. The authors recommend evaluating each tool for its intended task and data, with simpler and more interpretable options preferred where appropriate. They envisage LLMs embedded in task-specific, grounded workflows. The commentary proposes future comparisons with manual workflows and relevant RCT evidence to assess estimate consistency, reproducibility and computational efficiency. (pp. 3, 5–7, Sections 3–5)
@@ -95,11 +96,21 @@ The examples span tools explored in other health research settings and potential
 
 > Time-zero alignment and estimand specification, in particular, require substantive and methodological judgment. (p. 5)
 
-## Personal Notes
-
 ## Open Questions
 
 - In applications with relevant randomized evidence, how do AI-assisted and manually conducted emulations compare in estimate consistency, reproducibility and computational efficiency? (p. 6, Section 5)
 - Which trial specifications, phenotype definitions and analytical components can be reused across settings, and how should they be validated and governed? (pp. 6–7, Section 5)
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. The prose and the two table mappings resolve to the journal commentary.
+Q2 Out-of-source: yes. Study examples and safeguards are attributed to the authors, and related wiki pages are navigation links.
+Q3 Term-drift: yes. Treatment effect, estimand, propensity score and outcome prediction retain distinct meanings.
+Q4 Common confusions: yes. The draft distinguishes specification, estimation, prediction and causal validity.
+Q5 Quantitative fidelity: yes. Protocol component counts and article identifiers are checked, and the results mapping contains no empirical estimates.
+Q6 Negation and qualification: yes. Model examples remain illustrative, and benchmarking is proposed.
+Q7 Causal vs associational language: yes. The draft describes causal design and threats without claiming an intervention effect.
+Q8 Cross-page consistency: yes. The linked TTE and time-zero material shows no substantive conflict within the overlap reviewed.
+-->

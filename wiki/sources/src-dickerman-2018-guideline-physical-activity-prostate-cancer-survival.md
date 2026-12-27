@@ -112,14 +112,20 @@ Its footnote c repeats "The observed risk was 15.4%", while the no-intervention 
 ## Figures
 
 ### Figure 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/dickerman-2018-guideline-physical-activity-prostate-cancer-survival/raw/fig-02-page-3.png)
+
 *Figure 1. Selection of participants for a study of physical activity and survival among men with nonmetastatic prostate cancer, Health Professionals Follow-up Study, 2000–2014. Baseline refers to the return date of the first questionnaire after prostate cancer diagnosis. ALS, amyotrophic lateral sclerosis; CHF, congestive heart failure; MI, myocardial infarction. Source: Dickerman, Giovannucci, Pernar, Mucci & Hernán (2019), Am J Epidemiol 188(3):579–586, doi:10.1093/aje/kwy261, p. 581.*
 
+*Figure from Dickerman et al. (2018), [original source](https://doi.org/10.1093/aje/kwy261). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/dickerman-2018-guideline-physical-activity-prostate-cancer-survival/raw/fig-03-page-6.png)
+
 *Figure 2. Estimated survival curves under hypothetical physical activity strategies among men with nonmetastatic prostate cancer, Health Professionals Follow-up Study, 2000–2014. All strategies excused men from following the recommended physical activity levels after development of functional impairment, metastasis, myocardial infarction, stroke, congestive heart failure, or amyotrophic lateral sclerosis. A) ≥1.25 hours/week of vigorous activity or ≥2.5 hours/week of moderate activity; B) ≥2.5 hours/week of vigorous activity or ≥5 hours/week of moderate activity. Source: Dickerman, Giovannucci, Pernar, Mucci & Hernán (2019), Am J Epidemiol 188(3):579–586, doi:10.1093/aje/kwy261, p. 584.*
 
+*Figure from Dickerman et al. (2018), [original source](https://doi.org/10.1093/aje/kwy261). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 578). Docling ground truth (raw/) holds 3 crops: fig-02 is Figure 1, fig-03 is Figure 2, and fig-01 is the page-1 AJE journal logo, preserved in raw/ and excluded from this view. Captions from the manifest (Tier 1), checked against the PDF text layer. Figure 1's boxes read "Men Aged 50–80 Years" after excluding 327 men aged >80, while the protocol text states the criterion as "being 80 years of age or younger" (p. 580); both as printed. Tables 2 and 3 transcribed from the PDF p. 5 and p. 7 renders. Figure-label inventory: 2 figure labels (Figures 1-2) and 3 table labels (Tables 1-3) plus Web Table references in the text layer; both figures extracted. -->
 
 ## Limitations
 
@@ -162,14 +168,33 @@ As stated by the authors (p. 584):
 
 > These findings may help guide clinical recommendations for prostate cancer patients and the design of future randomized trials. (p. 585)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The negative outcome control (questionnaire nonresponse) was close to null; how sensitive is nonresponse to the disease-severity confounding it is meant to share with death?
 - Holding total activity time constant and lagging by 2 years both attenuated the risk ratios; which of these better reflects a realistic trial arm?
 - Web Tables 1–12 are online only; the target trial protocol table (Web Table 1) and the model details (Web Appendices 1–2) were not available for this ingest.
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, tables and figures; Web Tables named only as the main text reports them; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections are refs of the paper (11, 13, 15, 28) or vault method/concept/comparison pages; What If ch13 is a vault link, not cited by the paper.
+3. Term-drift: yes. Checked against "Exposure effect vs Intervention effect" (the paper estimates effects of specified threshold interventions on activity, not of an exposure level), "SUTVA (the compound) vs Consistency + no-interference" (the compound-treatment assumption sits under consistency), "Conditional vs Marginal effect measure" (the g-formula risks are marginal, standardized), "Confounding vs Selection bias" (disease severity treated as confounding / reverse causation).
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Tables 2 and 3 transcribed from the PDF p. 5 and p. 7 renders (layout text layer shifts rows); Table 1 values from the text layer. Table 3's no-intervention 15.5% vs its footnote's "observed risk was 15.4%" recorded as printed.
+6. Negation & qualification fidelity: yes. Kept: "may decrease", "have not reported", "may partially reflect", "under the assumptions of no unmeasured confounding and no model misspecification", "relies critically on", "cannot be excluded", "may not be generalizable", "but not potential future benefits", "close to null", "appeared to increase ... but plateaued".
+7. Causal vs associational language: yes. The paper's counterfactual "would have been prevented" / "would have experienced" phrasing is kept as the paper's g-formula estimates under its stated assumptions.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design TTE: the paper specifies and emulates a target trial.
+- paradigm Robins: candidates Robins / hybrid. The estimator is the parametric g-formula (Robins; refs 20, 21 Robins & Hernán 2009, Hernán & Robins 2017), threshold interventions (ref 13 Young, Hernán & Robins 2014); no DAG, no potential-outcome notation in the main text. Scope: main text (Web Appendices unavailable). Matches the parametric g-formula pages in the vault.
+- estimand omitted: the contrast is the 10-year risk had all men adhered to each sustained dynamic threshold strategy vs the natural course (risk ratio, risk difference, population attributable risk); the paper names no estimand from the enum. per-protocol is the nearest enum value (adherence to sustained strategies), left for the audit session.
+- Year: references.bib year 2018 (Advance Access 29 November 2018) used for slug and citation_key; print issue 2019 (vol 188(3)), as is the raw file name, which was not renamed.
+-->

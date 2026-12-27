@@ -13,7 +13,7 @@ tags:
   - bias-structures
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -27,7 +27,7 @@ study_design: methods-paper
 doi: 10.1136/bmjmed-2025-001336
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bmjmed-2025-001336](https://doi.org/10.1136/bmjmed-2025-001336)
 
@@ -105,22 +105,40 @@ An NCO must be **reasonably frequent** (low precision complicates interpretation
 
 ## Figures
 
-
-
 ### Figure 1 (page 2) — structure of detection bias
-*Detection bias. The treatment, A, directly affects the true outcome, Y, but also the ascertained outcome (Y*), through unmeasured determinants of detection (UY). Here, UY represents sources of detection bias such as an individual's healthcare seeking behaviour and the follow-up established by a clinician for that individual.* (DAG: $`A\to Y`$; $`A\to U_Y\to Y^*`$; $`Y\to Y^*`$.) Source: Núñez & Matthews (2025), p.2.
+![Figure 1](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-01-page-2.png)
+
+_Detection bias. The treatment, A, directly affects the true outcome, Y, but also the ascertained outcome (Y*), through unmeasured determinants of detection (UY). Here, UY represents sources of detection bias such as an individual's healthcare seeking behaviour and the follow-up established by a clinician for that individual._ (DAG: $`A\to Y`$; $`A\to U_Y\to Y^*`$; $`Y\to Y^*`$.) Source: Núñez & Matthews (2025), p.2.
+
+*Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
 
 ### Figure 2 (page 3) — three published examples
+![Figure 2](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-02-page-3.png)
+
 *Published examples likely having detection bias. (A) Surgical masks and respiratory infection. (B) Statins and diabetes. (C) Stopping treatment with mineralocorticoid receptor antagonists and hyperkalaemia. Common causes of treatment and outcome are omitted in the observational studies to avoid clutter.* Source: Núñez & Matthews (2025), p.3.
 
+*Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
+
 ### Figure 3 (page 4) — NCO selection for detection bias
+![Figure 3](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-03-page-4.png)
+
 *Negative control outcomes for detection bias. (A) Example of the use of an appropriate negative control outcome. The ascertained outcome, Y*, and the ascertained negative control outcome, W*, are both affected by the same determinants of detection (UYW). Given that treatment A does not affect the negative control outcome, W, other than through UYW, any observed association is expected to be due to UYW. If an association is observed between A and Y* but not between A and W*, then UYW is negligible. (B, C) Examples of where a suboptimal negative control outcome was selected. (B) W* shares some but not all determinants of detection with Y*. Depending on the context, the determinants of detection that are not shared (UW) might make W* ineffective as a negative control outcome. (C) Y* and W* do not share determinants of detection, and consequently no path exists from A to W*. Thus the negative control outcome does not provide information about the possibility of detection bias, and any result will only be misleading.* Source: Núñez & Matthews (2025), p.4.
 
+*Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
+
 ### Figure 4 (page 5) — assessment flowchart
+![Figure 4](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-04-page-5.png)
+
 *Considerations when assessing the presence of detection bias with negative control outcomes.* (Decision flowchart: concern for detection bias → select NCO with similar determinants of ascertainment → if unavailable, state detection-bias possibility as a limitation; else perform the same analytic procedures as the main analysis → null estimate = negligible concern; non-null estimate = evidence of residual bias, and if additional concern for confounding, consider the NCO's confounding structure.) Source: Núñez & Matthews (2025), p.5.
 
+*Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
+
 ### Figure 5 (page 5) — coexistence of confounding and detection bias
+![Figure 5](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-05-page-5.png)
+
 *Coexistence of confounding and detection bias. U=unmeasured confounders, A=treatment, Y=true outcome, Y*=ascertained outcome, W=negative control outcome, W*=ascertained negative control outcome, UYW=determinants of detection.* Source: Núñez & Matthews (2025), p.5.
+
+*Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -142,7 +160,7 @@ Author-stated caveats on using NCOs to assess detection bias:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Confounding vs Selection bias** — the paper makes detection bias a **third, distinct mechanism**: not a *shared cause* of treatment and outcome (confounding), nor *conditioning on a collider* (selection bias), but a **measurement/ascertainment** bias in which knowledge of treatment distorts how $`Y`$ is recorded as $`Y^*`$. The paper explicitly treats **residual confounding as a competing explanation** for any treatment–NCO association (relevant to the per-protocol but not the intention-to-treat effect), so the three mechanisms must be kept apart when interpreting an NCO.
 - **Detection bias vs performance bias** (in-paper distinction, not yet a Disambiguation row) — both arise under unblinding, but **detection bias** concerns *outcome ascertainment* (often an expected, appropriate behavioural response to a known treatment), whereas **performance bias** concerns *differential quality of care* between arms (possibly from poor/unethical practice). Conflating them misattributes the remedy: NCOs target detection bias, not performance bias.
@@ -162,16 +180,16 @@ Related distinctions:
 
 > "Negative control outcomes are a valid way to assess if detection bias is a major problem in any given study. Negative control outcomes must reasonably share the same determinants of detection as the outcome of interest, however, because otherwise a finding of no association between the treatment and negative control outcome does not exclude detection bias for the outcome of interest." (p. 6)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. The paper requires the NCO to share the **same unmeasured determinants of ascertainment** ($`U_{YW}`$) as the outcome of interest — but those determinants are unmeasured by definition. How can an investigator empirically gauge the degree of sharing (Figure 3A vs 3B vs 3C) rather than assert it from clinical plausibility, and is there a sensitivity-analysis framework for partial sharing?
 2. The "main outcome measured during a no-effect period" NCO (e.g., covid-19 in the 2-week post-vaccination window) is elegant but assumes the *determinants of detection* are stable across the no-effect and effect periods — when might that assumption fail (e.g., time-varying surveillance intensity), and how would one check it?
 3. How does detection bias via negative control outcomes relate quantitatively to the broader negative-control-based confounding-adjustment literature (Lipsitch 2010 and the Shi-Miao-Tchetgen Tchetgen 2020 review, both cited by the paper) — i.e., when can an NCO move beyond *detecting* bias to *correcting* it?
 4. All-cause mortality is the stated exception. Are there other "hard" outcomes for which detection bias is provably negligible, and does the susceptibility ordering in Table 1 hold across the data-collection modalities the paper notes (investigator questionnaires/calls vs routine EHR/registers)?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

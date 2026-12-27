@@ -13,7 +13,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - flanders2022negativecontrolexposures
@@ -29,7 +29,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001528](https://doi.org/10.1097/EDE.0000000000001528)
 
@@ -92,21 +92,29 @@ The PBA simulation interval and the Bayesian credibility interval were similar, 
 
 ## Figures
 
-Figures/tables-as-images: fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
+Tables: fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
 
 ### Figure 1 (p.833) — Single World Intervention Template
+![Figure 1](../source-figures/flanders-2022-negative-control-identifiability/curated/fig-01-page-2.png)
+
 *Single World Intervention Template showing assumed causal relationships. E represents exposure, X measured confounder(s), U unmeasured confounder(s), N a negative control, and Y(e) the potential outcome if E were set to e.* Source: Flanders et al. (2022), p.833 (ref 18 = Richardson & Robins 2013 SWIGs).
 
+*Figure from Flanders et al. (2022), [original source](https://doi.org/10.1097/EDE.0000000000001528). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (p.837) — probabilistic-bias-analysis histogram
+![Figure 2](../source-figures/flanders-2022-negative-control-identifiability/curated/fig-02-page-6.png)
+
 *Histogram showing the distribution of confounding-adjusted causal effect estimates from probabilistic bias analysis. CE₁,₀ is the causal effect of exposure among the exposed with N = 0. Figure is available in color online.* Source: Flanders et al. (2022), p.837.
 
-### Table 1 (p.834) — parameter definitions
+*Figure from Flanders et al. (2022), [original source](https://doi.org/10.1097/EDE.0000000000001528). © its authors or publisher; not covered by this repository's licence.*
+
+**Table 1 (p.834) — parameter definitions**
 *Summary of Parameter Definitions and Relationship to Causal Effects* — defines `M_en`, `R_en`, `R_enu`, `R_e.`, `RR_e.`, `Y(e)`, `R_en(e′)`, `R_enu(e′)`, `CE_en`, and the bias parameters ε₁ (κ₁), ε₂ (κ₂), ε₃, ε₄. Source: Flanders et al. (2022), p.834.
 
-### Table 2 (p.836) — example data
+**Table 2 (p.836) — example data**
 *Distribution of Self-harm Episodes (Y), Hormone Use (E), Prior Vaccination (N)* — counts by (Y, E, N): E=Yes/N=Yes → 10 (Y=1+) / 58 (Y=0); E=No/N=Yes → 30 / 152; E=Yes/N=No → 11 / 116; E=No/N=No → 42 / 380. Source: Flanders et al. (2022), p.836.
 
-### Table 3 (p.837) — estimated parameters
+**Table 3 (p.837) — estimated parameters**
 *Summary of Estimated Values of Selected, Identifiable Parameters in the Example* — cRR 0.88, mRR 0.88, RR₁ 1.7, RR₀ 1.7, R₁₀ 0.087, R₀₁ 0.17. Source: Flanders et al. (2022), p.837.
 
 ## Limitations
@@ -126,7 +134,7 @@ Figures/tables-as-images: fidelity owned by the visual confirming audit; recorde
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Identification vs estimation** (cf. Disambiguation "Identification vs Estimation") — the paper's core contribution is an **identification** result: stating the assumptions (A1–A4 + A5a/A5b) under which the causal estimand `CE₁₀` is a function of the observed-data distribution (specifically `R₁₀/R₀₁`). The estimation step — plugging in sample risks, or running the PBA/Bayesian Monte-Carlo — is downstream and comparatively routine. The bias parameters relax the *identifying* assumption, not the estimator.
 - **Identifiability vs identifying assumption** (cf. Disambiguation "Identifiability vs Identifying assumption") — A5a/A5b are *identifying assumptions* (untestable inputs the analyst must defend); *identifiability* is the resulting property that `CE₁₀` can be recovered from observables. The paper is explicit that with U unmeasured the identifying assumption is "strong … and unverifiable," which is exactly why it must be relaxed with a bias parameter rather than tested.
@@ -138,15 +146,15 @@ Related distinctions:
 
 > "Absent assumptions (such as A5b), parameters κ1 and κ2 or bias parameters ε1 and ε2 are not identifiable; however, 'indirect learning' is possible"
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The algebra (Equations 1–6, A5c/A5d/A6/A7, and the Appendix posterior) is reconstructed from the pdftotext-layout extract, whose glyph layer badly degrades subscripts, the prime distinction (`R_en` vs `R_en(e′)`), Greek letters (ε, κ, β) and fraction bars. The load-bearing results — Claim 1, the A5a/A5b conditions, the odds-form bias model A5c, and the identification `CE₁₀ = R₁₀/R₀₁` — are rendered here in clean canonical form and cross-checked against the surrounding prose; the full derivations are not reproduced.
 - `estimand: ATT` is tagged because the primary identified effect `CE₁₀` is the **effect of exposure among the exposed** (specifically the E=1, N=0 stratum) — an effect-on-the-treated, restricted to the no-negative-control subgroup, with its symmetric partner `CE₀₁` being the effect among the unexposed. The **population average causal effect (PACE / ATE)** and `CE₁₁`, `CE₀₀` are identified only *secondarily*, under the additional multiplicative-effect assumption A6 — so they are noted in prose rather than co-tagged as a primary estimand.
 - The example's `R₁₀ = 0.087` / `R₀₁ = 0.17` and the two NC risk ratios (1.7 among exposed and unexposed) are transcribed from Table 3; the paper labels the unexposed NC risk ratio inconsistently (text "RR₂", Table 3 "RR₀").
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

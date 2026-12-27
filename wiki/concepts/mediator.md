@@ -61,21 +61,21 @@ Forward-references in prose (target pages not yet authored; no wikilinks until t
 
 ## Common confusions
 
-Related distinctions:
+Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-reference):
 
-- **Mediator vs confounder.** Both are third variables related to $`A`$ and $`Y`$, but a **confounder** is a *common cause* ($`A \leftarrow C \rightarrow Y`$) whose backdoor path must be **closed** by conditioning, whereas a **mediator** is *on the causal path* ($`A \rightarrow M \rightarrow Y`$) and conditioning on it **removes** part of the effect of interest. Adjust for the confounder; do not adjust for the mediator when the target is the total effect (Lipsky & Greenland 2022). The full three-role decision framework (confounder / mediator / collider — one blocking rule, three conditioning verdicts, compound cases) is laid out head-to-head in [confounder-vs-mediator-vs-collider](../comparisons/confounder-vs-mediator-vs-collider.md).
-- **Mediator vs collider.** A **collider** is a *common effect* where two arrowheads meet ($`A \rightarrow S \leftarrow Y`$); conditioning on it **opens** a path (selection / collider bias). A mediator sits on a directed path and conditioning **removes** the mediated portion. The two coincide only when a single variable is simultaneously a mediator on one path and a collider on another — exactly the case Lipsky & Greenland flag, where adjusting for the mediator to remove the indirect effect can *also* open a collider path (see [collider](collider.md)).
-- **Surrogate mediator vs True mediator.** In the interventionist theory of mediation, a **true** mediator is one on which intervening to set $`M`$ is *well defined*; when no such well-defined intervention exists, $`M`$ is only a **surrogate** for an unknown variable $`H`$ for which interventions are well defined, and the mediator-based direct effects (pure/natural and controlled) do not exist — leaving only the separable-effects framework, which intervenes on components of *treatment* rather than on $`M`$. The distinction turns on the well-defined-intervention judgment, which is often unclear in applied work (Hernán & Robins 2020, Ch 23, Fine Point 23.2, p. 330).
-
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md § Conventions rule 7 Dual-track. -->
+- **Mediator vs confounder ([Disambiguation row 22](../../_meta/constitution/disambiguation-dictionary.md#row-22)).** Both are third variables related to $`A`$ and $`Y`$, but a **confounder** is a *common cause* ($`A \leftarrow C \rightarrow Y`$) whose backdoor path must be **closed** by conditioning, whereas a **mediator** is *on the causal path* ($`A \rightarrow M \rightarrow Y`$) and conditioning on it **removes** part of the effect of interest. Adjust for the confounder; do not adjust for the mediator when the target is the total effect (Lipsky & Greenland 2022). The full three-role decision framework (confounder / mediator / collider — one blocking rule, three conditioning verdicts, compound cases) is laid out head-to-head in [confounder-vs-mediator-vs-collider](../comparisons/confounder-vs-mediator-vs-collider.md).
+- **Mediator vs collider ([Disambiguation row 21](../../_meta/constitution/disambiguation-dictionary.md#row-21)).** A **collider** is a *common effect* where two arrowheads meet ($`A \rightarrow S \leftarrow Y`$); conditioning on it **opens** a path (selection / collider bias). A mediator sits on a directed path and conditioning **removes** the mediated portion. The two coincide only when a single variable is simultaneously a mediator on one path and a collider on another — exactly the case Lipsky & Greenland flag, where adjusting for the mediator to remove the indirect effect can *also* open a collider path (see [collider](collider.md)).
+- **Surrogate mediator vs True mediator ([Disambiguation row 23](../../_meta/constitution/disambiguation-dictionary.md#row-23)).** In the interventionist theory of mediation, a **true** mediator is one on which intervening to set $`M`$ is *well defined*; when no such well-defined intervention exists, $`M`$ is only a **surrogate** for an unknown variable $`H`$ for which interventions are well defined, and the mediator-based direct effects (pure/natural and controlled) do not exist — leaving only the separable-effects framework, which intervenes on components of *treatment* rather than on $`M`$. The distinction turns on the well-defined-intervention judgment, which is often unclear in applied work (Hernán & Robins 2020, Ch 23, Fine Point 23.2, p. 330).
 
 ## Open Questions
 
 - **Overadjustment as a broader pitfall.** The "conditioning on a mediator removes part of the effect" mechanism is one canonical route to overadjustment (another, in the broader variable-selection literature and beyond this page's Ch 23 / Lipsky grounding, being adjustment for an instrument / Z-bias); the dedicated [overadjustment](../pitfalls/overadjustment.md) pitfall page now carries both routes.
 - **Mediator vs confounder / collider as Dictionary rows.** Both distinctions here were adopted as Disambiguation rows on 2026-07-06 (W6) — Mediator vs Confounder (row 22) and Mediator vs Collider (row 21) — formalizing the "same third variable, opposite handling" logic; the Surrogate vs True mediator distinction was adopted alongside them (row 23).
 - **Surrogate vs true mediator in practice.** Ch 23's surrogate-mediator distinction (Fine Point 23.2) turns on whether an intervention on $`M`$ is well defined — a judgment that is often unclear in applied work; how to decide it in practice is left open by the theoretical grounding.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md § Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

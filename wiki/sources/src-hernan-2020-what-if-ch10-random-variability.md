@@ -223,9 +223,9 @@ Assumptions:
 
 Methods / estimands the chapter's estimation theory serves:
 
-- standardization-g-formula — §10.2 + Technical Points 10.3–10.4; standardized risk difference $`RD_{std}`$ and its MLE are the adjusted estimator.
+- [g-formula](../methods/g-formula.md) — §10.2 + Technical Points 10.3–10.4; standardized risk difference $`RD_{std}`$ and its MLE are the adjusted estimator.
 - [ip-weighting](../methods/ip-weighting.md) — §10.2; "standardized, IP weighted, or stratified association measures" obtain CIs by standard procedures.
-- ate — chapter's running estimation target, the super-population average causal effect.
+- [ate](../estimands/ate.md) — chapter's running estimation target, the super-population average causal effect.
 
 Related source pages:
 
@@ -237,10 +237,10 @@ Related source pages:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary (canonical paired-concept reference) and Tier 1 Q4 requirement:
 
-- **Conditional vs marginal effect measure** — §10.4 is, at bottom, a conditional-vs-marginal contrast: the marginal (unadjusted) risk difference $`-0.15`$ and the conditional (stratum-specific/adjusted) risk differences ($`0`$ in each stratum) estimate the *same* super-population estimand but behave differently in finite samples. The conditionality principle says to prefer the conditional (adjusted) estimator — it is conditionally unbiased and unconditionally more efficient — but §10.5's curse of dimensionality shows the marginal estimator can be strictly preferable when strata $`\gg n`$. The collapsibility/non-collapsibility wrinkle of row 11 is orthogonal here (the example uses the collapsible risk difference, so the marginal–conditional gap is due to chance confounding, not non-collapsibility).
-- **Confounding vs selection bias** — §intro frames random variability against the three *systematic* biases: confounding (common causes), selection bias (conditioning on common effects), measurement bias. §10.4's chance $`L`$–$`A`$ association is confounding *by random variability* ("entirely due to bad luck"), distinct from systematic confounding that survives infinite samples — the same structural label (confounding), but one source vanishes as $`n\to\infty`$ and the other does not.
+- **Conditional vs marginal effect measure** ([Disambiguation row 11](../../_meta/constitution/disambiguation-dictionary.md#row-11)) — §10.4 is, at bottom, a conditional-vs-marginal contrast: the marginal (unadjusted) risk difference $`-0.15`$ and the conditional (stratum-specific/adjusted) risk differences ($`0`$ in each stratum) estimate the *same* super-population estimand but behave differently in finite samples. The conditionality principle says to prefer the conditional (adjusted) estimator — it is conditionally unbiased and unconditionally more efficient — but §10.5's curse of dimensionality shows the marginal estimator can be strictly preferable when strata $`\gg n`$. The collapsibility/non-collapsibility wrinkle of row 11 is orthogonal here (the example uses the collapsible risk difference, so the marginal–conditional gap is due to chance confounding, not non-collapsibility).
+- **Confounding vs selection bias** ([Disambiguation row 7](../../_meta/constitution/disambiguation-dictionary.md#row-7)) — §intro frames random variability against the three *systematic* biases: confounding (common causes), selection bias (conditioning on common effects), measurement bias. §10.4's chance $`L`$–$`A`$ association is confounding *by random variability* ("entirely due to bad luck"), distinct from systematic confounding that survives infinite samples — the same structural label (confounding), but one source vanishes as $`n\to\infty`$ and the other does not.
 - **Random variability vs systematic bias** (chapter-internal, §intro) — the chapter's foundational dichotomy: systematic biases (confounding/selection/measurement) "are not diminished by increasing the sample size" (Fine Point 10.2), whereas random variability shrinks as $`n`$ grows. Conflating them leads to over-trusting a narrow confidence interval from a large but systematically biased study.
 - **Estimand vs estimator vs estimate** (chapter-internal, §10.1) — three distinct objects routinely conflated: the **estimand** is the fixed super-population parameter ($`\Pr[Y=1\mid A=a]`$); the **estimator** is the rule (the sample-proportion function); the **estimate** is the number a particular sample yields ($`7/13`$). "Point estimate" is the single-number estimate.
 - **Identification vs estimation** (chapter-internal, §10.1) — identification asks whether the estimand is computable from an infinite population under the identifying conditions; estimation asks how to recover it from a finite sample with quantified random error. The first nine chapters did identification; Chapter 10 onward does estimation. (Related to the existing `dictionary-proposals.md` candidate "identifiability vs identifying assumption" from ch3, but a distinct axis — see Open Questions.)
@@ -273,10 +273,6 @@ Direct verbatim quotes (page numbers refer to the book; book→pdf offset = +9 p
 
 > "the validity of causal discovery from observational data relies heavily on a priori subject-matter knowledge about the plausibility of various causal diagrams." — Technical Point 10.7 (p.150)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Q1**: The **estimand / estimator / estimate** triple (§10.1) and **identification vs estimation** (§10.1) are clean, high-frequency confusions not yet in the Disambiguation Dictionary. The latter is adjacent to the existing `dictionary-proposals.md` candidate "identifiability vs identifying assumption" (surfaced at ch3) but is a distinct axis (computability-in-principle vs finite-sample recovery). Worth a Dictionary row? Defer to Tier 2 / user; the audit R3 round may formally propose it.
@@ -284,6 +280,10 @@ Direct verbatim quotes (page numbers refer to the book; book→pdf offset = +9 p
 - **Q3**: The **curse of dimensionality** (§10.5) and its resolution are explicitly forward-referenced to **Chapter 18** ("Variable selection and high-dimensional data") and the modelling background to **Chapters 11–17**. Sequence those so the cross-chapter wikilinks resolve; ch18 in particular is the payoff for §10.5.
 - **Q4**: Several concept pages are forward-referenced as dead wikilinks until authored: random-variability, identification-vs-estimation, confidence-interval, consistent-estimator, super-population, conditionality-principle, curse-of-dimensionality — consistent with the lint check 5 pre-ingest forward-reference noise pattern (these are statistical-inference concepts that may merit `type: concept` pages distinct from the causal-inference core).
 - **Q5**: Technical Point 10.7 (finite-sample causal-discovery non-uniformity, Robins et al. 2003) connects to Fine Point 6.3 (faithfulness-based causal discovery, [Chapter 6](src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md)). When a causal-discovery concept/pitfall page is authored, this finite-sample caveat is a natural pairing — flagged for cross-link.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -275,22 +275,34 @@ These "hold under the positivity condition given in the main text (as well as th
 ## Figures
 
 ### FIGURE 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 1
+![FIGURE 1](../source-figures/dahabreh-2026-role-of-assignment-in-randomized-trials/raw/fig-01-page-3.png)
+
 *FIGURE 1. Causal structure for a hypothetical trial. A, Directed acyclic graph; (B) single world intervention graph (SWIG) under intervention to set assignment Z to z; (C) SWIG under intervention to set assignment Z to z and treatment A to a; and (D) SWIG under intervention to set treatment A to a (This figure corresponds to the causal structure in eFigure 1; https://links.lww.com/EDE/C380.). Source: Dahabreh, Ung, Hernán & Chiu (2026), The Role of Assignment in Defining and Identifying Causal Effects in Randomized Trials, Epidemiology, p. 3.*
 
+*Figure from Dahabreh et al. (2026), [original source](https://doi.org/10.1097/EDE.0000000000002034). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2
+![FIGURE 2](../source-figures/dahabreh-2026-role-of-assignment-in-randomized-trials/raw/fig-02-page-5.png)
+
 *FIGURE 2. Causal structure for a hypothetical trial obtained from the DAG in Figure 1 by removing the Z → X and X → Y arrows. A, Directed acyclic graph; (B) single world intervention graph (SWIG) under intervention to set assignment Z to z; (C) SWIG under intervention to set assignment Z to z and treatment A to a; and (D) SWIG under intervention to set treatment A to a (This figure corresponds to the causal structure in eFigure 2; https://links.lww.com/EDE/C380.). Source: Dahabreh, Ung, Hernán & Chiu (2026), The Role of Assignment in Defining and Identifying Causal Effects in Randomized Trials, Epidemiology, p. 5.*
 
+*Figure from Dahabreh et al. (2026), [original source](https://doi.org/10.1097/EDE.0000000000002034). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 3 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 3
+![FIGURE 3](../source-figures/dahabreh-2026-role-of-assignment-in-randomized-trials/raw/fig-03-page-6.png)
+
 *FIGURE 3. Causal structure for a hypothetical trial obtained from the DAG in Figure 1 by removing the X → A arrow. A, Directed acyclic graph; (B) SWIG under intervention to set assignment Z to z; (C) single world intervention graph (SWIG) under intervention to set assignment Z to z and treatment A to a; and (D) SWIG under intervention to set treatment A to a (This figure corresponds to the causal structure in eFigure 7; https://links.lww.com/EDE/C380.). Source: Dahabreh, Ung, Hernán & Chiu (2026), The Role of Assignment in Defining and Identifying Causal Effects in Randomized Trials, Epidemiology, p. 6.*
 
+*Figure from Dahabreh et al. (2026), [original source](https://doi.org/10.1097/EDE.0000000000002034). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 4 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 4
+![FIGURE 4](../source-figures/dahabreh-2026-role-of-assignment-in-randomized-trials/raw/fig-04-page-7.png)
+
 *FIGURE 4. Causal structure for a hypothetical trial obtained from the DAG in Figure 1 by removing the X → A and X → Y arrows. A, Directed acyclic graph; (B) single world intervention graph (SWIG) under intervention to set assignment Z to z; (C) SWIG under intervention to set assignment Z to z and treatment A to a; and (D) SWIG under intervention to set treatment A to a (This figure corresponds to the causal structure in eFigure 8; https://links.lww.com/EDE/C380.). Source: Dahabreh, Ung, Hernán & Chiu (2026), The Role of Assignment in Defining and Identifying Causal Effects in Randomized Trials, Epidemiology, p. 7.*
 
+*Figure from Dahabreh et al. (2026), [original source](https://doi.org/10.1097/EDE.0000000000002034). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Stage 1 (raw/) per Convention 11; 4 of 4 figure labels extracted (Docling manifest `figures[]` length 4 vs 4 distinct `FIGURE N` labels in the text layer — no shortfall). All four captions are caption_tier 1 / caption_quality high. The FIGURE 4 caption was re-transcribed on 2026-09-22 after a confirming audit found it had dropped the source's panel-B expansion "single world intervention graph (SWIG)"; all four are now byte-checked against the PDF text layer, which is the authority wherever it and the manifest's `caption` field differ. The manifest's heuristic per-figure `attribution` field carries first-author-only ("Dahabreh (2026), Role Of Assignment In Randomized Trials"); the attributions written above are the complete four-author form Convention 11 requires and supersede it for display purposes. The eAppendix's eFigures 1-8 and Web Tables 1-2 are NOT in this manifest (the sidecar was run on the main PDF only); Web Tables 1-2 are transcribed inline in § Results. The manifest's other `extraction_caveats` entry records that the extraction-time `docling --version` probe timed out, so that probe recorded no version; it bears on extraction reproducibility, not on figure fidelity — all four captions are caption_tier 1 and were re-read against the page images. -->
 
 ## Limitations
 
@@ -383,10 +395,6 @@ The figures reproduced in § Figures are the **main article's** four; the eAppen
 
 > Given these challenges, perhaps a cautious approach is to treat formal falsification testing as an opportunity to rethink causal assumptions, and to view any testing results as non-definitive. (eAppendix 8, p. 21)
 
-## Personal Notes
-
-<!-- User's zone. AI does not read or write here (Convention 7, Dual-track). -->
-
 ## Open Questions
 
 1. **Does the argument survive the move to sustained strategies?** The paper asserts that results "extend naturally" to sustained treatment strategies (p. 7) and **does state the condition in its sustained form** — analyses of such trials "require detailed background knowledge about more complex causal structures to determine if assignment only affects the outcome through the treatment strategies of interest", and "[w]hen this strong assumption holds, per-protocol effects are equal to the effects of sustained treatment strategies" (p. 7). What is absent is a **derivation**, not the condition: no SWIG, no functional, and no sustained analogue of Web Tables 1-2 is given, and the paper's own "this strong assumption" and "more complex causal structures" mark the gap. Whether the eAppendix 6 partition (when `Z` may be omitted) has a sustained counterpart is therefore open.
@@ -394,5 +402,9 @@ The figures reproduced in § Figures are the **main article's** four; the eAppen
 3. **How would one know the exclusion restriction holds?** eAppendix 8 offers `φ(z, a) = χ(a)` as an interrogable equality, then argues at length that conditional-independence testing is controversial and non-definitive. What background knowledge, short of testing, would license the restriction in a blinded trial is not discussed — and the paper's own second mechanism (the stochastic nature of assignment affecting outcomes even under blinding, p. 1) is a reason to doubt it there specifically.
 4. **The trial-reporting consequence.** If both estimands can require assignment information, should trial datasets and reporting guidelines treat the assignment variable as mandatory to retain even for per-protocol analyses in blinded trials? The paper states the implication ("requires information on treatment assignment, even if assignment is blinded") but makes no reporting recommendation.
 5. **Relation to the "related article" in the same issue.** The Editor's Note (p. 1) records that "A related article appears in this issue"; this page has not identified or read it, so any dialogue between the two is unassessed.
+
+## Personal Notes
+
+<!-- User's zone. AI does not read or write here (Convention 7, Dual-track). -->
 
 

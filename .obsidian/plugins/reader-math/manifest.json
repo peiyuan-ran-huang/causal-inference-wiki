@@ -1,0 +1,9 @@
+{
+  "id": "reader-math",
+  "name": "Reader Math",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Shows the fenced math blocks of this wiki as formulas. No network, no file access.",
+  "author": "Causal Inference Wiki",
+  "isDesktopOnly": false
+}

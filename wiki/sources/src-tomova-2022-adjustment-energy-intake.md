@@ -101,16 +101,25 @@ Key findings: (1) **only the all-components model** is unbiased for both estiman
 The text layer labels three figures (Figure 1-3, pages 3-5); all three were extracted by Docling with tier-1 captions (1 page-1 journal-mark fragment in `raw/` omitted here). Supplemental Figure 1 (data-generating DAG) + Supplemental Table 1 (path coefficients) hold the simulation detail.
 
 ### Figure 1 (page 3) — semiparametric DAG of compositional nutritional data
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/tomova-2022-adjustment-energy-intake/raw/fig-02-page-3.png)
+
 *Total energy (the "whole") fully determined (double-lined deterministic arcs) by 7 constituent macronutrient energies (the "parts"); the exposure (nonmilk extrinsic sugars) and 6 competing sources all cause the outcome (fasting plasma glucose) and share the unobserved determinants-of-diet common cause. The absence of an independent total-energy→glucose arc encodes that any apparent total-energy effect is the average combined effect of all components.*
 
+*Figure from Tomova et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqab266). Reproduced under CC BY.*
+
 ### Figure 2 (page 4) — reducing confounding for the total causal effect
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/tomova-2022-adjustment-energy-intake/raw/fig-03-page-4.png)
+
 *(A) conditioning on remaining energy (energy partition) vs (B) conditioning on each competing component directly (all-components); (B) removes confounding the average (A) cannot.*
 
+*Figure from Tomova et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqab266). Reproduced under CC BY.*
+
 ### Figure 3 (page 5) — adjusting for total energy opens collider paths
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/tomova-2022-adjustment-energy-intake/raw/fig-04-page-5.png)
+
 *Conditioning on total energy opens conditional dependencies between the exposure and all competing sources, so the total causal effect is now in competition with the average effect of competitors — i.e., the average relative (substitution) causal effect.*
+
+*Figure from Tomova et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqab266). Reproduced under CC BY.*
 
 ## Limitations
 
@@ -137,7 +146,7 @@ Author-stated (Strengths and weaknesses):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — the paper's central thesis: the four adjustment *models* (estimators) target *different estimands* (total causal effect vs average relative/substitution effect vs an obscure ratio quantity), producing different *estimates* — so comparing or pooling them as if estimating the same thing is a category error. "The inappropriate synthesis of estimates from different estimands may therefore render many meta-analyses meaningless."
 - **d-separation vs Statistical independence** — total energy is a **collider** on the path between its components; the components are marginally (statistically) associated through their common causes, but the key move is that *conditioning* on the collider (total energy) **opens** a path and induces a new dependency among components — the d-separation rule for colliders (conditioning on a collider unblocks, rather than blocks, the path).
@@ -155,16 +164,16 @@ Related distinctions:
 
 > "A single model that includes all individual components of the diet may provide the simplest and most accurate approach to estimating both the total causal effect and any relative causal effect of interest." (p. 197, Recommendations)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How does the all-components model's bias-vs-precision trade-off play out at realistic dietary-component counts and sample sizes, and when do latent dietary profiles (the suggested parsimonious alternative) preserve estimand interpretability?
 2. The analysis assumes linear, additive, independent component effects — how badly do interactions/nonlinearity (acknowledged as realistic) degrade *each* model, and is there a graphical diagnostic for when the substitution-effect interpretation breaks down?
 3. The paper studies only confounding by common dietary causes — how does the all-components model compose with adjustment for *non-dietary* confounders and with **time-varying** confounding (deferred here) that the Robins-paradigm g-methods handle (cf. chiu2021, paper #6)?
 4. Given the "many meta-analyses may be meaningless" claim, what is the practical prevalence of estimand-mismatched pooling in published nutritional meta-analyses, and can the implied estimand be reliably reverse-engineered from reported methods?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

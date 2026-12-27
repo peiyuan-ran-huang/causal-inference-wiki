@@ -42,6 +42,7 @@ The causal poverty contrast invokes a hypothetical exposure history. In the hous
 - In the hypothetical housing analysis, the authors describe the adjusted comparison as giving children in low-quality housing the same equivalised household income at age 3 as children in high-quality housing. They describe the adjusted difference as a weighted average of income-group-specific differences in absences and allow that this adjusted descriptive estimand may be worth estimating. Adding the main caregiver's partnership status is their example of an additional adjustment that needs strong justification when the aim is descriptive (pp. 205–206).
 - When data cover only a limited set of potential confounders, the authors recommend preserving the stated causal objective and explaining the data limitation. They cite Colvin et al.'s discussion of unavailable potential confounders, including education quality and health behaviours, and Baranyi et al.'s acknowledgement of possible residual confounding (p. 206).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The income-only and income-plus-partnership adjustments are hypothetical illustrations. The editorial describes possible residual confounding in the cited applications and notes that adjustment choices for social constructs can be complex and contested (pp. 205–206).
@@ -60,10 +61,20 @@ The income-only and income-plus-partnership adjustments are hypothetical illustr
 
 > "It might be possible to make a case that such an adjusted descriptive estimand is worth estimating." (p. 205)
 
-## Personal Notes
-
 ## Open Questions
 
 - For the hypothetical income-adjusted housing contrast, what target income distribution would make the weighted average relevant to a particular descriptive question?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+Q1 Source-grounding: yes. The editorial PDF supports the arguments and both referenced examples.
+Q2 Out-of-source: yes. The weighting question is explicitly open and the connections are navigational.
+Q3 Term-drift: yes. Estimand, estimate, adjustment, and confounding follow the vault distinctions.
+Q4 Common confusions: yes. The page distinguishes the observed contrast, adjusted descriptive contrast, and causal contrast.
+Q5 Quantitative fidelity: yes. Ages, birth decades, and schooling period match p. 205. The cited study estimates are represented by their measure and locator.
+Q6 Negation and qualifications: yes. The income adjustment is hypothetical, the adjusted descriptive target is conditional on justification, and residual confounding remains possible.
+Q7 Causal versus associational language: yes. Counterfactual exposure histories and observed or adjusted descriptive contrasts are separately labelled.
+Q8 Absence of cross-page conflict: yes. The index has no canonical entry to which the draft is opposed.
+-->

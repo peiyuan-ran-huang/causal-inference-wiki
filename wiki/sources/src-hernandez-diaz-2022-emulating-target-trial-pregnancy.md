@@ -119,8 +119,11 @@ This is a methods paper; its "results" are the framework, the four-type classifi
 The text layer labels one figure (Figure 1, page 3); Docling extracted it with a tier-1 caption (1 page-1 journal-mark fragment in `raw/` omitted here). Table 1 is transcribed inline in Methods; the 7-component protocol table there summarises Table 2 together with the protocol text (pp. 241-242).
 
 ### Figure 1 (page 3) — recruitment vs follow-up windows
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/hernandez-diaz-2022-emulating-target-trial-pregnancy/raw/fig-02-page-3.png)
+
 *Target trial of vaccination in pregnancy during 2021 with follow-up of pregnancies throughout 2022, illustrating why requiring a "completed pregnancy" within the recruitment year would over-capture short pregnancies (spontaneous abortions, preterm births) towards the end — motivating the ≥12-month LMP-to-administrative-end rule.*
+
+*Figure from Hernández-Díaz et al. (2022), [original source](https://doi.org/10.1097/EDE.0000000000001562). © its authors or publisher; not covered by this repository's licence.*
 
 ### Tables 1-2 (inline above)
 *Table 1 = the four types of pregnancy target trials by gestational-age window (in Methods); Table 2 = specification + emulation of each protocol component for the COVID-19 booster example; summarised, not transcribed, in Methods, following the protocol text where it differs from the table.*
@@ -145,8 +148,8 @@ Author-stated (Discussion) and inherent:
 - [src-cashin-2025-target-statement-transparent-reporting-tte](src-cashin-2025-target-statement-transparent-reporting-tte.md) — TARGET reporting guideline; shares the ITT + per-protocol estimand structure
 - [ip-weighting](../methods/ip-weighting.md) (uses) — IPW for adjusting selection bias (loss to follow-up, protocol deviation)
 - [consistency](../assumptions/consistency.md) (assumes) — counterfactual consistency under the emulated strategies
-- Pitfall (page not yet created): [immortal-time-bias](../pitfalls/immortal-time-bias.md) (contradicts) — the central preventable bias this framework targets
-- Estimand (page not yet created): [intention-to-treat](../estimands/intention-to-treat.md) (assumes), [per-protocol](../estimands/per-protocol.md) (assumes) — the two causal contrasts of interest (the paper does not designate either as primary)
+- Pitfall: [immortal-time-bias](../pitfalls/immortal-time-bias.md) (contradicts) — the central preventable bias this framework targets
+- Estimand: [intention-to-treat](../estimands/intention-to-treat.md) (assumes), [per-protocol](../estimands/per-protocol.md) (assumes) — the two causal contrasts of interest (the paper does not designate either as primary)
 - Assumption: [positivity](../assumptions/positivity.md) (assumes)
 - Related source (in this batch): Chiodo et al. (2023) "Emulating a Target Trial in Perinatal Pharmacoepidemiology" (paper #3) — companion perinatal-pharmacoepi methods piece
 - Related source (in this batch): Chiu et al. (2020) "Effects of intergenerational exposure interventions" (paper #5) — applies these ideas to adolescent outcomes
@@ -154,7 +157,7 @@ Author-stated (Discussion) and inherent:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ITT vs Per-protocol** — The paper's target trial specifies both as its causal contrasts of interest, without designating either as primary (its emulation targets only the observational analog of the per-protocol effect) and is explicit about the distinction: the ITT effect compares groups *as assigned* (ignoring adherence), while the per-protocol effect compares them under sustained adherence — emulated by censoring at deviation and adjusting for adherence predictors (the "[o]bservational analog of the per-protocol effect"). In the target trial, neither is read off naively: ITT requires loss-to-follow-up adjustment, per-protocol additionally requires adherence-predictor adjustment.
 - **Confounding vs Selection bias** — The paper separates the two threats structurally: *confounding* arises from non-comparable treatment groups (handled by baseline-covariate adjustment and matching; the paper lists residual confounding among the biases that may be unavoidable), whereas *selection bias* arises from conditioning on post-assignment factors such as continuous enrollment or loss to follow-up (addressable by IPW for selection). Immortal time bias is treated as a design/time-zero problem distinct from both.
@@ -172,16 +175,16 @@ Related distinctions:
 
 > "explicitly emulating target trials helps reduce bias, improves the interpretability of effect estimates, and clarifies the nature of the remaining challenges to estimate the effects of interventions initiated during pregnancy." (p. 245, Conclusion)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How does the proposed sequential-trial-emulation-with-weekly-recruitment-and-matching compare, in finite-sample bias and efficiency, with other immortal-time-bias remedies (e.g., landmark analysis, clone-censor-weight without the sequential structure)?
 2. The competing-events reporting recommendation (livebirth risk + joint/conditional neonatal probabilities) is offered pending consensus — how does it relate to the separable-effects / total-vs-direct-effect framing of competing events (Young, Stensrud, Tchetgen Tchetgen, Hernán 2020, ref 16)?
 3. For the per-protocol effect under *dynamic* sustained strategies, the paper defers to g-methods — what time-varying confounders are realistically measurable in claims databases during pregnancy, and how sensitive are estimates to their omission?
 4. How well do the three treatment-strategy sensitivity analyses (pre-pregnancy-booster controls, prior-year controls, case-crossover) actually bound the bias from misclassifying unvaccinated women, and can they be triangulated formally?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

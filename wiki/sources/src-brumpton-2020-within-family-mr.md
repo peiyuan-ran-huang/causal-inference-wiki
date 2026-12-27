@@ -3,7 +3,7 @@ title: "Avoiding dynastic, assortative mating, and population stratification bia
 type: source
 tags: [MR, IV, confounding, within-family]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [brumpton2020avoidingdynasticassortative]
 citation_key: brumpton2020avoidingdynasticassortative
@@ -68,14 +68,33 @@ In split-sample within-family IVW, the estimated differences in education were 0
 
 ## Figures
 
-
-
 - Figure 1 (journal PDF p. 3). DAGs for population structure, dynastic effects and cross-trait assortative mating.
 - Figure 2 (journal PDF p. 4). Simulated power and bias for unrelated, sibling and trio MR.
 - Figure 3 (journal PDF p. 5). Phenotypic and MR estimates for the four exposure–outcome contrasts.
 - Supplementary Figures 1–2 (Supplementary Information DOCX). Pleiotropy-sensitive analyses and the 23andMe replication.
 - Supplementary Figure 3 (Supplementary Information DOCX). DAGs for familial pathways with no effect on offspring outcomes outside the offspring exposure.
 - Supplementary Figures 4–6 (Supplementary Information DOCX). Participant flow for HUNT, UK Biobank and 23andMe.
+
+### Figure 1 (p. 3)
+![Figure 1](../source-figures/brumpton-2020-within-family-mr/curated/fig-01-page-3.png)
+
+*Figure 1. Directed acyclic graphs illustrating how population structure and familial effects can cause confound MR studies.*
+
+*Figure from Brumpton et al. (2020), [original source](https://doi.org/10.1038/s41467-020-17117-4). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 4)
+![Figure 2](../source-figures/brumpton-2020-within-family-mr/curated/fig-02-page-4.png)
+
+*Figure 2. Results of simulations comparing different Mendelian randomization study designs for power and bias.*
+
+*Figure from Brumpton et al. (2020), [original source](https://doi.org/10.1038/s41467-020-17117-4). Reproduced under CC BY 4.0.*
+
+### Figure 3 (p. 5)
+![Figure 3](../source-figures/brumpton-2020-within-family-mr/curated/fig-03-page-5.png)
+
+*Figure 3. Estimates of the effect of BMI on self-reported diabetes and high blood pressure and height and BMI on educational attainment using ordinary least squares, Mendelian randomization in unrelated individuals and samples of siblings, point estimates and 95% confidence intervals reported.*
+
+*Figure from Brumpton et al. (2020), [original source](https://doi.org/10.1038/s41467-020-17117-4). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -96,11 +115,21 @@ In split-sample within-family IVW, the estimated differences in education were 0
 
 ## Quotes
 
-## Personal Notes
-
 ## Open Questions
 
 - Which 23andMe count corresponds to the exact analytic sample for Supplementary Fig. 2?
 - How much do the available data bound violations from effects of one sibling on another?
 
+## Personal Notes
 
+
+<!--
+1. Source-grounded claims: yes
+2. Inferences distinguished from source claims: yes
+3. Terminology stable: yes
+4. Common confusions addressed: yes
+5. Numbers and units checked: yes
+6. Qualifications and limitations preserved: yes
+7. Causal and associational language distinguished: yes
+8. No conflict with the linked wiki pages identified: yes
+-->

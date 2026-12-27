@@ -102,31 +102,49 @@ The paper's evidence is a sequence of worked examples, grouped by what they demo
 > **Locator convention in this section.** The Docling sidecar names each image by its **PDF page** (`fig-NN-page-<PDF-page>.png`), whereas the captions below cite the **journal page** — recall PDF page = journal page + 1 (the blank cover). So Figure 1 is file `fig-02-page-4.png` but sits on journal p. 3. Captions are transcribed verbatim from the *IJE* text layer (Docling recovered all six numbered figures at caption tier 1 / quality high); reference-number superscripts in the printed captions are rendered here as `[N]`.
 
 ### Figure 1 (p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-02-page-4.png)
+
 *Figure 1 — "Estimates of the effects of an increase of 15.7 μmol/l plasma vitamin C on coronary heart disease 5-year mortality estimated from observational epidemiological EPIC study [27] and randomized controlled Heart Protection Study [28]. (EPIC m = men, age-adjusted; EPIC m* = men, adjusted for systolic blood pressure, cholesterol, body mass index, smoking, diabetes, and vitamin supplement use; EPIC w = women, age-adjusted; EPIC w* = women, adjusted for systolic blood pressure, cholesterol, body mass index, smoking, diabetes, and vitamin supplement use)".*
+
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
 
 > **Figure content beyond the caption** (wiki-side reading of the figure image, not source prose — flagged per the caption-provenance convention). The figure is a forest plot of relative risks against a "Favours Vitamin C / Does not favour Vitamin C" axis. The values printed on it — which do **not** appear anywhere in the body text — are: randomized **Heart Protection Study RR 1.06 (0.95, 1.16)** (i.e., no benefit), against four observational **EPIC** estimates all showing benefit: **EPIC m 0.72 (0.61, 0.86)**, **EPIC m\* 0.70 (0.51, 0.95)**, **EPIC w 0.63 (0.49, 0.84)**, **EPIC w\* 0.63 (0.45, 0.90)**. This is the quantitative form of the paper's opening argument that observation and experiment "were clearly not compatible" (p. 2).
 
 ### Figure 2 (p. 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-04-page-6.png)
+
 *Figure 2 — "Genes, alleles, genotypes".* (A schematic accompanying the Box 4 glossary.)
 
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-05-page-7.png)
+
 *Figure 3 — "Mendelian randomization in parent-offspring design. Offspring should have an equal chance of receiving either of the alleles that the parents have at any particular locus".*
 
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (p. 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-06-page-8.png)
+
 *Figure 4 — "Pathways of homocysteine metabolism. Homocysteine is re-methylated to form methionine. Methylene tetrahydrofolate reductase (MTHFR) participates in this conversion of homocysteine to methionine, through influencing levels of 5-methyl tetrahydrofolate. Homocysteine is also metabolized by the transsulfuration pathway to cysteine, which is vitamin B6 dependent".*
 
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 5 (p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5
+![Figure 5](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-07-page-10.png)
+
 *Figure 5 — "Inheritance of MTHFR polymorphism, homocysteine and neural tube defects".*
 
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 6 (p. 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6 panel A (men)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6 panel B (women)
+![Figure 6 panel A (men)](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-08-page-12.png)
+![Figure 6 panel B (women)](../source-figures/davey-smith-2003-mendelian-randomization/raw/fig-09-page-12.png)
+
 *Figure 6 — "Associations between polymorphisms of the alcohol dehydrogenase (ADH) enzyme (γ1γ1 are fast alcohol metabolizers and γ2γ2 are slow metabolizers) and high density lipoprotein levels in men (A) and women (B), stratified by alcohol consumption [95]. Reprinted with permission".* The figure's two panels (men, women) were extracted as two separate images (`fig-08` and `fig-09`); `fig-09` is flagged `caption_quality: low-needs-review` in the manifest because its caption was recovered by tier-3 page-adjacency reuse, not because the image is doubtful.
+
+*Figure from Davey Smith and Ebrahim (2003), [original source](https://doi.org/10.1093/ije/dyg070). © its authors or publisher; not covered by this repository's licence.*
 
 **Tables** (Docling detected all three but the v0.7 wrapper does not copy tables into the manifest; their values are transcribed in `## Methods` and `## Results`):
 
@@ -167,9 +185,9 @@ Two constructive extensions are floated among the limitations: **factorial Mende
 
 ## Common confusions
 
-- **Exclusion restriction (IV) vs No horizontal pleiotropy (MR)**. This is the pair most directly engaged by the paper — but engaged *without its later vocabulary*. Davey Smith and Ebrahim discuss **pleiotropy** ("polymorphisms may ... influence more that one intermediate phenotype", p. 15) and **linkage disequilibrium** (p. 15) as the ways the design can fail. Pleiotropy is precisely the phenomenon the modern "no horizontal pleiotropy" condition names; linkage disequilibrium with a second, outcome-affecting locus is — in the modern framing — a violation of the exclusion-restriction requirement rather than of "no horizontal pleiotropy" itself, and the paper keeps the two as separate routes (p. 15). The paper does **not** state the instrumental-variable **exclusion restriction** as a formal assumption, nor use the term. The Disambiguation distinction (the IV exclusion restriction is the general requirement that the instrument affect the outcome only through the exposure; "no horizontal pleiotropy" is its MR-specific instance) is therefore the right lens for a reader, but it should be read as *later formalization of this paper's threats*, not as terminology the paper itself uses.
-- **Confounding vs Selection bias**. The paper's entire case is built on confounding (and reverse causation) as the threats to observational associations; it does not treat selection/collider bias, which is a structurally distinct mechanism (conditioning on a common effect). A reader should not fold the paper's claim of being unconfounded by socioeconomic factors into a broader claim of being unbiased — selection bias in the genetic association study itself is out of the paper's scope (see the `src-day-2016-collider-bias-gwas` connection).
-- **Instrument vs exposure.** A recurring reader error is to treat the *genotype* as the exposure of interest. In Mendelian randomization the genotype is the randomizing device (the instrument); the exposure under test is the intermediate phenotype (homocysteine, fibrinogen). The paper is explicit that a genotype-disease association "does not indicate that genetic screening is merited" (p. 8) precisely because the genotype is a proxy for the modifiable exposure, not the target of intervention.
+- **Exclusion restriction (IV) vs No horizontal pleiotropy (MR)** ([Disambiguation row 3](../../_meta/constitution/disambiguation-dictionary.md#row-3)). This is the pair most directly engaged by the paper — but engaged *without its later vocabulary*. Davey Smith and Ebrahim discuss **pleiotropy** ("polymorphisms may ... influence more that one intermediate phenotype", p. 15) and **linkage disequilibrium** (p. 15) as the ways the design can fail. Pleiotropy is precisely the phenomenon the modern "no horizontal pleiotropy" condition names; linkage disequilibrium with a second, outcome-affecting locus is — in the modern framing — a violation of the exclusion-restriction requirement rather than of "no horizontal pleiotropy" itself, and the paper keeps the two as separate routes (p. 15). The paper does **not** state the instrumental-variable **exclusion restriction** as a formal assumption, nor use the term. The Disambiguation distinction (the IV exclusion restriction is the general requirement that the instrument affect the outcome only through the exposure; "no horizontal pleiotropy" is its MR-specific instance) is therefore the right lens for a reader, but it should be read as *later formalization of this paper's threats*, not as terminology the paper itself uses.
+- **Confounding vs Selection bias** ([Disambiguation row 7](../../_meta/constitution/disambiguation-dictionary.md#row-7)). The paper's entire case is built on confounding (and reverse causation) as the threats to observational associations; it does not treat selection/collider bias, which is a structurally distinct mechanism (conditioning on a common effect). A reader should not fold the paper's claim of being unconfounded by socioeconomic factors into a broader claim of being unbiased — selection bias in the genetic association study itself is out of the paper's scope (see the `src-day-2016-collider-bias-gwas` connection).
+- **Instrument vs exposure ([Disambiguation row 26](../../_meta/constitution/disambiguation-dictionary.md#row-26)).** A recurring reader error is to treat the *genotype* as the exposure of interest. In Mendelian randomization the genotype is the randomizing device (the instrument); the exposure under test is the intermediate phenotype (homocysteine, fibrinogen). The paper is explicit that a genotype-disease association "does not indicate that genetic screening is merited" (p. 8) precisely because the genotype is a proxy for the modifiable exposure, not the target of intervention.
 
 ## Quotes
 
@@ -195,12 +213,27 @@ Quoted by the paper from other authors, reproduced with the original attribution
 
 > "the behaviour of each pair of differentiating characteristics in hybrid union is independent of the other differences between the two original plants, and, further, the hybrid produces just so many kinds of egg and pollen cells as there are possible constant combination forms". — Gregor Mendel [44], quoted at p. 4
 
-## Personal Notes
-
 ## Open Questions
 
 - **Instrument vs exposure (proxy) in an IV/MR design — now Disambiguation row 26.** The "Instrument vs exposure" confusion recorded above (§ Common confusions) was promoted to **Disambiguation Dictionary row 26** (Instrument vs Exposure under test) in schema v2.11 (2026-07-22), hosted by the [instrumental-variable-estimation](../methods/instrumental-variable-estimation.md) method page's `## Common confusions`. The row pairs *the randomizing instrument* (here the genotype, whose only role is to induce quasi-random variation in the exposure) against *the modifiable exposure under test* (the intermediate phenotype), with the distinguishing rule that intervention and interpretation target the exposure, never the instrument — resolving the host-page gap this candidate originally flagged (the instrumental-variables method page it needed now exists).
 - **No dedicated MR / IV *method* page yet exists** (`wiki/methods/` holds only `g-methods` and `ip-weighting`). The formal IV treatment is not absent from the vault — it lives in existing source pages (`src-hernan-2020-what-if-ch16-instrumental-variable-estimation`, `src-li-2024-sta640-ch06-1-instrumental-variables`, `src-shi-2021-iv-time-to-event-sncftm`) — but there is no method/concept page to point at. The `## Connections` and `## Common confusions` deferrals to "a method page" are prose, not `[[wikilinks]]`, so nothing renders as a broken link; they are intentional placeholders recording that a dedicated MR/IV method page would be the natural home for the formal treatment.
 - **Figure images extracted, but Figures 2-5 not yet visually re-audited panel-by-panel.** The Docling sidecar has been run (`figures_manifest` populated; the six numbered figures are embedded in `## Figures`, all six captions recovered at tier 1). Two image-content checks were done at ingest by viewing the extracted PNGs — the two non-numbered box illustrations were identified (Box 1 *Nature* cartoon, Box 3 intention-to-treat schematic) and Figure 1's forest-plot values transcribed into a flagged wiki-side note — but the conceptual diagrams (Figures 2-5) were not read against the source panel-by-panel; that visual-layer check is owned by the confirming audit (ADR 0002). Residual manifest caveats recorded in `## Figures`: the single-author / compound-surname `attribution` string, the timed-out `docling_version` probe, Figure 6's two-panel split (`fig-08` / `fig-09`), and the three tables Docling detected but did not copy to the manifest.
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+Tier 1 light review, 8 questions (2026-07-20):
+
+Q1 source-grounding: yes — every claim traces to daveysmith2003mendelianrandomizationcan, cited by journal page. Bracketed reference numbers [N] are the paper's own reference list (pp. 18-22, 175 references), not independent assertions.
+Q2 out-of-source: yes (no violation) — no knowledge outside the cited source is asserted as source content. Wiki-voice passages are explicitly flagged: the frontmatter paradigm/estimand note, the `## Identification` scope caution about later IV formalization, the `## Figures` inventory note, and the `## Common confusions` framing that the IV vocabulary is later formalization. The IV three-assumption triad is deliberately NOT retrojected onto the 2003 text (advisor guardrail).
+Q3 term-drift: yes — terminology checked against the Disambiguation Dictionary (25 rows, re-derived positionally 2026-07-20). "Pleiotropy", "linkage disequilibrium", "canalization", "population stratification" used per the paper's Box 4 glossary. "Instrument"/"exposure" used with care (the paper does not use "instrument", so it is introduced only in `## Common confusions` as the modern lens).
+Q4 common confusions: yes — `## Common confusions` cites Disambiguation row 3 (Exclusion restriction vs No horizontal pleiotropy — the paper's pleiotropy/LD material) and row 7 (Confounding vs Selection bias), each re-derived positionally.
+Q5 quantitative fidelity: yes — all effect estimates, CIs, allele frequencies, μmol/l and g/l values, sample sizes and P-values copied verbatim and kept pair-specific (MTHFR-CHD RR 1.16 [1.05-1.28]; homocysteine-CHD RR 1.13 [1.08-1.19] / corrected 1.17 [1.10-1.25]; NTD newborn 1.75 [1.41-2.18], maternal 2.04 [1.49-2.81], paternal 1.18 [0.65-2.12], predicted 0.25 [0.14-0.46] vs MRC 0.28 [0.12-0.71]; ADH 0.90 / 0.72; fibrinogen observational 1.8 [1.6-2.0], per-allele obs 1.20 [1.13-1.26] vs genotype 1.03 [0.96-1.10]; APOE genotype 1.11 [1.06-1.17] vs apolipoprotein 1.54 [1.43-1.66], P < 0.0001; 9500+9500 sample size).
+Q6 negation & qualification fidelity: yes — load-bearing hedges preserved with original force: "apparently first used" (term origin), "approximate, rather than absolute" (the RCT-analogy downgrade), "may not be a causal factor" (fibrinogen), "does not indicate that genetic screening is merited", "probably will influence more that one intermediate phenotype", "cannot currently be adequately assessed" (canalization), "randomized controlled trials remain the final arbiter".
+Q7 causal vs associational language: yes — the paper's own careful distinction between genotype-disease *association* and the *causal* effect it licenses is preserved; "triangulation ... provides robust evidence of a general causal effect" is quoted rather than paraphrased, and the fibrinogen null is stated as the paper states it ("may not be a causal factor").
+Q8 cross-page conflict: no conflict detected. No canonical/cross-verified page is contradicted; the MR primer (sanderson-2022) and IV chapter (what-if-ch16) are complementary and linked as the formal successors. No `## Knowledge Conflict` block required.
+
+8/8 pass, 0 blocking. Non-blocking flags carried into `## Open Questions`: the instrument-vs-exposure Dictionary-expansion candidate, the absence of an MR/IV method page (dangling forward refs), and the not-yet-extracted figures.
+-->

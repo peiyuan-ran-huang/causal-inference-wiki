@@ -3,7 +3,7 @@ title: "Moving Beyond the Hazard Ratio in Quantifying the Between-Group Differen
 type: source
 tags: [survival-analysis, hazard-ratio, proportional-hazards, RMST, oncology]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [uno2014movinghazardratio]
 citation_key: uno2014movinghazardratio
@@ -71,11 +71,30 @@ For causal interpretation of the assignment contrast in these randomized setting
 
 ## Figures
 
-
-
 - **Figure 1 (p. 2381).** ECOG E4A03 Kaplan–Meier curves, the time-specific HR with a 95% pointwise confidence band, and the areas for low-dose RMST and RMTL through 40 months.
 - **Figure 2 (p. 2382).** Reconstructed NSCLC survival curves and the time-specific HR for CP versus P with a 95% pointwise confidence band.
 - **Figure 3 (p. 2383).** Reconstructed colon cancer survival curves and the time-specific HR for mFF6 plus bevacizumab versus mFF6 with a 95% pointwise confidence band.
+
+### Figure 1 (p. 2381)
+![Figure 1](../source-figures/uno-2014-moving-beyond-hazard-ratio/curated/fig-01-page-2.png)
+
+*Figure 1. Estimated survival curves, hazard ratio, and restricted mean survival times with data from the Eastern Cooperative Oncology Group E4A03 study.*
+
+*Figure from Uno et al. (2014), [original source](https://doi.org/10.1200/JCO.2014.55.2208). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 2 (p. 2382)
+![Figure 2](../source-figures/uno-2014-moving-beyond-hazard-ratio/curated/fig-02-page-3.png)
+
+*Figure 2. Estimated survival curves and the hazard ratio with reconstructed data for comparing single-agent pemetrexed (P) with carboplatin plus pemetrexed (CP) in patients with advanced non-small-cell lung cancer.*
+
+*Figure from Uno et al. (2014), [original source](https://doi.org/10.1200/JCO.2014.55.2208). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 3 (p. 2383)
+![Figure 3](../source-figures/uno-2014-moving-beyond-hazard-ratio/curated/fig-03-page-4.png)
+
+*Figure 3. Estimated survival curves and the hazard ratio with reconstructed data for comparing modified FOLFOX6 (mFF6) plus bevacizumab (Bev) with mFF6 in patients with stage II to III colon cancer.*
+
+*Figure from Uno et al. (2014), [original source](https://doi.org/10.1200/JCO.2014.55.2208). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -99,11 +118,21 @@ For causal interpretation of the assignment contrast in these randomized setting
 
 > “the choice of such a primary parameter should match the aim of the study” (p. 2384, Discussion).
 
-## Personal Notes
-
 ## Open Questions
 
 - For a trial that expects delayed benefit or early harm, what clinically justified horizon and complementary curve summary should the protocol prespecify?
 - How sensitive are the examples based on reconstructed data to digitization error or different follow-up support at the tail?
 
+## Personal Notes
 
+
+<!--
+Q1 yes: all required base headings for this step, with Figures deferred to Step 11.
+Q2 yes: prespecification and adequacy conditions are stated.
+Q3 yes: the estimand, Kaplan–Meier estimator and observed estimates are distinguished.
+Q4 yes: risk-set HR, fixed-time survival and restricted mean time are distinguished.
+Q5 yes: the Table 1 cells and example directions match the PDF; both printed colon cancer CI upper limits are retained.
+Q6 yes: conditions on PH, censoring, clinical margins and reconstruction are preserved.
+Q7 yes: survival distribution summaries are separated from conditions for causal interpretation.
+Q8 yes: no cross-page conflict found on the linked topics.
+-->

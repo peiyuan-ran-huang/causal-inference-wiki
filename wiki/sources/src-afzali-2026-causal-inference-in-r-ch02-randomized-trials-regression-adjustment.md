@@ -124,12 +124,23 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `y <- 5 + 2 * d + 1.5 * x + rnorm(n)` (§2. Regression Adjustment: A Model-Based Approach to Causal Inference > R Implementation > chunk 3 (L110))
 
-## Personal Notes
-
 ## Open Questions
 
 - Would a covariate in the trial simulation show the precision gain the chapter describes (L64, L72)?
 - Would a misspecified adjustment model, or a second unmeasured confounder, illustrate the caveats of L127 and L152?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 02-RCT.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code (constant effect 2, no covariates in the trial, adjusted model equal to the generating form).
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Conditional exchangeability vs No unmeasured confounding and Conditional effect measure vs Marginal effect measure; the chapter's wording is kept and the notes added in ## Common confusions.
+Q4 common confusions: yes. Four entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited.
+Q6 negation and qualification: yes. "provided randomization is successfully implemented and compliance is perfect", "only under strong assumptions" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

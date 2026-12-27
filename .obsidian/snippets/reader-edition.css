@@ -1,0 +1,20 @@
+/* Causal Inference Wiki, reader edition: styles for Obsidian. No code, no network. */
+
+/* Formulas are written for GitHub, with backticks inside the dollar signs. Obsidian prints these
+   backticks as marks before and after each formula, so they are hidden here. */
+.math mjx-mo[data-latex="`"] {
+  display: none;
+}
+
+/* The maintenance history of a page is a <details> block. Obsidian places its text after the block,
+   so that text (up to eight parts) is hidden here while the block is closed. */
+.el-details:has(> details:not([open])) + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"],
+.el-details:has(> details:not([open])) + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] + [class^="el-"] {
+  display: none;
+}

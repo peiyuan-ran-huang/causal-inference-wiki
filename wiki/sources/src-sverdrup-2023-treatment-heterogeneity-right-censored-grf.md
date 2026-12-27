@@ -15,7 +15,7 @@ tags:
   - treatment-effect-heterogeneity
   - machine-learning
 created: 2026-06-25
-last_updated: 2026-07-02
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
@@ -31,19 +31,19 @@ doi: 10.48550/arXiv.2312.02482
 paradigm: Rubin
 estimand: CATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-02, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.48550/arXiv.2312.02482](https://doi.org/10.48550/arXiv.2312.02482)
 
 # Treatment heterogeneity with right-censored outcomes using grf
 
 ## TL;DR
-A software-review / tutorial article (Sverdrup & Wager) walking through how to estimate **conditional average treatment effects (CATEs)** for **right-censored time-to-event outcomes** using the function `causal_survival_forest` (Cui et al., 2023) in the R package **grf**. The default estimand is the CATE on the **restricted mean survival time (RMST)**, $`\tau(x) = E[\min(T_i(1), h) - \min(T_i(0), h) \mid X_i = x]`$, with an option (`target = "survival.probability"`) to instead target the difference in survival probabilities at a horizon $`h`$. Worked on the National Job Training Partnership Act employment-training RCT (~11 000 subjects; time-to-job outcome subject to random censoring), the piece demonstrates the full heterogeneity-analysis toolkit: a doubly robust ATE, the CATE distribution, `best_linear_projection`, and the RATE / TOC / AUTOC machinery for testing whether the estimated CATE function detects real treatment-effect heterogeneity.
+A software-review / tutorial article (Sverdrup & Wager) walking through how to estimate **conditional average treatment effects (CATEs)** for **right-censored time-to-event outcomes** using the function `causal_survival_forest` (Cui et al., 2023) in the R package **grf**. The default estimand is the CATE on the **restricted mean survival time (RMST)**, $`\tau(x) = E[\min(T_i(1), h) - \min(T_i(0), h) \mid X_i = x]`$, with an option (`target = "survival.probability"`) to instead target the difference in survival probabilities at a horizon $`h`$. Worked on the National Job Training Partnership Act employment-training RCT (~11 000 subjects; time-to-job outcome subject to random censoring), the piece demonstrates several tools for heterogeneity analysis: a doubly robust ATE, the CATE distribution, `best_linear_projection`, and the RATE / TOC / AUTOC machinery for testing whether the estimated CATE function detects real treatment-effect heterogeneity.
 
 ## Background
 This is a **software-review / tutorial piece**, not an empirical study or a methods-development paper. It walks the reader through using an existing function rather than developing or proving new theory; the underlying method and its assumptions are referred to the primary methods paper, **Cui et al. (2023)** ("Estimating heterogeneous treatment effects with right-censored data via causal survival forests", *JRSS-B*, 85(2), 2023). The implementation builds on the **grf** ("generalized random forests") package — Athey, Tibshirani & Wager (2019, *Annals of Statistics*) and the package itself (Tibshirani et al., 2024, R package version 2.3.2) — and the forest construction extends Breiman's (2001) random forests.
 
-**Provenance / venue note** (the gotcha worth recording): the byline reads "Stanford GSB, February 2024", and the document is the **version of record** — per ingest context, a software-review article for the ASA Lifetime Data Science newsletter (January 2024). It was posted to arXiv (`arXiv:2312.02482v3 [stat.CO]`, 25 Feb 2024) but was **never journal-published**, so it should *not* be described as a preprint awaiting publication. The citation-key/slug year is **2023** (BibTeX) while the publication-venue year is **2024** (newsletter) — both are true and refer to different things.
+**Provenance / venue note** (the gotcha worth recording): the byline reads "Stanford GSB, February 2024", and the document is **arXiv version 3** (`arXiv:2312.02482v3 [stat.CO]`, 25 Feb 2024). Its arXiv record calls it a "[s]oftware review article prepared for January 2024 ASA Lifetime Data Science newsletter" and lists no journal reference (looked up 2026-12-26); whether the newsletter printed it was not checked. It should *not* be described as a preprint awaiting publication. The citation-key/slug year is **2023** (BibTeX) while the year of the newsletter issue it was prepared for is **2024** — both are true and refer to different things.
 
 ## Methods
 Adapting the source-template Methods structure to a software-tutorial:
@@ -71,11 +71,11 @@ by supplying the argument `target = "survival.probability"`.
 ## Identification
 The source states two identifying assumptions explicitly and one identification requirement:
 
-- **Unconfoundedness.** The treatment is described as an "unconfounded binary treatment". In the application this is delivered by randomization: the propensity score is known and passed via `W.hat` as the sample average treatment fraction.
+- **Unconfoundedness.** The treatment is described as an "unconfounded binary treatment". In the application this is delivered by randomization: the sample average treatment fraction is passed as the propensity score via `W.hat`.
 - **Ignorable censoring.** "We assume that censoring is ignorable; see Cui et al. (2023) for a precise statement." In the worked example the censoring (driven by different survey delays post-enrollment) "appears plausibly ignorable here and so causal survival forests can be used to correct for it."
 - **RMST truncation for identification.** "Our estimand is the RMST, and so we need to choose some suitable truncation time for the mean survival time to be identified." A finite horizon $`h`$ is required so the (restricted) mean is identified despite censoring of long durations.
 
-Estimation uses a **Neyman-orthogonal (doubly robust)** construction: the final forest's target is orthogonalized against the estimated nuisance components (propensity, survival, censoring), which underlies both the reported doubly robust ATE and the doubly robust `best_linear_projection`.
+Estimation uses a **Neyman-orthogonal** construction: the final forest targets the CATEs using the estimated nuisance components (propensity, survival, censoring). The source also calls its ATE and `best_linear_projection` estimates doubly robust.
 
 ## Results
 All numbers below are copied verbatim from the source's output blocks.
@@ -118,11 +118,27 @@ All numbers below are copied verbatim from the source's output blocks.
 
   The source reads this as indicating "there are a larger fraction of parents and married people in the group that is predicted to have a large effect."
 
+## Figures
+
+### Unnumbered figure 1 (p. 3)
+![Unnumbered figure 1](../source-figures/sverdrup-2023-treatment-heterogeneity-right-censored-grf/curated/unnumbered-fig-01-page-3.png)
+
+*Unnumbered figure 1. Title printed in the plot: Histogram of Y*
+
+*Figure from Sverdrup and Wager (2023), [original source](https://doi.org/10.48550/arXiv.2312.02482). © its authors or publisher; not covered by this repository's licence.*
+
+### Unnumbered figure 2 (p. 5)
+![Unnumbered figure 2](../source-figures/sverdrup-2023-treatment-heterogeneity-right-censored-grf/curated/unnumbered-fig-02-page-5.png)
+
+*Unnumbered figure 2. Title printed in the plot: TOC: By decreasing CATE estimates*
+
+*Figure from Sverdrup and Wager (2023), [original source](https://doi.org/10.48550/arXiv.2312.02482). © its authors or publisher; not covered by this repository's licence.*
+
 ## Limitations
 Cautions and scope limits the authors state (verbatim where quoted, paraphrase tagged otherwise):
 
 - **Multiple-testing caution on the BLP.** The marital-status signal "is not strong enough to withstand a multiple testing correction (e.g., a Bonferroni correction)."
-- **Noisy non-parametric point estimates.** "The numbers above are noisy non-parametric point estimates, and by themselves don't necessarily yield insight into robust signs of treatment effect heterogeneity" — this is the stated reason for moving to the RATE/AUTOC inference rather than reading individual CATEs.
+- **Noisy non-parametric point estimates.** "The numbers above are noisy non-parametric point estimates, and by themselves don't necessarily yield insight into robust signs of treatment effect heterogeneity" — the source then turns to `best_linear_projection` and the RATE/AUTOC inference.
 - **Truncation dependence.** The RMST estimand requires a chosen horizon $`h`$; at $`h = 720`$ days "most subsequent observations are censored", so the analysis is restricted to the 2-year window.
 - **Censoring-ignorability is assumed, not tested.** The precise statement of the ignorable-censoring condition is deferred to Cui et al. (2023).
 - **Over-fitting of the targeting rule.** For the RATE metric, "strategies to avoid over-fitting based on train/test splits" are referred to Yadlowsky et al. (2021) and the online package documentation, rather than worked here.
@@ -141,7 +157,7 @@ Cautions and scope limits the authors state (verbatim where quoted, paraphrase t
 
 ## Common confusions
 - **Conditional effect measure vs Marginal effect measure** (Disambiguation Dictionary) — the whole tutorial turns on this axis: the headline object is the **conditional** average treatment effect $`\tau(x) = E[\min(T_i(1), h) - \min(T_i(0), h) \mid X_i = x]`$ (a per-covariate, within-stratum effect estimated by the forest), while `average_treatment_effect` returns the population-averaged **marginal** ATE (27.2). The RATE/TOC machinery exists precisely to ask whether the *conditional* function carries information beyond the single *marginal* number.
-- **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — the source keeps the three cleanly separated: the **estimand** is the RMST contrast ("Our estimand is the RMST"); the **estimator** is the rule `causal_survival_forest` (with `best_linear_projection`, `rank_average_treatment_effect`); the **estimates** are the numbers it returns in this sample (ATE 27.2 ± 5.4; AUTOC 13.87 ± 11.58; the BLP coefficients). A truncation horizon $`h`$ is needed for the estimand to be *identified* at all.
+- **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — the three can be told apart here, although the source never uses the word "estimator": the **estimand** is the RMST contrast ("Our estimand is the RMST"); the **estimator** is the rule `causal_survival_forest` (with `best_linear_projection`, `rank_average_treatment_effect`); the **estimates** are the numbers it returns in this sample (ATE 27.2, std.err 5.4; AUTOC 13.87 ± 11.58; the BLP coefficients). A truncation horizon $`h`$ is needed for the estimand to be *identified* at all.
 
 ## Quotes
 > "This article walks through how to estimate conditional average treatment effects (CATEs) with right-censored time-to-event outcomes using the function causal_survival_forest (Cui et al., 2023) in the R package grf (Athey et al., 2019, Tibshirani et al., 2024)." (p. 1)
@@ -154,12 +170,28 @@ Cautions and scope limits the authors state (verbatim where quoted, paraphrase t
 
 > "A 95 % confidence interval for the area under the TOC does not cover 0, which suggests that causal forests are in fact detecting real treatment heterogeneity here:" (p. 5)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The precise statement of the **ignorable-censoring** assumption is deferred to Cui et al. (2023) and not reproduced here — a dedicated assumption page would let it be stated formally.
 - **RATE over-fitting controls** (train/test splits) are referred to Yadlowsky et al. (2021); how these interact with the out-of-bag CATE estimates used here is not detailed in the tutorial.
 - The source's prose acronym ("JPTA") for the **National Job Training Partnership Act** disagrees with the dataset/code label ("JTPA"); the latter is the program's standard acronym — worth a one-line note if a JTPA-data entity page is ever created.
-- The tutorial covers a single (unconfounded, randomized) binary treatment with ignorable censoring; whether/how `causal_survival_forest` is meant to extend to observational confounding, competing risks, or time-varying treatments is outside this piece's scope.
+- The tutorial covers a single (unconfounded, randomized) binary treatment with ignorable censoring; whether/how `causal_survival_forest` is meant to extend to unmeasured confounding, competing risks, or time-varying treatments is outside this piece's scope.
 
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+<!--
+Tier-1 light review (8 questions): yes / no / unsure(reason)
+Q1 source-grounding: yes — every claim traces to Sverdrup & Wager (sverdrup2023treatmentheterogeneityrightcensored); algorithm/assumption details that the piece itself defers to Cui et al. (2023) are reported AS deferrals, not asserted as the source's own derivation.
+Q2 out-of-source: yes (clean) — no outside knowledge added; the venue/newsletter provenance note is flagged as ingest-provided context, not asserted from the text; the JPTA-vs-JTPA acronym observation is internal to the source (its prose vs its code).
+Q3 term-drift: yes — CATE / ATE / RMST / RATE / TOC / AUTOC / nuisance / Neyman-orthogonal / doubly robust / ignorable censoring all used as in source and consistent with the Disambiguation Dictionary.
+Q4 common-confusions: yes — cites "Conditional effect measure vs Marginal effect measure" (CATE vs ATE) and "Estimand vs Estimator vs Estimate" (RMST estimand / causal_survival_forest estimator / numerical estimates).
+Q5 quantitative-fidelity: yes — ATE 27.2 (SE 5.4); summary(tau.hat) −80/0/24/27/51/163; full BLP table (intercept 44.359 … male −9.282) with HC3 note; AUTOC 13.87 +/- 11.58; q=20% ≈ 30 days vs ATE 27; covariate-means table; h=720 days (2 years); ~11 000 entries — all copied verbatim and cross-checked against the PDF pages.
+Q6 negation/qualification: yes — preserved "we don't necessarily observe", "appears plausibly ignorable", "not strong enough to withstand a multiple testing correction", "by themselves don't necessarily yield insight", "appears on average to be beneficial", "suggesting"/"suggests".
+Q7 causal-vs-associational: yes — source's causal terms (treatment effect, CATE, ATE, "causal forests", "the program appears on average to be beneficial") preserved at original (appropriately hedged) strength; no associational↔causal up/down-grade.
+Q8 cross-page-conflict: no conflict — no existing canonical vault page is contradicted; this is a software/method tutorial complementing the causal-survival-analysis and ML-for-causal-inference pages.
+mantra-hedges:
+  - paradigm: Rubin — INFERRED from the source's potential-outcomes notation (T_i(1), T_i(0)), "unconfounded" treatment, and ATE/CATE framing (the Neyman-Rubin potential-outcomes tradition; "Neyman-orthogonal" is named for Neyman). The source never self-identifies a paradigm, and the doubly-robust/orthogonal-moment machinery has Robins-tradition roots, so "hybrid" is defensible too; field is RECOMMENDED-not-required for methods-paper. confidence capped at medium.
+  - venue = "ASA Lifetime Data Science newsletter, January 2024 / version of record / never journal-published": taken from ingest-provided context (gotcha), NOT verifiable from the source text alone (byline only says "Stanford GSB, February 2024"); stated with that framing and flagged here.
+  - estimand: CATE — grounded in the title and the central object τ(x); ATE is also computed but treated as the population summary, so kept scalar (not arrayed).
+audit-fix (blind fresh-context, 2026-06-25): findings C=0/M=0/m=1; applied=0; residual=0.
+-->

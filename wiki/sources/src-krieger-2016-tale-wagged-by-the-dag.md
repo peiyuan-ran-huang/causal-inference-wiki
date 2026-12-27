@@ -71,12 +71,18 @@ This is a normative commentary; there are no empirical effect estimates. The pri
 Two figures were extracted from the source PDF via per-page Docling (`extract-figures.py`, Docling 2.94.0; whole-PDF Docling OOM'd on this 22-page PDF, so figure pages 3 and 6 were split out with pypdf and run single-page). Both images were visually verified against their captions. Figure 1 is a two-panel figure (A: published articles; B: citations) that Docling extracted as two separate panel images; they were vertically stacked into one image to match the source's single-figure presentation. Captions were transcribed from the PDF text layer (watermark sidebar text stripped; the Web-of-Science query "TS = (...)" mojibake "=" restored).
 
 ### Figure 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/krieger-2016-tale-wagged-by-the-dag/raw/fig-01-page-3.png)
+
 *Figure 1. (A) Number of published articles and (B) number of citations indexed by the Web of Science, through December 31, 2015, using the search phrase: TS = ( (causal AND inference) AND epidemiology); search conducted on January 28, 2016. Source: Krieger & Davey Smith (2016), International Journal of Epidemiology.*
 
+*Figure from Krieger and Davey Smith (2016), [original source](https://doi.org/10.1093/ije/dyw114). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/krieger-2016-tale-wagged-by-the-dag/raw/fig-02-page-6.png)
+
 *Figure 2. "We Have Met the Enemy and He is PowerPoint": image included in New York Times front page article (April 26, 2010) (reprinted with permission from the New York Times, granted on March 24, 2016). Source: Krieger & Davey Smith (2016), International Journal of Epidemiology.*
+
+*Figure from Krieger and Davey Smith (2016), [original source](https://doi.org/10.1093/ije/dyw114). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 The authors acknowledge several limitations of their own argument (implicit or stated):
@@ -89,15 +95,15 @@ The authors acknowledge several limitations of their own argument (implicit or s
 
 ## Connections
 - [collider](../concepts/collider.md) (depends-on) -- the birthweight paradox section critically examines collider bias as an explanation
-- triangulation (uses) -- causal triangulation is the paper's primary methodological recommendation
+- [triangulation](../concepts/triangulation.md) (uses) -- causal triangulation is the paper's primary methodological recommendation
 - mendelian-randomization -- MR is cited as one of eight triangulation approaches for smoking and birthweight (Textbox 3)
-- instrumental-variables -- non-genetic IVs (e.g., cigarette taxes) cited as a triangulation approach
+- [instrumental-variable-estimation](../methods/instrumental-variable-estimation.md) -- non-genetic IVs (e.g., cigarette taxes) cited as a triangulation approach
 - negative-controls -- negative control studies cited as a triangulation approach
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) -- the "no unmeasured confounding" assumption is discussed in Textbox 3
 - counterfactual -- the paper critiques the dominance of counterfactual reasoning
 - [dag](../concepts/dag.md) -- DAGs are the primary target of the paper's critique (not their use, but their exclusive privileging)
 - [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) -- Hernán & Robins's *Causal Inference* (cited as ref 7, forthcoming 2016; later published as *What If*, 2020) is a leading proponent of the counterfactual approach the paper critiques
-- selection-bias -- collider/selection bias is a central example in the birthweight paradox discussion
+- [selection-bias](../concepts/selection-bias.md) -- collider/selection bias is a central example in the birthweight paradox discussion
 
 ## Common confusions
 - **Confounding vs Selection bias** (Disambiguation Dictionary) -- the birthweight paradox section directly engages this distinction: the apparent protective effect of maternal smoking for low-birthweight infant mortality was attributed to collider bias (a form of selection bias from conditioning on an intermediate, birthweight), distinct from confounding by a shared common cause. The paper argues that even after recognising the collider structure, a deeper biological explanation (heterogeneity of low-birthweight phenotypes) may be needed.
@@ -112,13 +118,13 @@ The authors acknowledge several limitations of their own argument (implicit or s
 
 > "Any approach to causal inference that cannot help us answer the kinds of prevention-oriented questions that Morris' posed, that cannot brook analysis of inequitable social relations as a cause of population health and health inequities and that cannot conceive how to address the causal epidemiological implications of the planetary crisis of global climate change is inadequate -- and if it restricts what questions can be asked, it is wrong." (p. 1803)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How does the IBE framework interact with modern developments in causal inference (e.g., target trial emulation, which Hernán & Robins continued to develop after this paper)? Does TTE's emphasis on well-defined interventions address or sidestep Krieger & Davey Smith's concerns about the manipulability criterion?
 - The paper advocates causal triangulation but does not formalise how to weigh discordant evidence across study designs. What decision rules, if any, govern when triangulated evidence points in different directions?
 - The "ecosocial theory" framework (Krieger) is invoked as a complement to IBE for structural determinants of health. How does ecosocial theory map onto the DAG formalism, if at all?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
@@ -131,6 +137,16 @@ The authors acknowledge several limitations of their own argument (implicit or s
 - 2026-06-12 — [cross-verify round 2, stale-reverify cycle]: CONVERGED (0 confirmed). Verifier codex(gpt-5.5) re-ran the full page after the C1/C2 fixes and independently re-confirmed the p.1794 "scope, precision…" quote carries ref 76 = Lipton 2007 (the lone round-2 codex flag was a source-internal inconsistency — Table 1 p.1795 attaches the same quote to ref 42/2004 — not a wiki error, since the page cites the p.1794 main-text instance; REFUTED). Figure 1 "TS =" extraction-suspect resolved-in-favour by blind visual adjudication (fresh opus subagent, PDF p.3: the printed character is "=", legibility clear). `stale-reverify` queue line resolved; page remains `ai-verified`, `cross_model_verified_on` 2026-06-12 (same-day, unchanged). Report: `_meta/audit-reports/2026-06-12-xmodel-krieger-2016-tale-wagged-by-the-dag-stale-r2.md`.
 - 2026-06-21 [hardening-sweep]: clean (0 confirmed fidelity findings; F1/F2/F3 finders clean + main-agent multi-year-cite spot-check = 0 hits; Lipton ref-76 2007 locus re-confirmed stable). (report _meta/audit-reports/2026-06-21-hardening-sweep-krieger-2016.md)
 - 2026-06-22 — Cross-model re-verify (option-B spot-check sample; `/cross-verify`, verifier codex(gpt-5.5)). §Limitations quote fidelity: the word "not" sat **inside** the verbatim quote marks ("not suggest that some approaches…") but the source reads "Nor, of course, do we suggest…"; the opening quote mark was moved after "not" so the quoted span ("suggest that some approaches… banished to the dog-house") is verbatim, with the negation carried by the paraphrase ("They do not …"). Round-2 full re-run reconverged (0 confirmed; residual flags — em-dash/curly typography and the §Limitations "no single study…" lowercased embedded quote — all REFUTED). Report: `_meta/audit-reports/2026-06-22-reverify-b-option-b.md`. Page stays `ai-verified`.
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes -- all claims trace to krieger2016talewaggeddag; page numbers provided for key assertions
+Q2 out-of-source (no LLM filler): yes -- no outside knowledge introduced; final limitation bullet (no formal operationalization) is a characterization of the paper's own scope, not external judgment
+Q3 term-drift vs Disambiguation Dictionary: yes -- terminology consistent; "collider bias" used as in the source, "selection bias" distinguished from "confounding" per dictionary
+Q4 common-confusions cited: yes -- Confounding vs Selection bias and d-separation vs Statistical independence both cited with paper-specific relevance
+Q5 quantitative fidelity (verbatim numbers): yes -- article counts (558 articles, half after 2010) and page counts for cited philosophical tomes copied verbatim; no effect estimates to transcribe (commentary)
+Q6 negation/qualification fidelity: yes -- "does not and cannot afford the same pristine certainty" preserved; "no one causal approach should" preserved; "do not suggest that some approaches be ruled out" preserved
+Q7 causal-vs-associational language preserved: yes -- the paper's causal language ("causal effects", "causes") preserved where used; "associated with" preserved where used (e.g., Textbox 3 observational studies)
+Q8 cross-page conflict with a canonical page: no -- no canonical pages contradict this commentary's normative claims (no canonical pages on IBE or causal pluralism exist yet)
+-->
 
 </details>
-

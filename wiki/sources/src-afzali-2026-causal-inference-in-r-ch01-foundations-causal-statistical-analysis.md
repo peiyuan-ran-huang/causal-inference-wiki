@@ -104,11 +104,22 @@ Recorded from the file itself and from the book's other files (source-internal p
 
 > "Methods that adjust for observed variables can inadvertently perpetuate structural inequalities if those variables are themselves proxies for systemic bias." (§Discussion (L230–232))
 
-## Personal Notes
-
 ## Open Questions
 
 - Which real-world case studies did the author intend (L63–64, L239)? No chapter file loads real data.
 - Was a deep-dive paragraph for double machine learning intended (L92)?
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of index.Rmd; the two cross-book points cite ADR 0020's recorded facts; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. No outside method knowledge is added; the reference list is named, not checked.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Conditional exchangeability vs No unmeasured confounding and Over-adjustment vs Collider bias; the chapter's wording is kept and the notes added in ## Common confusions.
+Q4 common confusions: yes. Four entries.
+Q5 quantitative fidelity: yes. The file has no data; counts (15 table rows, 14 deep-dive paragraphs, six references) re-counted against the .Rmd; quotes checked against the line-joined text.
+Q6 negation and qualification: yes. "no universally 'best' method", "not an estimation method", "cannot be validated" kept.
+Q7 causal vs associational: yes. No effect claims are made.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

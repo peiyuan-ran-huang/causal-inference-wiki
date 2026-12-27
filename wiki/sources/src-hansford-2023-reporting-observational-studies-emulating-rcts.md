@@ -12,7 +12,7 @@ tags:
   - causal-inference
   - PRISMA
 created: 2026-06-21
-last_updated: 2026-07-21
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - hansford2023reportingobservationalstudies
@@ -25,7 +25,7 @@ audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-21, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jamanetworkopen.2023.36023](https://doi.org/10.1001/jamanetworkopen.2023.36023)
 
@@ -98,20 +98,27 @@ This paper is a systematic review of reporting practices and does not itself rel
 ## Figures
 
 ### Figure 1. Study Flow Diagram (page 4)
+![Figure 1](../source-figures/hansford-2023-reporting-observational-studies-emulating-rcts/curated/fig-01-page-4.png)
+
 PRISMA flow diagram showing 3870 records identified through database and citation searching + 16 additional records; 3132 after duplicates removed; 2686 excluded; 446 assessed for eligibility; 246 excluded; 200 studies included. Source: Hansford et al. (2023), JAMA Netw Open, p. 4.
 
+*Figure from Hansford et al. (2023), [original source](https://doi.org/10.1001/jamanetworkopen.2023.36023). Reproduced under CC BY.*
+
 ### Figure 2. Number of Explicit Emulations of a Target Trial Included in Review Published per Year (page 4)
+![Figure 2](../source-figures/hansford-2023-reporting-observational-studies-emulating-rcts/curated/fig-02-page-4.png)
+
 Bar chart showing publication counts by year (2013-2022), with a marked increase from 2018 onward and the majority published in 2021-2022. Source: Hansford et al. (2023), JAMA Netw Open, p. 4.
 
-### Table 1. Characteristics of 200 Included Studies (pages 5-6)
+*Figure from Hansford et al. (2023), [original source](https://doi.org/10.1001/jamanetworkopen.2023.36023). Reproduced under CC BY.*
+
+**Table 1. Characteristics of 200 Included Studies (pages 5-6)**
 Study characteristics including domain, data source, sample size, primary outcome, and treatment strategies. Source: Hansford et al. (2023), JAMA Netw Open, pp. 5-6.
 
-### Table 2. Characteristics of Target Trials and How They Were Emulated (page 7)
+**Table 2. Characteristics of Target Trials and How They Were Emulated (page 7)**
 Reporting rates for target trial protocol components and emulation descriptions. Source: Hansford et al. (2023), JAMA Netw Open, p. 7.
 
-### Table 3. Reporting of Further Items That Relate to the Target Trial Emulation (pages 8-9)
+**Table 3. Reporting of Further Items That Relate to the Target Trial Emulation (pages 8-9)**
 Detailed reporting rates for items beyond the core protocol. Source: Hansford et al. (2023), JAMA Netw Open, pp. 8-9.
-
 
 
 ## Limitations

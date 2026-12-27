@@ -151,12 +151,23 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `cat("Posterior probability of a negative effect:", round(mean(predictions$distribution > observed_post), 3) * 100, "%\n")` (§R Implementation examples Healthcare > Tobacco Tax Policy > chunk 1 (L164))
 
-## Personal Notes
-
 ## Open Questions
 
 - Which variable-selection results does L199 rest on? No code prints them.
 - Is the teletherapy example meant to include a fitted model and an effect estimate (L210–250)?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 08-BSTS.Rmd; Connections cite existing vault pages by link; the ch01 row cites index.Rmd L87.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code (controls independent of the effect, noise inside the effect, summed pointwise bounds, no model in chunk 2, a 7-week cycle on a weekly index); the L164 alignment point is written conditionally because the file does not display predictions$distribution.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary row SUTVA (the compound) vs Consistency + no-interference (the components); the chapter's own "no interference assumption" (L262) is kept as the source's wording, with the distinguishing note in ## Common confusions. No estimand key is set (the chapter names no enum value; Convention 2).
+Q4 common confusions: yes. Four entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited; the effect forms (-8, -6) are quoted as coded.
+Q6 negation and qualification: yes. "typically recommended", "can often be accounted for", "not affected by the intervention" kept; negative assertions carry their search scope (L1-268, Python substring scan).
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; the chapter's "significant reduction" is quoted, not adopted; no policy conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

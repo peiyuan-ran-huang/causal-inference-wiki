@@ -239,39 +239,33 @@ A textbook chapter has no original empirical results; the chapter uses the runni
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 > **Caption provenance** — The source figures in *What If* carry only a bare label (e.g., "Figure 16.1"), with no descriptive caption. Where the italicized text under a figure below goes beyond that label, it is an **editorial description** composed from the diagram and the surrounding body text to aid understanding — not a verbatim source caption. The "Source:" line records where the figure is located in the book.
 
 ### Figure 5.1 panel — sufficient cause: A=1 with U_1 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5.1 panel: A=1 with U_1
-*Figure 5.1 (sufficient cause panel: A=1 with U_1). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.*
+*Figure 5.1 (sufficient cause panel: A=1 with U_1). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.* (figure not shown)
 
 ### Figure 5.1 panel — sufficient cause: A=0 with U_2 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5.1 panel: A=0 with U_2
-*Figure 5.1 (sufficient cause panel: A=0 with U_2). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.*
+*Figure 5.1 (sufficient cause panel: A=0 with U_2). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.* (figure not shown)
 
 ### Figure 5.1 panel — sufficient cause: U_0 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5.1 panel: U_0
-*Figure 5.1 (sufficient cause panel: U_0). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.*
+*Figure 5.1 (sufficient cause panel: U_0). Source: Hernán & Robins (2020), What If Ch5 Interaction, p.68.* (figure not shown)
 
 ### Figure 5.2 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5.2
-*Figure 5.2. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.69.*
+*Figure 5.2. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.69.* (figure not shown)
 
 ### Figure 5.3 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5.3
-*Figure 5.3. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.73.*
+*Figure 5.3. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.73.* (figure not shown)
 
 ### Table 5.1 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Table 5.1
-*Table 5.1. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.64.*
+*Table 5.1. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.64.* (figure not shown)
 
 ### Table 5.2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Table 5.2
-*Table 5.2. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.65.*
+*Table 5.2. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.65.* (figure not shown)
 
 ### Sufficient-component causes of response types — Fine Point 5.2 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Sufficient-component causes of response types
-*Un-numbered table in Fine Point 5.2 ("From counterfactuals to sufficient-component causes, and vice versa"), mapping the four response types (Doomed / Helped / Hurt / Immune) to their sufficient-component-cause representations in $`U_0, U_1, U_2`$. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.70.*
+*Un-numbered table in Fine Point 5.2 ("From counterfactuals to sufficient-component causes, and vice versa"), mapping the four response types (Doomed / Helped / Hurt / Immune) to their sufficient-component-cause representations in $`U_0, U_1, U_2`$. Source: Hernán & Robins (2020), What If Ch5 Interaction, p.70.* (figure not shown)
 
 ## Limitations
 
@@ -326,7 +320,7 @@ Forward-references in prose (target pages not yet ingested):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 1 (Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin))** — Ch 5 §5.2 invokes joint conditional exchangeability $`Y^{a, e} \perp\!\!\!\perp (A, E) \mid L`$ as the observational identification assumption for interaction (or equivalently, conditional exchangeability for the combined four-level treatment $`AE`$). The Rubin-school equivalent "no unmeasured confounding given $`L`$" applies identically to the joint treatment $`(A, E)`$. Per CLAUDE.md Disambig row 1, these are operationally equivalent under potential outcomes — the joint extension preserves the equivalence.
 - **Disambig row 2 (ATE vs ATT)** — Ch 5's primary estimand is the joint ATE expressed via the four marginal risks $`\Pr[Y^{a, e} = 1]`$. ATT-style estimands (effect in the treated under partial joint exchangeability — e.g., $`\Pr[Y^{a=0, e=0} = 1 \mid A=1, E=1]`$) are not developed in Ch 5 but the same partial-exchangeability machinery from Ch 4 Technical Point 4.1 generalises naturally. The chapter does not always use the ATE / CATE acronyms in body — readers must map "the causal effect of $`A`$ when $`E=1`$" to a CATE-by-$`E`$ slice, "the joint effect on the entire population" to ATE on the combined treatment scale, etc.
@@ -377,10 +371,6 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "The sufficient-component-cause framework shows that it makes little sense to talk about the fraction of disease attributable to $`A`$ and $`E`$ separately when both may be components of the same sufficient cause." (Fine Point 5.4, p. 72 / pdf 81)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Operationalising the synergism-without-mechanism inequality in practice**: Fine Point 5.1's strong sufficient condition $`\Pr[Y^{a=1, e=1}=1] > \Pr[Y^{a=0, e=1}=1] + \Pr[Y^{a=1, e=0}=1]`$ requires identifying all four joint counterfactual risks. In a typical observational MR or TTE study, joint exchangeability for $`(A, E)`$ given $`L`$ is rarely defensible — what is the loss when only partial joint exchangeability holds? VanderWeele's later (post-2010) work on "interaction analysis under unmeasured confounding" should be cross-checked at Phase 1.
@@ -392,6 +382,10 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 - **Phenylketonuria and the framing of "100% attributable"**: Fine Point 5.4's phenylketonuria example argues that mental retardation is "100% genetic and 100% environmental" via the SCC double-counting framework. This is conceptually clarifying but is the framing widely adopted in genetic epidemiology / behavioral genetics, or does the field still treat heritability decompositions as additive sums summing to ≤100%? — note for any behavioral-genetics or heritability-decomposition ingest.
 - **Robins-school marker density in Ch 5**: Like Ch 4, Ch 5 has comparatively few overt Robins-school markers in the §5.1–§5.3 counterfactual development (joint counterfactual $`Y^{a, e}`$ apparatus is common-ground potential-outcomes theory). The Robins-school markers concentrate in §5.4–§5.5 (Rothman / VanderWeele-Robins / Greenland-Brumback / Greenland-Robins lineage of SCC + synergism-identification work) and §5.6 (the framework-comparison verdict that the counterfactual framework "will likely continue to be the one most often employed" — a methodological-school-positioning statement). Re-visit the `paradigm: hybrid` tag at Phase 1 once the vault-wide convention is settled (Gate-deferral pattern from ch2 / ch3 / ch4 / ch11).
 - **Time-varying joint treatments**: §5.2 closing punts time-varying interaction to Part III. The Ch 19 / Ch 20 / Ch 21 chapters in the queue will develop g-methods for time-varying treatments; the joint-counterfactual framework for **interaction** between two time-varying treatments (rather than between two simultaneous treatments) is presumably a strict generalisation that requires sequential rather than joint exchangeability. Cross-check at ch19–ch21 ingest.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -14,7 +14,7 @@ tags:
   - epidemiologic-methods
   - risk-difference
 created: 2026-06-21
-last_updated: 2026-06-23
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - fox2022illustratinghowsimulate
@@ -28,7 +28,7 @@ audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-23
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/aje/kwac041](https://doi.org/10.1093/aje/kwac041)
 
@@ -93,19 +93,37 @@ Key quantitative results from the simulations (all based on 1,000 replications o
 
 ## Figures
 
-**Figure 1** (p. 1302). Causal directed acyclic graph illustrating the effect of X on Y mediated through M. Panel A shows the DAG structure (X->M->Y) with risk differences labeled. Panel B adds reference probabilities: P(X=1) = 0.3, P(M=1|X=0) = 0.2, P(Y=1|M=0) = 0.1.
+### Figure 1 (p. 1302)
+![Figure 1](../source-figures/fox-2022-simulate-data-directed-acyclic-graphs/curated/fig-01-page-3.png)
+
+Causal directed acyclic graph illustrating the effect of X on Y mediated through M. Panel A shows the DAG structure (X->M->Y) with risk differences labeled. Panel B adds reference probabilities: P(X=1) = 0.3, P(M=1|X=0) = 0.2, P(Y=1|M=0) = 0.1.
+
+*Figure from Fox et al. (2022), [original source](https://doi.org/10.1093/aje/kwac041). © its authors or publisher; not covered by this repository's licence.*
 
 **Table 1** (p. 1303). Crude two-by-two tables for the first simulated data set for a simulation relating X to Y, X to M, and M to Y (Example 1). Three sub-tables showing cell counts, risks, and risk differences.
 
-**Figure 2** (p. 1304). Causal directed acyclic graphs illustrating a structure in which adjusting for variable M would lead to collider stratification bias (or M bias) for the effect of X on Y in general (A) and with different effect sizes (B and C). Panel A shows the abstract M-bias structure (B->X, B->M, C->M, C->Y, X->Y). Panels B and C annotate with specific probabilities and risk differences.
+### Figure 2 (p. 1304)
+![Figure 2](../source-figures/fox-2022-simulate-data-directed-acyclic-graphs/curated/fig-02-page-5.png)
+
+Causal directed acyclic graphs illustrating a structure in which adjusting for variable M would lead to collider stratification bias (or M bias) for the effect of X on Y in general (A) and with different effect sizes (B and C). Panel A shows the abstract M-bias structure (B->X, B->M, C->M, C->Y, X->Y). Panels B and C annotate with specific probabilities and risk differences.
+
+*Figure from Fox et al. (2022), [original source](https://doi.org/10.1093/aje/kwac041). © its authors or publisher; not covered by this repository's licence.*
 
 **Table 2** (p. 1305). Crude two-by-two table relating X to Y, and stratified by M, for the first simulated data set represented by Figure 2B from the first run of the simulation. Shows crude RD = 0.108, M=1 stratum RD = 0.113, M=0 stratum RD = 0.106.
 
-**Figure 3** (p. 1305). Causal directed acyclic graph illustrating a structure with a child of M (A) and a parent of M (B). Extends the extreme M-bias DAG (Figure 2C) with an additional variable Z.
+### Figure 3 (p. 1305)
+![Figure 3](../source-figures/fox-2022-simulate-data-directed-acyclic-graphs/curated/fig-03-page-6.png)
 
-**Web Figure 1** (supplement). General steps for simulating data from a DAG, illustrated using the data-generating process from Figure 2B. A flowchart summarizing the 7-step procedure.
+Causal directed acyclic graph illustrating a structure with a child of M (A) and a parent of M (B). Extends the extreme M-bias DAG (Figure 2C) with an additional variable Z.
 
+*Figure from Fox et al. (2022), [original source](https://doi.org/10.1093/aje/kwac041). © its authors or publisher; not covered by this repository's licence.*
 
+### Web Figure 1 (supplement)
+![Web Figure 1](../source-figures/fox-2022-simulate-data-directed-acyclic-graphs/curated/web-fig-01-suppl-page-37.png)
+
+General steps for simulating data from a DAG, illustrated using the data-generating process from Figure 2B. A flowchart summarizing the 7-step procedure.
+
+*Figure from Fox et al. (2022), [original source](https://doi.org/10.1093/aje/kwac041). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 

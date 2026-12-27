@@ -129,22 +129,34 @@ The authors also caution that the design "cannot be used to infer causality on i
 ## Figures
 
 ### Fig. 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/madley-dowd-2020-assortative-mating-prenatal-negative-control/raw/fig-03-page-3.png)
+
 *Fig. 1. Directed acyclic graphs of the associations between variables in a negative control design with assortative behaviors. Refer to the text for descriptions of what (A), (B), and (C) represent. M is maternal smoking during pregnancy, P is paternal smoking during pregnancy, and Y is the offspring outcome. C_M and C_P are maternal- and paternal-specific confounders, respectively. S_C and S_exp are variables indicating mate selection based on confounding variables and on the exposure variable. S_C and S_exp are collider variables that when controlled for (such as when a couple have a child) induce correlation between the maternal and paternal confounders/exposures. Source: Madley-Dowd, Rai, Zammit & Heron (2020), J Clin Epidemiol 118:9–17, doi:10.1016/j.jclinepi.2019.10.008, p. 11.*
 
+*Figure from Madley-Dowd et al. (2020), [original source](https://doi.org/10.1016/j.jclinepi.2019.10.008). Reproduced under CC BY.*
+
 ### Fig. 2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 2
+![Fig. 2](../source-figures/madley-dowd-2020-assortative-mating-prenatal-negative-control/raw/fig-04-page-5.png)
+
 *Fig. 2. Plots of bias against quantity of assortative behavior for continuous outcome data for (A) the maternal coefficient and (B) the paternal coefficient. Error bars are 95% Monte-Carlo CIs across simulations. Sample size for data shown is 10,000. Note the large difference in Y-axis scale between the two plots. Source: Madley-Dowd, Rai, Zammit & Heron (2020), J Clin Epidemiol 118:9–17, doi:10.1016/j.jclinepi.2019.10.008, p. 13.*
 
+*Figure from Madley-Dowd et al. (2020), [original source](https://doi.org/10.1016/j.jclinepi.2019.10.008). Reproduced under CC BY.*
+
 ### Fig. 3 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 3
+![Fig. 3](../source-figures/madley-dowd-2020-assortative-mating-prenatal-negative-control/raw/fig-05-page-6.png)
+
 *Fig. 3. Plot of the mean difference across simulations of maternal and paternal β coefficients against the quantity of assortative mating. 95% confidence bands are the mean lower and upper CI for the difference, produced using bootstrapping. We present the difference between the coefficients of the maternal and paternal only models (red band) and the mutually adjusted model (blue band) for sample sizes of 100, 1,000, and 10,000. (For interpretation of the references to color in this figure legend, the reader is referred to the Web version of this article.) Source: Madley-Dowd, Rai, Zammit & Heron (2020), J Clin Epidemiol 118:9–17, doi:10.1016/j.jclinepi.2019.10.008, p. 14.*
 
+*Figure from Madley-Dowd et al. (2020), [original source](https://doi.org/10.1016/j.jclinepi.2019.10.008). Reproduced under CC BY.*
+
 ### Fig. 4 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 4
+![Fig. 4](../source-figures/madley-dowd-2020-assortative-mating-prenatal-negative-control/raw/fig-06-page-7.png)
+
 *Fig. 4. Plots of bias against quantity of assortative mating for continuous outcome data with a maternal and paternal effect for (A) the maternal coefficient and (B) the paternal coefficient. Error bars are 95% Monte-Carlo CIs across simulations. Sample size for data shown is 10,000. Source: Madley-Dowd, Rai, Zammit & Heron (2020), J Clin Epidemiol 118:9–17, doi:10.1016/j.jclinepi.2019.10.008, p. 15.*
 
+*Figure from Madley-Dowd et al. (2020), [original source](https://doi.org/10.1016/j.jclinepi.2019.10.008). Reproduced under CC BY.*
 
+<!-- Page numbering: each heading's "(page N)" is the PDF page index from manifest.json (page_no); each caption's "p. NN" is the printed journal page (journal page = PDF page + 8). Subscripts in the captions (C_M, S_exp, ...) are flattened from the typeset subscripts. Docling ground truth (raw/) also holds 2 page-1 decorative graphics, fig-01-page-1.png (Elsevier logo) and fig-02-page-1.png ("Check for updates" badge), label-less and non-substantive, preserved in raw/ and excluded from this view. Docling also detected 1 table (Table 1), which is not in the manifest (wrapper v0.1 limitation) and is transcribed in ## Results from the page render. Figure-label inventory: 4 labelled figures in the text layer vs 4 labelled figures extracted. The supplement's figures (B1, B2, C1, D1, E1) are embedded images in the supplement and were not extracted. -->
 
 ## Limitations
 
@@ -192,14 +204,30 @@ Page note (not an author-stated limitation): the applied ALSPAC example (Appendi
 
 > It is important to remember that the negative control design cannot be used to infer causality on its own. (p. 16)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The simulations ignore confounders; how much bias does adjusting for maternal confounders only (using them as proxies for the partner's, as Appendix D says may be done where maternal and partner confounders correlate highly) leave in the NCA relative to the AOI? The authors flag this, "[t]o our knowledge" (p. 15), as untested.
 - How should the AOI–NCA difference be interpreted when Model 3's CI is wide because of strong assortment: is there a decision rule beyond "more ambiguous"?
 - Do the results carry over to continuous exposures and to exposures with nonlinear joint effects, where, in the authors' words, "[i]t may be better to use categories of smoking concordance between parents (equivalent to using an interaction term between exposure and negative exposure)" (p. 15)?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Every claim cites a journal page of the main article or a named supplement appendix; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries that the paper does not cite (Weisskopf 2016, Lawlor 2017, the vault concept pages) are labelled as vault links, and "not cited by this paper" is stated where relevant.
+3. Term-drift: yes. Terms follow the Disambiguation Dictionary; the bias is described as collider/selection-induced, kept distinct from confounding (row "Confounding vs Selection bias").
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Table 1, 24%, I_PSI 0-0.8 and -1 to 1, mu range -5..5 step 1, 1,000 simulations, 1,000 bootstrap replications, n = 100/1,000/10,000, paternal effect 2, DMOR 0.5-3 step 0.25, error 5/10/20%, main-text numbers checked against page renders (PDF pp. 1-8); supplement numbers from the markitdown conversion of the docx. Table 1's duplicated "3)" header kept as printed.
+6. Negation & qualification fidelity: yes. "but not bias by unadjusted confounding structures", "not able to resolve", "has not been tested", "cannot be used to infer causality on its own", Appendix E's "appears to reduce" all kept.
+7. Causal vs associational language: yes. The paper's own causal/bias wording kept; no upgrade of the applied example (not executed).
+8. Cross-page conflict: no conflict found with existing negative-control pages (Lipsitch 2010, Smith 2012, Lipsitch 2012, Weisskopf 2016); no ## Knowledge Conflict block.
+
+Mantra (frontmatter paradigm: Pearl): candidates Pearl / hybrid (sibling negative-control pages carry hybrid). Scope evidence: the full main text (PDF pp. 1-8) and the whole supplement were read; the identification argument is entirely backdoor paths and colliders on DAGs (citing Pearl 2000, ref 34); no potential-outcome notation, no counterfactual estimand and no g-method appears anywhere. The siblings' hybrid reflects Lipsitch et al.'s formal framework, which this paper does not use. Classification held at Pearl; flag for the audit session if it prefers vault-wide consistency with the siblings.
+No estimand field: the paper makes no specific estimand claim (regression coefficients in simulated data).
+-->

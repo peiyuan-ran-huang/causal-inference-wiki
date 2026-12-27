@@ -3,7 +3,7 @@ title: "Changes in opioid prescribing during the COVID-19 pandemic in England: a
 type: source
 tags: [ITS, observational, opioid-prescribing]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [schaffer2024changesopioidprescribing]
 citation_key: schaffer2024changesopioidprescribing
@@ -48,11 +48,65 @@ These reference trajectories come from the model fitted to the series. The autho
 
 ## Figures
 
-
-
 - Journal Fig. 1 (p. e437, PDF p. 6) and Fig. 2 (p. e438, PDF p. 7) show observed and fitted monthly rates for any, high-dose long-acting, new, and parenteral prescribing in the full adult population and in care homes, respectively. The new-prescribing panels use the opioid-naive denominator.
 - Journal Fig. 3 (p. e439, PDF p. 8) plots subgroup level shifts for any and new prescribing. Table 1 (pp. e435–e436, PDF pp. 4–5) gives late-study prescribing and population counts. Table 2 (p. e437, PDF p. 6) gives the main ITS estimates.
 - Appendix Supplementary Figs. 1–5 (printed pp. 2, 3, 5, 6 and 11) show denominator trends, cancer-exclusion analyses, demographic trends for any and new prescribing, and externally sourced mortality trends, respectively. The appendix cover sheet adds one to the PDF page number. Supplementary Table 1 on printed p. 4 is the cancer-exclusion analysis. The second table titled Supplementary Table 1 (pp. 7–8) and Supplementary Table 2 (pp. 9–10) give demographic estimates.
+
+### Figure 1 (p. e437)
+![Figure 1](../source-figures/schaffer-2024-opioid-prescribing-its/curated/fig-01-page-6.png)
+
+*Figure 1. Number of people prescribed opioids per 1000 population per month (Jan 1, 2018, to June 30, 2022) among all registered adult patients*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. e438)
+![Figure 2](../source-figures/schaffer-2024-opioid-prescribing-its/curated/fig-02-page-7.png)
+
+*Figure 2. Number of people prescribed opioids per 1000 population per month (Jan 1, 2018 to June 30, 2022) among all registered adult patients living in care homes*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Figure 3 (p. e439)
+![Figure 3](../source-figures/schaffer-2024-opioid-prescribing-its/curated/fig-03-page-8.png)
+
+*Figure 3. Level shift changes in number of people prescribed opioids during the lockdown and recovery periods by demographics*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 1 (supplement, PDF p. 3)
+![Supplementary Figure 1](../source-figures/schaffer-2024-opioid-prescribing-its/curated/suppl-fig-01-suppl-page-3.png)
+
+*Supplementary Figure 1. Number of registered adult patients by month during the study period.*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 2 (supplement, PDF p. 4)
+![Supplementary Figure 2](../source-figures/schaffer-2024-opioid-prescribing-its/curated/suppl-fig-02-suppl-page-4.png)
+
+*Supplementary Figure 2. Number of people prescribed opioids per month (Jan 1, 2018 to June 30, 2022) among all registered adult patients without a history of cancer.*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 3 (supplement, PDF p. 6)
+![Supplementary Figure 3](../source-figures/schaffer-2024-opioid-prescribing-its/curated/suppl-fig-03-suppl-page-6.png)
+
+*Supplementary Figure 3. Number of people prescribed opioids per month (Jan 1, 2018 to Jun 30, 2022) among all registered adult patients, by: a. age category; b. sex; c. IMD decile; d. ethnicity; e. region.*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 4 (supplement, PDF p. 7)
+![Supplementary Figure 4](../source-figures/schaffer-2024-opioid-prescribing-its/curated/suppl-fig-04-suppl-page-7.png)
+
+*Supplementary Figure 4. Number of people newly prescribed opioids per month (Jan 1, 2018 to Jun 30, 2022), among all registered adult patients, by: a. age category; b. sex; c. IMD decile; d. ethnicity; e. region.*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 5 (supplement, PDF p. 12)
+![Supplementary Figure 5](../source-figures/schaffer-2024-opioid-prescribing-its/curated/suppl-fig-05-suppl-page-12.png)
+
+*Supplementary Figure 5. All-cause mortality by age group and care home status, from Schultze et al. Mortality among Care Home Residents in England during the first and second waves of the COVID-19 pandemic: an observational study of 4.3 million adults over the age of 65. Lancet Reg Health Eur. 2022 Mar; 14: 100295. doi: 10.1016/j.lanepe.2021.100295*
+
+*Figure from Schaffer et al. (2024), [original source](https://doi.org/10.1016/S2468-2667%2824%2900100-2). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -73,11 +127,21 @@ These reference trajectories come from the model fitted to the series. The autho
 
 > "This approach estimates changes accounting for pre-existing trends." — Statistical analysis, p. e434.
 
-## Personal Notes
-
 ## Open Questions
 
 - Which specific changes in service delivery or patient needs account for the shift in new prescribing?
 - Did changes in prescribing among patients awaiting elective procedures diverge from the aggregate pattern?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. Main PDF and linked appendix ground the design, estimates and interpretation.
+Q2 Out-of-source: yes. The related wiki page is a navigation link. The interpretation is scoped to the fitted contrasts.
+Q3 Term-drift: yes. Prevalence, new prescribing, pulse, level and slope are defined in their source-specific sense.
+Q4 Common confusions: yes. Outcome denominators, coefficient types and relative versus absolute rates are distinguished.
+Q5 Quantitative fidelity: yes. Main Table 2 and appendix p. 4 values checked in PDF renders; Table 1 and subgroup context checked against their source locations.
+Q6 Negation and qualification: yes. Appendix caption and main Methods differ on the opioid-naive definition; the discrepancy is explicit.
+Q7 Causal language: yes. Estimated temporal differences and the authors' suggested care-home mechanism retain their respective qualifications.
+Q8 Cross-page conflict: yes. No substantive conflict found with the related ITS guide.
+-->

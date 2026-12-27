@@ -1,0 +1,18 @@
+{
+  "alwaysUpdateLinks": false,
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "promptDelete": true,
+  "trashOption": "system",
+  "readableLineLength": true,
+  "livePreview": true,
+  "defaultViewMode": "preview",
+  "showLineNumber": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "propertiesInDocument": "visible",
+  "showUnsupportedFiles": false,
+  "userIgnoreFilters": [
+    "wiki/source-figures/"
+  ]
+}

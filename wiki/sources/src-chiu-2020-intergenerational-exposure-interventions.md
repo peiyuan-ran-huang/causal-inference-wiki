@@ -97,8 +97,11 @@ The all-intervals effect is therefore **mostly explained by the childhood window
 The text layer labels one figure (Figure 1, page 4) — a pure-vector causal DAG Docling silently skipped (only the TABLE 1 image was captured on p.4, among 23 mostly-fragment extractions). It was rendered via pdftocairo and added as `raw/fig-24-page-4.png` (manifest idx 23, backfill), visually verified against the source PDF. Tables 1-4 are transcribed inline above; supplementary e-materials hold annotated SAS code.
 
 ### Figure 1 (page 4) — causal DAG (Project Viva, simplified)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/chiu-2020-intergenerational-exposure-interventions/raw/fig-24-page-4.png)
+
 *A causal directed acyclic graph encoding the assumed data-generating mechanism: SSB$`_\text{pregnancy}`$ → Newborn size → SSB$`_\text{child}`$ → BMI$`_\text{adolescence}`$, with baseline covariates and an unmeasured outcome risk factor $`U`$; no-unmeasured-confounding holds by the absence of an arrow from $`U`$ into SSB exposure. Newborn size is the prototypical treatment-affected time-varying confounder.*
+
+*Figure from Chiu et al. (2020), [original source](https://doi.org/10.1111/ppe.12646). © its authors or publisher; not covered by this repository's licence.*
 
 ### Tables 1-4 (transcribed inline)
 *Table 1 = per-interval confounder choices $`L_k`$; Table 2 = baseline characteristics of the 1584 participants; Table 3 = IP-weighted estimates + sensitivity analyses; Table 4 = standard-regression vs IP-weighted comparison. Key values transcribed in Methods/Results above.*
@@ -130,7 +133,7 @@ Author-stated (§4.3 *Limitations of the data*; the interval-length sensitivity 
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — The paper cleanly separates the **estimand** (the counterfactual mean contrast $`E[Y^{\bar r=1}]-E[Y^{\bar r=0}]`$ under the representative intervention, parameterized by the MSM), the **estimator** (IP-weighting of the MSM), and the **estimate** (−0.94). The IP-weighting *algorithm choices* (interval length, cut-off x, weight-model specification) affect the estimate without changing the estimand.
 - **Conditional exchangeability vs No unmeasured confounding** — the paper uses both interchangeably: "no unmeasured confounding and selection bias ... given measured covariates (ie exchangeability)" (§2.4), the Hernán-Robins reading where the (sequential) exchangeability statement *is* the no-unmeasured-confounding assumption.
@@ -146,16 +149,16 @@ Related distinctions:
 
 > "Under assumptions that include no unmeasured confounding and selection bias, and no model misspecification, results of this IP weighting application are in line with a lower mean BMI z-score in early adolescence under interventions ensuring lower, vs greater, SSB consumption in early life." (p. 366, Abstract)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. The estimate is materially sensitive to measurement-interval length (−0.94 → −0.33 for wider intervals). How should interval length be chosen principally, given the trade-off between within-interval exposure/confounder resolution and information loss / sample size?
 2. With 75% censoring, how robust is the IP-censoring-weight adjustment to violations of no-selection-bias-given-measured-covariates, and would a doubly robust (AIPW/TMLE) estimator materially change the estimate or its precision?
 3. The representative-intervention estimand (Young et al. 2019) "randomly draws" exposure from the observed conditional distribution — how does its interpretation and policy relevance compare to a deterministic threshold intervention (cf. the natural-value / threshold interventions of Young, Hernán & Robins 2014, paper #1)?
 4. How sensitive is the "effect mostly in childhood" conclusion to the strong no-unmeasured-confounding assumption the authors themselves flag as failing (limited 4-6-year diet measures)?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

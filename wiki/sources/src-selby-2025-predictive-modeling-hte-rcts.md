@@ -48,12 +48,18 @@ The unit of synthesis is the report or modeling analysis. The review classifies 
 ## Figures
 
 ### Figure 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/selby-2025-predictive-modeling-hte-rcts/raw/fig-06-page-3.png)
+
 *Flowchart for Identification and Screening of Reports. Source: Selby, Maas, Fireman, and Kent (2025), Predictive Modeling of Heterogeneous Treatment Effects in RCTs, p. 3. [via page-adjacency heuristic]*
 
+*Figure from Selby et al. (2025), [original source](https://doi.org/10.1001/jamanetworkopen.2025.22390). Reproduced under CC BY.*
+
 ### Figure 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/selby-2025-predictive-modeling-hte-rcts/raw/fig-09-page-6.png)
+
 *Adjudicated Results of Review of Eligible Reports. Source: Selby, Maas, Fireman, and Kent (2025), Predictive Modeling of Heterogeneous Treatment Effects in RCTs, p. 6. [via page-adjacency heuristic]*
+
+*Figure from Selby et al. (2025), [original source](https://doi.org/10.1001/jamanetworkopen.2025.22390). Reproduced under CC BY.*
 
 The raw extraction also contains journal branding and navigation or open-access icons. Some icons inherited a neighboring figure or table label. The verified flowchart crops are shown here. Table 1 is on PDF p. 5 and Table 2 spans pp. 8–10.
 
@@ -78,11 +84,21 @@ The raw extraction also contains journal branding and navigation or open-access 
 
 > No single criterion, including that of statistical testing, is treated as either sufficient or necessary for establishing overall credibility. (p. 4)
 
-## Personal Notes
-
 ## Open Questions
 
 - How often do externally validated effect models improve treatment choices when implemented in a new clinical population?
 - How would the credibility comparison change in an evidence sample that also includes eligible modeling reports that did not cite PATH?
 
+## Personal Notes
 
+
+<!--
+Q1 source-grounding: yes. Main claims are keyed to the article pages and Supplement 1 eTables 1–8.
+Q2 out-of-source: yes. Findings remain scoped to the review and to its eligible set of reports.
+Q3 term-drift: yes. Risk prediction, treatment-effect prediction, and the scale of effect modification are distinguished.
+Q4 common confusions: yes. The page distinguishes modeling approaches, effect scales, and credibility versus clinical importance.
+Q5 quantitative fidelity: yes. Corpus and credibility counts, denominators, and internally discrepant values are transcribed under their source labels.
+Q6 negation and qualification: yes. Eligible reports cite PATH. Clinical importance applies after a credible rating and depends on treatment choices and outcomes.
+Q7 causal versus associational wording: yes. Treatment effects from the reviewed trials remain distinct from the descriptive comparison of credibility ratings.
+Q8 absence of cross-page conflict: yes. The cited PATH pages provide the recommendations assessed. Disagreements recorded here are within the source.
+-->

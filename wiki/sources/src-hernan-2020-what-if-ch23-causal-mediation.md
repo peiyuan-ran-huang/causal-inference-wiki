@@ -3,7 +3,7 @@ title: "What If — Chapter 23: Causal mediation"
 type: source
 tags: [textbook-chapter, hernan-robins, what-if, causal-inference, mediation, NDE, NIE, CDE, separable-effects, cross-world-counterfactuals, NPSEM-IE, FFRCISTG, mediation-formula, front-door, interventionist-mediation]
 created: 2026-06-01
-last_updated: 2026-06-22
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "323-331"
 chapter_pdf_pages: "1-9"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -85,7 +85,7 @@ This characterization also allows defining and identifying the **separable direc
 
 The interventional interpretation of `E[Y^{a=1, M^{a=0}}]` is valid only if Figure 23.3 represents an FFRCISTG and the separable-effects story is correct. A critical advantage: this can be **empirically refuted** via a future three-arm randomized trial with arms (1) smoking cessation (`A = N = O = 0`), (2) standard cigarettes (`A = N = O = 1`), and (3) nicotine-free cigarettes (`N = 0, O = 1`) (p. 327).
 
-By randomization, `E[Y | N = 0, O = 1]` in the new trial equals `E[Y^{n=0, o=1}]`. If the story is correct, this should equal the mediation formula from the earlier trial. If not, one or more assumptions are refuted: (i) no direct effect of `N` on `Y`, (ii) no direct effect of `O` on `M`, or (iii) no unmeasured common cause `U` of `M` and `Y` (p. 327).
+By randomization, `E[Y | N = 0, O = 1]` in the new trial equals `E[Y^{n=0, o=1}]`. If the story is correct, this should equal the mediation formula from the earlier trial (the chapter assumes samples large enough to ignore sampling variability, and expects the first two arms to agree across the trials in the absence of temporal trends). If not, one or more assumptions are refuted: (i) no direct effect of `N` on `Y`, (ii) no direct effect of `O` on `M`, or (iii) no unmeasured common cause `U` of `M` and `Y` (p. 327).
 
 Diagnostic checks in the three-arm trial (p. 327-328):
 - `E[M | N=0, O=1] - E[M | N=0, O=0] ≠ 0` refutes assumption (ii) (arrow `O → M` should be added)
@@ -105,7 +105,7 @@ The chapter summarizes the interventionist theory (presented by Robins and Richa
 4. Enhanced communication with subject-matter experts owing to the substantive specificity of the separable components
 5. When the identifying assumptions hold, the identifying g-formula is identical to the mediation formula; however, the identified causal effects refer to interventions on the separable components
 
-Fine Point 23.2 (p. 330) addresses the case of a **surrogate mediator**: when interventions on `M` are not well defined, `M` is not a true mediator but a surrogate for an unknown variable `H` for which well-defined interventions exist (Figures 23.4-23.5). Neither the pure direct effect nor the controlled direct effects based on `M` exist in this case; only the separable-effects framework remains applicable (p. 330).
+Fine Point 23.2 (p. 330) addresses the case of a **surrogate mediator**: when interventions on `M` are not well defined, `M` is not a true mediator but a surrogate for an unknown variable `H` for which well-defined interventions exist (Figures 23.4-23.5). Neither the pure direct effect nor the controlled direct effects based on `M` exist in this case; only the separable-effects framework remains applicable, as long as substantively meaningful separable components `N` and `O` exist and can be intervened on (p. 330).
 
 Technical Point 23.3 (p. 331) connects the interventionist framework to the **front door formula**: under Figure 23.7 (an expanded graph where `N` records BMI `L` reported to the prescribing physician and `O` records the value of `L` used to determine referral to physical therapy and diet counseling), the g-formula for `E[Y^n]` equals the front door formula `Σ_a {Σ_l E[Y|A=a, L=l] Pr[L=l]} Pr[A=a|L=n]`. The substantive causal story implies the expanded graph 23.7 (Stensrud et al., 2023). Wen et al. (2023) independently and concurrently obtained results essentially equivalent to those of this technical point. Fulcher et al. (2020) had earlier shown the front door formula identifies the cross-world counterfactual under the NPSEM-IE model; both Wen et al. and this Technical Point can be seen as interventionist reformulations of Fulcher et al.'s result (p. 331).
 
@@ -145,45 +145,39 @@ This chapter is primarily theoretical; it presents no NHEFS worked example and n
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 > **Caption provenance** — The source figures in *What If* carry only a bare label (e.g., "Figure 16.1"), with no descriptive caption. Where the italicized text under a figure below goes beyond that label, it is an **editorial description** composed from the diagram and the surrounding body text to aid understanding — not a verbatim source caption. The "Source:" line records where the figure is located in the book.
 
 ### Figure 23.1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.1
-*Causal diagram with treatment `A`, mediator `M`, and outcome `Y`. Arrows `A → M → Y` and `A → Y` (direct path). This is the simple mediation DAG under the assumption that interventions on `M` are sufficiently well defined and there are no unmeasured common causes of `M` and `Y`. Source: Hernán & Robins (2020), What If, Ch 23, p. 323.*
+*Causal diagram with treatment `A`, mediator `M`, and outcome `Y`. Arrows `A → M → Y` and `A → Y` (direct path). This is the simple mediation DAG under the assumption that interventions on `M` are sufficiently well defined and there are no unmeasured common causes of `M` and `Y`. Source: Hernán & Robins (2020), What If, Ch 23, p. 323.* (figure not shown)
 
 ### Figure 23.2 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.2
-*Expanded causal DAG with separable components `N` (nicotine) and `O` (other components) of treatment `A`. Bold arrows from `A` to `N` and `O` indicate deterministic relationships (in the observed data, `A = N = O`). Arrow `N → M → Y` and `O → Y`; no arrow `N → Y` (assumption i) and no arrow `O → M` (assumption ii). This is the FFRCISTG representation of the separable-effects story. Source: Hernán & Robins (2020), What If, Ch 23, p. 326.*
+*Expanded causal DAG with separable components `N` (nicotine) and `O` (other components) of treatment `A`. Bold arrows from `A` to `N` and `O` indicate deterministic relationships (in the observed data, `A = N = O`). Arrow `N → M → Y` and `O → Y`; no arrow `N → Y` (assumption i) and no arrow `O → M` (assumption ii). This is the FFRCISTG representation of the separable-effects story. Source: Hernán & Robins (2020), What If, Ch 23, p. 326.* (figure not shown)
 
 ### Figure 23.3 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.3
-*SWIG (Single World Intervention Graph) associated with Figure 23.2, showing the intervention nodes `N|n` and `O|o` and the resulting counterfactual variables `M^{n,o}` and `Y^{n,o}`. Source: Hernán & Robins (2020), What If, Ch 23, p. 327.*
+*SWIG (Single World Intervention Graph) associated with Figure 23.2, showing the intervention nodes `N|n` and `O|o` and the resulting counterfactual variables `M^{n,o}` and `Y^{n,o}`. Source: Hernán & Robins (2020), What If, Ch 23, p. 327.* (figure not shown)
 
 ### Figure 23.5 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.5
-*Extension of Figure 23.4 with separable components `N` and `O`: `A` splits into `N → H → M` (upward) and `O → Y` (direct), with `H → Y` as well. In contrast to Figure 23.2, `N` and `Y` are not d-separated given `M` and `O` (the path goes through the true mediator `H`). Source: Hernán & Robins (2020), What If, Ch 23, p. 329.*
+*Extension of Figure 23.4 with separable components `N` and `O`: `A` splits into `N → H → M` (upward) and `O → Y` (direct), with `H → Y` as well. In contrast to Figure 23.2, `N` and `Y` are not d-separated given `M` and `O` (the path goes through the true mediator `H`). Source: Hernán & Robins (2020), What If, Ch 23, p. 329.* (figure not shown)
 
 ### Figure 23.4 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.4
-*Causal DAG with surrogate mediator: `A -> H -> Y`, `A -> Y` (direct path), and `H -> M`, where `M` is not a true mediator (interventions on `M` are not well defined) but a surrogate for the unknown true mediator `H` for which well-defined interventions exist. Source: Hernán & Robins (2020), What If, Ch 23, p. 329.*
+*Causal DAG with surrogate mediator: `A -> H -> Y`, `A -> Y` (direct path), and `H -> M`, where `M` is not a true mediator (interventions on `M` are not well defined) but a surrogate for the unknown true mediator `H` for which well-defined interventions exist. Source: Hernán & Robins (2020), What If, Ch 23, p. 329.* (figure not shown)
 
 ### Figure 23.6 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.6
-*Modified version of Figure 9.14 with an additional `L → Y` edge: `L → A → Y` and `L → Y`, with an unmeasured common cause `H` of `L` and `Y`. The total effect of `L` on `Y` is not identified because the contribution of the `L → Y` pathway to the total effect cannot be separated from the confounding effect of `H`. Source: Hernán & Robins (2020), What If, Ch 23, p. 330.*
+*Modified version of Figure 9.14 with an additional `L → Y` edge: `L → A → Y` and `L → Y`, with an unmeasured common cause `H` of `L` and `Y`. The total effect of `L` on `Y` is not identified because the contribution of the `L → Y` pathway to the total effect cannot be separated from the confounding effect of `H`. Source: Hernán & Robins (2020), What If, Ch 23, p. 330.* (figure not shown)
 
 ### Figure 23.7 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.7
-*Expanded graph for path-specific effects and the front door formula: `L` splits deterministically into `N` and `O` (bold arrows from `L`); paths `L -> N -> A -> Y`, `O -> Y`, and `L -> Y` (direct), with `H` as an unmeasured common cause of `L` and `Y`. In the observed data, `L = N = O`. The g-formula under this graph equals the front door formula (Technical Point 23.3). Source: Hernán & Robins (2020), What If, Ch 23, p. 330.*
+*Expanded graph for path-specific effects and the front door formula: `L` splits deterministically into `N` and `O` (bold arrows from `L`); paths `L -> N -> A -> Y`, `O -> Y`, and `L -> Y` (direct), with `H` as an unmeasured common cause of `L` and `Y`. In the observed data, `L = N = O`. The g-formula under this graph equals the front door formula (Technical Point 23.3). Source: Hernán & Robins (2020), What If, Ch 23, p. 330.* (figure not shown)
 
 ### Figure 23.8 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 23.8
-*SWIG for Figure 23.7, representing an intervention in which a value `n` of BMI different from the truth `L = N` is reported to the physician, but the true value `L = O` is used for referrals. Shows `N|n → A^n → Y^n` with `L` and `H`. Since `L ≡ O` even in the intervened world, `O` is removed and `Y` remains a child of `L`. Source: Hernán & Robins (2020), What If, Ch 23, p. 330.*
+*SWIG for Figure 23.7, representing an intervention in which a value `n` of BMI different from the truth `L = N` is reported to the physician, but the true value `L = O` is used for referrals. Shows `N|n → A^n → Y^n` with `L` and `H`. Since `L ≡ O` even in the intervened world, `O` is removed and `Y` remains a child of `L`. Source: Hernán & Robins (2020), What If, Ch 23, p. 330.* (figure not shown)
 
 ## Limitations
 
 Stated and structural caveats from the chapter:
 
-1. **Cross-world counterfactuals are unverifiable** (p. 324-325). The pure direct effect and total indirect effect are cross-world quantities whose identification under an NPSEM-IE requires the unverifiable assumption `Y^{a=1,m} ⫫ M^{a=0}`. The chapter flags this as a fundamental weakness of the standard approach: "cross-world independencies cannot be verified by any randomized experiment" (p. 325).
+1. **Cross-world counterfactuals are unverifiable** (p. 324-325). The pure direct effect and total indirect effect are cross-world quantities whose identification under an NPSEM-IE requires the unverifiable assumption `Y^{a=1,m} ⫫ M^{a=0}`. The chapter flags this as a fundamental weakness of the standard approach: "cross-world independencies cannot be verified by any randomized experiment" (p. 325). A margin note adds an exception for the quantity itself: "In some very unusual situations, we could identify the value of this cross-world counterfactual quantity by a crossover trial" (p. 324).
 2. **The separable-effects assumptions are strong** (p. 329-331). The no-direct-effect assumptions (i) and (ii) and the no-unmeasured-common-cause assumption (iii) are required for identification. Furthermore, "valid mediation analyses require adjustment for the confounders for the effect of treatment and for the effect of the mediator in addition to other assumptions" discussed in the chapter (p. 331). "In practice, causal mediation analyses are observational analyses that rely on more heroic assumptions than non-mediation analyses" (p. 331).
 3. **Treatment decomposition is not always possible** (p. 329). It is not always possible to decompose `A` into intervenable components `N'` and `O'` satisfying the no-direct-effect assumptions; if it were, `E[Y^{a=1, M^{a=0}}]` would always be point identified by the mediation formula, which contradicts the sharp bounds of Robins and Richardson (2010).
 4. **Additional complications with measured confounders** (p. 331, margin). "For separable effects, additional issues arise if there is a measured cause of `M` and `Y` that is a child of `N` and `O`" (Robins and Richardson 2010; Robins et al. 2022).
@@ -210,7 +204,7 @@ Methods (forward-looking page stubs):
 
 - mediation-analysis (uses) — primary methodology this chapter introduces
 - separable-effects (uses) — the Robins-Richardson interventionist mediation framework
-- g-formula (uses) — the mediation formula equals the g-formula under the expanded DAG (Technical Point 23.2)
+- [g-formula](../methods/g-formula.md) (uses) — the mediation formula equals the g-formula under the expanded DAG (Technical Point 23.2)
 
 Identifying assumptions:
 
@@ -233,7 +227,7 @@ Three Disambiguation Dictionary rows apply directly, plus one confusion the chap
 
 **Existing rows applied:**
 
-- **NDE (natural direct effect) vs CDE (controlled direct effect)** — the central distinction of mediation analysis in this chapter and Ch 22. The **pure direct effect** (= NDE) `E[Y^{a=1, M^{a=0}}] - E[Y^{a=0, M^{a=0}}]` allows the mediator `M` to vary as it would naturally for each unit under `A = 0` (a cross-world counterfactual). The **controlled direct effect** `E[Y^{a=1, m}] - E[Y^{a=0, m}]` fixes `M` at a specified level `m` for everyone (introduced in Technical Points 22.1 and 22.2 of the previous chapter). The CDE is identifiable under weaker assumptions and does not require cross-world independencies; the NDE requires the NPSEM-IE cross-world independence or the separable-effects framework. The chapter further shows that the **separable direct effect** (of component `N`) is a controlled direct effect for `N` and equals the total indirect effect (= NIE), providing an interventionist reinterpretation of the NIE; analogously, the separable direct effect of `O` (`E[Y^{n=1, o=1}] - E[Y^{n=1, o=0}]`) is the pure direct effect (= NDE) (p. 327).
+- **NDE (natural direct effect) vs CDE (controlled direct effect)** — the central distinction of mediation analysis in this chapter and Ch 22. The **pure direct effect** (= NDE) `E[Y^{a=1, M^{a=0}}] - E[Y^{a=0, M^{a=0}}]` allows the mediator `M` to vary as it would naturally for each unit under `A = 0` (a cross-world counterfactual). The **controlled direct effect** `E[Y^{a=1, m}] - E[Y^{a=0, m}]` fixes `M` at a specified level `m` for everyone (introduced in Technical Points 22.1 and 22.2 of the previous chapter). The CDE is identifiable under weaker assumptions and does not require cross-world independencies; the NDE in general requires the NPSEM-IE cross-world independence or the separable-effects framework. The chapter further shows that the **separable direct effect** (of component `N`) is a controlled direct effect for `N` and equals the total indirect effect (= NIE), providing an interventionist reinterpretation of the NIE; analogously, the separable direct effect of `O` (`E[Y^{n=1, o=1}] - E[Y^{n=1, o=0}]`) is the pure direct effect (= NDE) (p. 327).
 - **Estimand vs Estimator vs Estimate** — the chapter cleanly separates: the **estimand** is `E[Y^{a=1, M^{a=0}}]` (or equivalently `E[Y^{n=0, o=1}]` under the separable-effects framework), the **estimator** is the mediation formula `Σ_m E[Y|A=1,M=m] Pr[M=m|A=0]`, and the **estimate** would be the numerical value obtained from applying this formula to data. The chapter is explicit that the estimand may or may not be identified depending on the assumed counterfactual model (NPSEM-IE vs FFRCISTG).
 - **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** — exchangeability and consistency are used in the proof of the mediation formula (Technical Point 23.1, p. 324). The separable-effects framework requires exchangeability for the separable components `N` and `O` given the expanded DAG (Technical Point 23.2).
 
@@ -253,10 +247,6 @@ Three Disambiguation Dictionary rows apply directly, plus one confusion the chap
 
 > "Under an FFRCISTG model, the pure direct effect and the total indirect effect are not point identified, but sharp bounds can be obtained (Robins and Richardson 2010)." (p. 325, margin)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. The **pure/natural direct effect vs separable direct effect** distinction is the strongest candidate for a new Disambiguation Dictionary row. The chapter builds an entire interventionist alternative around this contrast, and the conceptual difference (cross-world vs interventionist, unverifiable vs empirically refutable) is precisely the kind of paired confusion the Dictionary is designed to clarify.
@@ -264,6 +254,10 @@ Three Disambiguation Dictionary rows apply directly, plus one confusion the chap
 3. How the **separable-effects framework extends to time-varying treatments** (mentioned briefly at p. 330: "the interventionist framework can accommodate multiple separable components of treatment, including those that vary over time") connects back to the Part III machinery of g-methods. The Stensrud et al. (2020, 2021) extensions to survival analysis and competing risks would be natural follow-up source pages.
 4. The **surrogate mediator** concept (Fine Point 23.2, p. 330) raises the question of when `M` is a "true" vs "surrogate" mediator in practice. The four possible interpretations of observed independence of `N` and `Y` given `M` and `O` (a-d in Fine Point 23.2) have implications for causal discovery and the faithfulness assumption (Technical Point 10.7).
 5. The chapter's emphasis that cross-world counterfactuals are **not empirically verifiable** (even in principle) stands in tension with the broader counterfactual framework used throughout the rest of the book. How does this unverifiability interact with the book's treatment of the FFRCISTG model in Technical Point 6.2 and Technical Point 7.1?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

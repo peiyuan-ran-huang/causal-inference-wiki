@@ -53,7 +53,7 @@ The text gives concrete examples. Where robust trials already answer the main qu
 
 ## Figures
 
-
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 
 The opening page contains an unnumbered editorial illustration (PDF p. 2). Table 1 is summarized under Results (PDF p. 3).
 
@@ -79,11 +79,21 @@ The recommendations are argued positions supported by examples and references. T
 >
 > “Publish all analyses” (PDF p. 3, section heading).
 
-## Personal Notes
-
 ## Open Questions
 
 - What criteria would distinguish a study that adds new evidence from one that repeats a question already answered well?
 - Which approaches to reporting all analyses and communicating uncertainty can be evaluated against public trust outcomes?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. The Comment and Table 1 are located on PDF pp. 2–3.
+Q2 Out-of-source additions absent: yes. Connections give context. The seven recommendations are attributed to the authors.
+Q3 Term-drift absent: yes. Causal, descriptive, and associational questions are distinguished. Commentary uses the schema enum.
+Q4 Common confusions addressed: yes. Coefficient interpretation, causal diagrams, and aggregate-to-individual inference are distinguished.
+Q5 Quantitative fidelity: yes. Table and page labels, the number of recommendations, and the publication date match the renders.
+Q6 Negation and qualification fidelity: yes. The robust-trial condition, reasons for observational follow-up, and limited ecological interpretation are preserved.
+Q7 Causal versus associational language: yes. The causal language describes the questions and design requirements.
+Q8 Absence of cross-page conflict: yes. Checked linked pages on the Table 2 fallacy, DAG assumptions, and descriptive epidemiology.
+-->

@@ -54,6 +54,7 @@ The table also mentions the win ratio and joint frailty models as options for pa
 
 For the count-based example, the authors compare **6 events during the first week** of a year-long trial with **6 events evenly spaced** over the same period. Both patients contribute the same event count (p. 1790). They also give a hypothetical comparison in which a time-to-first-event hazard ratio and a total-event negative binomial rate ratio are numerically equal, while including recurrent events shows twice the between-arm difference in absolute event counts (p. 1791).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The authors leave the choice of total events as a primary trial analysis outside the scope of the commentary (p. 1791). Their comparisons highlight three practical limitations: rare higher-order events, sensitivity to which closely spaced events count separately, and concentration of events in patients with high underlying risk (pp. 1789–1791).
@@ -72,11 +73,21 @@ The authors leave the choice of total events as a primary trial analysis outside
 
 > “Defining what constitutes a unique event can also be challenging” (p. 1789).
 
-## Personal Notes
-
 ## Open Questions
 
 - When is total-event analysis suitable as the primary efficacy analysis?
 - What treatment contrast is most useful when death precludes further nonfatal events?
 
+## Personal Notes
 
+
+<!--
+Q1 yes — The introduction, methods comparison and closing examples trace to pp. 1789–1791.
+Q2 yes — The draft labels both numerical examples as illustrative. The terminal-event question is open.
+Q3 yes — Event counts, rates and hazards are named by analysis scale. The PWP risk set is conditional on an observed previous event.
+Q4 yes — The draft separates first-event and total-event summaries, and within-patient dependence and between-patient heterogeneity.
+Q5 yes — All five table rows and the two illustrative comparisons were checked against the journal PDF.
+Q6 yes — Sparse later events, the recommendation to compare event definitions, and the scope of the primary-analysis question are preserved.
+Q7 yes — The randomized comparison and the post-randomization selected comparison are described separately without upgrading either to an identified universal effect.
+Q8 yes — No substantive conflict with the checked wiki pages. The linked multistate paper asks a different outcome-summary question.
+-->

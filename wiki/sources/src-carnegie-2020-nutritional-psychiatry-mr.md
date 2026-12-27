@@ -3,7 +3,7 @@ title: Mendelian randomisation for nutritional psychiatry
 type: source
 tags: [MR, nutrition, psychiatry, triangulation]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [carnegie2020mendelianrandomisationnutritional]
 citation_key: carnegie2020mendelianrandomisationnutritional
@@ -53,14 +53,47 @@ The authors highlight these findings as signals to investigate further. They des
 
 ## Figures
 
-
-
 - **Figure 1, p. 209 (PDF p. 2).** Trial analogy, the three IV assumptions and the two-sample MR design.
 - **Figure 2, p. 212 (PDF p. 5).** Proposed role of MR, phenome-wide checks for possible harms and trials in intervention development.
 - **Table 1, p. 211 (PDF p. 4).** Limitations of MR, their relevance to nutritional psychiatry and possible responses.
 - **Table 2, p. 212 (PDF p. 5).** Illustrative sample sizes for a binary outcome under specified power and case-fraction assumptions.
 - **Glossary panel, p. 210 (PDF p. 3).** Terms and methods used in the review.
 - **Supplementary appendix, pp. 9–10 and 13 (appendix PDF pp. 10–11 and 14).** Schematics for two-step and multivariable MR, and the study identification and inclusion flowchart.
+
+### Figure 1 (p. 209)
+![Figure 1](../source-figures/carnegie-2020-nutritional-psychiatry-mr/curated/fig-01-page-2.png)
+
+*Figure 1. Comparisons and assumptions of Mendelian randomisation*
+
+*Figure from Carnegie et al. (2020), [original source](https://doi.org/10.1016/S2215-0366%2819%2930293-7). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 2 (p. 212)
+![Figure 2](../source-figures/carnegie-2020-nutritional-psychiatry-mr/curated/fig-02-page-5.png)
+
+*Figure 2. A theoretical pipeline for the use of Mendelian randomisation studies in intervention development*
+
+*Figure from Carnegie et al. (2020), [original source](https://doi.org/10.1016/S2215-0366%2819%2930293-7). © its authors or publisher; not covered by this repository's licence.*
+
+### Appendix 3a (supplement, PDF p. 10)
+![Appendix 3a](../source-figures/carnegie-2020-nutritional-psychiatry-mr/curated/appendix-3a-suppl-page-10.png)
+
+*Appendix 3a. Two-step Mendelian Randomization*
+
+*Figure from Carnegie et al. (2020), [original source](https://doi.org/10.1016/S2215-0366%2819%2930293-7). © its authors or publisher; not covered by this repository's licence.*
+
+### Appendix 3b (supplement, PDF p. 11)
+![Appendix 3b](../source-figures/carnegie-2020-nutritional-psychiatry-mr/curated/appendix-3b-suppl-page-11.png)
+
+*Appendix 3b. Multivariable Mendelian Randomization*
+
+*Figure from Carnegie et al. (2020), [original source](https://doi.org/10.1016/S2215-0366%2819%2930293-7). © its authors or publisher; not covered by this repository's licence.*
+
+### Appendix flow chart (supplement, PDF p. 14)
+![Appendix flow chart](../source-figures/carnegie-2020-nutritional-psychiatry-mr/curated/appendix-flow-chart-suppl-page-14.png)
+
+*Appendix flow chart. Flow chart for identification and inclusion of studies*
+
+*Figure from Carnegie et al. (2020), [original source](https://doi.org/10.1016/S2215-0366%2819%2930293-7). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -85,11 +118,22 @@ The main text lists May 31, 2019 as the end date for all three databases (p. 214
 
 > "Negative early findings need careful consideration, and positive findings warrant replication in independent cohorts." (p. 214)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which biomarkers can distinguish a correctable nutrient deficiency from smaller differences within the sufficient range?
 - Which hypotheses would remain plausible with stronger instruments, independent replication and a study design matched to the biologically relevant period (pp. 212–214)?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+- Q1 yes. The narrative and examples are grounded in the main journal article. Supplementary appendix locators and the search and screening details trace to the appendix for the same DOI.
+- Q2 yes. Connections are navigation links. The review's historical findings and methodological proposals are attributed to the authors.
+- Q3 yes. The genetic instrument, nutritional exposure and proposed intervention have distinct roles.
+- Q4 yes. The draft distinguishes instrument from intervention, imprecision from evidence against an effect, and two-sample from two-step MR.
+- Q5 yes. Counts, numerical estimates and effect scales were checked against the journal text. The cohort comparison retains the original per-allele and per-SD scales. The screening counts were read from the appendix flowchart.
+- Q6 yes. The interpretation retains requirements for instrument validity, adequate power, independent replication and relevance to the timing of exposure. The source-specific search dates are both retained.
+- Q7 yes. The examples preserve the review's cautious causal interpretation and leave intervention effectiveness for a suitable trial.
+- Q8 yes. The main IV assumptions and scope of interpretation agree with the related MR and triangulation entries reviewed.
+-->

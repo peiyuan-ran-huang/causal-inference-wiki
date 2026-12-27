@@ -59,80 +59,121 @@ With 50% in each stratum in this illustration, the pseudo-true log odds ratio is
 Docling extracted 19 image segments, including four front-matter graphics and all 15 numbered figures. The appendix labels (A1–A8) were matched to the printed PDF captions. Tables 1, 2, and A1 are on pp. 2, 7, and 18. Table 1 is transcribed above.
 
 ### Unlabeled figure 1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 1
-_Author identifier icon in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._
+_Author identifier icon in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._ (logo, banner or icon, not shown)
 
 ### Unlabeled figure 2 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 2
-_Author identifier icon in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._
+_Author identifier icon in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._ (logo, banner or icon, not shown)
 
 ### Unlabeled figure 3 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 3
-_Publisher's update indicator in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._
+_Publisher's update indicator in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._ (logo, banner or icon, not shown)
 
 ### Unlabeled figure 4 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Unlabeled figure 4
-_Publisher and journal logos in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._
+_Publisher and journal logos in the front matter. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 1._ (logo, banner or icon, not shown)
 
 ### Figure 1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/chen-2026-general-parametric-hte/raw/fig-05-page-2.png)
+
 _The four WATCH steps and the three components of TEH exploration. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 2._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/chen-2026-general-parametric-hte/raw/fig-06-page-6.png)
+
 _Treatment score residuals against the prognostic covariate in the homogeneous and heterogeneous datasets (fits M1–M6). Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 6._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/chen-2026-general-parametric-hte/raw/fig-07-page-9.png)
+
 _Empirical cumulative distributions of global-test p-values under treatment effect homogeneity. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 9._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/chen-2026-general-parametric-hte/raw/fig-08-page-10.png)
+
 _Median surprise values across strengths of treatment effect heterogeneity and outcome types. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 10._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 5 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5
+![Figure 5](../source-figures/chen-2026-general-parametric-hte/raw/fig-09-page-11.png)
+
 _Probability that the top-ranked covariate is a true modifier in the simulated heterogeneous scenarios. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 11._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 6 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6
+![Figure 6](../source-figures/chen-2026-general-parametric-hte/raw/fig-10-page-11.png)
+
 _Kaplan–Meier event-free survival in the synthetic time-to-event example. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 11._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 7 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Figure 7
+![Figure 7](../source-figures/chen-2026-general-parametric-hte/raw/fig-11-page-12.png)
+
 _Conditional forest permutation importance for baseline covariates in the two Cox model variants. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 12._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A1 (page 15)
-*[Figure omitted from the reader edition; see the original source.]* Figure A1
+![Figure A1](../source-figures/chen-2026-general-parametric-hte/raw/fig-12-page-15.png)
+
 _Simulated censoring-time distribution for 1,000 observations. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 15._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A2 (page 15)
-*[Figure omitted from the reader edition; see the original source.]* Figure A2
+![Figure A2](../source-figures/chen-2026-general-parametric-hte/raw/fig-13-page-15.png)
+
 _Frequency with which covariates rank first under homogeneity. The dashed line marks 1/30. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 15._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A3 (page 16)
-*[Figure omitted from the reader edition; see the original source.]* Figure A3
+![Figure A3](../source-figures/chen-2026-general-parametric-hte/raw/fig-14-page-16.png)
+
 _Null p-value distributions by prognostic modeling option, treatment coding and test statistic. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 16._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A4 (page 16)
-*[Figure omitted from the reader edition; see the original source.]* Figure A4
+![Figure A4](../source-figures/chen-2026-general-parametric-hte/raw/fig-15-page-16.png)
+
 _P-value distributions with heterogeneity under the centered treatment coding. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 16._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A5 (page 17)
-*[Figure omitted from the reader edition; see the original source.]* Figure A5
+![Figure A5](../source-figures/chen-2026-general-parametric-hte/raw/fig-16-page-17.png)
+
 _Survival curves and log hazard ratios by ethnicity and baseline sitting diastolic blood pressure in the synthetic example. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 17._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A6 (page 18)
-*[Figure omitted from the reader edition; see the original source.]* Figure A6
+![Figure A6](../source-figures/chen-2026-general-parametric-hte/raw/fig-17-page-18.png)
+
 _Log-transformed hs-CRP change across doses, showing observations and dose-specific means. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 18._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A7 (page 19)
-*[Figure omitted from the reader edition; see the original source.]* Figure A7
+![Figure A7](../source-figures/chen-2026-general-parametric-hte/raw/fig-18-page-19.png)
+
 _Conditional forest permutation importance for two prognostic adjustment options in the synthetic dose example. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 19._
 
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure A8 (page 19)
-*[Figure omitted from the reader edition; see the original source.]* Figure A8
+![Figure A8](../source-figures/chen-2026-general-parametric-hte/raw/fig-19-page-19.png)
+
 _Fitted outcomes and treatment contrasts across screening BMI and baseline log hs-CRP in the synthetic dose example. Source: Yao Chen, Sophie Sun, Konstantinos Sechidis, Cong Zhang, Torsten Hothorn, and Björn Bornkamp (2026), *Comparing methods to assess treatment effect heterogeneity in general parametric regression models*, p. 19._
+
+*Figure from Chen et al. (2026), [original source](https://doi.org/10.1002/sim.70381). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 - **Authors' caveats, paraphrased.** WATCH is exploratory and modifiers require external support for interpretation. The benchmark has two prognostic variables in each data-generating structure and one or two variables driving heterogeneity. The relative performance of prognostic adjustment and test statistics can depend on that structure. The authors note possible instability of cross-validated LASSO results across folds and distinguish strong statistical evidence from clinically meaningful heterogeneity in the dose example.
@@ -150,10 +191,20 @@ _Fitted outcomes and treatment contrasts across screening BMI and baseline log h
 ## Quotes
 > "the targeted estimand depends on the analysis model" (p. 3, Section 2.2)
 
-## Personal Notes
-
 ## Open Questions
 - How do the maximum and quadratic score tests compare when heterogeneity is spread over many weak modifiers?
 - Which effect scale is most interpretable for a given trial decision, and how would its choice change the interpretation of the global test and rankings?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+1. yes — Paper sections, tables, and figures ground the prose. Data S1 was inspected for the limited claims about the two illustrations.
+2. yes — The dose and survival examples follow the source's synthetic-data description. The open questions are framed as questions.
+3. yes — Separates model-scale effects, conditional mean contrasts, and individual likelihood scores.
+4. yes — Covers the distinction between the overall treatment comparison and the global homogeneity test, as well as scores versus individual effects.
+5. yes — Table 1, Figure 2 and Section 4 values checked against the Version of Record.
+6. yes — Simulation performance, prognostic-model dependence and exploratory interpretation retain their scope.
+7. yes — Modifier rankings are described as exploratory. No causal role is assigned to a ranked covariate.
+8. yes — No conflict identified in the relevant indexed entries.
+-->

@@ -73,6 +73,7 @@ The paper's key findings are normative claims about the E-value's properties and
 - If most other risk factors have an HR of 1.1, an E-value of 1.3 is relatively large; if many risk factors have an HR of 2.0, an E-value of 1.3 is relatively modest.
 - The adjustments that have been performed (ie, for the observed confounders) should also be considered.
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 The paper states that the E-value is a general tool that does not require assumptions about the nature of the unmeasured confounder, but acknowledges:
 
@@ -97,13 +98,13 @@ The paper states that the E-value is a general tool that does not require assump
 
 > "It is not likely that an unmeasured or unknown confounder would have a substantially greater effect on macrovascular disease development than these known risk factors by having a relative risk exceeding 2.72." (p. 603)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How does the E-value relate to other quantitative bias analysis tools (e.g., probabilistic bias analysis per Lash et al, 2011)? What are the relative strengths and limitations of assumption-free vs assumption-rich sensitivity analyses?
 - The E-value has attracted criticism (e.g., Ioannidis et al, 2019 commentary in Annals of Internal Medicine) — what are the specific objections, and how do VanderWeele and colleagues respond?
 - How should E-values be reported alongside other sensitivity analyses (e.g., negative control outcomes, falsification tests) in a triangulation framework?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
@@ -111,6 +112,16 @@ The paper states that the E-value is a general tool that does not require assump
 - 2026-06-10 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 12 fixes applied across two rounds (2026-06-09/06-10): replaced editorial "builds on" with precise citation roles (H19-D3-01); removed two out-of-source Limitations bullets and relocated the E-value scale-range point to Results as a feature (H19-D3-02, H19-D3-03); restored "treatment choice" from source (H19-D4-01); restored "or information" and "associated with measured confounders" clause (H19-D3-04); removed spliced parenthetical "(move to 1.0)" from E-value definition (H19-D3-05); corrected "continuous outcomes" to "study designs" and separated the continuous-outcomes sentence (H19-D3-06); restored verbatim inner double quotes in Quotes blockquote (H19-D2-01); restored "the original result" from source (H19-D3-07); restored "in this particular study" qualifier on question (4) (NEW-1); restored "ie, for the observed confounders" parenthetical wording from source (NEW-2); separated "continuous outcomes" from the "simple to calculate" enumeration into its own clause to match PDF's two-sentence structure (NEW-3); residual fixes: restored italics on "evidence" in first Quotes blockquote (R1-ITALICS), restored "has been criticized as being" attribution framing from source (R2-QUALIFICATION), + log consolidation in confirming round. Status unchanged (audit-passed); audited_on/audited_by refreshed.
 - 2026-06-12 — Cross-model check-triage-fix gate (`/cross-verify`, v2.4 `audit-passed → ai-verified`; verifier codex(gpt-5.5), single call, 2 rounds). 1 attribution error caught + fixed: the TL;DR said Haneuse et al. "introduce the E-value" — but the E-value was introduced by VanderWeele & Ding (2017), as the page's own §Methods (L36) already states; the 2019 JAMA Guide *presents* it. Corrected "introduce" → "present … (the E-value itself was introduced by VanderWeele & Ding, 2017; see §Methods)". Round 2 (full re-run): VERDICT=CLEAN, fix held; 0 confirmed → converged → promoted ai-verified. Quote "[H]ow strong…" resolved-in-favour (standard bracket-capitalization editorial convention). Report: `_meta/audit-reports/2026-06-12-xmodel-haneuse-2019-e-value.md`. Verification ladder: cross-model gate.
 - 2026-06-21 — [hardening-sweep] (full-80 batch4, audit-only — status stays ai-verified): clean. 3 blind finders returned 0 candidates; main-agent ch7-lesson spot-check found 0 multi-year citations (the "2005 and 2011" is a data-collection date range, not a citation) and no section/figure cross-ref anomaly. Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch4.md`.
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes — all claims trace to Haneuse, VanderWeele & Arterburn (2019) JAMA
+Q2 out-of-source (no LLM filler): yes — no knowledge introduced beyond the cited paper; Open Questions are flagged as questions, not assertions
+Q3 term-drift vs Disambiguation Dictionary: yes — "unmeasured confounding" used consistently with the paper's own terminology; "conditional exchangeability" referenced only as the vault's Disambiguation Dictionary bridge term, not attributed to the paper
+Q4 common-confusions cited: yes — cites "Confounding vs Selection bias" and "Conditional exchangeability vs No unmeasured confounding" rows
+Q5 quantitative fidelity (verbatim numbers): yes — HR 0.60 (95% CI, 0.42-0.86), E-value 2.72, CI upper-limit E-value 1.60, n=5301 surgical / 14 934 matched, risk factor HRs all copied verbatim from source
+Q6 negation/qualification fidelity: yes — "it is not likely that" preserved; "should always be considered in the context of" preserved; "does not require assumptions" preserved
+Q7 causal-vs-associational language preserved: yes — source's "associated with" preserved throughout (bariatric surgery "was associated with" lower incidence); "evidence for causality" preserved as the paper's own phrasing for the E-value name
+Q8 cross-page conflict with a canonical page: no — no contradiction with existing canonical pages detected
+-->
 
 </details>
-

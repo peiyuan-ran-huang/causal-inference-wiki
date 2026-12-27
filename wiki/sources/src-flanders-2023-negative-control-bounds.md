@@ -12,7 +12,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - flanders2023negativecontrolexposuresadjusting
@@ -28,7 +28,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001650](https://doi.org/10.1097/EDE.0000000000001650)
 
@@ -80,12 +80,16 @@ So $`|\varepsilon_x|`$ bounds the stratum-specific residual confounding bias.
 
 ## Figures
 
-Causal diagram + notation table (figure/table-as-image fidelity owned by the visual confirming audit). Recorded by caption (Convention 11).
+Causal diagram + notation table. The table is recorded by caption (Convention 11).
 
 ### Figure (p.851) — single-world intervention template
+![Figure](../source-figures/flanders-2023-negative-control-bounds/curated/fig-page-2.png)
+
 *Single-world intervention template summarizing the assumed causal relationships between exposure E, outcome Y, measured confounders X, unmeasured confounders U, and negative control exposures N₁ and N₂. Additional arrows representing effects between N and E are allowed without violating assumptions A1–A4. N and Y are expected to be associated, with or without conditioning on E.* Source: Flanders (2023), p.851.
 
-### Table (p.851) — key variables, parameters, symbols
+*Figure from Flanders (2023), [original source](https://doi.org/10.1097/EDE.0000000000001650). © its authors or publisher; not covered by this repository's licence.*
+
+**Table (p.851) — key variables, parameters, symbols**
 Notation glossary: *Key Variables, Parameters, Symbols, and Meanings* — defines Y (outcome), E (exposure), X (measured confounders), U (unmeasured confounders), N (categorical negative-control exposure), $`Y(e)`$ (counterfactual outcome), $`R_{enx}`$ (conditional risk), $`CE_{1n_x x}`$ (causal effect), $`sCE_{1n\cdot}`$ (standardized causal effect), $`w_x`$ (stratum weight), $`\varepsilon_x`$ (x-specific weighted U-distribution difference), and Δ (summary variational distance). Source: Flanders (2023), p.851.
 
 ## Limitations
@@ -103,7 +107,7 @@ Notation glossary: *Key Variables, Parameters, Symbols, and Meanings* — define
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Negative control to *detect* confounding vs to *adjust/reduce* confounding** — much negative-control work (e.g., [src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md)) uses N to *detect* residual confounding (a non-null negative-control association flags bias). This paper (and the Flanders 2022 method it extends) goes further: it uses N to *reduce/adjust for* unmeasured confounding by selecting a balanced analytic subcohort, then **bounds** the bias that still remains. The deliverable is a bias bound, not a hypothesis test.
 - **Conditional exchangeability vs no unmeasured confounding** (cf. Disambiguation "Conditional exchangeability vs No unmeasured confounding") — the method does **not** assume the A–Y relationship is unconfounded by U. Assumption A2 is conditional exchangeability *given U and X*; the whole point of the negative control N is to construct a subcohort in which the unmeasured-confounder distributions are *balanced* across exposure (so residual confounding is small and bounded), precisely because plain conditional exchangeability given measured X alone does not hold.
@@ -114,14 +118,14 @@ Related distinctions:
 
 > "In particular, approximate consistency requires only that a weighted average of the stratum-specific distributional differences be small"
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The math notation is reconstructed from the pdftotext-layout extract, whose glyph layer degrades subscripts and the prime distinction: the paper distinguishes $`n_x`$ (the N-value selecting the **exposed** into the subcohort) from $`n_x'`$ (the N-value selecting the **unexposed**), and uses subscripted conditional risks $`R_{1n_x x}`$ / $`R_{0n_x' x}`$. These are rendered here in clean form and cross-checked against the surrounding prose; the full proof (Equations 1–5 and steps a–g) is not reproduced.
 - `estimand: ATT` is tagged because the standardized effect is defined *among the exposed* — but it is the effect among the exposed **in the analytic subcohort** (a local/conditional effect-on-the-treated), not a whole-population ATT.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

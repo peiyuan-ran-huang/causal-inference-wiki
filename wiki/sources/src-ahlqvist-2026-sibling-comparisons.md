@@ -12,7 +12,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - ahlqvist2026siblingcomparisonsaccount
@@ -26,7 +26,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jama.2025.22234](https://doi.org/10.1001/jama.2025.22234)
 
@@ -54,10 +54,12 @@ In Hong et al. (as summarized in this Guide), a large pregnancy cohort included 
 
 ## Figures
 
-Figure-as-image fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
-
 ### Figure (p.626) — how a sibling analysis addresses confounding
+![Figure](../source-figures/ahlqvist-2026-sibling-comparisons/curated/fig-page-1.png)
+
 *How a Sibling Analysis Addresses Confounding.* A schematic contrasting confounders **unique** to each sibling (nonshared genetics, time-varying health status, varying drug indication) — which affect both the likelihood of exposure and the outcome — against confounders **shared** between siblings (shared genetics, household environment, parental health). Differences in outcomes between siblings may be explained by unique confounders but **not** by shared confounders; a sibling analysis strives to separate the exposure's effect from the effects of confounding factors shared within families (even if unidentified or unmeasured) and from other measured confounding factors. Source: Ahlqvist et al. (2026), p.626.
+
+*Figure from Ahlqvist et al. (2026), [original source](https://doi.org/10.1001/jama.2025.22234). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -80,7 +82,7 @@ The Guide lists five limitations (their impact depends on the study question and
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Conditional exchangeability vs no unmeasured confounding** (cf. Disambiguation "Conditional exchangeability vs No unmeasured confounding") — a sibling comparison does **not** deliver unconditional no-unmeasured-confounding. It achieves conditional exchangeability *given the sibling set* with respect to **shared** confounders only; **non-shared** confounders (age, birth order, baseline health — and any time-varying confounder) still violate exchangeability and must be adjusted separately. Reading a null sibling result as "all confounding removed" is the error the Guide guards against.
 - **Confounding vs selection bias** (cf. Disambiguation "Confounding vs Selection bias") — the design targets familial *confounding*, but restricting power to exposure-discordant siblings, and the multiple-vs-single-child generalizability gap, are selection-flavored issues a confounding-control method does not fix; the Guide flags them as distinct limitations rather than confounding that the sibling contrast removes.
@@ -91,15 +93,15 @@ Related distinctions:
 
 > "While sibling comparisons offer a valuable way to triangulate findings and address unmeasured confounding in observational studies, incorporating additional designs with orthogonal sources of bias, such as negative and positive controls, is always advisable."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - This is a short *JAMA Guide to Statistics and Methods* (2 pages, pp.626–627), expository rather than method-developing — hence `study_design: commentary`. `paradigm: hybrid` reflects its blend of a causal-diagram Figure (graphical), counterfactual confounding language, and a Robins-style time-varying-confounding / carryover analysis (it cites Robins 1986); the piece does not itself commit to a named paradigm, so the tag is an inference, hedged.
 - `estimand` is intentionally **omitted**: a sibling comparison targets a *within-family conditional* exposure effect, restricted to exposure-discordant siblings in multi-child families (the Guide's generalizability limitation), and the piece reports the applied study's hazard ratios without formally defining a single estimand. It is closest to a conditional/within-stratum effect (CATE-like) but is not named as such in the source.
 - The example's numbers (321,738 siblings; 151,737 exposure-discordant pairs; aHR 1.15 full-cohort; aHR 1.00 [0.97–1.03] / 1.00 [0.93–1.08] sibling) are reported **by this Guide as a summary of Hong et al. 2026** (ref 2), not measured in the Guide itself; they are transcribed as the Guide states them.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

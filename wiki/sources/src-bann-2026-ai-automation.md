@@ -3,7 +3,7 @@ title: "Why can't epidemiology be automated (yet)?"
 type: source
 tags: [epidemiology, artificial-intelligence, large-language-models, evidence-synthesis, reproducibility]
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-27
 status: draft
 sources: [bann2026whycantepidemiology]
 citation_key: bann2026whycantepidemiology
@@ -56,12 +56,24 @@ For review work, the authors discuss faster screening and the possibility of con
 
 ## Figures
 
-
-
 - **Figure 1 (p. 2).** Schematic of changes in literature review and data analysis from manual work through AI assistance. The last stage is a projection. The caption notes that some tasks are already possible and their output quality is mixed or uncertain.
 - **Figure 2 (p. 4).** The authors' idealized comparison of current and AI-assisted time allocation, including a shift from manual screening toward designing reviews and from line-by-line coding toward overseeing agents.
 
 Both figures are visible in the [journal text archived at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12758013/). Table 1 is summarized under Results.
+
+### Figure 1 (p. 2)
+![Figure 1](../source-figures/bann-2026-ai-automation/curated/fig-01-page-2.png)
+
+*Figure 1. Technological progress in two key epidemiological tasks (literature reviews and data analysis): from manual work and computerization to artificial intelligence (AI)-augmented research.*
+
+*Figure from Bann et al. (2026), [original source](https://doi.org/10.1093/ije/dyaf210). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 4)
+![Figure 2](../source-figures/bann-2026-ai-automation/curated/fig-02-page-4.png)
+
+*Figure 2. Could AI help to liberate epidemiologists to focus on higher-level tasks?*
+
+*Figure from Bann et al. (2026), [original source](https://doi.org/10.1093/ije/dyaf210). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -84,11 +96,21 @@ The demonstrations are illustrative and tied to particular prompts, models and s
 
 > "code review remains essential." (p. 3)
 
-## Personal Notes
-
-
 ## Open Questions
 
 - Which benchmarks could compare human, AI-assisted and automated epidemiological work on validity, error rates and time, across the stages described in the Opinion? (Prompted by pp. 3–5.)
 
+## Personal Notes
 
+
+
+<!--
+Q1 Claims grounded in the source PDF: yes.
+Q2 No unsourced findings attributed to the paper: yes.
+Q3 Vocabulary and scope match the source and vault: yes.
+Q4 Common confusions are addressed: yes.
+Q5 Table cells, thresholds and attributions match the source: yes.
+Q6 Qualifications and incomplete outcomes are preserved: yes.
+Q7 Causal interpretation is bounded to the source: yes.
+Q8 Absence of cross-page conflict: yes.
+-->

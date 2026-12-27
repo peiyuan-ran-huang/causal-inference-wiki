@@ -3,7 +3,7 @@ title: "Causality — Chapter 4: Actions, plans, and direct effects"
 type: source
 tags: [causal-inference, interventions, dynamic-regimes, mediation, DAG]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -83,7 +83,9 @@ In the chapter's unconfounded case, setting $`W`$ empty yields the NDE in (4.17)
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.006).
 
+<!-- Figure locations checked on the publisher PDF. -->
 
 | Figure | Book page | Content |
 | --- | ---: | --- |
@@ -96,6 +98,33 @@ In the chapter's unconfounded case, setting $`W`$ empty yields the NDE in (4.17)
 | 4.7 | 125 | Distinct inclusion-minimal first sets |
 | 4.8 | 126 | Sensitivity of the sequential test to the ordering of controls |
 | 4.9 | 129 | Proposed causal structure for the admissions example |
+
+### Figure 4.1 (printed p. 115, PDF p. 9)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 115.* (figure not shown)
+
+### Figure 4.2 (printed p. 116, PDF p. 10)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 116.* (figure not shown)
+
+### Figure 4.3 (printed p. 117, PDF p. 11)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 117.* (figure not shown)
+
+### Figure 4.4 (printed p. 119, PDF p. 13)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 119.* (figure not shown)
+
+### Figure 4.5 (printed p. 122, PDF p. 16)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 122.* (figure not shown)
+
+### Figure 4.6 (printed p. 124, PDF p. 18)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 124.* (figure not shown)
+
+### Figure 4.7 (printed p. 125, PDF p. 19)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 125.* (figure not shown)
+
+### Figure 4.8 (printed p. 126, PDF p. 20)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 126.* (figure not shown)
+
+### Figure 4.9 (printed p. 129, PDF p. 23)
+*Source: Pearl (2009), Causality, Ch. 4, printed p. 129.* (figure not shown)
 
 ## Limitations
 
@@ -123,10 +152,20 @@ In the chapter's unconfounded case, setting $`W`$ empty yields the NDE in (4.17)
 
 > "The ability to predict the effect of interventions without enumerating those interventions in advance" (p. 112)
 
-## Personal Notes
-
 ## Open Questions
 
 - For the hypothetical Table 4.1, what additional assumption about admissions for women applying to department A would recover the printed 37.5% under (4.9)?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Substantive claims and formulas have chapter locators, with the separate author errata identified.
+- Q2 yes. The support issue follows directly from the cells in Table 4.1 and is distinguished from the source's reported rate.
+- Q3 yes. Policy, intervention, identification and mediation terms follow the chapter and vault terminology.
+- Q4 yes. The page distinguishes the causal targets and the scope of the sequential test.
+- Q5 yes. The table counts, reported percentages, locators and equations were checked against the publisher PDF.
+- Q6 yes. The retraction, the graph restrictions, the separate conditional-plan qualifier and the assumptions for natural effects are recorded.
+- Q7 yes. Intervention distributions and observed conditional distributions retain their different roles in the identifying formulas.
+- Q8 yes. No contradiction with a canonical page was found in the current vault.
+-->

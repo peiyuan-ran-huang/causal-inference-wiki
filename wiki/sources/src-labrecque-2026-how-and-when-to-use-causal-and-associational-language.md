@@ -76,17 +76,19 @@ There are no empirical effect estimates (the vitamin-B-supplements / dementia ex
 
 ### Table 1 — definitions and suggested use of causal / associational language (p. 3)
 
-*[Figure omitted from the reader edition; see the original source.]* Table 1 — definitions and suggested use of causal/associational language
+![Table 1 — definitions and suggested use of causal/associational language](../source-figures/labrecque-2026-how-and-when-to-use-causal-and-associational-language/curated/table-1-page-3.png)
 
 *Labrecque & Kezios (2026), BMJ 2026;392:e085749, Table 1, p. 3: Definitions and suggested use of the phrases "causal effect," "association," and "estimated causal effect" in research articles.*
 
+*Table from Labrecque and Kezios (2026), [original source](https://doi.org/10.1136/bmj-2025-085749). © its authors or publisher; not covered by this repository's licence.*
+
 ### Fig 1 — causal / descriptive / predictive decision flowchart (p. 4)
 
-*[Figure omitted from the reader edition; see the original source.]* Fig 1 — causal/descriptive/predictive decision flowchart
+![Fig 1 — causal/descriptive/predictive decision flowchart](../source-figures/labrecque-2026-how-and-when-to-use-causal-and-associational-language/curated/fig-02-page-4.png)
 
 *Labrecque & Kezios (2026), BMJ 2026;392:e085749, Fig 1, p. 4: for a research goal that is causal, descriptive, or predictive, the chart gives example phrases, terms that signal the intent, and causal terms to avoid in the study aim. Content also captured in prose under ## Results / ## Identification.*
 
-
+*Figure from Labrecque and Kezios (2026), [original source](https://doi.org/10.1136/bmj-2025-085749). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 The authors frame caveats rather than formal limitations:
@@ -113,12 +115,12 @@ The authors frame caveats rather than formal limitations:
 
 > "Stating a research question as causal does not allow for a stronger causal interpretation of the result or estimate; only strong evidence in support of the causal assumptions can lead to a stronger causal interpretation." (Summary points, p. 1)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - Fig 1 (the causal / descriptive / predictive decision flowchart) and Table 1 (term-by-section language guidance) are now both in the `## Figures` section (Table 1 backfilled 2026-06-09 per Convention 11 v2.3); their content is also captured in prose here.
 - How does the descriptive / predictive / causal trichotomy interact with the Dahabreh 6-question framework and the TARGET reporting statement — could a unified, section-by-section language + estimand checklist be assembled for JAMA/BMJ authors?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

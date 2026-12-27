@@ -16,7 +16,7 @@ tags:
   - selection-bias
   - SGA
 created: 2026-07-01
-last_updated: 2026-11-18
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - yland2024perinataloutcomesassociated
@@ -30,7 +30,7 @@ audited_by: confirming-CI-audit-opus
 cross_model_verified_by: codex(GPT-6)
 cross_model_verified_on: 2026-11-18
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.2337/dc23-2056](https://doi.org/10.2337/dc23-2056)
 
@@ -213,6 +213,16 @@ The emulation identifies the observational analog of the ITT effect under the ta
 
 **Comparison with MOMPOD and other studies.** In MOMPOD, the odds ratio (OR) comparing insulin plus metformin versus insulin plus placebo was 0.86 (95% CI 0.63, 1.19); the OR for LGA was 0.63 (95% CI 0.46, 0.86) and the OR for SGA was 1.17 (95% CI 0.68, 2.02). One trial randomly assigned 90 participants with type 2 or gestational diabetes using insulin at 20–34 weeks' gestation to add metformin or increase insulin dose; those receiving metformin had a reduction in neonatal hypoglycemia and NICU admissions. Another trial randomly assigned 250 participants with type 2 diabetes in pregnancy (not already using insulin) to metformin or insulin alone (median gestational age at enrollment ~10 weeks); most metformin-assigned patients ultimately added insulin (90 of 106); several outcomes were improved in the metformin group (n = 90) vs. insulin alone (n = 100) — gestational hypertension (23% vs. 36%), NICU stays (23% vs. 69%), and neonatal jaundice (10% vs. 25%) — but SGA increased (14% vs. 2%).
 
+## Figures
+### Figure 1 (p. 1690)
+![Figure 1](../source-figures/yland-2024-metformin-pregnancy-pregestational-t2dm/curated/fig-01-page-4.png)
+
+*Figure 1. Study design schematic*
+
+*Figure from Yland et al. (2024), [original source](https://doi.org/10.2337/dc23-2056). © its authors or publisher; not covered by this repository's licence.*
+
+<!-- Numeric values from Figure 1 (study design schematic) and Tables 1–3 are transcribed verbatim into ## Results and ## Methods above. Key windows from Figure 1: baseline/diabetes assessment LMP −180 to LMP +90; inclusion/exclusion LMP −180 to LMP; covariate assessment LMP −180 to LMP +60; treatment window LMP +90 to LMP +150; follow-up LMP +150 to delivery +30. -->
+
 ## Limitations
 The authors' stated limitations:
 
@@ -252,13 +262,13 @@ The authors' stated limitations:
 
 > This restriction could cause selection bias if there is unmeasured confounding of the relationship between the study outcomes and fetal death (this bias would arise via collider stratification bias...). However, the potential extent of this bias is quite small, as there are very few pregnancy losses after 150, or even 90 gestational days. (Supplementary Material A, p. 3)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - Why does the SGA signal appear only in the commercially insured (MarketScan) cohort and not the publicly insured (MAX/TAF) cohort — differential adherence, demographics, measurement, or chance? The pooled SGA estimate (RR 1.17; 95% CI 0.80, 1.73) is imprecise.
 - How much does the observational ITT-analog (assignment at a treatment window, ignoring later adherence) attenuate any true biological effect of sustained metformin exposure relative to a per-protocol contrast?
 - What is the residual impact of the livebirth restriction on outcomes plausibly on the causal path from fetal loss, given exposure is assessed at LMP +90 to +150 and follow-up starts at LMP +150?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

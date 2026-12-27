@@ -183,6 +183,7 @@ The data come from Blackwell (2013): 114 US election races from 2000-2006, 5-wee
 
 **Three time periods** (Table 7, p. 1064): Under $`\bar{r} = (0,0,0)`$, SEAVE again shows lower corrected SE (0.946) vs MLE (9.695) and CBPS (34.58). Under this regime, "the proposed SEAVE method shows relatively lower corrected standard error" (p. 1064). CBPS provides propensity score estimates close to one with three time periods, "which leads to extreme target estimates and standard errors" (Remark 4, p. 1064).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The paper's own stated limitations (Section 8, p. 1065):
@@ -200,8 +201,8 @@ The paper's own stated limitations (Section 8, p. 1065):
 ## Connections
 
 - Methodology: [ip-weighting](../methods/ip-weighting.md) -- the core method this paper improves upon
-- Methodology: marginal-structural-models -- Section 6 extends SEAVE to MSM coefficient estimation
-- Methodology: propensity-score -- SEAVE proposes a new way to estimate the propensity score nuisance parameters
+- Methodology: [marginal-structural-models](../methods/marginal-structural-models.md) -- Section 6 extends SEAVE to MSM coefficient estimation
+- Methodology: [propensity-score](../methods/propensity-score.md) -- SEAVE proposes a new way to estimate the propensity score nuisance parameters
 - Assumption: [conditional-exchangeability](../assumptions/conditional-exchangeability.md) -- underlying no-unmeasured-confounding assumption
 - Assumption: [positivity](../assumptions/positivity.md) -- propensity scores bounded away from 0 and 1
 - Assumption: [consistency](../assumptions/consistency.md) -- implicit in the potential outcomes framework used
@@ -214,7 +215,7 @@ The paper's own stated limitations (Section 8, p. 1065):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** -- This paper carefully distinguishes between the estimand (the counterfactual mean $`\phi = E(Y^{\bar{r}})`$ or MSM coefficients $`\rho`$), the estimators (Horvitz-Thompson IPW, sample-bounded IPW, AIPW), and the nuisance parameter estimation method (MLE, CBPS, SEAVE) that indexes the weights. A key contribution is showing that the *nuisance parameter estimation method* (not the estimator formula itself) dramatically affects the performance of the estimator. The paper's title feature -- estimand-adaptivity -- means the nuisance parameter estimating equations change depending on which estimand is targeted.
 
@@ -234,10 +235,6 @@ Related distinctions:
 
 > "The proposed approach may therefore not be flexible in problems where the number of time periods is large or there are many confounders in the study." (p. 1065)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How does SEAVE perform with continuous treatments rather than binary? The paper restricts to binary treatment at each time point -- extending to continuous or multi-valued treatments would require different calibration equations.
@@ -249,6 +246,10 @@ Related distinctions:
 4. What is the practical guidance for choosing between SEAVE and KOW (Kallus & Santacatterina, 2018) in longitudinal settings? Both target weight stability but through different mechanisms (parametric calibration vs kernel-based optimization).
 
 5. How does SEAVE interact with weight truncation or trimming strategies commonly used in applied work to handle extreme weights? Are these strategies redundant when SEAVE is used, or complementary?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -3,13 +3,13 @@ title: "What If — Chapter 3: Observational studies"
 type: source
 tags: [textbook, hernan-robins, what-if, ch3, observational, exchangeability, positivity, consistency, identifiability, TTE]
 created: 2026-05-12
-last_updated: 2026-11-07
+last_updated: 2026-12-14
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
 audited_by: fable5-reverify-v1
-cross_model_verified_by: codex(gpt-6.1-sol)
-cross_model_verified_on: 2026-11-07
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-14
 sources: [hernan2020causalinferencewhat]
 citation_key: hernan2020causalinferencewhat
 study_design: textbook-chapter
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "27-46"
 chapter_pdf_pages: "36-55"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-07 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-14 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -57,13 +57,13 @@ For a textbook chapter, this section captures the conceptual apparatus.
 
 The chapter states that these conditions are "often heroic, which explains why causal inferences from observational studies are viewed with suspicion" (p.28). When the analogy with conditional randomization breaks down, the chapter points to instrumental variable methods (Ch 16) as a different identifiability route.
 
-**Exchangeability in observational studies (§3.2)** — extends the conditional-exchangeability statement $`Y^a \perp\!\!\!\perp A | L`$ from Ch 2 to the observational setting. Critically, **conditional exchangeability cannot be empirically verified**: the chapter's sidebar (p.31) gives the operational reason — "To verify conditional exchangeability, one needs to confirm that $`\Pr[Y^a = 1|A = a, L = l] = \Pr[Y^a = 1|A \neq a, L = l]`$. But this is logically impossible because, for individuals who do not receive treatment $`a`$ ($`A \neq a`$) the value of $`Y^a`$ is unknown and so the right hand side cannot be empirically evaluated." The chapter uses an unmeasured-smoker example ($`U = 1`$ vs $`U = 0`$ within stratum $`L = 1`$) to show how conditional exchangeability can fail despite measurement of $`L`$.
+**Exchangeability in observational studies (§3.2)** — extends the conditional-exchangeability statement $`Y^a \perp\!\!\!\perp A | L`$ from Ch 2 to the observational setting. Critically, **conditional exchangeability cannot be empirically verified**: the chapter's sidebar (p.31) gives the operational reason — "To verify conditional exchangeability, one needs to confirm that $`\Pr[Y^a = 1|A = a, L = l] = \Pr[Y^a = 1|A \neq a, L = l]`$. But this is logically impossible because, for individuals who do not receive treatment $`a`$ ($`A \neq a`$) the value of $`Y^a`$ is unknown and so the right hand side cannot be empirically evaluated." The chapter uses an unmeasured-smoker example ($`U = 1`$ vs $`U = 0`$ within stratum $`L = 1`$) to show how conditional exchangeability can fail despite measurement of $`L`$: in the example, doctors prefer to transplant hearts into nonsmokers, and smoking is an important outcome predictor (p.30). The chapter states the general condition: conditional exchangeability given $`L`$ will not hold if there exist unmeasured independent predictors $`U`$ of the outcome such that the probability of receiving treatment $`A`$ depends on $`U`$ within strata of $`L`$ (p.31).
 
 **Positivity (§3.3, Technical Point 3.1)** — formally $`\Pr[A = a | L = l] > 0`$ for all $`l`$ with $`\Pr[L = l] \neq 0`$ in the population of interest. Sometimes called the **experimental treatment assumption**. Two scope refinements: (a) positivity is needed only for $`l`$ values that occur in the population of interest (one need not require positivity in $`L = 0`$ if the analysis is restricted to $`L = 1`$); (b) positivity is needed only for $`L`$ variables required for exchangeability — "having blue eyes" is not an independent predictor of the outcome $`Y`$ conditional on $`L`$ and $`A`$, and was not even used to assign treatment, so positivity need not hold for it (p.32). Technical Point 3.1 explains the asymmetric behavior of standardization vs IP weighting under positivity failure: the standardized mean is **undefined** when $`\Pr[A = a | L = l] = 0`$ for some $`l`$ with $`\Pr[L = l] \neq 0`$; the IP weighted mean $`E[I(A=a)Y/f(A|L)]`$ is **always defined** (denominator $`f[A|L]`$ is never zero) but is a **biased estimate** of $`E[Y^a]`$ even under exchangeability when positivity fails. Under exchangeability the IPW expression equals $`E[Y^a | L \in Q(a)] \Pr[L \in Q(a)]`$, where $`Q(a) = \{l : \Pr(A=a|L=l) > 0\}`$. The IPW contrast under binary $`A`$ with positivity failure is "a contrast between two different groups" and has no causal interpretation.
 
 **Consistency, part 1: well-defined interventions (§3.4)** — counterfactual $`Y^a`$ is well-defined when $`a`$ corresponds to a well-defined intervention. The chapter contrasts two heart-transplant experiments: a **precisely specified** experiment (specifying $`a_0 = 1`$ assignment + $`a_1, a_2, a_3`$ pre-operative, anesthesia, surgical-technique components) versus a **pragmatic** trial (specifying only $`a_0 = 1`$ and observing whatever unfolds — "the values of $`a_1, a_2, a_3`$ for each individual assigned to heart transplant are not specified in advance, but rather they will be the values that naturally occur in the healthcare system"). Both yield well-defined counterfactuals, but the corresponding causal effects $`\Pr[Y^{a=1}=1] - \Pr[Y^{a=0}=1]`$ generally differ, and the first may be less difficult to transport to other populations. **Perfect specification is not generally possible**; "sufficiently well-defined" is the operational standard, decided by expert agreement at a given time in history. Holland's (1986) slogan "no causation without manipulation" is cited; the chapter softens it by noting that sufficiently well-defined interventions need not be currently feasible (genetic-variant effects were considered well-defined before gene-editing technology existed).
 
-**DNDE interventions for non-intervention variables (§3.4 end + §3.6 + Technical Point 3.3)** — for variables $`A`$ that do not correspond to interventions someone could implement (genotype, blood pressure, socioeconomic status), the chapter proposes that $`Y^a`$ is well-defined if there exists some intervention $`X`$ — possibly yet to be discovered — that changes $`A`$ to $`a`$ without directly affecting $`Y`$ except through $`A`$. Formally: $`Y^a`$ and $`Y^{x,a}`$ are well-defined and equal. Experts may accept DNDE interventions for blood-pressure-on-stroke (various antihypertensive medications might qualify as $`X`$; diet and exercise do not because they have other pathways to stroke) but reject them for socioeconomic-status-on-myocardial-infarction. Technical Point 3.3 elaborates a sub-population restriction: for an individual-specific maximum dose $`D^r_{\text{max}}`$ of antihypertensive $`r`$, $`Y^a`$ may be well-defined only for $`a > A^*_{\text{min}} = \min_r A^{r,D^r_{\text{max}}}`$, and the conditional average causal effect $`E[Y^a - Y^{a'} | \min(a, a') > A^*_{\text{min}}]`$ is well-defined but not identifiable from observed data.
+**DNDE interventions for non-intervention variables (§3.4 end + §3.6 + Technical Point 3.3)** — for variables $`A`$ that do not correspond to interventions that someone actually implemented (genotype, blood pressure, socioeconomic status), the chapter proposes that $`Y^a`$ is well-defined if there exists some intervention $`X`$ — possibly yet to be discovered — that changes $`A`$ to $`a`$ without directly affecting $`Y`$ except through $`A`$. Formally: $`Y^a`$ and $`Y^{x,a}`$ are well-defined and equal. Experts may accept DNDE interventions for blood-pressure-on-stroke (various antihypertensive medications might qualify as $`X`$; diet and exercise do not because they have other pathways to stroke) but reject them for socioeconomic-status-on-myocardial-infarction. Technical Point 3.3 elaborates a sub-population restriction: for an individual-specific maximum dose $`D^r_{\text{max}}`$ of antihypertensive $`r`$, $`Y^a`$ may be well-defined only for $`a > A^*_{\text{min}} = \min_r A^{r,D^r_{\text{max}}}`$, and the conditional average causal effect $`E[Y^a - Y^{a'} | \min(a, a') > A^*_{\text{min}}]`$ is well-defined but not identifiable from observed data.
 
 **Consistency, part 2: linkage to observed data (§3.5)** — the equality sign in $`Y^a = Y`$ for individuals with $`A = a`$. When the intervention was actually implemented (RCT or observational study where $`A`$ corresponds to a real-world implementation), the linkage is uncontroversial. When the well-defined intervention $`a`$ is precisely specified but the data only record an indicator $`B`$ of whether some-version-of-the-intervention was received, $`Y^{a=1}`$ for an individual with $`B = 1`$ is not necessarily equal to the observed $`Y`$. The chapter recommends using **different letters for the well-defined intervention $`a`$ and the observed variable $`B`$** when these may diverge — using the same letter is reserved for cases in which $`A = a`$ corresponds to the well-defined intervention $`a`$. "The problem of having a well-defined intervention $`a`$ but not having anyone in the population with $`A = a`$ can be viewed as an extreme form of non-positivity."
 
@@ -123,13 +123,13 @@ A textbook chapter has no original empirical results in the methods-paper sense;
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 3.1 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3.1
-*Figure 3.1. Source: Hernán & Robins (2020), What If Ch3 Observational Studies, p.33.*
+*Figure 3.1. Source: Hernán & Robins (2020), What If Ch3 Observational Studies, p.33.* (figure not shown)
 
 ### Table 3.1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Table 3.1
-*Table 3.1. Source: Hernán & Robins (2020), What If Ch3 Observational Studies, p.28.*
+*Table 3.1. Source: Hernán & Robins (2020), What If Ch3 Observational Studies, p.28.* (figure not shown)
 
 ## Limitations
 
@@ -169,7 +169,7 @@ Forward-references in prose (target pages not yet ingested):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 1 (Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin))** — Ch 3 §3.2 develops the Hernán-Robins side, formalizing it as $`Y^a \perp\!\!\!\perp A | L`$ in the observational setting. The chapter's sidebar (p.28) explicitly bridges to the Rubin terminology by attributing "weak ignorability" (exchangeability + positivity) and "strong ignorability" (full exchangeability + positivity) to Rosenbaum and Rubin (1983). The vault aliases the two sides to the same canonical page (`wiki/assumptions/conditional-exchangeability.md` — future, see Connections).
 - **Disambig row 7 (Confounding vs Selection bias)** — Ch 3 §3.2 introduces "independent outcome predictors" and forward-references Ch 7 ("In Chapter 7, we will refer to these type of outcome predictors as confounders"). Selection bias is not discussed in Ch 3; this chapter contributes the **confounding** half of the dichotomy.
@@ -194,6 +194,8 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "When analyzing an observational study under conditional exchangeability, we must hope that our expert knowledge guides us correctly to collect enough data so that the assumption is at least approximately true." (p.31)
 
+> "Investigators can use their expert knowledge to enhance the plausibility of the conditional exchangeability assumption. They can measure many relevant variables $`L`$ (e.g., determinants of the treatment that are also independent outcome predictors), rather than only one variable as in Table 3.1, and then assume that conditional exchangeability is approximately true within the strata defined by the combination of all those variables $`L`$." (p.31)
+
 > "[N]o matter how many variables are included in $`L`$, there is no way to test that the assumption is correct, which makes causal inference from observational data a risky task." (p.31)
 
 > "A difference between the conditions of exchangeability and positivity is that positivity can sometimes be empirically verified (see Chapter 12)." (p.32)
@@ -208,10 +210,6 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "Anchoring the observational analysis to a target trial makes the causal inference more relevant for decision makers—policy makers, clinicians, regulators, you—by helping them recognize data analyses that imply extreme or impossible interventions." (pp.43–44)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Operational rule for "sufficiently well-defined" interventions**: §3.4 explicitly punts to "expert agreement at a particular time in history" without giving any procedural test. In practice, when does a research team know that the consistency-as-well-defined-intervention condition has been met for a given $`a`$? Is there a publication-protocol checklist or peer-review heuristic the chapter alludes to but doesn't formalize? (Cross-check Ch 22 target-trial protocol; possibly resolved there.)
@@ -221,6 +219,10 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 - **Target trial scaling-up limit**: Fine Point 3.7 acknowledges observational data may be inadequate for system-redesign interventions but does not propose alternative identification routes. What identification frameworks (e.g., transport / mediation / structural-causal-model-based extrapolation) are available when the target trial's intervention requires structural change the observational data cannot characterize? (Cross-check Ch 22 + Hernán et al. 2025; possibly Ch 19/20 time-varying-treatment chapters.)
 - **Crossover assumption (no carryover) in non-pharmacological treatments**: Fine Point 3.2 declares no-carryover implausible for the book's typical treatments (heart transplant, sustained therapy). When is it tenable? Behavioral / digital interventions with washout periods? (Forward-references to Ch 14 g-estimation may matter.)
 - **One-step-ahead counterfactual machinery applicability**: Technical Point 3.2's recursive substitution is presented in a single-time-point setting but explicitly generalizes to multi-step. The page should track whether this machinery becomes load-bearing in Ch 19–21 (time-varying treatments) — note for re-visit at those ingests.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

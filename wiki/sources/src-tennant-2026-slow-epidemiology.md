@@ -38,6 +38,7 @@ The example on p. 1 concerns the causal reasoning needed to decide whether candi
 - **Cognitive offloading (p. 1).** The authors warn that scientists relegated to checking outputs can lose engagement with the details. They view the work of formulating questions, designing studies, analysing data, and writing manuscripts as part of developing the expertise required for higher-level reasoning.
 - **Slow epidemiology (pp. 1–2).** The authors call for raising research standards amid concerns about derivative and fraudulent work. They propose clearer questions, more rigorous designs, more transparent reporting, and more thorough sensitivity analyses. They say that a rigorous target emulation typically takes 12–24 months in their experience, depending on the data, question, and team expertise (p. 2).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 The letter offers an argument and illustrative examples. Its 12–24-month range reflects the authors' experience (p. 2). The disclosures identify Tennant as a director of Causal Thinking Ltd and note that he may benefit from work emphasizing the value of causal inference methods (p. 2, Conflicts of interest).
 
@@ -52,10 +53,20 @@ The letter offers an argument and illustrative examples. Its 12–24-month range
 ## Quotes
 > "a rigorous target emulation typically takes 12–24 months" (p. 2)
 
-## Personal Notes
-
 ## Open Questions
 - Which uses of AI support epidemiologists while keeping them involved in question formulation, design, analysis, and writing?
 - Which measures would capture research quality and development of expertise when assessing workflow changes?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+1. Source-grounding: yes
+2. Out-of-source: yes
+3. Term-drift: yes
+4. Common confusions: yes
+5. Quantitative fidelity: yes
+6. Negation & qualification fidelity: yes
+7. Causal vs associational language: yes
+8. Absence of cross-page conflict: yes
+-->

@@ -122,10 +122,13 @@ The naive and CCW estimates "pointed in opposite directions, illustrating how im
 ## Figures
 
 ### Figure 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/lin-2026-clone-censor-weight-hpv-vaccination/raw/fig-01-page-3.png)
+
 *Figure 1: Overview of the clone-censor-weight framework in a retrospective TTE comparing HPV vaccination strategies. (Panels, read from the image: "Step 1: Building Cohorts", "Step 2: Cloning & Censoring" with "Arm 1: Partial" and "Arm 2: Complete", "Step 3: Weighting" with the stabilized IPCW formula, and "Step 4: Statistical Inference Procedure", which ends "Estimate model-based per-protocol contrast".) Source: Lin, Li, Huang, Chen, Gui and Guo (2026), medRxiv preprint version 3, p. 3.*
 
+*Figure from Lin et al. (2026), [original source](https://doi.org/10.64898/2026.04.21.26351413). Reproduced under CC BY-NC-ND 4.0.*
 
+<!-- Docling ground truth (raw/) holds this one figure. Docling also detected 1 table, not copied to the manifest (wrapper v0.7 limitation); Table 1 (p. 5) is transcribed under ## Results. The Multimedia Appendix items the paper cites (Table S1, the target trial protocol; Figure S1, the Kaplan-Meier curves) are not in the PDF and medRxiv offered no supplementary files on 2026-11-14, so they are not in raw/. -->
 
 ## Limitations
 - **Preprint, not peer-reviewed** — the footer states that the preprint "reports new research that has not been certified by peer review and should not be used to guide clinical practice."
@@ -164,20 +167,20 @@ The naive and CCW estimates "pointed in opposite directions, illustrating how im
 
 > "Flexible models do not replace careful TTE design, weight diagnostics, or sensitivity analyses." (p. 6)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The unclustered CI for the stabilized-IPCW CCW estimate (0.44, 0.18-1.04) crosses 1, whereas the individual-clustered sandwich CI (0.44, 0.33-0.57) and the bootstrap CI (0.44, 0.34-0.62) exclude it; the paper reports that the clustered interval was "narrower" (p. 4). Why is the dependence-aware interval narrower rather than wider here, and how should that bear on the substantive conclusion?
 - The RF sensitivity analysis gives HRs from 0.11 (minimum leaf size 20) to 0.42 (leaf size 200). How should the tuning parameter be chosen in advance so that flexible censoring-model estimation does not itself drive the estimate?
 - The complete protocol (Multimedia Appendix Table S1), including the dosing-interval criteria and the covariates of the censoring models, and the Kaplan-Meier curves (Multimedia Appendix Figure S1) are not in the PDF and were not offered on medRxiv's supplementary-material page for version 3 on 2026-11-14. Where is the appendix available?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
 
 - 2026-07-03 — [hardening-sweep] W2 Tier-A (ADR-0009, audit-only). 1 CONFIRMED section-xref/attribution fix: `## Methods` "seven … components, as specified by the authors (Table 4)" → "as mapped from the authors' protocol (Table 4 and the §4 analysis text)" — Table 4 (p.15) lists nine components (Aim / Eligibility Criteria / Time Zero / Follow-up & Grace Periods / Treatment Strategies / Assignment Framework / Outcomes / Causal Contrast / Censoring Rules) and no "Analysis plan" row; the seven-component structure is the canonical Hernán-Robins scaffold and the analysis-plan element is drawn from §4, not Table 4. (F1 quote-start-capitalisation candidate refuted as standard convention.) Page stays `ai-verified`; queued stale-reverify. Report `_meta/audit-reports/2026-07-03-hardening-sweep-w2-tierA.md`.
 - 2026-11-14 [reverse-transition cross-verified→audit-passed]: the source changed version. The page had been cross-verified (2026-11-10) against version 2 of the preprint (posted April 23, 2026), while the DOI now serves version 3 (posted July 19, 2026). The owner ruled on 2026-11-14 to rewrite this page to version 3 under the same path and citation key ("原页改写为 v3 (Recommended)"; English: "rewrite the original page to version 3 (Recommended)"). The cross-model verification does not cover the rewritten content, so `cross_model_verified_by` / `cross_model_verified_on` are removed.
-- 2026-11-14 [reverse-transition audit-passed→draft]: same cause. The page was rebuilt from version 3 alone (worker causal-inference-wiki-1335-w17, run 20261111-172456-1335), so the 2026-07-01 audit no longer applies; `audit_scope` / `audited_on` / `audited_by` are removed, and the page is queued for a first audit of the new content. Version 2 is kept as `raw/papers/Lin - 2026 - clone-censor-weight method for HPV vaccination TTE - v2.pdf`.
+- 2026-11-14 [reverse-transition audit-passed→draft]: same cause. The page was rebuilt from version 3 alone, so the 2026-07-01 audit no longer applies; `audit_scope` / `audited_on` / `audited_by` are removed, and the page is queued for a first audit of the new content. Version 2 is kept as `raw/papers/Lin - 2026 - clone-censor-weight method for HPV vaccination TTE - v2.pdf`.
 
 </details>
 

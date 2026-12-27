@@ -127,10 +127,13 @@ Strata are by diagnosis at treatment initiation (randomisation). The authors des
 ## Figures
 
 ### Fig. 1 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/atkinson-2026-labetalol-nifedipine-pregnancy-australia/raw/fig-03-page-5.png)
+
 *Fig. 1: Flowchart of participants. (Boxes transcribed from the page-5 render:) All pregnancy episodes in Victoria, Australia between 2009 - 2020 (n= 888,185) → total with diagnosed hypertensive disorder of pregnancy (n= 101,568) → exclusions (n=95,996: no recorded antihypertensive prescription n=91,913; prescribed other antihypertensive n=4,083) → population exposed to labetalol or nifedipine (n= 9,655) → exclusions (n=2,239: exposed <11 weeks' or ≥37 weeks' gestation n=2,219; missing data n=20) → population for analysis (n= 7,416) → randomised to labetalol (n=6,745) and to nifedipine (n=671). Source: Atkinson, Lindquist, Tong, Hiscock, Forsythe, Gordon, Walker, Chua, Cluver, Myers and Hastie (2026), eClinicalMedicine 96:104002, p. 5.*
 
+*Figure from Atkinson et al. (2026), [original source](https://doi.org/10.1016/j.eclinm.2026.104002). Reproduced under CC BY 4.0.*
 
+<!-- Docling ground truth (raw/) also holds 2 page-1 graphics, fig-01-page-1.png (the "Check for updates" badge) and fig-02-page-1.png (the "open access" badge), both label-less and non-substantive, preserved in raw/ for audit but excluded from this view. Docling also detected 6 tables, not copied to the manifest (wrapper v0.7 limitation); Tables 3 and 5 and part of Table 4 are transcribed under ## Results from the page renders. -->
 
 ### Supplementary materials
 *Two supplements fold here per Convention 11 (not separate pages). Supplement 1, "Supplementary Methods" (`- Suppl (methods).docx`): the prespecified analysis plan, causal assumptions, DAGs, covariate-balance diagnostics, and the missing-data, imputation and bootstrapping approach, as the main text describes it. Supplement 2, the supplementary tables (`- Suppl (tables).docx`): Table S1 complete case sensitivity analysis; S2 per-protocol sensitivity analysis, excluding women who changed antihypertensive agent; S3 stratified by timing of randomisation; S4 stratified by timing of birth (neonatal outcomes); S5 adjusting for year of delivery; S6 excluding women with asthma; S7 restricting to first pregnancy episode per woman; S8 propensity score matching; S9 definitions used for primary and secondary outcomes; S10 E-values for point estimates and the 95% confidence limit closest to the null for the RRs and RDs of statistically significant primary and secondary outcomes. These titles and scopes are from the .docx supplements as read at ingest; the cross-model gate had no supplement extract and did not cover them.*
@@ -196,15 +199,39 @@ Not stated by the authors (vault reading):
 
 > "Future clinical trials are required to validate these findings." (p. 1, Summary, Interpretation)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - 23.3% of included women were already taking an antihypertensive before first dispensation of a study drug (p. 7); the paper does not report results restricted to new users. How would a new-user restriction, as in Leonard 2025, change the comparison?
 - The per-protocol sensitivity analysis is defined by excluding women who changed agent (Table S2 title); the main text does not describe weighting for post-baseline deviation, so it is open how this analysis relates to a per-protocol effect in the target-trial sense.
 - The maternal composite risk ratio differs by timing of first exposure (aRR 0.95 at 11+0 to 19+6 weeks, 1.57 at 20+0 to 27+6, 1.19 at 28+0 to 36+6); the paper does not discuss this pattern further.
 
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 
+<!-- Tier-1 8Q light review (per CLAUDE.md §Workflow rules) -->
+<!--
+Q1 Source-grounding: YES. Every claim traces to atkinson2026comparisonsafetyoral (sole source). Connections to other vault pages state only what those pages or this paper's reference list support.
+
+Q2 Out-of-source: YES. No external knowledge introduced. The paradigm/estimand mapping is labelled as the vault's classification; the arithmetic checks under Limitations are computed from printed numbers and labelled as such.
+
+Q3 Term-drift: YES. "Target trial emulation", "intention-to-treat", "per-protocol", "inverse probability weighting", "doubly robust", "E-value" used per vault conventions; the paper's own use of "selection bias" for treatment channelling is flagged in Common confusions rather than adopted.
+
+Q4 Common confusions: YES. ITT vs per-protocol (TTE), Confounding vs Selection bias, and ATE vs ITT label addressed (source page: row citations not required).
+
+Q5 Quantitative fidelity: YES. Tables 3 and 5 and the Table 4 maternal components transcribed from the page renders (pp. 8-9), since the text layer misaligns table columns; Fig. 1 counts from the page-5 render; prose numbers from the text layer. Source-internal inconsistencies recorded as printed, not corrected.
+
+Q6 Negation & qualification fidelity: YES. "may have a better safety profile", "no difference", "remained similar", "Future clinical trials are required" preserved.
+
+Q7 Causal vs associational language: YES. Results are reported, as the paper reports them, as associations ("associated with"); the paper frames its design causally (ATE, potential outcomes) and the page keeps both registers without upgrading result statements.
+
+Q8 Cross-page conflict: NO conflict with a canonical page (no canonical page covers this comparison). Compared with src-leonard-2025-labetalol-nifedipine-pregnancy (cross-verified, same drug pair, different study): different population (chronic hypertension only, U.S. claims, new users initiating in the first 20 weeks, versus all hypertensive disorders, Victoria, 11+0 to 36+6 weeks, prior users allowed) and different results (Leonard: composite RR 1.03, medically indicated preterm birth RR 1.00; Atkinson: maternal composite aRR 1.33, iatrogenic preterm birth aRR 1.26). Treated as a faithful source difference; neither page rewritten. Atkinson's own description of Leonard (N = 6724, no difference in examined outcomes) is consistent with the Leonard page.
+
+RESULT: 8/8 pass. No flags.
+
+MANTRA DISPOSITION:
+- paradigm: Robins. Candidates Robins / Rubin / hybrid; the paper does not self-classify (potential outcomes framework for the ATE, DAGs for covariates, TTE design with IPW-based estimation). Filed with the vault's applied-TTE convention and hedged in ## Identification. no-downgrade: a filing label; the page's described design, estimand, assumptions and results are unchanged if it is wrong.
+- estimand: ITT. The paper labels its estimand ATE (Table 1, p. 5) under an intention-to-treat primary analysis; per-protocol is a sensitivity analysis, not co-primary. Hedged in ## Identification. no-downgrade: both labels are the paper's own words for the same primary contrast, so a reader would not misread the analysis.
+- Negative assertion "the main text does not name the assumptions individually": scope = full main text read (pp. 1-12 text layer); Supplement 1 not read, and the page says so.
+-->

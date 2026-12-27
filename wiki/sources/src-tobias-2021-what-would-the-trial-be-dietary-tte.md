@@ -58,6 +58,7 @@ The substantive content is the editorial's appraisal and recommendations:
 - **Track record of TTE:** while only sparsely implemented for dietary exposures so far (the two prior dietary applications the editorial cites being Lajous et al. 2013 on fish consumption and coronary heart disease, and Danaei et al. 2013 on hypothetical midlife interventions and type 2 diabetes), the target trial framework has been "extensively applied and validated" in comparative-effectiveness realms — pharmacoepidemiology, HIV, cancer screening, and (more recently) COVID-19 vaccination.
 - **Recommendations:** (1) accompany dietary TTE uptake "with rigorous performance evaluation," benchmarking against real-world RCTs; (2) treat observational emulations as feeding an **"observational-to-RCT pipeline,"** short-listing the most promising and feasible dietary interventions; (3) use the framework, paired with controlled eligibility criteria, to identify **precision-nutrition** priorities; and (4) at minimum, use it as a discipline to **define precise causal questions** enabling direct observational-vs-RCT comparison. The overall stance: invest in (rather than withdraw from) nutrition observational research, since longitudinal cohorts offer flexibility, cost-efficiency, and long follow-up RCTs rarely match.
 
+<!-- no figures extracted; this is a text-only Editorial (0 own figure/table labels; the single "Table 2" reference points to Chiu et al.'s article, not this editorial). -->
 ## Limitations
 The editorial flags scope caveats (its own and the approach's):
 
@@ -72,7 +73,7 @@ The editorial flags scope caveats (its own and the approach's):
 - [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) (uses) — inverse-probability/marginal-structural handling of time-varying confounding (nonadherence + loss to follow-up over 20 years).
 - [src-pearce-2023-tte-gold-standard-observational-studies](src-pearce-2023-tte-gold-standard-observational-studies.md) — the Group B **critical counterpoint**: Pearce & Vandenbroucke caution against treating TTE as the universal gold standard; this editorial is the favourable, application-forward view in nutrition. Read as a proponent ↔ critic pair.
 - [src-cashin-2025-target-statement-transparent-reporting-tte](src-cashin-2025-target-statement-transparent-reporting-tte.md) · [src-hansford-2026-design-related-biases-target-trial-framework](src-hansford-2026-design-related-biases-target-trial-framework.md) — the reporting-guideline and design-bias siblings; this editorial supplies the nutrition-domain motivation.
-- nutritional-epidemiology · [per-protocol](../estimands/per-protocol.md) · benchmarking-observational-vs-rct — *forward-refs* (⚠ MVI-advisory; analytic buckets not yet populated).
+- nutritional-epidemiology · [per-protocol](../estimands/per-protocol.md) · [tte-rct-benchmarking-and-concordance](../syntheses/tte-rct-benchmarking-and-concordance.md) — *forward-refs* in part (⚠ MVI-advisory; no page yet for nutritional epidemiology).
 
 ## Common confusions
 - **ITT vs Per-protocol** (Disambiguation Dictionary) — the editorial centres on a **per-protocol** estimand: the effect of *sustained adherence* to the AHA 2020 diet goals (vs no intervention), explicitly comparing it to "the per protocol analysis that might have been conducted with the real-world RCT data." This is the adherence-adjusted effect that requires modelling nonadherence and loss to follow-up, distinct from an intention-to-treat (assignment) effect.
@@ -85,13 +86,13 @@ The editorial flags scope caveats (its own and the approach's):
 
 > "Going forward, when appropriate, we encourage nutritional epidemiologists to begin formulating their hypotheses by asking, 'What would the trial be?'" (p. 417)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The editorial points to **benchmarking** observational emulations against real-world RCTs (Dahabreh, Robins & Hernán 2020, ref 11) as the validity check — a natural future ingest to anchor a `benchmarking-observational-vs-rct` page.
 - **Chiu et al. (2021)** — the empirical study this editorial accompanies (AHA-2020-diet emulation, *AJCN* 114(2):690-703) — is the obvious paired ingest to give the headline 0.4%–3.9% / 165,411-participant estimate its primary source.
 - The **"observational-to-RCT pipeline"** and **precision-nutrition** framings are forward-looking programmatic ideas, not methods — worth a concept note if the vault expands into nutritional-epidemiology applications.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

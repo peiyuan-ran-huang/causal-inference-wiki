@@ -10,7 +10,7 @@ tags:
   - linear-regression
   - epidemiology
 created: 2026-07-01
-last_updated: 2026-07-01
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - hutcheon2010randommeasurementerror
@@ -23,7 +23,7 @@ audited_by: confirming-CI-audit-opus
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-07-01
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bmj.c2289](https://doi.org/10.1136/bmj.c2289)
 
@@ -90,6 +90,28 @@ The impact is not restricted to continuous outcomes — it also occurs for binar
 - Random measurement error in the **exposure (X)** variable will bias the regression coefficient (slope) towards the null (regression dilution bias, attenuation).
 - Random measurement error in the **outcome (Y)** variable will have minimal effect on the regression coefficient, but will decrease the precision of the estimate (increase the standard error).
 
+## Figures
+
+### Figure 1 (web print, p. 3)
+![Figure 1](../source-figures/hutcheon-2010-random-measurement-error-regression-dilution/curated/fig-01-page-3.png)
+
+*Figure 1. Effect of random measurement error on relation between systolic blood pressure (exposure) and left ventricular mass index (LVMI) (outcome).*
+
+*Figure from Hutcheon et al. (2010), [original source](https://doi.org/10.1136/bmj.c2289). © its authors or publisher; not covered by this repository's licence.*
+
+<!-- Figure 1 (multi-panel: (a) "No error" scatter with fitted line, β 1.00 (SE 0.00); (b) "Random error on X" ±10 mm Hg [β 0.71 (SE 0.31)] and ±20 mm Hg [β 0.38 (SE 0.34)], showing progressive flattening of the fitted line vs the true line; (c) "Random error on Y" ±10 g/m² [β 1.00 (SE 0.45)] and ±20 g/m² [β 1.00 (SE 0.89)], showing increased vertical scatter but unchanged slope). The key numeric values (β and SE for every panel, X-axis ranges) are transcribed verbatim into ## Results above. -->
+
+### Figure 2 (web print, p. 4)
+![Figure 2](../source-figures/hutcheon-2010-random-measurement-error-regression-dilution/curated/fig-02-page-4.png)
+
+*Figure 2. Degree of bias in a regression slope in the presence of random measurement error in the exposure variable (X)*
+
+*Figure from Hutcheon et al. (2010), [original source](https://doi.org/10.1136/bmj.c2289). © its authors or publisher; not covered by this repository's licence.*
+
+<!-- Figure 2 (schematic of the attenuation formula: b* = b × variance(X)/variance(X*) = b × variance(true X)/[variance(true X) + variance(random error)] = b × variance in true X / variance in observed values, annotated "Observed slope", "True slope", "Variance you would like to measure", "Variance you actually measure"). The formula is transcribed verbatim into ## Results above. -->
+
+<!-- Unnumbered table ("Values of exposure variable systolic blood pressure and outcome variable LVMI with different degrees of random measurement error", sections a/b/c) is referenced in the source but rendered only as "View popup / View inline" links in this web-print PDF; its individual cell values were not available in the extracted pages. The derived slope/SE values (which the table underlies) are captured from the Figure 1 panels in ## Results. -->
+
 ## Limitations
 The tutorial contains no formal limitations section (a Research Methods & Reporting didactic article). By design it uses a deliberately simplistic hypothetical example of four individuals to isolate the mechanism. The authors' own stated caveats concern the **analysis-stage correction** for regression dilution: such corrections "rely on assumptions that may often not be met and are difficult to verify"; the Intersalt de-attenuation controversy "serves to underline the limitations of addressing measurement error in the analysis stage of a study," because any correlation in the errors between variables "would produce highly inflated estimates"; consequently these corrections "may be better used for exploratory or sensitivity analyses." The paper also explicitly scopes itself to **non-differential** random error, referring differential measurement error to other sources, and recommends the textbook of Carroll et al. for a comprehensive treatment (including measurement error in confounder variables).
 
@@ -110,10 +132,28 @@ The tutorial contains no formal limitations section (a Research Methods & Report
 
 > "Random measurement error in the outcome variable (Y) will have minimal effect on the regression coefficient, but will decrease the precision of the estimate (that is, increase the standard error)." (p. 6 of 11).
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The paper notes that de-attenuation corrections (using the reliability coefficient $`R`$) exist but rely on assumptions that are hard to verify, and that correlated errors can inflate corrected estimates (the Intersalt debate). When is analysis-stage correction for regression dilution appropriate, and when does it risk over-correction — and how does one detect correlation between the errors of two variables in practice?
 - Regression dilution bias is foundational to instrumental-variable and Mendelian randomization reasoning (IV/MR estimators are, under their assumptions, robust to classical random error in the exposure). This paper does not discuss IV or MR; how does its regression / variance account relate to the IV correction of exposure measurement error? *(Cross-reference note by the ingesting agent — not a claim made in the source.)*
 
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+<!--
+Tier 1 light review (2026-07-01):
+Q1 source-grounding: yes — every claim traces to Hutcheon, Chiolero & Hanley 2010 (BMJ 340:c2289); no external sources introduced beyond the paper's own cited examples (which are attributed as the paper attributes them, e.g. HR 1.020 vs 1.035 = their ref 12).
+Q2 out-of-source (no LLM filler): yes, with two explicitly-flagged exceptions confined to ## Connections and ## Open Questions: (a) the Ch9/Ch10 wiki cross-references are framed as wiki relationships, not paper claims; (b) the IV/MR remark in ## Open Questions is explicitly tagged "not a claim made in the source." The estimand/estimator mapping in ## Common confusions is my framing of the paper's own β-vs-β* distinction, labelled as such.
+Q3 term-drift vs Disambiguation Dictionary: yes — "measurement error", "attenuation", "regression dilution bias", "bias towards the null", "confounding", "selection bias" used consistently with the dictionary; kept the paper's own random-vs-systematic distinction.
+Q4 common-confusions cited: yes — TWO real Disambiguation rows cited (Confounding vs Selection bias; Estimand vs Estimator vs Estimate), both genuinely relevant.
+Q5 quantitative fidelity: yes — all numbers verbatim from the rendered PDF page images (the pdftotext text layer was EMPTY — 0 lines — so every value was read from the pg-*.png renders): β 1.00/0.71/0.38 and SE 0.00/0.31/0.34 (X error); β 1.00 with SE 0.45/0.89 (Y error); SBP range 120-160 → 100-170 mm Hg; ±10/±20 mm Hg; ±10/±20 g/m²; ±10-15% ultrasound; up to 60%; HR 1.020 vs 1.035 per unit mm Hg; eight measurements; n/R = 100/0.6 = 167; R = 0.6; slope 0.4 with 95% CI −0.1 to 0.9; four hypothetical individuals. Attenuation formula and equations 1/2 transcribed verbatim.
+Q6 negation/qualification fidelity: yes — "will not minimise", "only make ... more precisely wrong", "minimal effect", "does not average out to zero", "rely on assumptions that may often not be met", "may be better used for exploratory or sensitivity analyses", "non-differential"/"differential" scope restriction preserved.
+Q7 causal vs associational language: yes — the paper predominantly uses "association", "risk factor", "relation between exposure and outcome"; preserved that register. Kept the paper's few stronger phrasings verbatim where present ("underpowered to detect a true effect of an exposure"; "causes an attenuation"). Did not upgrade any "associated with" to causal.
+Q8 cross-page conflict with a canonical page: no — no existing page covers regression dilution / measurement error as its subject; What If Ch9 (measurement bias) is a consistent complementary treatment, not contradicted. No canonical page contradicted (all candidate neighbours are ai-verified, none canonical).
+8/8 pass, 0 blocking; 2 out-of-source items proactively flagged and quarantined to Connections/Open Questions.
+
+Five-question mantra:
+- study_design = methods-paper: mantra-triggered (frontmatter classification). candidates = methods-paper / commentary / observational. authority = the article itself (BMJ "Research Methods & Reporting" section header, p.1). cheap check = read p.1 header + confirm no real-data hypothesis test (the example is four HYPOTHETICAL individuals). independence = the classification rests on the article's own section label + content, independent of the suggested value. confidence = high. It is a didactic methods tutorial, not an opinion/editorial (rules out commentary) and not a real-cohort analysis (rules out observational). Matches the task's suggested value.
+- paradigm: OMITTED. candidates = Rubin / Pearl / Robins / hybrid / (none). The paper is classical regression / measurement-error statistics; it does not self-identify any causal-inference paradigm and makes no counterfactual or DAG argument. Per the mantra (no clean single answer) + Convention 2 (omit uncertain RECOMMENDED fields; paradigm is RECOMMENDED-not-REQUIRED for methods-paper post-MVI) the field is omitted rather than forced.
+- estimand: OMITTED. The paper concerns a regression slope (a measure of association), not any causal estimand in the enum (ATE/ATT/LATE/…). No specific causal-estimand claim is made → omit.
+- No author/school attribution or negative-existence claim requiring separate hedging (the IV/MR relationship is posed as an open question and explicitly tagged non-source, not asserted).
+-->

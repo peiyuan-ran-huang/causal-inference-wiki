@@ -1,0 +1,26 @@
+# Sources that wait for a page. /intake adds entries, /ingest marks them, /erase removes them.
+# You may edit this file by hand; keep the form: each entry starts with "  - " and its other
+# fields stand below it, four spaces in. One value or one [list, on, one, line] per field; a value
+# with a colon and a space in it stands in "quotation marks". A comment on a line of its
+# own stays above the entry that follows it, and goes when that entry is erased; one behind a
+# value is lost when a tool writes the file.
+#
+#   title, authors, year, venue     details as Crossref, PubMed, Europe PMC or arXiv give them
+#   doi, pmid, arxiv_id, url        at least one of these
+#   state                           to-download: you still have to get the file
+#                                   ready: the file is here
+#                                   drafted: it has a page
+#                                   skipped: not wanted; the note says why
+#   file                            where the file is, below raw/
+#   page                            its page, once it is drafted
+#   added, note                     date, and anything worth knowing
+#
+# An entry looks like this (the angle brackets stand for real values):
+#
+#   - title: "<title>"
+#     authors: ["<Surname, Given>", "<Surname, Given>"]
+#     year: <year>
+#     doi: "<doi>"
+#     state: to-download
+#     added: <YYYY-MM-DD>
+queue:

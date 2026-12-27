@@ -15,7 +15,7 @@ tags:
   - g-methods
   - commentary
 created: 2026-06-25
-last_updated: 2026-11-20
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
@@ -30,7 +30,7 @@ doi: 10.1097/EDE.0000000000000564
 paradigm: hybrid
 estimand: [ITT, per-protocol]
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-20 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-20 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000000564](https://doi.org/10.1097/EDE.0000000000000564)
 
@@ -85,6 +85,36 @@ Domain-by-domain (the structure underlying each row):
 
 A structural payoff highlighted in the Discussion: some biases that carry *different* Cochrane labels share *one* structure — "Figures 1B and 4A are essentially the same apart from the time and reason for confounding."
 
+## Figures
+
+### Figure 1 (p. 55)
+![Figure 1](../source-figures/mansournia-2017-biases-randomized-trials/curated/fig-01-page-2.png)
+
+*Figure 1. Cochrane selection bias.*
+
+*Figure from Mansournia et al. (2017), [original source](https://doi.org/10.1097/EDE.0000000000000564). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 2 (p. 57)
+![Figure 2](../source-figures/mansournia-2017-biases-randomized-trials/curated/fig-02-page-4.png)
+
+*Figure 2. Cochrane performance bias.*
+
+*Figure from Mansournia et al. (2017), [original source](https://doi.org/10.1097/EDE.0000000000000564). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 3 (p. 58)
+![Figure 3](../source-figures/mansournia-2017-biases-randomized-trials/curated/fig-03-page-5.png)
+
+*Figure 3. Cochrane detection bias.*
+
+*Figure from Mansournia et al. (2017), [original source](https://doi.org/10.1097/EDE.0000000000000564). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 4 (p. 58)
+![Figure 4](../source-figures/mansournia-2017-biases-randomized-trials/curated/fig-04-page-5.png)
+
+*Figure 4. Cochrane attrition bias.*
+
+*Figure from Mansournia et al. (2017), [original source](https://doi.org/10.1097/EDE.0000000000000564). © its authors or publisher; not covered by this repository's licence.*
+
 ## Limitations
 The authors state their scope and simplifications explicitly:
 
@@ -100,7 +130,7 @@ The authors state their scope and simplifications explicitly:
 - [src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects](src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md) (depends-on) — the DAG apparatus (nodes, arrows, d-separation) the whole paper relies on.
 - [ip-weighting](../methods/ip-weighting.md) (uses) · [src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models](src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models.md) (uses) · [src-hernan-2020-what-if-ch16-instrumental-variable-estimation](src-hernan-2020-what-if-ch16-instrumental-variable-estimation.md) (uses) — the g-methods the paper names as generally needed with time-varying treatments and attrition, and the g-estimation and IV methods it says can sometimes estimate some form of per-protocol effect despite unmeasured confounding in the paper's Fig 1C, D.
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — the ITT-vs-per-protocol distinction carried into observational target-trial emulation; the treatment-assignment vs sustained-adherence contrast is shared.
-- [intention-to-treat](../estimands/intention-to-treat.md) · [per-protocol](../estimands/per-protocol.md) — *forward-refs* (⚠ MVI-advisory; estimand pages not yet populated): the two co-primary estimands this paper is organised around.
+- [intention-to-treat](../estimands/intention-to-treat.md) · [per-protocol](../estimands/per-protocol.md) — the two co-primary estimands this paper is organised around.
 - attrition-bias · adherence — *forward-refs* (⚠ MVI-advisory): the loss-to-follow-up pitfall and the adherence concept that drives the ITT/per-protocol gap.
 
 ## Common confusions
@@ -116,13 +146,13 @@ The authors state their scope and simplifications explicitly:
 
 > "The per-protocol effect, which is not affected by differential implementation of the treatment strategies being compared, may often be the ultimate target." (p. 59)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The authors pose as "an open question ... whether trialists conducting intention-to-treat analyses are really interested in the intention-to-treat effect," suggesting the **per-protocol effect "may often be the ultimate target."** A dedicated per-protocol-estimand page could develop this against the design/analysis implications (adjustment for pre- *and* post-randomization confounding).
 - The paper *names* the g-methods (g-formula, IPW, g-estimation) and IV as the machinery for valid per-protocol estimation under time-varying confounding but does not work an estimation example; the estimation detail lives in the linked What If chapters / methods pages.
 - "Reporting bias" sits outside the causal-diagram framework (nonstructural) — how to integrate selective-reporting / testimation bias with the structural account is left open.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

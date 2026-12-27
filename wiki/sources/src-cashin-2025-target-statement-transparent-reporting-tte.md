@@ -99,6 +99,7 @@ The **glossary (Table 1)** defines terms used across studies emulating a target 
 
 Development metrics: the systematic review identified **44** candidate items; the survey involved **18** experts from **6** countries; the consensus meeting **18** panelists; piloting **n = 108** (13 internal + 95 external). Published in *JAMA* 2025;334(12):1084-1093 (online September 3, 2025).
 
+<!-- no figures extracted; this Special Communication is text-only (0 figure labels in the text layer). The eFigure showing item flow through the 4 development stages lives in the Supplement (out of single-PDF ingest scope). Tables 1 (glossary) and 2 (the 21-item checklist) are transcribed inline in ## Results and ## Identification per the Step 10.0 tables-inline pattern. -->
 ## Limitations
 The authors note the guideline supports comprehensive and clear reporting but **does not describe all settings, methods, and assumptions** that may be required in this evolving field. It focuses on the **most common application** of the target trial framework — emulation of a parallel-group trial with adjustment for confounders — providing the minimum essential items for those studies. It **does not** specifically intend to guide the reporting of target trial emulations that use **instrumental variable estimation or other methods for confounder control** which require additional information. The authors also emphasize that TARGET is a *reporting* tool: it was **not designed to be used as a tool to assess the risk of bias or quality** of a target trial (though improved reporting can facilitate systematic reviewers applying assessment tools such as ROBINS-I), and it should **not** be interpreted as an attempt to prescribe reporting in a rigid format — the order and format for presenting information depend on author preferences and journal style. The authors situate TARGET as built using the target trial framework **alongside the CONSORT and STROBE checklists as a point of departure**, and note the framework's application is **rapidly expanding across study designs, settings, and methods** — anticipating that the guidance will be **updated and extensions developed** as it is applied to new settings.
 
@@ -107,9 +108,9 @@ The authors note the guideline supports comprehensive and clear reporting but **
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — the textbook treatment of TTE; TARGET's glossary explanations are adapted from Hernán & Robins (2020), *What If* (ref 19).
 - [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) — the companion *JAMA* causal-inference framework; TARGET cites Dahabreh & Bibbins-Domingo (2024) as journal recognition of the framework (ref 2).
 - [src-feeney-2026-guiding-causal-inference-research-in-general-medical-journals](src-feeney-2026-guiding-causal-inference-research-in-general-medical-journals.md) — the *BMJ* editorial that endorses TARGET (Cashin et al.) as the consensus-based TTE reporting guideline.
-- [immortal-time-bias](../pitfalls/immortal-time-bias.md) — the design-related bias that TARGET's time-zero alignment guidance (items 6d/7d, 6c/7c) is designed to avoid (forward-ref).
-- [target-trial-emulation](../methods/target-trial-emulation.md) · reporting-guidelines — method + concept the page sits within (forward-refs).
-- [intention-to-treat](../estimands/intention-to-treat.md) · [per-protocol](../estimands/per-protocol.md) — the two causal contrasts TARGET centers on (forward-refs).
+- [immortal-time-bias](../pitfalls/immortal-time-bias.md) — the design-related bias that TARGET's time-zero alignment guidance (items 6d/7d, 6c/7c) is designed to avoid.
+- [target-trial-emulation](../methods/target-trial-emulation.md) · reporting-guidelines — method + concept the page sits within (the concept link is a forward-ref).
+- [intention-to-treat](../estimands/intention-to-treat.md) · [per-protocol](../estimands/per-protocol.md) — the two causal contrasts TARGET centers on.
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) · [positivity](../assumptions/positivity.md) · [consistency](../assumptions/consistency.md) — the identifying assumptions in TARGET's glossary ("sufficiently well-defined treatment strategies" ≈ consistency).
 
 ## Common confusions
@@ -124,14 +125,14 @@ The authors note the guideline supports comprehensive and clear reporting but **
 
 > "The TARGET guideline does not, for example, specifically intend to guide the reporting of target trial emulations that use instrumental variable estimation or other methods for confounder control which require additional information." (p. 1091)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - A separate **"explanation and elaboration"** document — giving the rationale, interpretation, and reporting examples for each item — is referenced as forthcoming; it is a natural future ingest that would complement this page.
 - TARGET's scope is limited to **parallel-group emulation with baseline-confounder adjustment**; reporting of IV-based or other-method emulations is explicitly out of scope, with extensions anticipated as the framework evolves.
 - The Group B sibling **Hansford et al. 2026** ("Identifying and avoiding design related biases ... using the target trial framework", `hansford2026identifyingavoidingdesign`) is the next batch ingest and directly complements TARGET's design-bias guidance; cross-link once that page exists.
 - Reporting templates are available at target-guideline.org; the checklist will be indexed in the EQUATOR Network.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

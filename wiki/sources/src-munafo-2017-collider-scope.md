@@ -65,28 +65,46 @@ The paper does not estimate a causal effect per se; rather, it identifies the co
 Three figures were extracted from the source PDF via `extract-figures.py` (Docling 2.94.0); all three captions auto-matched at Tier 1 and all three images were visually verified against their captions. Two further extracted images were journal furniture (the International Epidemiological Association logo and the Oxford University Press crest) and were dropped during curation (recorded in `manifest.json`). In Figure 1's caption, two PDF-extraction artifacts were restored to the true source glyphs ("¼" → "=" in the reproduced Gage et al. title; "Munafo \`" → "Munafò").
 
 ### Figure 1 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/munafo-2017-collider-scope/raw/fig-01-page-4.png)
+
 *Figure 1. Illustration of collider bias. The basic premise of collider bias is shown. In this example, a bell is sounded whenever either coin come up 'heads'. The result of one coin toss is independent of the other. However, if we hear the bell ring (i.e. we condition on the bell ringing), then if we see a tail on one coin we know there must be a head on the other–the two coin results are no longer independent and a spurious inverse correlation has been induced. Reproduced from Gage SH, Davey Smith G, Ware JJ, Flint J, Munafò MR. G = E: What GWAS can tell us about the environment. PLoS Genet 2016;12: e1005765. Source: Munafo et al. (2018), International Journal of Epidemiology.*
 
+*Figure from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/munafo-2017-collider-scope/raw/fig-02-page-4.png)
+
 *Figure 2. Illustration of selection bias simulation. In the intended study population there is no association between allele score and outcome. Selection into the study (either through voluntary participation at baseline, or attrition over time) induces an association between allele score and outcome (collider bias). Source: Munafo et al. (2018), International Journal of Epidemiology.*
 
+*Figure from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/munafo-2017-collider-scope/raw/fig-03-page-8.png)
+
 *Figure 3. Scenarios where selection bias would occur. A. In truth, the SNP is not causally associated with the outcome; selection will induce an association (which could be positive or negative). B. In truth, the SNP is not causally associated with the outcome; selection will induce an association (which could be positive or negative). C. In truth, the SNP is causally associated with the outcome; selection could make this larger or attenuate it. D. In truth, the SNP is causally associated with the outcome; selection could make this larger or attenuate it. E. In truth, the SNP is causally associated with the outcome; selection will bias this association (which could be positive or negative). F. Note that the association between P and O is biased in the selected sample; however, the association between SNP and O is unbiased in the selected sample. P, Phenotype; O, Outcome; S, Selection; U, Other variables. Source: Munafo et al. (2018), International Journal of Epidemiology.*
 
+*Figure from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 1 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Table 1
+![Table 1](../source-figures/munafo-2017-collider-scope/curated/table-1-page-5.png)
+
 *Table 1. Results of simulation study showing the selection bias in estimating an association that is null in the intended study population. Source: Munafo et al. (2018), International Journal of Epidemiology.*
 
+*Table from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Table 2
+![Table 2](../source-figures/munafo-2017-collider-scope/curated/table-2-page-6.png)
+
 *Table 2. Results of simulation study showing the selection bias in estimating an association that is not null in the intended study population (regression coefficient for outcome on phenotype is 0.1). Source: Munafo et al. (2018), International Journal of Epidemiology.*
 
+*Table from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 3 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Table 3
+![Table 3](../source-figures/munafo-2017-collider-scope/curated/table-3-page-7.png)
+
 *Table 3. Associations between a genetic risk score for smoking and maternal education, in ALSPAC and ARIES. Source: Munafo et al. (2018), International Journal of Epidemiology.*
+
+*Table from Munafò et al. (2017), [original source](https://doi.org/10.1093/ije/dyx206). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 The authors do not include a formal limitations section. However, several limitations are implicit or noted in passing:
@@ -98,7 +116,7 @@ The authors do not include a formal limitations section. However, several limita
 
 ## Connections
 - [collider](../concepts/collider.md) — the central concept; collider bias is the mechanism through which selection bias operates in this paper's framework
-- selection-bias (depends-on) — this paper's core argument: selection bias is a form of collider bias
+- [selection-bias](../concepts/selection-bias.md) (depends-on) — this paper's core argument: selection bias is a form of collider bias
 - [src-hernan-2020-what-if-ch8-selection-bias](src-hernan-2020-what-if-ch8-selection-bias.md) — Hernán & Robins treatment of selection bias; this paper cites Hernán, Hernandez-Diaz & Robins (2004) structural approach to selection bias
 - [ip-weighting](../methods/ip-weighting.md) — discussed as a potential remedy for selection bias when data on non-participants are available
 - multiple-imputation — discussed alongside IPW as a remedy for attrition-induced selection bias
@@ -115,13 +133,13 @@ The authors do not include a formal limitations section. However, several limita
 
 > "studies using polygenic scores, genome-wide allelic scores and/or whole-genome genetic correlations are most at risk of producing biased and potentially misleading results where there is reason to believe the actual study sample is not representative of the intended study population, but the mechanism of selection is unknown" (p. 232)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How large are empirical selection effects in UK Biobank for specific phenotypes beyond smoking and education? The paper provides illustrative ORs (1.2-1.8) but notes these are estimates, not exhaustive.
 - To what extent do the exceptions noted (e.g., logistic regression for binary outcomes preserving unbiased odds ratios under certain conditions) mitigate selection bias concerns in practice?
 - How do the six DAG scenarios in Figure 3 map onto real-world GWAS and MR study designs? The paper leaves this largely to the reader.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
@@ -133,6 +151,16 @@ The authors do not include a formal limitations section. However, several limita
 - 2026-06-09 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 4 fixes applied: MUN-D1-01 restored "causal effect" and corrected regression-coefficient direction phrasing in Methods; MUN-D6-01 corrected page citation p.233 → p.234 in Limitations; MUN-D5-01 aligned collider-bias description with PDF's "towards or away from any true association" in Background; MUN-D3-01 removed unsourced editorial parenthetical "(vs the nominal 95)" in Results. `status` unchanged (`audit-passed`); `audited_on`/`audited_by` refreshed.
 - 2026-06-10 — Spot-audit (false-negative guard, fresh Opus auditor vs raw PDF): 1 minor fixed. Restored the source's hedging qualifier "on the whole" in the Table 2 results summary (PDF p.230) — the page had dropped it, overstating a coverage pattern that does not hold for every cell (e.g., OR 1.2 / r 0.30 has higher coverage than its Table 1 counterpart). `status` unchanged (`audit-passed`); `last_updated`/`audited_on` → 2026-06-10.
 - 2026-06-21 — [hardening-sweep] (full-80 batch5, audit-only — status stays ai-verified): clean (0 confirmed). All three blind finders returned no candidates; the main-agent ch7-lesson spot-check found no raw→wiki fidelity error. No fix; status unchanged. Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch5.md`.
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes — all claims trace to Munafo et al. 2018; no external knowledge introduced
+Q2 out-of-source (no LLM filler): yes — all content derived from the paper's text, tables, and figures
+Q3 term-drift vs Disambiguation Dictionary: yes — "collider bias", "selection bias", "confounding" used consistently with dictionary definitions
+Q4 common-confusions cited: yes — Confounding vs Selection bias row cited with paper-specific relevance explained
+Q5 quantitative fidelity (verbatim numbers): yes — all ORs, CIs, p-values, sample sizes, simulation parameters copied verbatim from Tables 1-3 and text
+Q6 negation/qualification fidelity: no — "under some assumptions which are untestable given the observed data" was collapsed to "under untestable assumptions" (M1, fixed); "here" dropped from "have not attempted to outline every possible case here" (m2, fixed); ARIES time-point specificity lost (m1, fixed)
+Q7 causal-vs-associational language preserved: yes — paper's "associated with" preserved; causal language used only where paper uses it (e.g., "independently cause a third variable")
+Q8 cross-page conflict with a canonical page: no — no canonical pages on collider bias or selection bias exist yet
+-->
 
 </details>
-

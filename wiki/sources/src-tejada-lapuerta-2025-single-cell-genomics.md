@@ -3,7 +3,7 @@ title: "Causal machine learning for single-cell genomics"
 type: source
 tags: [causal-machine-learning, single-cell-genomics, structural-causal-model]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [tejada-lapuerta2025causalmachinelearning]
 citation_key: tejada-lapuerta2025causalmachinelearning
@@ -52,12 +52,38 @@ Box 2 gives an order-of-magnitude illustration of about $`10^8`$ possible pairwi
 
 ## Figures
 
-
-
 - **Fig. 1 (p. 800, PDF p. 4).** Cellular perturbations and environments, modeled interventions, and the schematic contrast between prediction within and beyond the training conditions.
 - **Fig. 2 (p. 801, PDF p. 5).** Default acyclic cell SCM, perfect and imperfect intervention models, and a schematic of extrapolation over the experimental space.
 - **Fig. 3 (p. 804, PDF p. 8).** Latent-variable examples for a cell's spatial environment and the state of a bistable switch.
 - **Fig. 4 (p. 805, PDF p. 9).** Time-dependent causal variables, branching development, feedback across time and expression profiles ordered by sampling time or pseudotime.
+
+### Figure 1 (p. 800)
+![Figure 1](../source-figures/tejada-lapuerta-2025-single-cell-genomics/curated/fig-01-page-4.png)
+
+*Figure 1. Causal modeling of the cell.*
+
+*Figure from Tejada-Lapuerta et al. (2025), [original source](https://doi.org/10.1038/s41588-025-02124-2). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 2 (p. 801)
+![Figure 2](../source-figures/tejada-lapuerta-2025-single-cell-genomics/curated/fig-02-page-5.png)
+
+*Figure 2. Overview of the default SCM model and strategies for learning generalizable causal models of cells.*
+
+*Figure from Tejada-Lapuerta et al. (2025), [original source](https://doi.org/10.1038/s41588-025-02124-2). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 3 (p. 804)
+![Figure 3](../source-figures/tejada-lapuerta-2025-single-cell-genomics/curated/fig-03-page-8.png)
+
+*Figure 3. Latent causal variables help to model complex processes.*
+
+*Figure from Tejada-Lapuerta et al. (2025), [original source](https://doi.org/10.1038/s41588-025-02124-2). © its authors or publisher; not covered by this repository's licence.*
+
+### Figure 4 (p. 805)
+![Figure 4](../source-figures/tejada-lapuerta-2025-single-cell-genomics/curated/fig-04-page-9.png)
+
+*Figure 4. Modeling of a cell through causal kinetic models.*
+
+*Figure from Tejada-Lapuerta et al. (2025), [original source](https://doi.org/10.1038/s41588-025-02124-2). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -80,13 +106,13 @@ Box 2 gives an order-of-magnitude illustration of about $`10^8`$ possible pairwi
 
 > “the difficulty of learning cell dynamics” (p. 797)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which mechanisms remain stable over the environments where predictions will be used, and how can those invariances be tested (pp. 797, 800–803)?
 - How can a learned latent variable be anchored to a measurable biological process (pp. 803–804)?
 - What temporal coverage is needed to recover a specific kinetic mechanism from destructive snapshots (pp. 805–806)?
+
+## Personal Notes
 
 <details>
 <summary>AI ingest self-check</summary>

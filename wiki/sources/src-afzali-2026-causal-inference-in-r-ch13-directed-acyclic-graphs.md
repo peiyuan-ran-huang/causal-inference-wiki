@@ -181,8 +181,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `minimal_model <- glm(mortality ~ statins + age + ses + severity,` (§Comparing Analytical Strategies > chunk 3 (L186))
 
-## Personal Notes
-
 ## Open Questions
 
 - Was the graph meant to have separate pre- and post-treatment cholesterol nodes, as the simulation does (L122, L132)?
@@ -191,4 +189,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - How should the E-value be computed for a protective odds ratio (L244)?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 13-DAG.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. The cycle, the open backdoor path and the Test 2 contradiction are read from the chapter's own graph and data under the chapter's own backdoor rule (L27); the E-value point is arithmetic on the printed expression, stated conditionally; no dagitty behaviour is asserted.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Confounding vs Selection bias, Over-adjustment vs Collider bias, Collider bias via adjustment vs via selection, d-separation vs Statistical independence, Mediator vs Confounder; the chapter's wording is kept and the distinguishing notes added in ## Common confusions.
+Q4 common confusions: yes. Six entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; the one computed number (exp(-0.6) about 0.55) is marked as computed for this page.
+Q6 negation and qualification: yes. "cannot prove", "doesn't prove", "without strong assumptions" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

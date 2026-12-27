@@ -3,7 +3,7 @@ title: "Interrupted Time Series Analysis for Policy Evaluation"
 type: source
 tags: [interrupted-time-series, quasi-experimental, policy-evaluation, negative-controls]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [schaffer2026interruptedtimeseries]
 citation_key: schaffer2026interruptedtimeseries
@@ -52,7 +52,12 @@ The Guide describes chlamydia and syphilis case counts as roughly halved by Nove
 
 ## Figures
 
+### Figure (p. 764)
+![Figure](../source-figures/schaffer-2026-its-policy-evaluation/curated/fig-page-1.png)
 
+*Figure. Dot Plot of an Interrupted Time Series Analysis*
+
+*Figure from Schaffer et al. (2026), [original source](https://doi.org/10.1001/jamainternmed.2026.0827). © its authors or publisher; not covered by this repository's licence.*
 
 **Figure (p. 764, PDF p. 1).** The schematic shows dots for observations, solid segments for fitted values and a dashed extension for the projected no-intervention trajectory. It illustrates a downward level shift and a change from an increasing to a decreasing slope. The figure serves as a schematic for interpreting the design. The empirical estimates are described separately on p. 765.
 
@@ -77,11 +82,21 @@ The Guide describes chlamydia and syphilis case counts as roughly halved by Nove
 
 *No direct quotations recorded.*
 
-## Personal Notes
-
 ## Open Questions
 
 - Which changes in testing volume or reporting by group would be large enough to explain the observed case-count patterns?
 - How sensitive are the estimated level and slope changes to a prespecified range of implementation lags or to a comparison series exposed to the same citywide testing changes?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. Both journal pages and the figure ground the account.
+Q2 Out-of-source material: yes. Wiki connections and open questions are editorial.
+Q3 Term drift: yes. Level, slope, counterfactual and negative control retain their roles in the Guide.
+Q4 Common confusions: yes. These distinguish level from slope, observed from projected counts, and programme association from individual efficacy.
+Q5 Quantitative fidelity: yes. Checked the rollout window, both monthly changes and the two month-13 percentages with their bounds. Disclosed normalization of the syphilis CI label.
+Q6 Negation and qualifications: yes. Scoped the control, contemporaneous influences and absence of person-level data to this example.
+Q7 Causal and associational wording: yes. The results are presented as policy-associated changes, with causal conditions stated separately.
+Q8 Canonical conflict check: yes. The scoped intervention and detection-bias links align with the linked pages' concepts.
+-->

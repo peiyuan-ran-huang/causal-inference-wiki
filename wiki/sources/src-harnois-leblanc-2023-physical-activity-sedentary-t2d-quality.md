@@ -107,14 +107,20 @@ The secretion columns are "adjusted for insulin sensitivity".
 ## Figures
 
 ### Figure 1 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/harnois-leblanc-2023-physical-activity-sedentary-t2d-quality/raw/fig-02-page-5.png)
+
 *Figure 1: Directed acyclic graph on the longitudinal relationship between physical activity and glycaemia, illustrating time-varying relations between variables. The figure shows the longitudinal association between physical activity and glycaemia from age 8–10 years to 15–17 years. We assume a similar directed acyclic graph for the other exposure–outcome model combinations. Source: Harnois-Leblanc, Sylvestre, Van Hulst, Barnett, Mathieu, Mesidor, McGrath, Tremblay, Drapeau, Paradis & Henderson (2023), Lancet Child & Adolescent Health 7:37–46, doi:10.1016/S2352-4642(22)00278-4, p. 41.*
 
+*Figure from Harnois-Leblanc et al. (2023), [original source](https://doi.org/10.1016/s2352-4642%2822%2900278-4). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/harnois-leblanc-2023-physical-activity-sedentary-t2d-quality/raw/fig-03-page-6.png)
+
 *Figure 2: Trajectories of MVPA (A), sedentary time (B), and screen time (C) from baseline (age 8–10 years) to second follow-up (age 15–17 years). Data points indicate means and error bars indicate SDs. MPVA=moderate-to-vigorous physical activity. Source: Harnois-Leblanc, Sylvestre, Van Hulst, Barnett, Mathieu, Mesidor, McGrath, Tremblay, Drapeau, Paradis & Henderson (2023), Lancet Child & Adolescent Health 7:37–46, doi:10.1016/S2352-4642(22)00278-4, p. 42.*
 
+*Figure from Harnois-Leblanc et al. (2023), [original source](https://doi.org/10.1016/s2352-4642%2822%2900278-4). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: the heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 36). Docling ground truth (raw/) holds 3 crops: fig-01 (page 1) is the journal's access/CrossMark icons, publisher furniture with no caption, excluded here; fig-02 is Figure 1 and fig-03 is Figure 2 (both Tier-1 captions). Figure 1's caption here is its first two sentences plus the title, from the PDF text layer (the manifest caption joins "graph" and "on" and stops at the title); the full caption continues with the arrow-by-arrow description summarised in ## Identification. Figure 2's caption is transcribed as printed, including "MPVA". Figure 2 plotted values were not transcribed. Tables 2-3 checked against the PDF p. 7 render (the text layer is column-scrambled); Table 1 values only as the text states them. Figure-label inventory: 2 article figure labels (Figures 1-2) and 3 table labels; 2 article figures extracted, no shortfall. -->
 
 ## Limitations
 
@@ -156,14 +162,32 @@ Source-internal differences and wording, recorded as printed: the abstract and R
 
 > We considered causal presuppositions and did not identify major threats. However, we cannot confirm whether the presuppositions are truly met, notably for exchangeability, where unknown confounders and residual confounding remain possible even if we accounted for a large number of potential confounders. (p. 45)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - With confounders measured at the same time point as the exposure, can adiposity at time t be both a confounder and a mediator of exposure at t, as the DAG's dashed arrows suggest for the next time point?
 - How sensitive is the cumulative sedentary-time estimate to the change in accelerometer protocol (overnight wear and sleep algorithm) at 15–17 years?
 - Why do complete-case and imputed results diverge for cumulative screen time on insulin sensitivity (−2.6% vs −6.4%)?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-07, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, Tables 2-3 and Figures 1-2; appendix content only as the text reports it; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections not cited by the paper are labelled (Danaei 2013); ref 15 named; method and concept links reflect the paper's own method and DAG.
+3. Term-drift: yes. Checked against "Conditional exchangeability vs No unmeasured confounding" (the paper writes "exchangeability (ie, absence of confounding)"; kept as printed), "Confounding vs Selection bias" (IPTW vs IPCW), "Estimand vs Estimator vs Estimate" (ATE defined as a per-increment difference; MSM coefficient as estimator), "Conditional vs Marginal effect measure". "Causal presuppositions" kept as the paper's term.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output (middle dot normalised to decimal point outside quotations); Tables 2-3 checked against the PDF p. 7 render. Wording differences recorded as printed in ## Limitations.
+6. Negation & qualification fidelity: yes. Kept: "did not identify major threats", "cannot confirm", "remain possible", "did not appear clinically meaningful", "do not necessarily extend", "cannot be verified", "did not modify conclusions (data not shown in full)", "unlikely", "should be interpreted as contemporaneous associations".
+7. Causal vs associational language: yes. The paper's "average treatment effects", "causal effects" and "were associated with" kept where each is used; the screen-time "increased" wording recorded as printed with the table's CI.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design observational: longitudinal cohort analysed with LMSMs; no target trial wording (0 hits); the paper calls the method one that "emulates repeated randomised controlled experiments", without a target trial protocol, so TTE is a weak alternative.
+- paradigm Robins: marginal structural models with IPTW/IPCW (ref 15 Robins, Hernán and Brumback 2000) for time-varying confounding; the paper also uses a DAG (Figure 1), so hybrid is the alternative.
+- estimand ATE: named by the paper and defined as the difference in average outcome per exposure increment (p. 40); it is a dose-response MSM parameter for a continuous exposure rather than a binary-treatment ATE, recorded in ## Common confusions; the audit may judge whether the enum value fits.
+-->

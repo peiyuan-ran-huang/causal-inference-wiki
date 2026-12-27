@@ -55,6 +55,7 @@ This is a commentary with no empirical results. The key normative claims are:
 - Incorrect causal inferences from observational data "are often the result of a flawed emulation of the basic design of the target trial (e.g., choice of time zero and classification of treatment groups) rather than of emulation of its randomized assignment (i.e., insufficient confounding adjustment)" (p. 625).
 - Triangulation requires precisely defining the causal effect of interest in each study; without this, "researchers will end up trying to triangulate study estimates that cannot be triangulated" (p. 626).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 This is a short editorial response, not a systematic argument. The paper does not state formal limitations. Implicitly, the three-step process (specify, emulate, triangulate) is presented as a high-level framework without detailed guidance on implementation.
 
@@ -66,7 +67,7 @@ This is a short editorial response, not a systematic argument. The paper does no
 - [src-hernan-2020-what-if-ch8-selection-bias](src-hernan-2020-what-if-ch8-selection-bias.md) — selection bias as a bias source discussed in this editorial.
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — textbook treatment of target trial emulation.
 - [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) — a later JAMA framework paper that similarly argues for permitting causal language in observational studies under explicit assumptions.
-- triangulation — triangulation as the third step in the process (forward-ref).
+- [triangulation](../concepts/triangulation.md) — triangulation as the third step in the process.
 - [target-trial-emulation](../methods/target-trial-emulation.md) (uses) — the target trial framework is central to the argument.
 - causal-language — the editorial's core topic: rehabilitating causal language in epidemiology (forward-ref).
 
@@ -80,19 +81,29 @@ This is a short editorial response, not a systematic argument. The paper does no
 
 > "In the absence of a precise definition of the causal effect of interest in each study, researchers will end up trying to triangulate study estimates that cannot be triangulated, just as travelers who obtain mixed readings from multiple transmitters cannot locate the position of any of them." (p. 626)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How does this 2018 editorial relate to the later Dahabreh & Bibbins-Domingo (2024) JAMA framework, which proposes a more detailed 6-question structure for the same goal of permitting causal language in observational studies? Is the 2024 framework a formalization of the process sketched here?
 - The paper states that reverse causation "can often be viewed as" a form of confounding. Is this perspectival framing universally accepted, or do some authors treat reverse causation as a distinct bias mechanism?
 - What specific triangulation methods does Hernán envision beyond "different methods and data sources"? The Lawlor et al. (2017) triangulation framework provides more detail.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
 
 - 2026-06-09 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 6 fixes applied: F1 restored "Indeed," to opening of key blockquote and inline quote; F2 restored source's double quotes around "causal" in triangulation blockquote; F3 added ellipsis marker for omitted parenthetical in reverse-causation quote; F4 restored full specificity of Jones-and-Schooling paraphrase (statistical techniques, confounding adjustment, design issues, causal theories); F5 corrected British "nonrandomised" to source's American "nonrandomized"; F6 restored "data analyses" intermediary in ill-defined-questions causal chain. Status unchanged (audit-passed); audited_on/audited_by refreshed.
 - 2026-06-21 — [hardening-sweep] (full-80 batch4, audit-only — status stays ai-verified): clean. 1 structural finder candidate triaged → refuted: §Background "his initial commentary (p. 616)" — the source body's "my commentary (p. 625)" is a self-referential marker (this response editorial is itself on p.625), while the initial *euphemisms* commentary genuinely starts on p.616 (per the source's "See also" box), so the wiki's p.616 is correct. No fix. Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch4.md`.
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes — all claims trace to the editorial text (pp. 625-626); no external knowledge introduced beyond identifying existing wiki pages for Connections.
+Q2 out-of-source (no LLM filler): no — post-audit correction: Limitations section originally included out-of-source examples ("ill-defined interventions, interference between units") and Common confusions section imposed an identification/estimation interpretive overlay not present in the editorial. Both fixed per audit findings M2 and M4.
+Q3 term-drift vs Disambiguation Dictionary: yes — terminology consistent; "target trial", "confounding", "selection bias", "mismeasurement", "triangulation" used as in source.
+Q4 common-confusions cited: yes — one Disambiguation Dictionary row cited (Confounding vs Selection bias); the previously cited Identification vs Estimation row was removed as an out-of-source overlay (M2).
+Q5 quantitative fidelity (verbatim numbers): yes — no quantitative results in this commentary; page numbers and volume/issue cited verbatim.
+Q6 negation/qualification fidelity: yes — "do not imply", "not easily interpretable", "are often the result of... rather than" preserved with original force.
+Q7 causal-vs-associational language preserved: yes — the paper's causal language ("causal effect", "causal inferences", "causal parameter") preserved throughout; associational language ("associations that do not have a causal interpretation") also preserved.
+Q8 cross-page conflict with a canonical page: no — no conflicts detected with existing canonical pages.
+-->
 
 </details>
-

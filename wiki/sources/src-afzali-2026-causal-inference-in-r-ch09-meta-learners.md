@@ -180,8 +180,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `tau_hat <- e_hat * tau_hat_0 + (1 - e_hat) * tau_hat_1` (§Practical Implementation: Hypertension Treatment Optimization > Implementing the X-Learner > chunk 4 (L230))
 
-## Personal Notes
-
 ## Open Questions
 
 - Which reading of the X-learner weights does the author intend: the formula and code (L43, L230), or the prose at L45?
@@ -189,4 +187,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - Would the chapter's performance statements (L146, L189, L249, L305) hold on held-out patients, as its own L379 recommends, rather than on the fitting rows?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 09-Meta_learners.Rmd; the Connections and the chapter 7 contrast cite existing vault pages by link.
+Q2 out-of-source: yes. Statements marked "read from the code" follow from the printed code; no outside method knowledge is used, and the X-learner weight inconsistency is recorded, not adjudicated.
+Q3 term-drift: yes. Overlap, unconfoundedness and SUTVA are mapped to the vault's positivity, conditional exchangeability and consistency pages.
+Q4 common confusions: yes. Eight entries in ## Common confusions.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited.
+Q6 negation and qualification: yes. "typically", "often", "may" and the chapter's hedges are kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page). The differing statement on choosing meta-learners is on a cross-verified page and is recorded in Connections.
+-->

@@ -108,13 +108,13 @@ Companion vault pages already present:
 - [ip-weighting](../methods/ip-weighting.md) — the IPW estimator $`\hat{\tau}^{\text{ipw}}`$ (Rosenbaum, 1987) introduced here as the second identification formula.
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) — the conditional-exchangeability assumption of which this deck's unconfoundedness is the Rubin-side formulation.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - The next STA 640 decks develop the estimators this one previews: Chapter 3.2 (propensity score), 3.4 (PS weighting; the IPW form here), and 3.5 (doubly-robust estimation, named explicitly on slide 12). The flexible-model menu (slide 19) is revisited in the heterogeneous-treatment-effects chapter (4.x).
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Conditional exchangeability vs no unmeasured confounding** — the deck uses "unconfoundedness", "ignorability", and "no unmeasured confounders" for the same Assumption 1; these correspond to *What If*'s conditional exchangeability. They are the substantive identifying condition, distinct from its many surface names.
 - **ATE vs ATT** — pivotally, the deck shows (slide 7) that in observational studies ATE, ATT, and ATC *generally differ* (unlike in an RCT), linked by $`\tau^{\text{ATE}} = \Pr(Z=1)\tau^{\text{ATT}} + \Pr(Z=0)\tau^{\text{ATC}}`$ — a relation that does **not** extend to ratio estimands.
@@ -133,12 +133,13 @@ Deck-internal confusions worth flagging:
 
 > "Ensuring covariate overlap and balance is the key for outcome modeling in causal inference — the key distinction between prediction and causal tasks." (slide 20)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Slide-14 "coefficient of $`Z`$" typo (corrected to $`X`$, deck wording flagged)** — slide 14 labels $`\hat{\beta}_z`$ as "the OLS estimate of the coefficient of **$`Z`$** in the regression $`\mu_z(x)`$", but the model is $`\mu_z(x) = \alpha_z + \beta_z X_i + \epsilon_{z,i}`$, in which $`\beta_z`$ multiplies the **covariate $`X_i`$** (a per-arm regression contains no $`Z`$ term). The parallel Chapter 2.2 slide (26) correctly says "coefficient of $`X`$." This page uses the mathematically correct "coefficient of the covariate $`X`$"; the deck's literal wording is recorded here as an unambiguous same-symbol typo (cf. the Chapter 1 "Hollaran" → "Halloran" handling), to resolve only if judged otherwise.
 - **Heckman, Ichimura and Todd (1997) uncited in body** — listed in the reference list (slide 21) but not visibly cited in the lecture body (likely background for the matching/weighting and overlap discussion). Noted for completeness.
 - **Estimand field** — set to `ATE` (the deck's spine and the target of all three estimators); ATT/ATC/CATE/OR/HR are presented as the estimand menu, with ATE the worked case, so a scalar `estimand: ATE` is retained (cf. the Chapter 1 precedent).
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "title": "Start here",
+      "items": [
+        {
+          "type": "file",
+          "path": "README.md",
+          "title": "About this edition"
+        },
+        {
+          "type": "file",
+          "path": "wiki/overview.md",
+          "title": "Overview: a map of the wiki"
+        },
+        {
+          "type": "file",
+          "path": "wiki/index.md",
+          "title": "Index of all pages"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Most linked pages",
+      "items": [
+        {
+          "type": "file",
+          "path": "wiki/assumptions/conditional-exchangeability.md",
+          "title": "Conditional exchangeability (no unmeasured confounding)"
+        },
+        {
+          "type": "file",
+          "path": "wiki/assumptions/positivity.md",
+          "title": "Positivity (experimental treatment assignment)"
+        },
+        {
+          "type": "file",
+          "path": "wiki/assumptions/consistency.md",
+          "title": "Consistency (counterfactual consistency)"
+        },
+        {
+          "type": "file",
+          "path": "wiki/methods/ip-weighting.md",
+          "title": "IP weighting (inverse probability weighting)"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Further",
+      "items": [
+        {
+          "type": "file",
+          "path": "wiki/sources/src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md",
+          "title": "Sample source page: target trial emulation (2022)"
+        },
+        {
+          "type": "file",
+          "path": "docs/build-your-own-wiki.md",
+          "title": "Guide to the tools"
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,7 @@ tags:
   - index-event-bias
   - observational
 created: 2026-07-01
-last_updated: 2026-07-01
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-07-01
@@ -25,7 +25,7 @@ citation_key: griffith2020colliderbiasundermines
 study_design: methods-paper
 doi: 10.1038/s41467-020-19478-2
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s41467-020-19478-2](https://doi.org/10.1038/s41467-020-19478-2)
 
@@ -62,6 +62,36 @@ Recovering the causal effect requires modelling the selection mechanism. Inverse
 
 **ACE-inhibitor vignette (Box 2).** In a COVID-19 symptom-tracker app study, people reporting ACE-inhibitor use were about twice as likely to self-report COVID-19 infection based on symptoms even after adjusting for age, BMI, sex, diabetes and heart disease; this had attenuated from an odds ratio greater than four in an earlier, smaller and likely more selected data freeze, and the direction of the effect reversed to mildly protective when the analysis was restricted to individuals actually tested for COVID-19 — volatility the authors attribute to differing sample selection across subsets rather than to a true underlying effect, with parameter-search sensitivity analyses finding non-random sampling sufficient to explain the association. Because both taking ACE-inhibitors and having COVID-19 symptoms could influence whether a person signs up to or contributes data to the app, conditioning on app participation can induce a spurious association between them (Fig. 2a). The authors distinguish this from index event bias (Fig. 2c), which they invoke for a separate point: were ACE-inhibitor use truly to increase infection risk, disease-progression studies that condition on infection (e.g., the report that ACE-i/ARB use appears protective against severe symptoms conditional on already being infected) could themselves be distorted. The vignette illustrates collider bias arising from sample selection, not a claim about the drug's effect.
 
+## Figures
+
+### Figure 1 (p. 3)
+![Figure 1](../source-figures/griffith-2020-collider-bias-covid/curated/fig-01-page-3.png)
+
+*Figure 1. Illustrative example of collider bias.*
+
+*Figure from Griffith et al. (2020), [original source](https://doi.org/10.1038/s41467-020-19478-2). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 4)
+![Figure 2](../source-figures/griffith-2020-collider-bias-covid/curated/fig-02-page-4.png)
+
+*Figure 2. Collider bias induced by conditioning on a collider in three scenarios relating to COVID-19 analysis.*
+
+*Figure from Griffith et al. (2020), [original source](https://doi.org/10.1038/s41467-020-19478-2). Reproduced under CC BY 4.0.*
+
+### Figure 3 (p. 6)
+![Figure 3](../source-figures/griffith-2020-collider-bias-covid/curated/fig-03-page-6.png)
+
+*Figure 3. Quantile-Quantile plot of −log10 p-values for factors influencing being tested for COVID-19 in UK Biobank.*
+
+*Figure from Griffith et al. (2020), [original source](https://doi.org/10.1038/s41467-020-19478-2). Reproduced under CC BY 4.0.*
+
+### Figure 4 (p. 8)
+![Figure 4](../source-figures/griffith-2020-collider-bias-covid/curated/fig-04-page-8.png)
+
+*Figure 4. Example of large associations induced by collider bias under the null hypothesis of no causal relationship, using scenarios similar to those reported for the observed protective association of smoking on COVID-19 infection.*
+
+*Figure from Griffith et al. (2020), [original source](https://doi.org/10.1038/s41467-020-19478-2). Reproduced under CC BY 4.0.*
+
 ## Limitations
 The paper has no dedicated limitations section, but states its own caveats throughout. Its central methodological caveat is that the mitigation methods it surveys all rely on untestable assumptions: as with confounding bias, it is generally not possible to prove that any method has overcome collider bias, so sensitivity analyses are crucial. Comparing sample and population distributions is only a descriptive check and does not definitively prove the absence of collider bias, because factors influencing selection may be unmeasured or may interact and go undetected when comparing marginal distributions. Inverse probability weighting requires a correctly specified selection model and known sampling fractions, which are unavailable when the COVID-19 prevalence among untested participants is unknown; it also assumes every individual has a non-zero selection probability. The bounds / parameter-search, negative-control and correlation approaches are explicitly non-exhaustive and cannot themselves prove whether collider bias influences the results. Finally, the UK Biobank demonstration is drawn from a cohort that is itself already a non-random sample of the UK population, which further complicates the matter.
 
@@ -89,10 +119,28 @@ The paper has no dedicated limitations section, but states its own caveats throu
 
 > "As with confounding bias, it is generally not possible to prove that any of the methods has overcome collider bias. Therefore, sensitivity analyses are crucial in examining the robustness of conclusions to plausible selection mechanisms". (p. 6)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The UK Biobank analysis shows that selection into COVID-19 testing is highly non-random, but the sampling fractions (COVID-19 status among untested participants) are unknowable during a live pandemic, so inverse probability weights cannot be calculated without strong untestable assumptions. What sampling or design strategies could make selection-corrected estimation feasible in real time?
 - The simulation shows 40% of plausible parameter combinations yield a 2-fold artefactual association under the null. For a given published COVID-19 observational estimate (e.g., smoking, ACE-inhibitors), how should a reader weigh the possibility that the finding is entirely a collider artefact against the possibility that it is a real effect, when both are compatible with the observed data?
 
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+<!--
+Tier 1 light review (2026-07-01):
+Q1 source-grounding: yes — every claim traces to Griffith et al. 2020 (Nat Commun 11:5749, https://doi.org/10.1038/s41467-020-19478-2); no external sources introduced.
+Q2 out-of-source (no LLM filler): yes — the collider/DAG framing, three sampling frames, M-bias, index event bias, IPW/bounds/negative-control/correlation mitigations, and both empirical demonstrations are the paper's own; the "positivity-for-selection" label was deliberately NOT used — the non-zero-selection-probability assumption is stated in the paper's own terms.
+Q3 term-drift vs Disambiguation Dictionary: yes — collider bias / selection bias / confounding / index event bias used consistently with the dictionary.
+Q4 common-confusions cited: yes — Confounding vs Selection bias row, with the paper-specific common-cause-vs-common-consequence and within-sample-invalidity nuances.
+Q5 quantitative fidelity: yes — all numbers verbatim: 486,967; 1410; 2556; 811 (32%); FDR < 0.05; smoking prevalence 0.27 / 0.05; βA = 0.22; 40%; OR > 2 (blue) / OR < 0.5 (red); β0 ≈ 0.30–0.35 and 0.375–0.450; βAY ∈ [−0.10, 0.10]; βY ∈ [−0.3, 0.2]; ≥10,000 cases; first 40 genetic principal components; UK Biobank applications 8786 and 15,825; ACE-i "twice as likely" / "odds ratio greater than four". Box 3 (p.7) and Fig. 4 (p.8) numbers were independently confirmed against the rendered page images; the text layer was clean for these values (no superscript/sign garbling), so no image-vs-text discrepancy had to be resolved.
+Q6 negation/qualification fidelity: yes — "generally not possible to prove", "does not definitively prove the absence", "cannot be calculated without strong assumptions that are currently untestable", "under the null hypothesis of no causal effect", "in the marginal case of no interactions", and the supra-/sub-/exactly-multiplicative direction rule preserved with original force.
+Q7 causal vs associational language: yes — the paper's "induce", "distort", "spurious", "artefactual", "falsely appearing to be protective" preserved; the smoking and ACE-i findings framed as possible collider artefacts, NOT as real protective effects; "associated with" not upgraded to causal.
+Q8 cross-page conflict with a canonical page: no — consistent with sibling collider pages day2016 and munafo2017; no canonical page contradicted.
+8/8 pass, 0 flagged.
+
+Five-question mantra:
+- study_design = methods-paper: mantra-triggered (frontmatter classification). candidates = methods-paper / observational / commentary. authority = the paper itself + its Nature Communications article type. The paper is a Nature Communications research Article whose PURPOSE is methodological — illustrating collider-bias mechanisms in COVID-19 research and surveying detection/mitigation methods — supported by an illustrative UK Biobank phenome scan and a simulation, not a primary aetiological estimate of any exposure→outcome effect. Classified methods-paper, matching the sibling collider demonstrations day2016 and munafo2017 (both methods-paper). Defensible alternative "observational" (it does analyse UK Biobank data) noted; rejected because the analysis is illustrative of the methodological point, not a hypothesis-testing observational study. Confidence: medium.
+- paradigm: OMITTED. Collider bias spans the Pearl graphical paradigm (the paper's DAGs, Fig. 1/2, conditioning on a collider) and the Robins/Greenland structural-selection-bias tradition (it cites Greenland-Robins-Pearl 1999 causal diagrams, Hernán 2017 "selection bias without colliders", and index event bias); the paper does not self-identify a paradigm label. Per the mantra (no clean single answer) + Convention 2 (paradigm is RECOMMENDED post-MVI, not REQUIRED — omit uncertain fields rather than force), the field is omitted, matching the exemplar day2016. A defensible alternative "hybrid" (or "Pearl", given the DAG-centric exposition) is noted here.
+- estimand: OMITTED — the paper demonstrates a bias under the null hypothesis of no causal effect and makes no estimand claim.
+- No independent author/school attribution or negative assertion by me requiring further hedging; "index event bias is a special case of collider bias" is the paper's own statement (its refs 16, 104, 105), reported as such.
+-->

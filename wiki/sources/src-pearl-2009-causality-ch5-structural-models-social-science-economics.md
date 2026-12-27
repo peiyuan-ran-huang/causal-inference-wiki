@@ -3,7 +3,7 @@ title: "Causality — Chapter 5: Causality and structural models in social scien
 type: source
 tags: [causal-inference, SEM, DAG, identification, IV, exogeneity]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -55,7 +55,9 @@ The chapter connects model testing, parameter identification and policy interpre
 
 ## Figures
 
-Location and subject checked in the Cambridge Core chapter PDF. Docling extraction was deferred under memory pressure. The entries link the figure numbers to the printed pages.
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.007).
+
+Location and subject checked in the Cambridge Core chapter PDF. The entries link the figure numbers to the printed pages.
 
 | Figure | Printed page | Subject |
 | --- | --- | --- |
@@ -72,6 +74,45 @@ Location and subject checked in the Cambridge Core chapter PDF. Docling extracti
 | 5.11 | 154 | Joint identification of two coefficients using two instruments |
 | 5.12 | 155 | Structural model with a latent common cause |
 | 5.13 | 156 | Alternative model $`M'`$ with a direct $`X\to Y`$ path |
+
+### Figure 5.1 (printed p. 143, PDF p. 11)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 143.* (figure not shown)
+
+### Figure 5.2 (printed p. 144, PDF p. 12)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 144.* (figure not shown)
+
+### Figure 5.3 (printed p. 145, PDF p. 13)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 145.* (figure not shown)
+
+### Figure 5.4 (printed p. 147, PDF p. 15)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 147.* (figure not shown)
+
+### Figure 5.5 (printed p. 149, PDF p. 17)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 149.* (figure not shown)
+
+### Figure 5.6 (printed p. 150, PDF p. 18)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 150.* (figure not shown)
+
+### Figure 5.7 (printed p. 151, PDF p. 19)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 151.* (figure not shown)
+
+### Figure 5.8 (printed p. 151, PDF p. 19)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 151.* (figure not shown)
+
+### Figure 5.9 (printed p. 153, PDF p. 21)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 153.* (figure not shown)
+
+### Figure 5.10 (printed p. 153, PDF p. 21)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 153.* (figure not shown)
+
+### Figure 5.11 (printed p. 154, PDF p. 22)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 154.* (figure not shown)
+
+### Figure 5.12 (printed p. 155, PDF p. 23)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 155.* (figure not shown)
+
+### Figure 5.13 (printed p. 156, PDF p. 24)
+*Source: Pearl (2009), Causality, Ch. 5, printed p. 156.* (figure not shown)
 
 ## Limitations
 
@@ -96,10 +137,20 @@ Location and subject checked in the Cambridge Core chapter PDF. Docling extracti
 
 > The challenge of SEM is to extract the maximum information concerning what we wish to observe from the little we actually can observe. (p. 160)
 
-## Personal Notes
-
 ## Open Questions
 
 - For the covariance-equivalent example, what disturbance scaling is implicit when Eq. (5.11) equates the residual observational slope to the structural coefficient $`\gamma`$ on the latent $`U`$? Verify the parameterization in Eqs. (5.7)–(5.14) before using that equality outside the example (pp. 155–157).
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. The graph tests, identification claims, examples and definitions have printed page or section locators.
+- Q2 yes. The disturbance-scaling question is distinguished from the chapter's stated result.
+- Q3 yes. The regression and correlation notation and the interventional and observational queries are distinguished.
+- Q4 yes. The page separates testability, identification, regression and intervention.
+- Q5 yes. The figure locators, example coefficients, determinant and corrected symbols were checked against the publisher PDF.
+- Q6 yes. The graph conditions, equivalence scope, generic converse and exogeneity qualifications are retained.
+- Q7 yes. The causal targets are described under intervention with covariance fit described as observational evidence.
+- Q8 yes. The live wiki index lists no canonical page that conflicts with this draft.
+-->

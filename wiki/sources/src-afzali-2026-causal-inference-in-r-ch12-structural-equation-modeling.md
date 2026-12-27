@@ -171,8 +171,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `exercise ~ b1*intervention + age + bmi` (§A Mediation Analysis: Physical Activity, Mental Health, and Diabetes Control > chunk 2 (L130))
 
-## Personal Notes
-
 ## Open Questions
 
 - Should `total_indirect` (L143) be the sum of the intervention's declared chains, including `b1`, b6 × b9 and b1 × b7?
@@ -180,4 +178,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - Are the indicator caps (L75–88) meant to bind at the simulated means?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 12-SEM.Rmd; Connections cite existing vault pages by link; the ch01 row cites index.Rmd L90.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code and the chapter's own rules (product of path coefficients, L161; scale anchoring, L25): no intervention term outside the exercise equation, the total_indirect expansion, indicator caps against the generating means, the outcome's depression sign. Points that depend on lavaan behaviour the file does not display (first-loading default, coef() for := parameters, std.all on ~~ rows) are written conditionally or not asserted. Path products the chapter does not write are given in plain text, not as code spans.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Total causal effect (TCE) vs Direct effect, NDE vs CDE and Mediator vs Confounder; the chapter's path-coefficient "direct", "indirect" and "total" effects are kept as the source's wording, with the distinguishing notes in ## Common confusions. No estimand key is set (effects defined only as coefficient products; Convention 2).
+Q4 common confusions: yes. Five entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited; the 60%/40% split is quoted as the chapter's statement with no output behind it; no share of clamped values is computed.
+Q6 negation and qualification: yes. "perhaps the most serious threat", "potentially confounded", "cannot eliminate these concerns entirely" kept; negative assertions carry their search scope (L1-407, Python substring scan).
+Q7 causal vs associational: yes. The chapter's causal reading of path coefficients is reported as the chapter's; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

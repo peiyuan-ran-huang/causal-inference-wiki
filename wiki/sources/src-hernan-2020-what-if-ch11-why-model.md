@@ -116,25 +116,22 @@ A textbook chapter has no original empirical results in the methods-paper sense;
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 11.1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.1
-*Figure 11.1. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.*
+*Figure 11.1. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.* (figure not shown)
 
 ### Figure 11.2 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.2
-*Figure 11.2. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.*
+*Figure 11.2. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.* (figure not shown)
 
 ### Figure 11.3 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.3
-*Figure 11.3. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.*
+*Figure 11.3. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.154.* (figure not shown)
 
 ### Figure 11.4 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.4
-*Figure 11.4. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.155.*
+*Figure 11.4. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.155.* (figure not shown)
 
 ### Figure 11.5 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11.5
-*Figure 11.5. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.158.*
+*Figure 11.5. Source: Hernán & Robins (2020), What If Ch11 Why Model, p.158.* (figure not shown)
 
 ## Limitations
 
@@ -171,7 +168,7 @@ Forward-references in prose (target pages not yet ingested):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 1 (Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin))** — Ch 11 references exchangeability only in passing in §11.1 ("Under exchangeability of the treated and the untreated, the difference 146.25 − 67.50 would be interpreted as an estimate of the average causal effect") to frame the dichotomous-$`A`$ vignette; it does not develop the assumption. Cross-reference to Ch 3 §3.2 for the canonical formalization.
 - **No other Disambig rows directly relevant** to Ch 11 — this chapter is statistical-modeling pedagogy and most CLAUDE.md Disambig rows are paradigm / identification / mediation concepts.
@@ -212,10 +209,6 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "In practice, careful investigators will always question the validity of their models and will conduct alternative analysis under different model specifications that are compatible with existing expert knowledge. Their goal is to assess the sensitivity of their estimates to model specification." (§11.5, p.160)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Identifiability-vs-modeling assumption boundary in g-methods**: Ch 11 §11.3 sidebar draws a clean line between identifiability (Part I) and modeling (Part II) assumptions. In g-methods (Ch 13, parametric g-formula; Ch 12, IPW), the parametric outcome / treatment models are stated as modeling assumptions, but they only become identifying assumptions in the relevant subsets where positivity fails (per Ch 3 Technical Point 3.1 IPW-positivity discussion). Where exactly does the boundary live in finite-sample g-formula analyses with sparse strata?
@@ -225,6 +218,10 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 - **The "no causation without manipulation" thread re-engages in Ch 12+**: Ch 11 punts causal interpretation entirely. Ch 12 onward resumes it for parametric estimators. The question of whether parametric model assumptions can be "well-defined" in the same sense Ch 3 §3.4 demands for interventions is implicit and worth cross-referencing once `wiki/concepts/well-defined-intervention.md` exists.
 - **Robins-school marker density in Hernán-Robins Part II**: The Robins-Greenland 1986 citation for "model = a priori restriction" plus the identifiability-vs-modeling distinction makes Ch 11 carry distinctly Robins-school framing despite paradigm-agnostic content. Subsequent Part II chapters (Ch 12 IPW, Ch 13 g-formula, Ch 14 g-estimation, Ch 19–21 time-varying methods) are *explicit* Robins-school methods. Pattern check: do Part II chapters' paradigm tags differ from Part I in a tractable way? — note for re-visit at ch4-23 ingests.
 - **Frequentist-Bayesian coincidence and high-dimensional ML**: Fine Point 11.2 notes the breakdown in high-dimensional / nonparametric models. With ML methods (random forests, neural nets, gradient boosting) increasingly used for causal-inference nuisance estimation, the practical relevance of this divergence is high but Ch 11 does not extrapolate. Worth a vault page on Bayesian methods in causal inference once the surface arises.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

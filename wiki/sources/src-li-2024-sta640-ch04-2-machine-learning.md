@@ -99,13 +99,13 @@ Companion vault pages already present:
 - [src-li-2024-sta640-ch03-1-observational-outcome-regression](src-li-2024-sta640-ch03-1-observational-outcome-regression.md) — the outcome model $`\mu(z, x)`$ and CATE definition the S-learner flexibilizes.
 - [ip-weighting](../methods/ip-weighting.md) (uses) — the inverse-probability weights inside the IPW pseudo-outcome (with the extreme-weight fragility carried over).
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - Sensitivity analysis (Chapter 5) is the named recurring concern for the unconfoundedness these ML estimators still assume; the double/debiased-ML and TMLE lineage continues the semiparametric-efficiency thread opened in Chapter 3.5.
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Identification vs estimation** — every estimator here targets the *same* identified $`\tau(x) = \mu(1,x) - \mu(0,x)`$; the entire deck is about *estimation* (controlling ML nuisance bias), not new identification. Good prediction ≠ good causal estimation is the deck's refrain.
 - **Conditional vs marginal effect measure** — the CATE $`\tau(x)`$ is a conditional (covariate-specific) effect; the ATE is its marginal average. The learners estimate the *function* $`\tau(\cdot)`$, from which the marginal effect follows.
@@ -123,13 +123,14 @@ Deck-internal distinctions worth flagging:
 
 > "Good prediction performance of ML models does not automatically translate into good performance for estimation of 'causal' parameters." (slide 9)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **`paradigm: hybrid` (not `Rubin`).** Like Chapter 3.5, the identification/estimand is Rubin (potential-outcome CATE under unconfoundedness), but the deck's theoretical spine is the **semiparametric-efficiency / Robins-school** machinery — Neyman-orthogonal double/debiased ML (Chernozhukov), AIPW pseudo-outcomes (Kennedy), TMLE with efficient influence curves (van der Laan and Rubin), and the Robinson (1988) decomposition — alongside Bayesian (BART/BCF) and frequentist-ML (causal-forest) estimation. The blend of Rubin framing and Robins-school efficiency theory makes `paradigm: hybrid` the accurate tag (mirroring ch03.5).
 - **Estimand field set to `CATE`.** The entire deck estimates the **CATE** $`\tau(x)`$ (an enum value), consistent with the heterogeneity block; the ATE appears only as its marginal average.
 - **Two-year deck dates within the STA 640 set.** This deck's PDF metadata is dated **2026-02-23**, whereas several Chapter-3 decks are dated 2024 — consistent with the course being an evolving, multi-year deck set (the shared course citekey and the 2024–2026 range are recorded in the references.bib `@misc` note). No content issue; flagged only to explain the `deck_authored: 2026-02-23` field.
 - **In-text citations not in the reference list (slides 62–64).** **Alaa et al. (2017)** (multi-task learners, slide 38) is cited in-body but is not in the deck's reference list; **Li et al. (2022)** (the review paper for the prior-choice simulation, slide 32) likewise. Transcribed as given and flagged for completeness. (The deck's reference list does cover Chernozhukov 2017/2018, Nie–Wager 2021, Kennedy 2023, Wager–Athey 2018, Athey–Tibshirani–Wager 2019, Hahn 2020, Hill 2011, Chipman 2010, Robinson 1988, van der Laan–Rubin 2006, Belloni 2014/2017, Farrell 2015, Powers 2018, Rolling–Yang 2014, Imai–Ratkovic 2013, Ding 2025.)
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

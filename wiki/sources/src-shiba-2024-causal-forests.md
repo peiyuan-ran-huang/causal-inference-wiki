@@ -57,44 +57,58 @@ On p. 814 the authors contrast variation in $`E[Y_a-Y_{a^*}\mid L=l]`$ with vari
 Docling extracted 10 image segments from five numbered figures and the front matter. See the complete Figure 1 on journal p. 814 for the closing text clipped from both panels. The Docling version probe timed out.
 
 ### Unlabeled figure 1 (PDF page 1)
-*[Figure omitted from the reader edition; see the original source.]* Oxford logo
-*Oxford logo. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.*
+*Oxford logo. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 2 (PDF page 1)
-*[Figure omitted from the reader edition; see the original source.]* Johns Hopkins Bloomberg School of Public Health logo
-*Johns Hopkins Bloomberg School of Public Health logo. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.*
+*Johns Hopkins Bloomberg School of Public Health logo. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 3 (PDF page 1)
-*[Figure omitted from the reader edition; see the original source.]* ORCID icon and affiliation markers by Inoue's name
-*Inoue's byline icon and affiliation markers. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.*
+*Inoue's byline icon and affiliation markers. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 4 (PDF page 1)
-*[Figure omitted from the reader edition; see the original source.]* ORCID icon and affiliation marker by Shiba's name
-*Shiba's byline icon and affiliation marker. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.*
+*Shiba's byline icon and affiliation marker. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 813.* (logo, banner or icon, not shown)
 
 ### Figure 1A (PDF page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1A, honesty
+![Figure 1A, honesty](../source-figures/shiba-2024-causal-forests/raw/fig-05-page-2.png)
+
 *Illustration of the 2 sample-splitting procedures involved in causal forest: honesty (A) and fold-based sample-splitting (B). CATE, conditional average treatment effect. This crop shows panel A. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 814.*
 
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 1B (PDF page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1B, fold-based sample splitting
+![Figure 1B, fold-based sample splitting](../source-figures/shiba-2024-causal-forests/raw/fig-06-page-2.png)
+
 *Fold-based sample-splitting (B). [via page-adjacency heuristic] This crop shows panel B. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 814.*
 
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (PDF page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2, ATEs by CATE quintile
+![Figure 2, ATEs by CATE quintile](../source-figures/shiba-2024-causal-forests/raw/fig-07-page-3.png)
+
 *Plot of the group-specific average treatment effect (ATE) according to the ranking of the estimated conditional average treatment effect (CATE) based on the causal forest model. Bars show 95% CIs. AIPW, augmented inverse probability weighting; OLS, ordinary least squares; Q, quintile. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 815.*
 
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (PDF page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3, estimated CATEs against N
+![Figure 3, estimated CATEs against N](../source-figures/shiba-2024-causal-forests/raw/fig-08-page-4.png)
+
 *Scatterplot of estimated conditional average treatment effects (CATEs) with N, demonstrating the nonlinear trend in effect heterogeneity. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 816.*
 
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (PDF page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4, CATE heat map by B and the indicator for N at least 41
+![Figure 4, CATE heat map by B and the indicator for N at least 41](../source-figures/shiba-2024-causal-forests/raw/fig-09-page-4.png)
+
 *Heat map for assessment of high-dimensional effect heterogeneity. CATE, conditional average treatment effect. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 816.*
 
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 5 (PDF page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5, targeting operator characteristic curve
+![Figure 5, targeting operator characteristic curve](../source-figures/shiba-2024-causal-forests/raw/fig-10-page-5.png)
+
 *Targeting operator characteristics according to the estimated conditional average treatment effects (CATEs). The y-axis shows the difference in treatment effects for a situation where individuals from the top X% of the estimated CATE distribution were treated as compared with a situation where all patients were treated. Dashed lines show the 95% CIs. Source: Shiba and Inoue (2024), Harnessing causal forests for epidemiologic research: key considerations, p. 817.*
+
+*Figure from Shiba and Inoue (2024), [original source](https://doi.org/10.1093/aje/kwae003). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -119,10 +133,21 @@ Docling extracted 10 image segments from five numbered figures and the front mat
 
 — p. 814, on using covariates associated with CATEs.
 
-## Personal Notes
-
 ## Open Questions
 
 - How stable are the estimated subgroup patterns and the prioritization ranking when informative combinations of covariates are unknown and treatment overlap is limited? (p. 817)
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+Q1 Source-grounding: yes. The commentary and simulated scenario have printed page and figure locators.
+Q2 Out-of-source: yes. Links lead to related topics or the authors' linked code. The open question is marked as a question.
+Q3 Term-drift: yes. CATEs, group ATEs and contrasts under joint interventions are distinct.
+Q4 Common confusions: yes. The draft distinguishes the two kinds of splitting, effect modification from causal interaction, and calibration from prioritization.
+Q5 Quantitative fidelity: yes. Checked the reported coefficients on p. 815 and the four means and SDs in Figure 4. The overall rise and Q3-to-Q4 decrease in Figure 2 are described separately.
+Q6 Negation and qualification: yes. Preserved the treatment-versus-joint exchangeability distinction, limits of calibration and uncertainty under weak overlap.
+Q7 Causal versus associational language: yes. The simulation and the treatment-effect contrasts retain their causal target. Covariates associated with CATEs describe subgroups.
+Q8 Cross-page conflict: yes. No conflict identified in the relevant indexed entries. The Figure 2 discrepancy is internal to this source.
+-->

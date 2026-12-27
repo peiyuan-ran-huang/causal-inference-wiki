@@ -74,13 +74,13 @@ Companion vault pages already present:
 - [src-li-2024-sta640-lab-2-ps-binary](src-li-2024-sta640-lab-2-ps-binary.md) — the **same RHC dataset** and PS-weighting (IPW / OW) machinery, there for a binary mortality outcome, here for the time-to-event outcome (this is the lab the survival worksheet calls "Lab 3" in its own internal numbering; the vault batch filename is `lab-2-ps-binary`).
 - [src-li-2024-sta640-ch03-4-observational-ps-weighting](src-li-2024-sta640-ch03-4-observational-ps-weighting.md) (uses) — the propensity-score / overlap-weighting framework underlying both the treatment and censoring weights.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - The dependent-censoring / intercurrent-event case (where IPCW is insufficient and principal stratification is needed) connects to Chapter 11's dependent-censoring section and the principal-stratification lab (Lab 4).
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Confounding vs selection bias** — the lab uses **two** distinct weights: **IPTW** (for confounding) and **IPCW** (for censoring/selection); the chapter's point that IPTW alone is insufficient under covariate-dependent censoring is made concrete here.
 - **Conditional vs marginal effect measure** — the lab targets the **marginal** HR and the marginal SPCE/RMST (averaged over the target population), not conditional (covariate-specific) survival effects.
@@ -97,12 +97,13 @@ Deck-internal distinctions worth flagging:
 
 > "Survival Probability Causal Effect at time 180 = -0.054" (lab Step 2, the OW-adjusted SPCE output)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Lab artifact (HTML, R Markdown).** This is an R-Markdown computing lab rendered to HTML (`lab-5-survival.html`); `source_pdf` points to the `.html` file and `deck_pages` is omitted. Its internal title "**Lab 5**" happens to match this batch's filename order, but **the course's internal lab numbering is offset from the batch filenames** — e.g. the survival lab cross-references the binary RHC lab as "Lab 3" (this vault's `lab-2-ps-binary`), and the principal-stratification lab's internal title is "Lab 6" (`lab-4`). Wikilinks here point by **content** (the correct page), with the source's internal lab number noted in prose.
 - **Estimand field set to `ATE`.** The lab's causal estimands are the **survival-scale ATEs** — the SPCE $`S^{(1)}(t) - S^{(0)}(t)`$ and the RMST difference — over the sample / overlap target populations; no survival-specific value exists in the schema enum, so `estimand: ATE` is used (matching Chapter 11). The marginal HR is computed but, per the chapter, is *not* treated as a clean causal estimand. `paradigm: Rubin` (potential outcomes, PS / overlap weighting, weighted survival estimators).
 - **Dataset / method citations.** The lab loads the RHC data (`rhc_demo.csv`) without citing Connors (the RHC/Connors-1996 origin is external background); the companion file is referenced but **not downloaded** here. The IPTW+IPCW method is cited in the lab only as **"Cheng et al. (2022)"** (*AJE*; DOI 10.1093/aje/kwac043) — the four-author list "Cheng, Li, Thomas and Li" is external enrichment; it is the same paper underlying Chapter 11's conditionally-independent-censoring estimator (and the lab's co-author Laine Thomas is a co-author of both the paper and the Chapter-11 deck).
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

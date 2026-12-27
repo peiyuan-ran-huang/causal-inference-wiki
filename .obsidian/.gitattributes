@@ -1,0 +1,2 @@
+# Obsidian writes these files with LF line ends; keep them so, or Git reports a change at once
+* text eol=lf

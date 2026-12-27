@@ -1,0 +1,8 @@
+# your source files: papers and books belong to their publishers, keep them out of a shared repository
+/raw/
+# working files and erased pages
+/_work/
+/_trash/
+# left behind if a script is cut off while it writes
+.wiki-*
+__pycache__/

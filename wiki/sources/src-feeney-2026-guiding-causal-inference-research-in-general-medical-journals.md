@@ -55,6 +55,7 @@ The editorial's stance and recommendations:
 - Following the guidance should yield greater clarity about what researchers really want to know and why they did what they did, and allow for more candid limitations sections in which authors can highlight assumptions they think held, those that were weaker, and how to improve estimation going forward.
 - Causal inference in observational research "is becoming more mainstream, and researchers need guidance on how to use newer methods and how to present their findings." The RMR papers serve "not only as illustrations of how to perform rigorous studies evaluating causal questions, but also how to responsibly report the findings while being true to the researchers' intent and maintaining appropriate restraint." The editors look forward to more RMR papers that highlight these topics and to original research in *The BMJ* and other journals making use of their guidance.
 
+<!-- no figures extracted; this editorial is text-only (no figures or tables). -->
 ## Limitations
 As a commissioned editorial it does not undertake an empirical study or develop methodology, and is explicitly "[c]ommissioned; not externally peer reviewed." It endorses the cited RMR papers' guidance rather than independently validating it, and (consistent with that guidance) does not claim that adopting causal language by itself makes any estimate causal — the underlying causal assumptions must still be argued.
 
@@ -63,7 +64,7 @@ As a commissioned editorial it does not undertake an empirical study or develop 
 - [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) — the parallel *JAMA* causal-inference framework; the *BMJ* and *JAMA* pieces are companions in the broader movement.
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) — target trial emulation, the design framework behind the two TTE RMR papers the editorial highlights (Fu et al.; Cashin et al. / TARGET).
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — TTE textbook treatment; immortal person time is the pitfall the editorial cites Fu et al. as avoiding.
-- [immortal-time-bias](../pitfalls/immortal-time-bias.md) · [target-trial-emulation](../methods/target-trial-emulation.md) · real-world-evidence · reporting-guidelines — concepts (forward-refs).
+- [immortal-time-bias](../pitfalls/immortal-time-bias.md) · [target-trial-emulation](../methods/target-trial-emulation.md) · real-world-evidence · reporting-guidelines — concepts (the last two are forward-refs).
 
 ## Common confusions
 - **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — the editorial's "causal effect" (true, unobservable) vs "estimated causal effect" (estimate + causal assumptions) distinction is this row applied to reporting language.
@@ -74,12 +75,12 @@ As a commissioned editorial it does not undertake an empirical study or develop 
 
 > "Our experience suggests that there is often a mismatch between the desire to obtain causal inferences and the challenges of communicating that work to a broad, generalist audience." (p. 2)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - This editorial bundles the *BMJ* RMR causal-inference papers (TTE: Fu et al., Cashin / TARGET; language: Labrecque & Kezios) — several of which (e.g., TARGET in batch-1 Group B) are themselves ingest candidates; worth cross-linking once those pages exist.
 - The *BMJ* (this editorial) and *JAMA* (the Dahabreh & Bibbins-Domingo framework, ref 16) are moving in parallel on causal-inference reporting — will the two journal families converge or diverge in how they operationalize causal language? (The vault's [src-flanagin-2024-proposed-causal-inference-framework-jama-network-journals](src-flanagin-2024-proposed-causal-inference-framework-jama-network-journals.md) Editor's Note is the JAMA-side counterpart, though it is not itself referenced by this editorial.)
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

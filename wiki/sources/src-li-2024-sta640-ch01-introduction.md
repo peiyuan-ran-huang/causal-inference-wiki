@@ -173,14 +173,14 @@ Companion vault pages already present (the deck's concepts map onto the *What If
 - [vague-intervention](../pitfalls/vague-intervention.md) — "no causation without manipulation" and the multiple-versions-of-treatment problem (slides 23, 35).
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) — STA 640's unconfoundedness / ignorability is the Rubin-side formulation of the conditional-exchangeability assumption.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - Later STA 640 decks in this batch develop the methods this deck previews — Chapter 2 (randomized experiments; Fisher / Neyman), Chapter 3.1–3.6 (observational studies: outcome regression, propensity score, stratification / matching, PS weighting, doubly robust, non-binary treatment), Chapter 5 (sensitivity analysis — revisits the Cornfield example), Chapter 6.1–6.2 (instrumental variables; principal stratification), Chapter 7 (regression discontinuity), and Chapter 9 (longitudinal / time-varying treatments).
 - The estimand zoo (ITE / CATE / ATE / ATT / ATC; causal risk difference / ratio / odds ratio) should seed future `wiki/estimands/` pages.
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **ATE vs ATT** — the deck defines both (slide 24): ATE $`= \mathbb{E}[Y(1) - Y(0)]`$ over the whole population; ATT $`= \mathbb{E}[Y(1) - Y(0) \mid Z = 1]`$ over the treated only (ATC over the controls). Distinct estimands: effect homogeneity (a constant individual effect, $`\tau_i \equiv c`$) is *sufficient* for all three to coincide — each is an average of the individual effect, and averaging a constant returns that constant, immediate from the slide-24 definitions. It is not *necessary*, however: the precise, weaker coincidence condition is developed in [ate-vs-att-vs-ato](../comparisons/ate-vs-att-vs-ato.md).
 - **Estimand vs estimator vs estimate** — slide 28 explicitly contrasts the estimand (target quantity, a function of potential outcomes) with the estimator (a statistic of observed data); for one estimand there are many estimators.
@@ -205,16 +205,16 @@ Deck-internal confusions worth flagging:
 
 > Rubin, on the "causes of effects" (Li and Mealli, "A Conversation with Donald B. Rubin," *Statistical Science*, 2014, p. 446; quoted on slide 40): "You can't talk sensibly about the cause of an event; you can talk about 'but for that cause (and there can be many `but for's), what would have happened?' All these questions can be addressed hypothetically. But the cause? The notion is meaningless to me."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Notation consistency across the batch** — this deck reuses the symbol $`\tau`$ for ATE, ATT, and ATC without subscripts (slide 24). Track whether later STA 640 decks adopt consistent subscripts (e.g., $`\tau_{\text{ATT}}`$) so the wiki notation stays unambiguous across pages.
 - **Where overlap is formalized** — overlap is named but deferred (slide 34). Which later chapter formalizes it (likely Chapter 3.2 propensity score or 3.4 PS weighting)? Cross-check at those ingests.
 - **Deck-internal citation-year discrepancies (faithfully preserved, not corrected)** — two examples cite a year in the slide body that differs from the deck's own reference list: the smoking example is attributed to "Doll and Hill (1950, BMJ)" in the body (the 1950 case-control lung-cancer study), while the reference list gives Doll and Hill (1954) (the doctors-cohort mortality study) — two distinct real papers; and the Berkeley admissions example prints "Bickel et al., *Science*, 1976" in the body while the reference list gives Bickel et al. (1975). Separately, slide 22 misspells the interference author's surname as "Hollaran"; this page uses the correct published spelling "Halloran" (M. E. Halloran) — an unambiguous same-author typo correction (unlike the year discrepancies above, which may point to genuinely distinct papers). Recorded for the cross-verify gate; resolve only if the source itself is judged erroneous (do not silently "fix").
 - **Figure handling for the slide batch** — whether to run Docling figure extraction (decorative portraits / illustrative DAGs) or skip it for slide decks is unresolved; raised at the ingest checkpoint.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

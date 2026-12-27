@@ -74,6 +74,7 @@ where $`g(\theta,t) = \lambda_0(t)\,f(\theta,t)`$, $`\;f(\theta,t) = \dfrac{w(t,
 
 Since the weights $`\dfrac{g(\theta,t)}{\int_0^\tau g(\theta,s)\,ds} > 0`$, $`\theta`$ is a **convex combination** of the time-varying hazard ratios $`\lambda_1(t)/\lambda_0(t)`$ over $`t\in[0,\tau]`$ — hence bounded by their maximum and minimum over time. Because the weights are a function of $`\theta`$ itself and of the probabilities of surviving and being censored under either treatment, (1) **it is impossible to know the weights before the study start**, and (2) **their magnitude can vary substantially between studies**.
 
+<!-- no figures extracted; this source is text-only (an invited commentary with a mathematical appendix; no figures or data tables) -->
 ## Limitations
 
 Author-stated scope conditions and caveats:
@@ -89,7 +90,7 @@ Author-stated scope conditions and caveats:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Conditional effect measure vs marginal effect measure** — the Appendix's closing caveat that "the marginal hazard ratios are not simply (weighted) averages over the conditional hazard ratios" is the **noncollapsibility** of the hazard ratio: on non-collapsible scales, marginal and conditional effect measures can differ even absent effect modification (Greenland-Robins-Pearl 1999). The commentary's preferred targets — absolute risks / survival differences — sit on collapsible scales, sidestepping this complication.
 - Related distinction the commentary turns on (not yet a Disambiguation row): **"the" (time-averaged, constant) hazard ratio vs the time-varying hazard ratios** — a single Cox hazard ratio is a weighted average of the latter, so "the hazard ratio" is well defined only once an averaging period is specified.
@@ -106,14 +107,14 @@ Related distinctions:
 
 > "Decision-makers (eg, clinicians, patients) hardly ever formulate their questions in terms of 'the' hazard ratio. Rather, they are interested in absolute risks." (p. 1505)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The Appendix proves the convex-combination (weighted-average) characterization only for **binary treatment with treatment as the sole covariate**, addressing Vansteelandt et al. (2022)'s claim that the weighted-average interpretation is "not, in general, correct." The general multi-covariate case is left as a "claimed" approximation under unspecified "certain conditions" (refs 17, 18) — how restrictive are those conditions?
 - Candidate Disambiguation Dictionary additions surfaced by this page (not added here — adding a row requires a schema version bump per Convention 5): "**'the' (time-averaged / constant) hazard ratio vs time-varying hazard ratios**" and "**relative (hazard-ratio) vs absolute (risk / survival-curve) effect summaries**."
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

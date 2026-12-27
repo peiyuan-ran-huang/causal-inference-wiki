@@ -186,8 +186,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `clever_covariate <- H_1 - H_0` (§Healthcare Application: Comparative Effectiveness of Hypertension Treatments > chunk 4 (L276))
 
-## Personal Notes
-
 ## Open Questions
 
 - Is the -0.4 at L128 meant to be multiplied by `A`, as its comment "Base treatment effect" suggests?
@@ -195,4 +193,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - What is the true risk difference implied by the generating model, against which chunk 5's estimates could be judged? The code does not compute it.
 - Which `tmle` and `SuperLearner` versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 10-TLME.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. Statements marked "read from the code" follow from the printed code (the -0.4 outside the treatment terms, the [1] index, the 2.5 multiplier); no outside knowledge of the tmle or SuperLearner packages is used, and TMLE is attributed to no author.
+Q3 term-drift: yes. "No unmeasured confounding" is mapped to conditional exchangeability and positivity to the vault page of that name, with the chapter's own words kept.
+Q4 common confusions: yes. Six entries in ## Common confusions.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; the prose numbers at L374 and L452 are quoted as author statements; no run output is cited.
+Q6 negation and qualification: yes. "approximately", "roughly", "may", "can" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; the subgroup directions are compared with the design terms on the logit scale only; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

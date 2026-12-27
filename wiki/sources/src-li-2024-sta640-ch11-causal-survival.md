@@ -92,13 +92,13 @@ Companion vault pages already present:
 - [src-li-2024-sta640-ch03-1-observational-outcome-regression](src-li-2024-sta640-ch03-1-observational-outcome-regression.md) — the unconfoundedness + overlap (A1, A2) carried over unchanged; the survival twist is the *censoring* assumption (A3).
 - [src-li-2024-sta640-ch09-longitudinal-time-varying](src-li-2024-sta640-ch09-longitudinal-time-varying.md) — the time-varying / post-treatment covariates that arise in the dependent-censoring extension connect to the longitudinal-treatment machinery.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - The IPTW+IPCW and weighted-KM estimators are demonstrated in the **survival lab** (the deck notes "these are illustrated in the lab section"); the dependent-censoring / intercurrent-event material connects to estimand frameworks for clinical trials.
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Confounding vs selection bias** — the deck's twin theme: **confounding** (common cause of treatment and outcome, handled by IPTW/PS) is *different* from **censoring/selection bias** (common cause of censoring and outcome, handled by IPCW), and from the **hazard ratio's** built-in selection bias (depletion of susceptibles). Two distinct biases need two distinct weights.
 - **Conditional exchangeability vs no unmeasured confounding** — unconfoundedness (A1) is assumed for treatment; the *censoring* analogue (independent / conditionally-independent / dependent censoring) is a *separate* exchangeability condition for the censoring process.
@@ -118,13 +118,14 @@ Deck-internal distinctions worth flagging:
 
 > "Confounding is different than the bias that arises due to censoring." (slide 34, Key Points)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Estimand field set to `ATE`.** The deck's causal estimands are **survival-scale ATEs** — the SPCE $`\Delta^{SPCE}(t) = S^{(1)}(t) - S^{(0)}(t)`$, the ACE $`\mathbb{E}[T(1)] - \mathbb{E}[T(0)]`$, and the **RMST** difference $`\Delta^{RACE}`$ — and the deck explicitly "first focus[es] on the sampled target population (**ATE**)" (slide 11), extending to weighted (ATO/ATT) target populations. `estimand: ATE` (an enum value) is used; the survival-specific forms (SPCE / RMST) have no separate enum representation and are recorded here. (The deck argues *against* the hazard ratio as a causal estimand.)
 - **`paradigm: Rubin`.** The framing is potential-outcome survival estimands ($`T(1), T(0)`$, unconfoundedness, overlap) estimated by **propensity-score / overlap weighting** (Mao et al., 2018; Cheng, Li, Thomas and Li, 2022 — Fan Li's own line), squarely the Rubin/Rosenbaum–Rubin tradition. The hazard-ratio critique (Hernán, 2010) and the IPCW handling of censoring carry Hernán–Robins flavour, and dependent censoring routes to principal stratification (Frangakis–Rubin), but the dominant paradigm is Rubin; tagged accordingly.
 - **`deck_title` / non-uniform header (§ batch quirk).** Unlike the other decks, this PDF's metadata title is plainly "Causal Inference with Survival Outcomes" (no "STA 640 — Chapter 11" prefix) and the beamer **navigation sidebar** (Introduction / Hazard ratio / Weighted MHR / Causal Estimands / Conditionally Independent Censoring / Dependent censoring / References) is interleaved into the text layer — a known quirk of this deck (handoff § 6). `deck_chapter: "11"` and the title are set from the course sequence; the sidebar text was filtered out during transcription.
 - **Co-authorship acknowledgement.** Slide 2 notes "Part of the slides is written by **Laine Thomas**"; recorded per the factual-attribution gate (the page stays under the course/instructor citekey as part of Fan Li's STA 640 set).
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

@@ -30,11 +30,17 @@ Source pages to read alongside:
 ### Methods
 
 - [Clone-censor-weight](methods/clone-censor-weight.md) (draft)
+- [Doubly robust estimation](methods/doubly-robust-estimation.md) (draft)
+- [g-estimation of structural nested models](methods/g-estimation.md) (draft)
+- [g-formula (standardization and the parametric g-formula)](methods/g-formula.md) (draft)
 - [g-methods](methods/g-methods.md) (cross-verified)
 - [Instrumental variable estimation and Mendelian randomization](methods/instrumental-variable-estimation.md) (cross-verified)
 - [IP weighting (inverse probability weighting)](methods/ip-weighting.md) (cross-verified)
+- [Marginal structural models](methods/marginal-structural-models.md) (audit-passed)
+- [Propensity score](methods/propensity-score.md) (audit-passed)
 - [Sequential trial emulation](methods/sequential-trial-emulation.md) (draft)
 - [Target trial emulation](methods/target-trial-emulation.md) (cross-verified)
+- [Targeted maximum likelihood estimation (TMLE)](methods/tmle.md) (audit-passed)
 
 ### Concepts
 
@@ -49,6 +55,7 @@ Source pages to read alongside:
 - [Selection bias](concepts/selection-bias.md) (cross-verified)
 - [Time zero](concepts/time-zero.md) (cross-verified)
 - [Treatment-confounder feedback](concepts/treatment-confounder-feedback.md) (cross-verified)
+- [Triangulation](concepts/triangulation.md) (audit-passed)
 
 ### Assumptions
 
@@ -58,6 +65,7 @@ Source pages to read alongside:
 
 ### Estimands
 
+- [Average treatment effect (ATE)](estimands/ate.md) (audit-passed)
 - [Controlled direct effect (CDE)](estimands/controlled-direct-effect.md) (cross-verified)
 - [Intention-to-treat effect (ITT)](estimands/intention-to-treat.md) (cross-verified)
 - [Per-protocol effect](estimands/per-protocol.md) (cross-verified)
@@ -70,21 +78,26 @@ Source pages to read alongside:
 - [IPW vs g-formula vs g-estimation](comparisons/ipw-vs-g-formula-vs-g-estimation.md) (cross-verified)
 - [ITT vs per-protocol](comparisons/itt-vs-per-protocol.md) (cross-verified)
 - [PSM vs IPW](comparisons/psm-vs-ipw.md) (cross-verified)
+- [Sequential trials vs clone-censor-weight](comparisons/sequential-trials-vs-clone-censor-weight.md) (cross-verified)
 
 ### Pitfalls
 
 - [Collider bias (conditioning on a common effect)](pitfalls/collider-bias.md) (cross-verified)
 - [Collider-stratification bias](pitfalls/collider-stratification-bias.md) (cross-verified)
 - [Immortal time bias](pitfalls/immortal-time-bias.md) (cross-verified)
+- [Model misspecification](pitfalls/model-misspecification.md) (draft)
 - [Overadjustment](pitfalls/overadjustment.md) (cross-verified)
 - [Prevalent-user bias](pitfalls/prevalent-user-bias.md) (cross-verified)
 - [Vague intervention (ill-defined intervention / multiple versions of treatment)](pitfalls/vague-intervention.md) (cross-verified)
 
 ### Syntheses
 
+- [Benchmarking target trial emulations against randomized trials: concordance and its limits](syntheses/tte-rct-benchmarking-and-concordance.md) (draft)
+- [Catalogue of Bias: crosswalk from 83 names to structures](syntheses/catalogue-of-bias-crosswalk.md) (draft)
 - [Conditional exchangeability: cross-paradigm overview from Hernán-Robins source pages](syntheses/conditional-exchangeability-cross-paradigm.md) (archived)
 - [Intervention specification ambiguity (vague intervention / multiple versions of treatment)](syntheses/intervention-specification-ambiguity.md) (cross-verified)
 - [Stable IP weight estimation: methodological frontier 2015-2021](syntheses/stable-ip-weight-estimation-2015-2021.md) (cross-verified)
+- [Target trial emulation in pregnancy and perinatal pharmacoepidemiology](syntheses/target-trial-emulation-in-pregnancy.md) (cross-verified)
 - [The selection/collider bias family: one mechanism, many disguises](syntheses/selection-collider-bias-family.md) (cross-verified)
 
 ### Entities
@@ -349,6 +362,16 @@ Source pages to read alongside:
 - [Why can't epidemiology be automated (yet)?](sources/src-bann-2026-ai-automation.md) (draft)
 - [Specification of estimands for complex disease processes using multistate models and utility functions](sources/src-buhler-2025-multistate-utility-estimands.md) (draft)
 - [Matching with clustered data: the CMatching package in R](sources/src-cannas-2019-matching-clustered-data-cmatching.md) (cross-verified)
+- [Catalogue of Bias, group 1: confounding and treatment choice](sources/src-catalogue-of-bias-2026-g01-confounding-and-treatment-choice.md) (cross-verified)
+- [Catalogue of Bias, group 2: time and comparison group](sources/src-catalogue-of-bias-2026-g02-time-and-comparison-group.md) (cross-verified)
+- [Catalogue of Bias, group 3: selection of participants](sources/src-catalogue-of-bias-2026-g03-selection-of-participants.md) (cross-verified)
+- [Catalogue of Bias, group 4: conduct of trials](sources/src-catalogue-of-bias-2026-g04-conduct-of-trials.md) (cross-verified)
+- [Catalogue of Bias, group 5: measurement by observers and instruments](sources/src-catalogue-of-bias-2026-g05-measurement-by-observers-and-instruments.md) (cross-verified)
+- [Catalogue of Bias, group 6: participants' reports and reactions, and how disease comes to light](sources/src-catalogue-of-bias-2026-g06-participants-reports-and-reactions.md) (cross-verified)
+- [Catalogue of Bias, group 7: diagnostic accuracy studies](sources/src-catalogue-of-bias-2026-g07-diagnostic-accuracy-studies.md) (cross-verified)
+- [Catalogue of Bias, group 8: reporting and dissemination](sources/src-catalogue-of-bias-2026-g08-reporting-and-dissemination.md) (cross-verified)
+- [Catalogue of Bias, group 9: judgement, rhetoric and influence](sources/src-catalogue-of-bias-2026-g09-judgement-rhetoric-and-influence.md) (cross-verified)
+- [Catalogue of Bias, group 10: people and prestige](sources/src-catalogue-of-bias-2026-g10-people-and-prestige.md) (cross-verified)
 - [Comparing methods to assess treatment effect heterogeneity in general parametric regression models](sources/src-chen-2026-general-parametric-hte.md) (draft)
 - [Best practices for moving from correlation to causation in ecological research](sources/src-correia-2026-ecology-causality.md) (draft)
 - [Using natural experiments to evaluate population health and health system interventions: new framework for producers and users of evidence](sources/src-craig-2025-natural-experiments-evaluation-framework.md) (cross-verified)

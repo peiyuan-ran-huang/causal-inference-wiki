@@ -94,14 +94,20 @@ Interaction terms (pp. 1109–1111): delayed sweets × feeding method 4.7 (95% C
 ## Figures
 
 ### FIGURE 1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 1
+![FIGURE 1](../source-figures/switkowski-2022-complementary-feeding-diet-quality-ipw/raw/fig-02-page-2.png)
+
 *FIGURE 1 Overall flow of participant involvement in Project Viva from enrollment through early childhood. The flow of sample selection for this study is shown on the right side of the figure (gray shading). Source: Switkowski, Aris, Gingras, Oken & Young (2022), American Journal of Clinical Nutrition 115:1105–1114, doi:10.1093/ajcn/nqac003, p. 1106.*
 
+*Figure from Switkowski et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqac003). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 2 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2
+![FIGURE 2](../source-figures/switkowski-2022-complementary-feeding-diet-quality-ipw/raw/fig-03-page-4.png)
+
 *FIGURE 2 Directed acyclic graph depicting an assumption on the causal structure of dependence between the exposures, outcomes, and covariates. A represents observed exposures, U represents unmeasured variables, L represents covariates, V represents effect modifiers, and Y represents outcomes. Infant feeding (full/partial breastfeeding compared with formula feeding, represented by V) is included here as a potential effect modifier of the relation of interest between CF practices (exposure, represented by A) and child diet quality in early childhood (outcome, represented by Y). CF, complementary feeding; YHEI, Youth Healthy Eating Index. Source: Switkowski, Aris, Gingras, Oken & Young (2022), American Journal of Clinical Nutrition 115:1105–1114, doi:10.1093/ajcn/nqac003, p. 1108.*
 
+*Figure from Switkowski et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqac003). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: the heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 1104). Docling ground truth (raw/) holds 3 crops: fig-01 (page 1) is the ASN logo, publisher furniture with no caption, excluded here; fig-02 is FIGURE 1 and fig-03 is FIGURE 2 (both Tier-1 captions). FIGURE 1, from the crop: 2670 enrolled; 2128 live births; 1697 with data in infancy (median 6.3 mo); 1303 with data at 1 y (median age 1.1 y); 1361 with data in early childhood (median age 3.1 y); 1041 with complete data on covariates and CF behaviours; 147 censored (no early childhood dietary data); 894 with complete covariate/exposure data and dietary data. FIGURE 2, from the crop: U has arrows into baseline covariates L (child sex; household income; maternal education, BMI and diet quality during pregnancy), infant feeding V and CF practices A, and none into Y. The crop's top-left corner carries a cut running-header fragment ("8 ... Switkowski et al."), part of the printed page header. Tables 2-4 checked against the PDF pp. 7-8 renders. Figure-label inventory: 2 article figure labels (FIGURE 1-2) plus Supplemental Figures 1-3 (online only) and 4 table labels (the "Table 5" hit is Supplemental Table 5); 2 article figures extracted, no shortfall. -->
 
 
 ## Limitations
@@ -147,14 +153,32 @@ Source-internal differences and wording, recorded as printed: the abstract and t
 
 > Delayed introduction of sweets/juice, continued offering of refused foods, and early flavor/texture variety may all result in higher childhood diet quality. (Abstract, p. 1105)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The interaction-term CIs all include 0 (e.g. 4.7, −0.8 to 10.3); how much weight should the subgroup-specific ATEs carry?
 - Is the 1-year questionnaire exposure (reported after the fact) a well-defined intervention, e.g. "continued offering" measured as agreement with an attitude statement?
 - Would the effects persist to later childhood, as the authors propose to examine?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-07, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, Tables 1-4 and Figures 1-2; supplementary content cited only as the text reports it; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections to refs 33, 36, 37, 38 are named as refs; concept-page links are the paper's own assumptions and Figure 2.
+3. Term-drift: yes. Checked against "Conditional exchangeability vs No unmeasured confounding" (the paper equates them: "conditional exchangeability, or no unmeasured confounding"; kept as printed), "PSM vs IPW", "Confounding vs Selection bias" (separate exposure and censoring weights), "Effect modification vs Interaction", "Conditional vs Marginal effect measure", "SUTVA (the compound) vs Consistency + no-interference" (listed separately as assumptions 3 and 4).
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Tables 2-4 checked against the PDF pp. 7-8 renders; Table 1 values only as the text states them plus the overall row. Wording and rounding differences recorded as printed in ## Limitations.
+6. Negation & qualification fidelity: yes. Kept: "may all result", "may depend", "did not adjust for confounding", "no randomized trials", "may be difficult", "found no difference in results", "no evidence of imbalance", "no evidence for an effect", "could be much higher", "likely attenuated".
+7. Causal vs associational language: yes. The paper's "ATE", "effects" and "may all lead to" kept for its estimates; the tables' "Estimated association" and the Discussion's "was associated with" recorded as printed, not upgraded or downgraded.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design observational: a prebirth cohort analysed with IP weighting of MSMs for point exposures; no target trial wording (0 hits) or protocol.
+- paradigm Robins: IP weighting of marginal structural models (refs 33 Robins, Hernán and Brumback 2000; 35 Robins 1998; 36 Hernán and Robins 2020), matching the vault's classification of ref 37 (Chiu 2020, same group). The paper also uses potential-outcome definitions and a causal DAG (Figure 2), so hybrid is the alternative; Robins kept because the estimator and the assumption list follow the Hernán-Robins framework.
+- estimand ATE: named by the paper ("We estimated average treatment effects (ATEs)", abstract; "estimate of the ATE in the study population", p. 1109). The subgroup estimates are ATEs within strata of sex and feeding (conditional on the modifier), recorded in ## Common confusions rather than as a second enum value.
+-->

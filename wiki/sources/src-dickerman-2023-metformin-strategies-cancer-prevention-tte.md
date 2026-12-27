@@ -132,15 +132,21 @@ Footnotes: adjusted for age, sex, BMI, smoking, HbA1c and months since its last 
 ## Figures
 
 ### FIGURE 1 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 1
+![FIGURE 1](../source-figures/dickerman-2023-metformin-strategies-cancer-prevention-tte/raw/fig-02-page-6.png)
+
 *FIGURE 1. Selection and flow of eligible individuals when emulating a target trial of metformin therapy and cancer risk (A) among individuals regardless of diabetes status and (B) among individuals with diabetes, 2009–2016. B, shows the flow of individuals after applying the additional eligibility criterion of type 2 diabetes. Numbers in parentheses represent unique individuals in each group. The counts of initiator and noninitiator individuals do not sum to the total number of eligible individuals because some eligible individuals contributed to both groups in different nested trials. Source: Dickerman, García-Albéniz, Logan, Denaxas & Hernán (2023), Epidemiology 34(5):690–699, doi:10.1097/EDE.0000000000001626, p. 695.*
 
+*Figure from Dickerman et al. (2023), [original source](https://doi.org/10.1097/EDE.0000000000001626). © its authors or publisher; not covered by this repository's licence.*
+
 ### FIGURE 2 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2, panels A-B
-*[Figure omitted from the reader edition; see the original source.]* FIGURE 2, panels C-D
+![FIGURE 2, panels A-B](../source-figures/dickerman-2023-metformin-strategies-cancer-prevention-tte/raw/fig-03-page-8.png)
+![FIGURE 2, panels C-D](../source-figures/dickerman-2023-metformin-strategies-cancer-prevention-tte/raw/fig-04-page-8.png)
+
 *FIGURE 2. Estimated risk of cancer by metformin therapy among individuals with diabetes (observational analog to an intention-to-treat [A] and per-protocol [B] analysis), and among individuals regardless of diabetes status (observational analog to an intention-to-treat [C] and per-protocol [D] analysis), using linked electronic health records from Clinical Practice Research Datalink, Hospital Episode Statistics, and Office of National Statistics, 2009–2016. Shaded areas represent pointwise 95% confidence intervals. Source: Dickerman, García-Albéniz, Logan, Denaxas & Hernán (2023), Epidemiology 34(5):690–699, doi:10.1097/EDE.0000000000001626, p. 697.*
 
+*Figure from Dickerman et al. (2023), [original source](https://doi.org/10.1097/EDE.0000000000001626). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page (printed = PDF index + 689). Docling ground truth (raw/) holds 4 crops: fig-02 is FIGURE 1 (its crop omits the panel-A heading; panel B's heading is inside the crop), fig-03 and fig-04 are FIGURE 2 panels A-B and C-D (fig-04 has no Docling caption), and fig-01 is the page-1 "SDC" (supplemental digital content) badge, preserved in raw/ and excluded from this view. Captions from the manifest (Tier 1) and the PDF text layer. Flowchart, from the fig-02 crop: (A) 2,978,224 individuals aged ≥30 between 1 April 2009 and 29 February 2016; 216,785 eligible individuals, 3,111,974 baseline person-months; 11,919 initiators (11,709 individuals), 3,100,055 non-initiators (215,023); (B) 44,237 eligible individuals with diabetes, 1,030,947 baseline person-months; 9,835 initiators (9,665), 1,021,112 non-initiators (42,181). Table 3 checked against the PDF p. 7 render. Figure-label inventory: 2 figure labels (Figures 1-2) and 3 table labels (Tables 1-3) plus eTable references in the text layer; both figures extracted. -->
 
 ## Limitations
 
@@ -182,14 +188,32 @@ As stated by the authors (p. 698):
 
 > In summary, our findings suggest that metformin therapy does not meaningfully influence cancer incidence over 6 years. (p. 698)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - Requiring a recent HbA1c in the trial regardless of diabetes status enriched it for people with a reason to be tested; how does that selection affect transporting its more precise estimates to the general population?
 - The static-strategy lung cancer HR (0.64) was further from the null than the dynamic one (0.75) but imprecise; is the positivity argument for dynamic strategies borne out with more lung cancer cases?
 - Six years of follow-up (median 2.1–3.3 years) may miss slowly progressing cancers; would a longer horizon change the null finding?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages, tables and figures; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries not cited by the paper are labelled (Yland 2024, Chiu 2024); refs 12, 14, 24 are vault pages and are named as refs.
+3. Term-drift: yes. Checked against "ITT vs Per-protocol" (per-protocol under dynamic strategies; deviations for clinical reasons not censored), "Sequential trial emulation vs Clone-censor-weight" (sequential side: 71 monthly trials, pooled analysis), "Confounding vs Selection bias" (prevalent-user inclusion called selection bias; ever-vs-never called mishandling of time zero / immortal time bias), "Exposure effect vs Intervention effect" not applicable.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Table 3 checked against the PDF p. 7 render (the layout text layer splits rows); Table 2 cited only for its four column Ns, which are clean in the text layer (its body rows are column-shifted there) and match the Figure 1 crop. Flowchart numbers from the fig-02 crop. eTables not transcribed.
+6. Negation & qualification fidelity: yes. Kept: "may be explained", "little indication", "consistent with the hypothesis", "does not meaningfully influence", "may be a smaller concern", "potentially limited role", "may have been insufficient", "(data not tabulated)", "negligible influence".
+7. Causal vs associational language: yes. "Inverse associations" for previous studies and "effect" for the target-trial estimands, as the paper uses them.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design TTE: explicit target trial specification and emulation.
+- paradigm Robins: candidates Robins / hybrid. Pooled logistic regression, time-varying IP weights for dynamic strategies, standardized risks; no DAG, no potential-outcome notation. Scope searched: main text; supplement headings (eMethods 1 models). Matches sibling Dickerman 2019 page.
+- estimand [ITT, per-protocol]: the paper names both as "The causal estimands of interest" (p. 691).
+-->

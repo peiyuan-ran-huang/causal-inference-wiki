@@ -82,16 +82,25 @@ The framework is the paper's deliverable; there are no empirical effect estimate
 The three figures live in the article's Supplemental Online Content (eText + eFigures 1–3), not the main text; all three were extracted from the `_Suppl.pdf` via a direct `extract-figures.py` invocation (Docling 2.94.0). Docling's caption auto-matcher returned null for all three (its label regex requires a word boundary before "Figure", which "eFigure" lacks), so `manifest.json` records null captions as wrapper ground truth; the verbatim eFigure titles below were transcribed by hand from the Supplement text layer. All three are stylized schematics of the same estimand → identification → estimation chain described in prose under `## Identification` (eFigure 1 = general; eFigure 2 = RCT worked example; eFigure 3 = observational worked example).
 
 ### eFigure 1 (Supplement page 4)
-*[Figure omitted from the reader edition; see the original source.]* eFigure 1
+![eFigure 1](../source-figures/dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals/raw/fig-01-page-4.png)
+
 *Schematic of the Relationship Between Causal Estimands, Statistical Estimands, and Statistical Analysis Methods Applied to Data. Source: Dahabreh & Bibbins-Domingo (2024), JAMA, Supplemental Online Content, eFigure 1 (p. 4).*
 
+*Figure from Dahabreh and Bibbins-Domingo (2024), [original source](https://doi.org/10.1001/jama.2024.7741). © its authors or publisher; not covered by this repository's licence.*
+
 ### eFigure 2 (Supplement page 5)
-*[Figure omitted from the reader edition; see the original source.]* eFigure 2
+![eFigure 2](../source-figures/dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals/raw/fig-02-page-5.png)
+
 *Relationship between Causal Estimands, Statistical Estimands, and Statistical Analysis Methods/Estimators Applied to Data – Randomized Clinical Trial. Source: Dahabreh & Bibbins-Domingo (2024), JAMA, Supplemental Online Content, eFigure 2 (p. 5).*
 
+*Figure from Dahabreh and Bibbins-Domingo (2024), [original source](https://doi.org/10.1001/jama.2024.7741). © its authors or publisher; not covered by this repository's licence.*
+
 ### eFigure 3 (Supplement page 7)
-*[Figure omitted from the reader edition; see the original source.]* eFigure 3
+![eFigure 3](../source-figures/dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals/raw/fig-03-page-7.png)
+
 *Relationship Between Causal Estimands, Statistical Estimands, and Statistical Analysis Methods/Estimators Applied to Data – Observational Study. Source: Dahabreh & Bibbins-Domingo (2024), JAMA, Supplemental Online Content, eFigure 3 (p. 7).*
+
+*Figure from Dahabreh and Bibbins-Domingo (2024), [original source](https://doi.org/10.1001/jama.2024.7741). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 Stated by the authors under "What the Framework Does Not Do" and "Implications":
@@ -108,7 +117,7 @@ Stated by the authors under "What the Framework Does Not Do" and "Implications":
 - [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) — inverse probability weighting (Example 2 estimation path).
 - [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) — exchangeability / no unmeasured confounding in observational studies (Q4; Example 2).
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) (assumes) · [positivity](../assumptions/positivity.md) (assumes) · [consistency](../assumptions/consistency.md) (assumes) — identifying assumptions invoked by Example 2.
-- identification · estimand · triangulation · negative-controls · quantitative-bias-analysis — concepts central to the framework (forward-refs).
+- identification · estimand · [triangulation](../concepts/triangulation.md) · negative-controls · quantitative-bias-analysis — concepts central to the framework (forward-refs).
 
 ## Common confusions
 - **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — the Supplement is built on this three-way distinction (causal estimand → statistical estimand → estimator → estimate); conflating them obscures what "the effect" refers to.
@@ -122,11 +131,11 @@ Stated by the authors under "What the Framework Does Not Do" and "Implications":
 
 > "Far from being a list of separate items, the framework highlights that multiple interrelated components are needed to report, evaluate, and interpret observational studies." (p. E4)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How does this 6-question framework map onto the TARGET reporting statement (Group B) and the "How and when to use causal and associational language" guidance (Paper 2)? Where does estimand-specification discipline overlap across these JAMA-network pieces, and where do they diverge?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

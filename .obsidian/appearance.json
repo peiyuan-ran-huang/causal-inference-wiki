@@ -1,0 +1,12 @@
+{
+  "theme": "system",
+  "accentColor": "#5b9cff",
+  "baseFontSize": 17,
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "translucency": false,
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "reader-edition"
+  ]
+}

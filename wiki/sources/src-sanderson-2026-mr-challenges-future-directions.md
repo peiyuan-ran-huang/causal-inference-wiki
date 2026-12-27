@@ -14,7 +14,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - sanderson2026challengesfuturedirections
@@ -28,7 +28,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s41588-026-02546-6](https://doi.org/10.1038/s41588-026-02546-6)
 
@@ -73,15 +73,23 @@ The bibliometric review (Figs 1–2) maps the field: MR can be conducted with **
 
 ## Figures
 
-Figures/Boxes-as-images: fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
+The boxes are recorded here by caption (Convention 11).
 
 ### Figure 1 (p.986) — individual- vs summary-level MR
+![Figure 1](../source-figures/sanderson-2026-mr-challenges-future-directions/curated/fig-01-page-3.png)
+
 *Individual- and summary-level Mendelian randomization.* Panels a–d contrast individual-level MR (requires genetic g, exposure x, outcome y in the same samples; MR estimates can be compared against multivariable-adjusted phenotypic associations) with summary-level MR (variant–exposure and variant–outcome associations from the same or different datasets; βxy = Δy/Δx = (Δy/Δg)/(Δx/Δg)); instruments typically selected at P < 5×10⁻⁸. Source: Sanderson et al. (2026), Fig. 1, p.986.
 
+*Figure from Sanderson et al. (2026), [original source](https://doi.org/10.1038/s41588-026-02546-6). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (p.987) — categorizing MR exposures and outcomes
+![Figure 2](../source-figures/sanderson-2026-mr-challenges-future-directions/curated/fig-02-page-4.png)
+
 *Categorizing exposures and outcomes used in MR studies.* A bibliographic review of exposures and outcomes reported in MR studies 2003–2024 (n = 9,271 manuscripts; 24,298 exposure–outcome pairs); point sizes = number of studies per exposure–outcome pair; marginal bar plots = studies per exposure (top) and outcome (right); particularly large numbers for molecular exposures and circulatory outcomes. Source: Sanderson et al. (2026), Fig. 2, p.987.
 
-### Boxes 1–5
+*Figure from Sanderson et al. (2026), [original source](https://doi.org/10.1038/s41588-026-02546-6). © its authors or publisher; not covered by this repository's licence.*
+
+**Boxes 1–5**
 Box 1 (p.985) glossary of MR terms (bias, causal effect, estimand, exposure, gene–environment equivalence, IVs, one-/two-sample, individual-/summary-level analyses, outcome); Box 2 (p.988) assessing the three IV assumptions, with DAGs (relevance / independence / exclusion restriction); Box 3 (p.989) what bias means in MR (internal vs external validity); Box 4 (p.990) plausibility of IV assumptions for the proteome; Box 5 (p.990) plausibility of IV assumptions for air pollution. Source: Sanderson et al. (2026).
 
 ## Limitations
@@ -102,7 +110,7 @@ Box 1 (p.985) glossary of MR terms (bias, causal effect, estimand, exposure, gen
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Exclusion restriction vs no horizontal pleiotropy** (cf. Disambiguation "Exclusion restriction vs No horizontal pleiotropy") — the paper frames horizontal pleiotropy (a variant directly affecting two traits) precisely as a **violation of the third IV condition, the exclusion restriction** (Box 2). The two are tightly linked but not identical: the exclusion restriction is the *identifying assumption* (the variant affects the outcome only through the exposure); "no horizontal pleiotropy" is the *biological condition* under which it holds. Pleiotropy-robust estimators target the latter to defend the former.
 - **Estimand vs estimator vs estimate** (cf. Disambiguation "Estimand vs Estimator vs Estimate") — the paper's internal-vs-external-validity argument is fundamentally an **estimand** distinction: the *estimand of interest* (the real-world causal contrast, e.g. a time-limited intervention) differs from what MR *estimates* (the lifetime effect of genetic differences in the exposure). Bias must be "defined relative to the causal effect of interest" — i.e., one must first state the estimand, then assess whether the chosen estimators/data can identify it.
@@ -113,16 +121,16 @@ Related distinctions:
 
 > "Thus, assessing the potential bias of Mendelian randomization estimates requires stating both the real-world causal estimand of interest and assessing the plausibility of the assumptions required to estimate that effect."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - This is a *Nature Genetics* **Perspective** (a forward-looking field review with an embedded bibliometric analysis), hence `study_design: commentary` — the closest enum value for an opinion/review piece (it is not a primary MR analysis, RCT, or methods-development paper, though it contains an original scientometric review).
 - `paradigm: hybrid` reflects the paper's blend of **graphical** reasoning (the IV-assumption DAGs in Box 2) and **counterfactual / potential-outcome** framing of causal effects, estimands, and the lifetime-vs-intervention contrast; a broad Perspective does not commit to a single paradigm, so the tag is a hedged inference.
 - `estimand` is intentionally **omitted**: the Perspective *discusses* the MR estimand (the lifetime average causal effect of the exposure, and the internal/external-validity gap) at length but does not itself estimate a specific effect; the lifetime-ATE concept is described in prose rather than tagged.
 - The bibliometric figures (10,126 abstracts; n = 9,271 manuscripts; 24,298 exposure–outcome pairs; the ~20% ALDH2 carrier frequency in East Asians; the 8 air-pollution variants with F > 10) are transcribed from the readable text; the DAGs (Box 2) and Figures 1–2 are images recorded by caption.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

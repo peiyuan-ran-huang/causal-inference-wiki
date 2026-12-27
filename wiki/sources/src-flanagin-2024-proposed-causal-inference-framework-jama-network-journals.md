@@ -53,6 +53,7 @@ Announced editorial actions and stance:
 - The journals will continue discussion among editors and statistical editors, engage with researchers and authors, and plan to "retain and identify additional peer reviewers with understanding of causal inference methods …" to adequately judge the appropriateness of these methods. The editors explicitly "look forward to readers' and other stakeholders' comments about the proposed framework," framing adoption as an open, consultative process.
 - The editors approach this "with excitement and trepidation," seeking to balance methodologic advances and semantic / interpretive flexibility against the principles of their "long-standing and often discussed reporting policy that generally limits use of causal language to well-done randomized clinical trials" (codified in the *AMA Manual of Style*). Adoption is framed as "a multistep process."
 
+<!-- no figures extracted; this Editor's Note is text-only (no figures or tables). -->
 ## Limitations
 As an Editor's Note this is a programmatic / policy statement rather than an empirical study or methodological development. It announces intentions (a forthcoming Guide to Statistics and Methods series, additional reviewer recruitment, ongoing internal discussion) rather than finalized policy, and explicitly frames adoption as a multistep, still-evolving process. The substantive design-specific guidance is deferred to the future Guide articles.
 
@@ -62,7 +63,7 @@ As an Editor's Note this is a programmatic / policy statement rather than an emp
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) — target trial emulation, first on the editors' list of designs for the forthcoming Guide articles.
 - [src-hernan-2020-what-if-ch16-instrumental-variable-estimation](src-hernan-2020-what-if-ch16-instrumental-variable-estimation.md) — instrumental variable analysis, another named design.
 - [src-hernan-2020-what-if-ch23-causal-mediation](src-hernan-2020-what-if-ch23-causal-mediation.md) — mediation analysis, another named design.
-- regression-discontinuity · interrupted-time-series · difference-in-differences · instrumental-variables — designs named for the forthcoming Guide series (forward-refs).
+- regression-discontinuity · interrupted-time-series · difference-in-differences · [instrumental-variable-estimation](../methods/instrumental-variable-estimation.md) — designs named for the forthcoming Guide series (forward-refs).
 
 ## Common confusions
 - **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — implicit in the Note's insistence on discussing "the necessary assumptions" required to support a causal interpretation of an estimate; the framework it endorses rests on this distinction.
@@ -75,12 +76,12 @@ As an Editor's Note this is a programmatic / policy statement rather than an emp
 
 > "For some observational studies that start with causal goals, causal inference may prove impossible; in these cases, estimates may be given associational interpretations. In addition, many important descriptive and predictive research questions can be answered by observational studies that do not require causal notions." (quoting the Special Communication, p. E1)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The forthcoming *JAMA* Guide to Statistics and Methods series on specific designs (TTE, IV, regression discontinuity, interrupted time series, difference-in-difference, mediation) — as those are published, they are natural ingest candidates that directly extend this framework's operationalization.
 - Where exactly is the line for the "select subset" of observational studies that will be permitted a causal interpretation? The Note defers this to the future design-specific guidance.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -3,7 +3,7 @@ title: Best practices for moving from correlation to causation in ecological res
 type: source
 tags: [causal-discovery, causal-inference, research-design, ecology]
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-27
 status: draft
 sources: [correia2026bestpracticesmoving]
 citation_key: correia2026bestpracticesmoving
@@ -52,12 +52,38 @@ The 61-page Supplementary Information provides methodological background, refere
 
 ## Figures
 
-
-
 - **Fig. 1 (p. 2).** Three graph patterns illustrate alternative sources of statistical dependence.
 - **Fig. 2 (p. 3).** The pesticide example shows solid arrows from pesticide use to three abundance measures and from beetles to aphids. The dashed links to earthworms represent dependence without a direct causal relationship.
 - **Fig. 3 (p. 5).** The parallel discovery and inference paths join at interpretation, with a feedback loop for revisiting assumptions and prior knowledge.
 - **Fig. S1 (Supplementary Information, p. 5).** Decision tree distinguishes causal analysis from predictive, descriptive, associational and simulation goals. Its causal-analysis box points to Figure 4, while the figure caption points to Fig. 3, the workflow in the journal article.
+
+### Figure 1 (p. 2)
+![Figure 1](../source-figures/correia-2026-ecology-causality/curated/fig-01-page-2.png)
+
+*Figure 1. Statistical dependence implies three possible causal relationships: X causes Y (left panel), Y causes X (middle panel), or X and Y are caused by a common variable C (right panel).*
+
+*Figure from Correia et al. (2026), [original source](https://doi.org/10.1038/s41467-026-69878-z). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 2 (p. 3)
+![Figure 2](../source-figures/correia-2026-ecology-causality/curated/fig-02-page-3.png)
+
+*Figure 2. Illustration of the common cause principle in an ecological system.*
+
+*Figure from Correia et al. (2026), [original source](https://doi.org/10.1038/s41467-026-69878-z). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 3 (p. 5)
+![Figure 3](../source-figures/correia-2026-ecology-causality/curated/fig-03-page-5.png)
+
+*Figure 3. A best-practice workflow that outlines the key steps and decisions for answering causal questions in ecological research.*
+
+*Figure from Correia et al. (2026), [original source](https://doi.org/10.1038/s41467-026-69878-z). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure S1 (supplement, PDF p. 5)
+![Figure S1](../source-figures/correia-2026-ecology-causality/curated/fig-s1-suppl-page-5.png)
+
+*Figure S1. Decision tree for determining the type of analysis most appropriate for the research goal.*
+
+*Figure from Correia et al. (2026), [original source](https://doi.org/10.1038/s41467-026-69878-z). Reproduced under CC BY-NC-ND 4.0.*
 
 ## Limitations
 
@@ -82,11 +108,22 @@ The 61-page Supplementary Information provides methodological background, refere
 
 > “Data never speak by themselves.” (p. 2, “Using assumptions to move from correlation to causation”)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which minimal information about the intervention, target population and confounders should an epidemiology protocol record before choosing an analysis along this workflow?
 - When different plausible diagrams yield different adjustment sets, which external evidence or sensitivity analyses could help decide whether to report an effect estimate?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+Q1 Source-grounding: yes. Main and supplement locators cover the workflow, assumptions, tables and examples.
+Q2 Out-of-source material: yes. The human-epidemiology transfer is marked as applicability and wikilinks. Open questions are editorial questions.
+Q3 Term drift: yes. The article's discovery and inference labels, framework names and author categories are retained. Statistical and causal consistency are separated.
+Q4 Common confusions: yes. Candidate relationships, causal effect estimation, statistical fit and identification are distinguished.
+Q5 Quantitative fidelity: yes. Publisher and PubMed identify article 1981. PDF page counts, figure and table locators and the Fig. S1 callout were checked. No effect estimate was transcribed.
+Q6 Negation and qualifications: yes. Remaining dependence is scoped to the common-cause example. Design claims are conditional on their assumptions.
+Q7 Causal and associational wording: yes. The pesticide example and Box 2 scenarios are presented as illustrations. Statistical patterns alone are not described as effect estimates.
+Q8 Canonical conflict check: yes. The draft distinguishes the supplement's two formulations and agrees with the vault's positivity definition. DOI, key and title were checked for duplicates.
+-->

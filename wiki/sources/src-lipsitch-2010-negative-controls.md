@@ -13,7 +13,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -27,7 +27,7 @@ study_design: methods-paper
 doi: 10.1097/EDE.0b013e3181d61eeb
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0b013e3181d61eeb](https://doi.org/10.1097/EDE.0b013e3181d61eeb)
 
@@ -79,16 +79,28 @@ As a methods/commentary paper, the "results" are the framework's outputs:
 
 ## Figures
 
-Causal diagrams (DAGs); recorded by caption (Convention 11).
+Causal diagrams (DAGs).
 
 ### Figure 1 (p.384) — the confounded A→Y structure
+![Figure 1](../source-figures/lipsitch-2010-negative-controls/curated/fig-01-page-2.png)
+
 *Causal diagram for the effect of an exposure of interest (A) on an outcome of interest (Y), with confounders L (assumed measured) and U (assumed uncontrolled) that cause both A and Y. The dashed line between L and U indicates that either may cause the other, and they may share common causes.* Source: Lipsitch et al. (2010), p.384.
 
+*Figure from Lipsitch et al. (2010), [original source](https://doi.org/10.1097/EDE.0b013e3181d61eeb). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (p.386) — ideal negative control outcome
+![Figure 2](../source-figures/lipsitch-2010-negative-controls/curated/fig-02-page-4.png)
+
 *Causal diagram showing an ideal negative control outcome N for use in evaluating studies of the causal relationship between exposure A and outcome Y. N should ideally have the same incoming arrows as Y, except that A does not cause N; to the extent this criterion is met, N is called U-comparable to Y.* Source: Lipsitch et al. (2010), p.386.
 
+*Figure from Lipsitch et al. (2010), [original source](https://doi.org/10.1097/EDE.0b013e3181d61eeb). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (p.387) — ideal negative control exposure (vs instrument)
+![Figure 3](../source-figures/lipsitch-2010-negative-controls/curated/fig-03-page-5.png)
+
 *Causal diagram showing an ideal negative control exposure B for use in evaluating studies of the causal relationship between exposure A and outcome Y. B should ideally have the same incoming arrows as A; to the extent this criterion is met, B is called U-comparable to A. Z is an instrumental variable of the A-Y relationship and is depicted to illustrate the difference between an instrumental variable and a negative control variable.* Source: Lipsitch et al. (2010), p.387.
+
+*Figure from Lipsitch et al. (2010), [original source](https://doi.org/10.1097/EDE.0b013e3181d61eeb). © its authors or publisher; not covered by this repository's licence.*
 
 (eAppendix 1: analytic basis for a U-comparable NC outcome; eAppendix 2: NC exposure; eAppendix 3: why the magnitude of bias cannot generally be inferred from the magnitude of the control association.)
 
@@ -113,7 +125,7 @@ Author-stated caveats:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Confounding vs Selection bias** — the paper classes noncausal A–Y associations as mismeasurement, **confounding**, and **selection bias**, and shows negative controls detecting each (influenza-vaccine = confounding; corticosteroid immortal-time = selection bias; MS-recall = mismeasurement/recall bias). It precisely characterises the conditions for detecting **confounding**; the selection-bias and recall-bias cases have **different causal structures** (reverse causation for recall bias), so a single negative control's "failure" does not reveal which mechanism is at play.
 - **Negative control vs Instrumental variable** *(in-paper structural distinction, not a Disambiguation Dictionary row)* — both are auxiliary variables defined by their relation to the A–Y confounding structure, but with **inverted (mirror-image) arrow structures** (the paper draws this as a "useful contrast"): an **IV** is connected *causally* to A and is **free of** the confounding routes to Y (so it *identifies* the effect); a **negative control** is connected to A (or Y) through **all the confounding routes but not causally** (so it *detects* bias). Treating a negative control as if it were an instrument (or vice versa) inverts the required arrow structure.
@@ -130,16 +142,16 @@ Related distinctions:
 
 > "A properly selected negative control is a sensitive, but blunt, tool to probe the credibility of a study. The 'failure' of a negative control—the finding of an association that is judged not to be plausibly causal—does not identify what form of bias is operating." (Discussion)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. U-comparability is defined relative to the **unobserved** common causes U — which are, by construction, unmeasured. How can an investigator argue convincingly that a candidate control is U-comparable (rather than merely L-comparable on measured confounders), and is there a sensitivity-analysis framework for *partial* U-comparability?
 2. The paper precisely characterises detection of **confounding** but only sketches detection of recall bias and selection bias. What are the formal causal conditions under which a negative control detects **selection bias** (vs confounding), given their different DAG structures — and can a single control distinguish which is operating?
 3. eAppendix 3 argues the *magnitude* of bias cannot generally be inferred from the magnitude of the control association without extra assumptions. What minimal, scientifically grounded assumptions (e.g., on the U–N vs U–Y arrow strengths) license a *quantitative* bias correction — the direction later taken by proximal/negative-control causal inference?
 4. The negative-control-vs-instrumental-variable duality suggests a unifying structural account. Can the same variable sometimes serve as both (under different assumptions), and how does the choice between "use it to identify" vs "use it to detect bias" depend on confidence in the exclusion/no-cause assumption?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

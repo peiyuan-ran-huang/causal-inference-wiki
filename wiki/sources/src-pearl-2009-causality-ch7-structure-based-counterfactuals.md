@@ -58,55 +58,41 @@ This is the observational functional for the interventional distribution in this
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.009).
+
 Eight figure crops were checked against the publisher PDF. Display labels and captions follow the printed pages. The Figure 7.7 caption is paraphrased.
 
 ### Figure 7.1 (printed p. 207, PDF p. 7)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.1
-
-Causal relationships in the example of the two-man firing squad.
+Causal relationships in the example of the two-man firing squad. (figure not shown)
 
 ### Figure 7.2 (printed p. 213, PDF p. 13)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.2
-
-Twin network representation of the firing squad.
+Twin network representation of the firing squad. (figure not shown)
 
 ### Figure 7.3 (printed p. 214, PDF p. 14)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.3
-
-Twin network representation of the counterfactual $`Y_x`$ in the model $`X\to Z\to Y`$.
+Twin network representation of the counterfactual $`Y_x`$ in the model $`X\to Z\to Y`$. (figure not shown)
 
 ### Figure 7.4 (printed p. 215, PDF p. 15)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.4
-
-Causal diagram illustrating the relationship between price ($`P`$) and demand ($`Q`$).
+Causal diagram illustrating the relationship between price ($`P`$) and demand ($`Q`$). (figure not shown)
 
 ### Figure 7.5 (printed p. 232, PDF p. 32)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.5
-
-Causal diagram illustrating the effect of smoking on lung cancer.
+Causal diagram illustrating the effect of smoking on lung cancer. (figure not shown)
 
 ### Figure 7.6 (printed p. 236, PDF p. 36)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.6
-
-Example of a causal model that requires the examination of submodels to determine causal relevance.
+Example of a causal model that requires the examination of submodels to determine causal relevance. (figure not shown)
 
 ### Figure 7.7 (printed p. 239, PDF p. 39)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.7
-
-Graphical representation of Lewis's closest-world semantics. Each circular region corresponds to a set of worlds that are equally similar to $`w`$. The shaded region represents the set of closest $`A`$-worlds. In those worlds $`B`$ holds, so the counterfactual is true in $`w`$.
+Graphical representation of Lewis's closest-world semantics. Each circular region corresponds to a set of worlds that are equally similar to $`w`$. The shaded region represents the set of closest $`A`$-worlds. In those worlds $`B`$ holds, so the counterfactual is true in $`w`$. (figure not shown)
 
 ### Figure 7.8 (printed p. 248, PDF p. 48)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 7.8
-
-$`Z`$ is a proper instrumental variable in the models of (a), (b), and (c), since it satisfies $`Z\perp U_Y`$. It is not an instrument in (d) because it is correlated with $`W`$, which influences $`Y`$.
+$`Z`$ is a proper instrumental variable in the models of (a), (b), and (c), since it satisfies $`Z\perp U_Y`$. It is not an instrument in (d) because it is correlated with $`W`$, which influences $`Y`$. (figure not shown)
 
 ## Limitations
 
@@ -133,11 +119,21 @@ $`Z`$ is a proper instrumental variable in the models of (a), (b), and (c), sinc
 
 > "A causal world is a pair $`(M,u)`$, where $`M`$ is a causal model and $`u`$ is a particular realization of the background variables $`U`$." (Definition 7.1.8, p. 207)
 
-## Personal Notes
-
 ## Open Questions
 
 - On p. 236 the prose immediately below Figure 7.6 says that $`Y`$ follows $`X`$ while giving $`Y_{x=0}(u)=Y_{x=1}(u)=u_2`$. The displayed equations and p. 237 support the cancellation reading above. Check the prose and the use of $`Z`$ in this paragraph when auditing.
 - Check the precise axiom and language scope of the completeness claims in Theorems 7.3.5–7.3.6 and the comparison with closest-world semantics in §7.4.2. Keep these distinct from the question of whether a particular finite derivation succeeds.
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Definitions and assertions have local chapter, equation or author errata locators.
+- Q2 yes. The policy and smoking examples retain their textbook premises. Open questions label source discrepancies.
+- Q3 yes. Counterfactual versus interventional, identification versus estimation, and instrument versus exposure checked.
+- Q4 yes. Consistency, exchangeability, intervention, evidence and identification are distinguished.
+- Q5 yes. Verified section numbers, printed and PDF page locators, front-door functional and policy terms.
+- Q6 yes. Retained the unique-solution scope, stratum conditions and the corrected exogeneity implication.
+- Q7 yes. The observational prediction and the two intervention-dependent price queries retain their separate meanings.
+- Q8 yes. The current index search found no canonical-status rows.
+-->

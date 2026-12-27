@@ -172,26 +172,38 @@ No primary results. The quantitative content is (a) literature statistics, (b) r
 ## Figures
 
 ### Graphical abstract (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Graphical abstract
+![Graphical abstract](../source-figures/fourati-2026-practical-guide-tte-cardiovascular/raw/fig-03-page-3.png)
+
 *Graphical abstract: "STEP BY STEP APPROACH FOR TARGET TRIAL EMULATION". Source: Fourati, Vergonjeanne, Gellé & Magne (2026), A practical guide to target trial emulation, p. 2.*
+
+*Figure from Fourati et al. (2026), [original source](https://doi.org/10.1093/eurjpc/zwag267). © its authors or publisher; not covered by this repository's licence.*
 
 > **Figure content beyond the caption** (wiki-side reading of the figure image, not source prose — flagged per the caption-provenance convention): the graphical abstract carries a **seven-STEP implementation sequence** that is distinct from, and cross-mapped onto, the seven protocol *components*. Steps: 1 clinically meaningful decision point *(carries a red-italic "(Key component …)" annotation in the same style as the others, occluded by the STEP-arrow band in the published figure and not fully legible, so the components it names are not read here)*; 2 T0 definition, align eligibility, treatment assignment, and follow-up *(annotated "Key component 1 / 2 / 4")*; 3 choose the appropriate emulation design *(box body, previously not read here: "e.g. Active comparator new-user designs, clone-censor-weight approaches, etc.")*; 4 emulate treatment assignment and assess balance *(annotated "Key component 3")*; 5 estimate effects using clinically interpretable measures *(annotated "Key component 7")*; 6 diagnostics and sensitivity analyses; 7 interpret results in light of the emulated target trial. This step→component mapping is figure-only; the body text presents the steps and the components as separate sequences without tabulating the correspondence. The graphic contains several spelling slips in the original ("presente", "sujects", "définition", "Faisability"), preserved here only as a note that the wording above is a reading of the image, not a verbatim transcription.
 
 ### Figure 1 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/fourati-2026-practical-guide-tte-cardiovascular/raw/fig-04-page-9.png)
+
 *Figure 1 Conceptual framework of target trial emulation. Source: Fourati, Vergonjeanne, Gellé & Magne (2026), A practical guide to target trial emulation, p. 8.*
+
+*Figure from Fourati et al. (2026), [original source](https://doi.org/10.1093/eurjpc/zwag267). © its authors or publisher; not covered by this repository's licence.*
 
 > **Figure content beyond the caption**: the published caption is a bare title; the substance is in the image. It renders the seven components along a wave, numbered 1–7, with the merged form of component 4 — "**4. Time zero (T0) and follow-up**" — confirming the Figure-1 partition recorded in § Methods. Components 1–5 each carry ✓/✗ annotations, while 6 and 7 are named without them: 1 Eligibility Criteria (✓ baseline information, ✗ avoid selection bias); 2 Treatment strategies (✗ avoid vague exposure definitions, ✓ specify treatment discontinuation or switching); 3 Assignment procedures (✓ adjusting for baseline confounders); 4 Time zero and follow-up (✓ "T0: Align eligibility, treatment, and follow-up", ✗ "Misalignment: Immortal Time bias"); 5 Outcomes (✗ avoid competing risks); 6 Causal estimand; 7 Statistical analysis plan.
 
 ### Figure 2 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/fourati-2026-practical-guide-tte-cardiovascular/raw/fig-05-page-11.png)
+
 *Figure 2 Time zero alignment and avoidable design biases. Source: Fourati, Vergonjeanne, Gellé & Magne (2026), A practical guide to target trial emulation, p. 10.*
+
+*Figure from Fourati et al. (2026), [original source](https://doi.org/10.1093/eurjpc/zwag267). © its authors or publisher; not covered by this repository's licence.*
 
 > **Figure content beyond the caption**: again a bare-title caption. The image contrasts four timelines: (a) **RCT** — "Randomization = T0", follow-up starts at randomization, giving "Automatic T0 alignment"; (b) **Misaligned T0 → Immortal Time Bias** — follow-up starts before treatment initiation, so the interval requires survival before treatment, yielding an "Artificial survival advantage"; (c) **Misaligned T0 → Selection Bias** — eligibility assessed earlier but follow-up starts after treatment initiation, so early events are excluded, yielding a "healthier cohort"; (d) **Proper T0 Alignment (Observational Study)** — eligibility assessed, treatment strategy assigned, and follow-up all begin at T0, giving "No immortal time / No selection bias / Valid causal comparison". The two-directional framing (misalignment can produce *either* immortal time bias *or* selection bias depending on which way the timelines slip) is carried by the figure and by the body text at p. 14.
 
 ### Figure 3 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/fourati-2026-practical-guide-tte-cardiovascular/raw/fig-06-page-13.png)
+
 *Figure 3 Directed acyclic graph for the emulation of a randomized trial of beta-blocker discontinuation after acute coronary syndrome with preserved or mildly reduced left ventricular ejection fraction. The directed acyclic graph depicts the assumed causal relationships between baseline confounders (light blue nodes), the treatment decision at time zero (T0; beta-blocker discontinuation vs. continuation at 12 months post-discharge), and the primary outcome (major adverse cardiovascular events). Variables included in the propensity score model are those that are common causes of treatment assignment and outcome (i.e. confounders). Heart rate at T0 is shown as a potential mediator on the causal pathway from beta-blocker use to major adverse cardiovascular events and should not be included in the adjustment set. Unmeasured confounders (U; dashed nodes), including frailty, symptom burden, and physician preference, represent residual sources of bias that propensity score methods cannot address. The figure was redrawn from the original DAGitty output to improve graphical consistency with the visual style of the manuscript; the original DAGitty model code (version 3.0; dagitty.net), allowing direct reproduction and adaptation of the causal structure, is provided in Supplementary material online, File S1. Source: Fourati, Vergonjeanne, Gellé & Magne (2026), A practical guide to target trial emulation, p. 12.*
+
+*Figure from Fourati et al. (2026), [original source](https://doi.org/10.1093/eurjpc/zwag267). © its authors or publisher; not covered by this repository's licence.*
 
 > **Figure content beyond the caption**: the DAG's node set, readable from the image and corroborated by the Supplementary File S1 DAGitty code, is — grouped below by the figure's own colour key, which the code corroborates for node membership and for the exposure, outcome and latent (unmeasured) roles (Suppl. p. 3), but not for the measured-confounder or mediator role labels — measured confounders (light blue): ACS type (STEMI/NSTEMI), LVEF at discharge, Lipid-lowering therapy, Age, sex, Angina severity (CCS), ACE-i / ARB, Hypertension, Antithrombotic therapy, Prior MI, Diabetes; mediator (red, "do not adjust"): Heart rate at T0; unmeasured confounders (dashed): Frailty / Symptom burden, Healthcare utilisation, Physician preference; exposure: BB discontinuation (T); outcome: MACE (Y). The figure legend's four-way colour key (measured confounder / mediator–do not adjust / unmeasured confounder / treatment–outcome) is image-only. This DAG is the paper's concrete instance of the mediator-vs-confounder adjustment rule — see [overadjustment](../pitfalls/overadjustment.md) and [mediator](../concepts/mediator.md).
 
@@ -290,11 +302,12 @@ Limitations of the review *as a review* are not stated by the authors. Two are v
 
 > "Ultimately, the value of TTE will depend less on methodological sophistication than on conceptual clarity, clinical relevance, and intellectual honesty in interpretation, qualities that remain essential regardless of the data source or analytical approach." (p. 19)
 
-## Personal Notes
-
 ## Open Questions
 
 - The paper refers readers to the TrialEmulation R package (p. 11) without stating selection criteria or a comparison against alternatives. Supplementary File S2 narrows the question without closing it: it scopes the referral to researchers "seeking to implement sequential trial emulation" and names the package's developer, methods citation and capabilities — a fitness-for-purpose rationale, but still no selection standard against competing packages. What made this the package to name? Worth revisiting once [trial-emulation-r-package](../entities/trial-emulation-r-package.md) is built out.
 - Is the elevation of time zero to a named protocol component a genuine refinement of the Hernán–Robins list, or a pedagogical repackaging for clinical readers? The paper does not argue the point explicitly; it simply lists T0 as a component.
 - This paper cites one work by Danaei — its reference 10, Danaei, Tavakkoli & Hernán 2012, *Am J Epidemiol* 175:250–262, on prevalent-user bias. Three distinct Danaei papers are nonetheless in this vault's orbit (the other two being the SMMR sequential-trial paper the TrialEmulation package names, and `danaei2013hypotheticalmidlifeinterventions`). Those two now have source pages (status `draft`), [src-danaei-2013-observational-emulation-statin-trials-chd](src-danaei-2013-observational-emulation-statin-trials-chd.md) and [src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes](src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes.md); the 2012 *Am J Epidemiol* paper still has none. Worth deciding whether the prevalent-user-bias anchor should be ingested — see `_meta/ingest-pipeline/backlog.yml` batch_8 `open_questions`.
 - Table 2's "Key limitations" column attributes limitations to ten cited studies in compressed form. Those attributions have not been checked against the ten original papers; they are recorded on this page only where quoted as this paper's characterisation.
+
+## Personal Notes
+

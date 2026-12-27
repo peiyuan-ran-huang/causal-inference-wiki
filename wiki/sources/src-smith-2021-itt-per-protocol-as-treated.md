@@ -78,6 +78,7 @@ CABANA's primary composite outcome was death, disabling stroke, serious bleeding
 
 The paper's own interpretation: taken together, the ITT, PP, and AT results suggest a *possible* beneficial effect of ablation when patients are able to undergo the procedure. The effect estimated from PP or AT is frequently larger than the ITT-based estimate, particularly when adherence to treatment is associated with larger treatment effects.
 
+<!-- no figures extracted; this source is a text-only 2-page JAMA Guide to Statistics and Methods commentary (0 figures, 0 tables in the source; Docling skipped per ingest Step 10.0). -->
 ## Limitations
 
 The piece sets out the limitations of each approach (preserved with explicit paraphrase):
@@ -113,11 +114,12 @@ The piece sets out the limitations of each approach (preserved with explicit par
 
 > The treatment effect estimated from PP or AT analyses is frequently larger than the effect size estimated from the ITT-based approach, particularly when adherence to treatment is associated with larger treatment effects. (pp. 433–434)
 
-## Personal Notes
-
-<!-- User reflection zone. Per Convention 7 (Dual-track), AI does not read or write substantive content here. -->
-
 ## Open Questions
 
 - How should postrandomization factors (drug adverse-effect profiles, recurrent atrial-fibrillation episodes) be incorporated to sharpen the per-protocol/as-treated interpretation of CABANA? The paper flags these as directions for future analysis but does not resolve them.
 - The paper asserts that the confounder-measurement assumption underlying PP/AT is untestable — what modern estimators (e.g., inverse-probability weighting, g-methods, or target-trial emulation of the per-protocol effect) best operationalize a defensible per-protocol analysis when that assumption is only approximately met? (Its refs to Hernán & Hernández-Díaz 2012 and Hernán & Robins 2017 point toward this literature.)
+
+## Personal Notes
+
+<!-- User reflection zone. Per Convention 7 (Dual-track), AI does not read or write substantive content here. -->
+

@@ -49,7 +49,7 @@ A forecast can fit the same incidence trajectory under several explanations, inc
 
 ## Figures
 
-
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 
 **Fig. 1.** The publisher lists a schematic of AI approaches for epidemic modeling. The caption on LexisNexis PDF p. 3 describes the progression from pattern-based forecasting through hybrid models to foundation models and selective mechanistic transfer. Consult the [publisher record](https://www.nature.com/articles/s43588-026-01070-1) for Fig. 1. The local PDF contains the caption.
 
@@ -71,11 +71,22 @@ The authors flag nonstationarity, differences among epidemic regimes and limited
 
 > "Prediction alone is not the same as epidemiological understanding." (p. 4 of the LexisNexis PDF)
 
-## Personal Notes
-
 ## Open Questions
 
 - What evidence would show that a learned component transfers because its mechanism is shared?
 - How should a benchmark tell negative transfer apart from changes in surveillance?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+1. Source-grounding: yes — the text PDF supplies the argument and illustrative examples. The publisher and PubMed supply bibliographic checks.
+2. No out-of-source claims: yes — proposed directions and cited illustrations are attributed to the authors.
+3. Term-drift: yes — epidemic forecasting, statistical transfer and mechanistic transfer retain separate meanings.
+4. Common confusions: yes — the page distinguishes accurate forecasts from evidence about mechanism and separates the two notions of transfer.
+5. Quantitative fidelity: yes — identifiers, issue pagination and local PDF locators checked. The Comment's argument is not expressed as an effect estimate.
+6. Qualification fidelity: yes — transfer is selective and task-dependent, and the source-format constraint is stated.
+7. Causal versus associational language: yes — neither forecasting accuracy nor statistical resemblance is presented as identification of a mechanism.
+8. Absence of cross-page conflict: yes — the Comment asks about transfer and interpretation, with no contradictory encyclopedic claim identified.
+-->

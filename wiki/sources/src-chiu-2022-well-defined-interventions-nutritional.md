@@ -78,6 +78,7 @@ The relative effect (trial 3) equals the total effect of sugar (trial 1) minus t
 
 The editorial states that because the energy partition model can be rewritten as the standard multivariate model and residual model, the total and relative effects can also be estimated by those models "with an appropriate calculation of the estimates" (R code in Supplemental Materials).
 
+<!-- no figures extracted; this source is text-only (Table 1 is a table, not a figure; no figure-extraction phase performed) -->
 ## Limitations
 
 The editorial acknowledges explicitly:

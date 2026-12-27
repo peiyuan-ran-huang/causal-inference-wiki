@@ -11,7 +11,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-22
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - weisskopf2016commentaryuseimperfect
@@ -26,7 +26,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000000454](https://doi.org/10.1097/EDE.0000000000000454)
 
@@ -75,10 +75,14 @@ Conclusion: greater use of negative controls could bring great strength to many 
 
 ## Figures
 
-Causal diagram (single Figure, two panels A & B); figure-as-image fidelity owned by the visual confirming audit. Recorded by caption (Convention 11).
+Causal diagram (single Figure, two panels A & B).
 
 ### Figure (panels A & B, p.366) — ideal vs imperfect negative control exposure
+![Figure](../source-figures/weisskopf-2016-imperfect-negative-control-exposures/curated/fig-page-2.png)
+
 *A, Causal diagram showing an ideal negative control exposure B for use in evaluating studies of the causal relationship between exposure A and outcome Y. B should ideally have the same incoming arrows as A. To the extent this criterion is met, B is called U-comparable with A. In theory, an ideal negative control exposure B does not need to share incoming arrows with controlled variables (represented as L with the box around it), but in practice an ideal B usually will. B, Causal diagram showing an imperfect negative control exposure B′, for which the association with the outcome Y is uncertain (represented as the dashed arrow between B′ and Y).* Source: Weisskopf et al. (2016), p.366.
+
+*Figure from Weisskopf et al. (2016), [original source](https://doi.org/10.1097/EDE.0000000000000454). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -94,7 +98,7 @@ Causal diagram (single Figure, two panels A & B); figure-as-image fidelity owned
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Ideal vs imperfect negative control exposure** — an *ideal* negative control exposure B is U-comparable with A **and** definitely does not cause Y, so any B–Y association signals residual confounding; an *imperfect* one (B′) is U-comparable but of uncertain causal effect on Y, so only a *null* B′–Y association is informative (a non-null one cannot separate confounding from a true B′→Y effect). The whole commentary is about salvaging the imperfect case via faithfulness.
 - **U-comparability vs conditional exchangeability / no unmeasured confounding** (cf. Disambiguation "Conditional exchangeability vs No unmeasured confounding") — U-comparability is **not** an assumption that A–Y is unconfounded; it is the weaker, *relative* condition that B (or B′) shares the **same** unobserved common causes with Y as A does. A negative control exploits that shared structure precisely *to test for* the residual (unmeasured) confounding that would violate conditional exchangeability — it does not assume that confounding away.
@@ -105,13 +109,13 @@ Related distinctions:
 
 > "If such a variable (B′ in Fig. B) is still U-comparable with the exposure of interest (A), then a finding of no B′–Y association (in a model with A) would imply both no causal association between B′ and Y and no residual confounding of the A–Y association (under the faithfulness assumption, discussed further below)."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The arrow glyphs in the path expressions (B′←U→Y, B′→Y, B′→A←U→Y, B→A←U→Y, B←U→Y) are taken from the source's typeset arrows; they are preserved as printed and cross-checked against the surrounding prose, which names each path.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

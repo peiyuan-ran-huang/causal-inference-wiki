@@ -155,12 +155,23 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `rd_result <- rdrobust(y = data$mortality, x = data$apache_score, c = cutoff)` (§Healthcare Application: ICU Admission and Mortality > R Implementation > chunk 2 (L125))
 
-## Personal Notes
-
 ## Open Questions
 
 - Is the clamp at zero (L102) intended, given that it makes the effect at the cutoff smaller in magnitude than the stated -0.15?
 - Should the density test described at L242 be added to the code?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 06-RDD.Rmd; Connections cite existing vault pages by link; the ch01 row cites index.Rmd L84.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code (all observations in the parametric model, the clamp at zero against a baseline of 0.1 at the cutoff, no density test, the placebo sample); what the rdrobust "Robust" row holds and which bandwidth it selects are not asserted, because the file does not display them.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Conditional effect measure vs Marginal effect measure and Identification vs Estimation; the chapter's "LATE" for the effect at the cutoff (L39) is kept as the source's wording, with the distinguishing note in ## Common confusions.
+Q4 common confusions: yes. Five entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited; -0.15 is quoted as the code's parameter and the prose's stated truth.
+Q6 negation and qualification: yes. "should approximate", "typically", "often", "only local identification" kept; negative assertions carry their search scope (L1-275, Python substring scan).
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

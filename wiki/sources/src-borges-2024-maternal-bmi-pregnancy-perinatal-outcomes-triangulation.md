@@ -118,22 +118,34 @@ The abstract's worked example: gestational hypertension, multivariable regressio
 ## Figures
 
 ### Fig. 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/borges-2024-maternal-bmi-pregnancy-perinatal-outcomes-triangulation/raw/fig-03-page-3.png)
+
 *Fig. 1 Overview of the three analytical approaches used to investigate the effect of maternal body mass index on adverse pregnancy and perinatal outcomes. A brief description of each approach is presented in the context of exploring the effect of maternal BMI on APPOs' risk. Given each approach has different strengths and limitations, findings that agree across approaches are likely to be more credible. The description of each approach is simplified for illustration purposes. An extensive description of assumptions and sources of bias for each approach has been reported previously (e.g. [17-21]). The box around the confounders in the multivariable regression reflects the assumption of the method that all confounders were accurately adjusted for in the analyses. BMI, body mass index; APPOs, adverse pregnancy and perinatal outcomes. Source: Borges, Clayton, Freathy, Felix, Fernández-Sanlés, Soares, Kilpi, Yang, McEachan, Richmond, Liu, Skotte, Irizar, Hattersley, Bodinier, Scholtens, Nohr, Bond, Hayes, West, Tyrrell, Wright, Bouchard, Murcia, Bustamante, Chadeau-Hyam, Jarvelin, Vrijheid, Perron, Magnus, Gaillard, Jaddoe, Lowe, Feenstra, Hivert, Sørensen, Håberg, Serbert, Magnus & Lawlor (2024), BMC Med 22:32, doi:10.1186/s12916-023-03167-0, p. 3.*
 
+*Figure from Borges et al. (2024), [original source](https://doi.org/10.1186/s12916-023-03167-0). Reproduced under CC BY 4.0.*
+
 ### Fig. 2 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 2
+![Fig. 2](../source-figures/borges-2024-maternal-bmi-pregnancy-perinatal-outcomes-triangulation/raw/fig-04-page-6.png)
+
 *Fig. 2 Overview of the two-sample Mendelian randomisation analyses framework. We selected 97 SNPs as instruments for maternal BMI from a genome-wide association studies (GWAS) metanalysis conducted by the Genetic Investigation of ANthropometric Traits (GIANT) consortium [62, 63], including 339,226 males and females. For the selected SNPs, we extracted summary data for the SNP-BMI associations from the GIANT GWAS metanalyses of European ancestry females (N = 171,977) and SNP-outcomes associations from European ancestry females from the MR-PREG collaboration (N range = 92,002 to 446,526). After harmonising SNP-BMI and SNP-outcomes' summary data, two-sample MR analyses were carried out using the inverse variance weighted (IVW) method, and a series of sensitivity analyses was performed to assess the plausibility of the core Mendelian randomisation assumptions as specified in the figure. For two studies (Generation R and INMA), summary data was only available to us for 32 SNPs reported in an earlier GIANT BMI GWAS [63], of which 12 SNPs overlapped with the 97 selected SNPs and were included in our metanalyses. Source: Borges, Clayton, Freathy, Felix, Fernández-Sanlés, Soares, Kilpi, Yang, McEachan, Richmond, Liu, Skotte, Irizar, Hattersley, Bodinier, Scholtens, Nohr, Bond, Hayes, West, Tyrrell, Wright, Bouchard, Murcia, Bustamante, Chadeau-Hyam, Jarvelin, Vrijheid, Perron, Magnus, Gaillard, Jaddoe, Lowe, Feenstra, Hivert, Sørensen, Håberg, Serbert, Magnus & Lawlor (2024), BMC Med 22:32, doi:10.1186/s12916-023-03167-0, p. 6.*
 
+*Figure from Borges et al. (2024), [original source](https://doi.org/10.1186/s12916-023-03167-0). Reproduced under CC BY 4.0.*
+
 ### Fig. 3 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 3
+![Fig. 3](../source-figures/borges-2024-maternal-bmi-pregnancy-perinatal-outcomes-triangulation/raw/fig-05-page-8.png)
+
 *Fig. 3 Comparison of A adjusted multivariable regression and main Mendelian randomisation estimates and B mutually adjusted multivariable regression estimates and paternal negative control (exposure, paternal body mass index)-for the association of maternal body mass index with binary outcomes (Part 1). Paternal BMI was used as a negative control exposure to explore the potential presence, direction, and magnitude of bias in multivariable estimates for associations of maternal BMI with outcomes.. Results are expressed as odds ratios per SD unit of maternal BMI and paternal BMI for 'Multivariable regression' and 'Paternal negative control', respectively. Multivariable regression results were adjusted for paternal BMI, maternal age, parity, education, smoking during pregnancy, alcohol use during pregnancy, and offspring sex where available. Paternal negative control results were adjusted for maternal BMI, paternal age, number of children (ALSPAC only), paternal education, paternal smoking, paternal alcohol use, and offspring sex. BMI, body mass index; NICU, neonatal intensive care unit. Source: Borges, Clayton, Freathy, Felix, Fernández-Sanlés, Soares, Kilpi, Yang, McEachan, Richmond, Liu, Skotte, Irizar, Hattersley, Bodinier, Scholtens, Nohr, Bond, Hayes, West, Tyrrell, Wright, Bouchard, Murcia, Bustamante, Chadeau-Hyam, Jarvelin, Vrijheid, Perron, Magnus, Gaillard, Jaddoe, Lowe, Feenstra, Hivert, Sørensen, Håberg, Serbert, Magnus & Lawlor (2024), BMC Med 22:32, doi:10.1186/s12916-023-03167-0, p. 8.*
 
+*Figure from Borges et al. (2024), [original source](https://doi.org/10.1186/s12916-023-03167-0). Reproduced under CC BY 4.0.*
+
 ### Fig. 4 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 4
+![Fig. 4](../source-figures/borges-2024-maternal-bmi-pregnancy-perinatal-outcomes-triangulation/raw/fig-06-page-8.png)
+
 *Fig. 4 Comparison of A adjusted multivariable regression and main Mendelian randomisation estimates and B mutually adjusted multivariable regression estimates and paternal negative control (exposure, paternal body mass index)-for the association of maternal body mass index with binary outcomes (Part 2). The rest of the caption is word for word that of Fig. 3. Source: Borges, Clayton, Freathy, Felix, Fernández-Sanlés, Soares, Kilpi, Yang, McEachan, Richmond, Liu, Skotte, Irizar, Hattersley, Bodinier, Scholtens, Nohr, Bond, Hayes, West, Tyrrell, Wright, Bouchard, Murcia, Bustamante, Chadeau-Hyam, Jarvelin, Vrijheid, Perron, Magnus, Gaillard, Jaddoe, Lowe, Feenstra, Hivert, Sørensen, Håberg, Serbert, Magnus & Lawlor (2024), BMC Med 22:32, doi:10.1186/s12916-023-03167-0, p. 8.*
 
+*Figure from Borges et al. (2024), [original source](https://doi.org/10.1186/s12916-023-03167-0). Reproduced under CC BY 4.0.*
 
+<!-- Captions are transcribed from the PDF text layer (Docling recorded no caption for any figure: caption_tier null for all six manifest entries). In the Fig. 3 and Fig. 4 captions the source prints an em dash before "for the association" and a doubled full stop after "with outcomes"; the dash is written here as a hyphen and the doubled full stop is kept as printed. Docling ground truth (raw/) holds 6 items: these 4 figures plus 2 page-1 items, fig-01-page-1 (a "Check for updates" badge) and fig-02-page-1 (the BMC logo), both non-substantive, preserved in raw/ and excluded from this view. Figure-label inventory: 4 labelled figures in the text layer vs 4 figures extracted. Docling also reported 4 tables, not copied into the manifest (wrapper v0.7 limitation); Tables 1 and 2 are summarised in ## Methods and ## Results from the page renders (pp. 4-5). The odds ratios in Figs. 3 and 4 are printed only inside the figure images; the ## Results table was transcribed from 330-dpi renders of p. 8. Supplementary figures 1-16 (Additional file 3) were not viewed. The Fig. 1 box texts quoted in ## Identification ("unobserved confounding or reverse causation", "if genetic instruments are weak or related to APPOs independently of maternal BMI", "cannot cause APPOs") are printed inside the figure image, not in the text layer, and were read from fig-03-page-3.png. -->
 
 ## Limitations
 
@@ -180,15 +192,15 @@ Recorded as printed, not reconciled:
 
 > Our findings support a causal role for maternal pre-/early-pregnancy BMI on 14 out of 20 adverse pregnancy and perinatal outcomes. (p. 2)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - What SD of BMI defines the "per SD" scale, and is it the same for the GIANT-based Mendelian randomisation estimates (SNP-BMI from non-pregnant women) and the cohort-based multivariable estimates? Neither the main text nor Additional file 1 gives the value (both searched for "SD" and "standard deviation"; Additional file 2 not searched).
 - Does Table 2's N count non-cases (as the % column's arithmetic would imply) or all women contributing to each outcome?
 - For miscarriage and stillbirth, how much of the multivariable-versus-Mendelian-randomisation disagreement reflects the different outcome definitions (index versus previous pregnancies) rather than confounding in the multivariable estimates?
 - The paternal negative control rests on 2-3 studies per outcome; how would its conclusions for outcomes such as GDM (PNC 1.09 [1.00; 1.20]) or pre-eclampsia (PNC 1.08 [1.04; 1.13]) change with more studies?
+
+## Personal Notes
+
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
 
 

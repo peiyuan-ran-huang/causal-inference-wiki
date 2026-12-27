@@ -170,8 +170,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `risk_diff <- ref_samples - comp_samples` (§Case Study: Hypertension Management Over Time > Fitting the G-Formula Model > chunk 3 (L346))
 
-## Personal Notes
-
 ## Open Questions
 
 - Was a `gfoRmula` implementation intended (L228, L517), and would its bootstrap intervals replace the Monte Carlo spreads the code reports?
@@ -179,4 +177,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - What does the generating model imply for the never-treat and always-treat five-year risks, against which the simulated estimates could be judged? The code does not compute it.
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 11-G_Estimation.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. Statements marked "read from the code" follow from the printed code (fitted once, no refit or resample; event model on all rows; model forms against the generating expressions); no outside knowledge of gfoRmula or betareg is used.
+Q3 term-drift: yes. Exchangeability and positivity map to the vault pages of those names; G-computation is kept distinct from g-estimation despite the file name.
+Q4 common confusions: yes. Six entries in ## Common confusions.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; the chapter states no numerical result and none is cited.
+Q6 negation and qualification: yes. "need not be correct in all details", "rough guideline", "may be biased" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found). The chapter's attributions to Robins (L7) and to Pearl's do-calculus (L13) are reported as the chapter's statements, unchecked.
+-->

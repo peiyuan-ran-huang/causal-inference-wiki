@@ -130,69 +130,55 @@ The substantive structural "results" are: (1) selection bias = conditioning on a
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 8.1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.1
-*Figure 8.1. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.109.*
+*Figure 8.1. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.109.* (figure not shown)
 
 ### Figure 8.2 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.2
-*Figure 8.2. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.*
+*Figure 8.2. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.* (figure not shown)
 
 ### Figure 8.3 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.3
-*Figure 8.3. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.*
+*Figure 8.3. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.* (figure not shown)
 
 ### Figure 8.4 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.4
-*Figure 8.4. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.*
+*Figure 8.4. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.* (figure not shown)
 
 ### Figure 8.5 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.5
-*Figure 8.5. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.*
+*Figure 8.5. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.* (figure not shown)
 
 ### Figure 8.6 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.6
-*Figure 8.6. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.*
+*Figure 8.6. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.110.* (figure not shown)
 
 ### Figure 8.7 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.7
-*Figure 8.7. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.113.*
+*Figure 8.7. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.113.* (figure not shown)
 
 ### Figure 8.8 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.8
-*Figure 8.8. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.114.*
+*Figure 8.8. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.114.* (figure not shown)
 
 ### Figure 8.9 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.9
-*Figure 8.9. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.114.*
+*Figure 8.9. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.114.* (figure not shown)
 
 ### Figure 8.10 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.10
-*Figure 8.10. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.118.*
+*Figure 8.10. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.118.* (figure not shown)
 
 ### Figure 8.11 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.11
-*Figure 8.11. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.119.*
+*Figure 8.11. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.119.* (figure not shown)
 
 ### Figure 8.12 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.12
-*Figure 8.12. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.120.*
+*Figure 8.12. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.120.* (figure not shown)
 
 ### Figure 8.13 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.13
-*Figure 8.13. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.120.*
+*Figure 8.13. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.120.* (figure not shown)
 
 ### Figure 8.14 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.14
-*Figure 8.14. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.*
+*Figure 8.14. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.* (figure not shown)
 
 ### Figure 8.15 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.15
-*Figure 8.15. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.*
+*Figure 8.15. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.* (figure not shown)
 
 ### Figure 8.16 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.16
-*Figure 8.16. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.*
+*Figure 8.16. Source: Hernán & Robins (2020), What If Ch8 Selection Bias, p.121.* (figure not shown)
 
 ## Limitations
 
@@ -224,11 +210,11 @@ Assumptions:
 Methods:
 
 - [ip-weighting](../methods/ip-weighting.md) — §8.5 selection weights $`W^C = 1/\Pr[C=0 \mid A, L]`$; product weight $`W^A W^C`$.
-- standardization-g-formula — §8.5 alternative to IP weighting for selection adjustment.
+- [g-formula](../methods/g-formula.md) — §8.5 alternative to IP weighting for selection adjustment.
 
 Estimands:
 
-- ate — chapter's identification target, $`\Pr[Y^{a=1,c=0}=1]`$ vs $`\Pr[Y^{a=0,c=0}=1]`$.
+- [ate](../estimands/ate.md) — chapter's identification target, $`\Pr[Y^{a=1,c=0}=1]`$ vs $`\Pr[Y^{a=0,c=0}=1]`$.
 
 Related source pages:
 
@@ -239,11 +225,11 @@ Related source pages:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary (canonical paired-concept reference) and Tier 1 Q4 requirement:
 
-- **Confounding vs selection bias** — the chapter's central distinction: confounding arises from a **common cause** (open backdoor path, $`A \leftarrow U \to Y`$; Chapter 7), selection bias from **conditioning on a common effect** (collider, $`A \to C \leftarrow Y`$ or its generalisations; this chapter). Both are exchangeability violations and both produce bias under the null, but only confounding is eliminated by randomization; selection bias can arise in RCTs whenever selection occurs after randomization (§8.3). The firefighters example (Figure 8.7) is a structurally pure selection-bias case with no common cause of $`A`$ and $`Y`$.
-- **Conditional vs marginal effect measure** — §8.5 turns on this: IP weighting targets the **marginal** (pseudo-population) effect and is valid under all of Figures 8.3–8.6; stratification targets the **conditional** (within-$`L`$) effect and is valid only under Figures 8.3 and 8.5, failing under 8.4 and 8.6 where conditioning on $`L`$ opens a collider path. The two are not interchangeable in the presence of selection.
-- **d-separation vs statistical independence** — the chapter reads selection bias off the graph via d-separation (conditioning on collider $`C`$ opens $`A \to C \leftarrow L \leftarrow U \to Y`$), a purely topological criterion; the resulting *statistical* association between $`A`$ and $`Y`$ follows under faithfulness. Figure 8.13's augmented DAG shows d-separation predicting conditional independence of $`A`$ and $`E`$ given $`Y=0`$ (path blocked by non-colliders) but dependence given $`Y=1`$.
+- **Confounding vs selection bias** ([Disambiguation row 7](../../_meta/constitution/disambiguation-dictionary.md#row-7)) — the chapter's central distinction: confounding arises from a **common cause** (open backdoor path, $`A \leftarrow U \to Y`$; Chapter 7), selection bias from **conditioning on a common effect** (collider, $`A \to C \leftarrow Y`$ or its generalisations; this chapter). Both are exchangeability violations and both produce bias under the null, but only confounding is eliminated by randomization; selection bias can arise in RCTs whenever selection occurs after randomization (§8.3). The firefighters example (Figure 8.7) is a structurally pure selection-bias case with no common cause of $`A`$ and $`Y`$.
+- **Conditional vs marginal effect measure** ([Disambiguation row 11](../../_meta/constitution/disambiguation-dictionary.md#row-11)) — §8.5 turns on this: IP weighting targets the **marginal** (pseudo-population) effect and is valid under all of Figures 8.3–8.6; stratification targets the **conditional** (within-$`L`$) effect and is valid only under Figures 8.3 and 8.5, failing under 8.4 and 8.6 where conditioning on $`L`$ opens a collider path. The two are not interchangeable in the presence of selection.
+- **d-separation vs statistical independence** ([Disambiguation row 9](../../_meta/constitution/disambiguation-dictionary.md#row-9)) — the chapter reads selection bias off the graph via d-separation (conditioning on collider $`C`$ opens $`A \to C \leftarrow L \leftarrow U \to Y`$), a purely topological criterion; the resulting *statistical* association between $`A`$ and $`Y`$ follows under faithfulness. Figure 8.13's augmented DAG shows d-separation predicting conditional independence of $`A`$ and $`E`$ given $`Y=0`$ (path blocked by non-colliders) but dependence given $`Y=1`$.
 - **Selection bias vs confounding for the censoring effect** (§8.4) — selection bias for the effect of *treatment* $`A`$ is recast as *confounding* for the effect of *censoring* $`C`$ (backdoor path $`C \leftarrow L \leftarrow U \to Y`$). The same backdoor machinery of Chapter 7 is applied, but to $`C`$ rather than $`A`$.
 - **Two meanings of "healthy-worker bias"** (§8.3) — (a) conditioning on being at work $`C`$ (Figures 8.3–8.6, **selection bias**); (b) comparing workers to the general population where health status $`L`$ is a common cause (Figure 7.1 structure, **confounding**). The same name denotes two different structures.
 - **Collider stratification vs selection bias** (§8.6) — conditioning on a collider always induces association in at least one stratum, but *not necessarily* in every stratum; under a multiplicative survival model (Figure 8.13 / Technical Point 8.2) the causes remain conditionally independent in the survival stratum. So "collider stratification" is necessary but not sufficient for selection bias.
@@ -265,10 +251,6 @@ Direct verbatim quotes (page numbers refer to the book; pdf-page mapping per `ch
 
 > "In other words, it is theoretically possible that selection on a common effect does not result in selection bias when the analysis is restricted to a single level of the common effect. Collider stratification is not always a source of selection bias." — §8.6
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Q1**: The chapter establishes that stratification on $`L`$ fails under Figures 8.4 and 8.6 (where $`A \to L`$ or $`W \to L`$ makes $`L`$ a collider on the $`A`$-$`U`$-$`Y`$ path) but works under Figures 8.3 and 8.5. In a real analysis where the analyst is unsure whether the true structure has an $`A \to L`$ arrow, what is the prudent default — IP weighting (valid across all four) at the cost of weight instability, or stratification (simpler, but invalid under two of the four)?
@@ -277,6 +259,9 @@ Direct verbatim quotes (page numbers refer to the book; pdf-page mapping per `ch
 - **Q4**: Is the manifest's `paradigm_tentative: Pearl` or this page's `paradigm: hybrid` the better Tier-2 promotion target? Argument for hybrid: the structural diagnosis is Pearl/Spirtes graph-theory but the adjustment (IP weighting, $`Y^{a,c=0}`$, censoring-as-treatment) is Robins-school, arguably making ch8 more clearly hybrid than ch7. Argument for Pearl: the headline contribution (selection bias = collider conditioning) is graph-theoretic. Defer to Tier 2.
 - **Q5**: Forward-references to be sequenced in the ingest queue so cross-chapter wikilinks resolve: Chapter 12 (IP weighting for time-varying treatments/censoring), Part III (Chapters 20–21, g-methods and stratification-induced selection bias), Chapter 9 (measurement bias, the third structural bias). Concept pages [selection-bias](../concepts/selection-bias.md), [collider](../concepts/collider.md), [censoring](../concepts/censoring.md) have since been authored and now resolve.
 
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

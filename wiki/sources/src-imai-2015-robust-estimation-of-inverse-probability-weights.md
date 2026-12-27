@@ -194,32 +194,53 @@ Key empirical findings (p. 1022):
 Four figures were extracted from the source PDF via `extract-figures.py` (Docling 2.94.0); all four captions auto-matched at Tier 1 (Docling's primary caption slot) and all four images were visually verified against their captions. Three additional tables (Table 1, Table 2, Table 3) were backfilled as PNG renders from the Docling-detected bounding boxes (2026-06-09). Captions below reproduce the source with minor extraction spacing artifacts normalized (e.g., math spacing, the degree sign). Fidelity note: the auto-extracted image for Figure 3 captures the three coefficient-estimate columns but not the fourth (mean-potential-outcome) column its caption describes (Docling dropped that panel); this is flagged inline below.
 
 ### Figure 1 (PDF p. 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-01-page-5.png)
+
 *Figure 1. Treatment variable data-generating process in simulation studies. In the first set of simulations summarized by the diagram of panel (a), a relatively simple treatment assignment model is used and we only misspecify the functional form while maintaining the correct lag structure. In the second set of simulations summarized by the diagram of panel (b), a more complex data-generating process is used and we examine the impact of incorrectly specifying the lag structure. The results of these simulations are given in Figures 2 and 3, respectively. Source: Imai & Ratkovic (2015), JASA.*
 
+*Figure from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-02-page-6.png)
+
 *Figure 2. Impact of treatment assignment model misspecification based on simulations with correct lag structure. Two cases are considered where the treatment assignment model is either correctly specified (first and third rows) or misspecified (second and fourth rows). In the latter scenario, the regression model is misspecified while the correct lag structure is maintained. The first three columns show the bias and root mean squared error (RMSE) for the estimated regression coefficients of the three treatment variables (one for each of the three time periods) from the marginal structural model. The final column presents the bias and RMSE for the estimated mean potential outcome, E(Y_i(t_1, t_2, t_3)), averaged across eight unique treatment sequences. Overall, CBPS (thick solid lines) and CBPS with low-rank approximation (thick dash lines) outperform the GLM (thin dot-dashed lines) when the model is misspecified. The dotted lines represent the results for the estimates based on the true weights. Source: Imai & Ratkovic (2015), JASA.*
 
+*Figure from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (PDF p. 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-03-page-8.png)
+
 *Figure 3. Impact of treatment assignment model misspecification based on simulations with incorrect lag structure. Two cases are considered. In the first scenario, the lag structure is incorrectly specified. In the latter scenario, additionally the functional form is misspecified by transforming covariates. The first three columns show the bias and root mean squared error (RMSE) for the estimated regression coefficients of the three treatment variables (one for each of the three time periods) from the marginal structural model. The final column presents the bias and RMSE for the estimated mean potential outcome, E(Y_i(t_1, t_2, t_3)), averaged across eight unique treatment sequences. Overall, CBPS (thick solid lines) and CBPS-Approximate (thick dash lines) outperform the GLM (thin dot-dashed lines) when the model is misspecified. The dotted lines represent the results for the estimates based on the true weights. Source: Imai & Ratkovic (2015), JASA. (Extraction note: the image above shows the three coefficient columns; the fourth mean-potential-outcome column described in the caption was not captured by the auto-extraction.)*
 
+*Figure from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (PDF p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-04-page-9.png)
+
 *Figure 4. Absolute imbalance for each covariate balancing condition by time period. The results are compared between the logistic regression (vertical axis) and the CBPS (horizontal axis). The imbalances for all balance conditions appear together in the top left plot, and they are broken out by time period in the remaining five plots. Points above the 45° line indicate that a better balance is achieved for the CBPS than the logistic regression. Overall, the covariate balance achieved by the logistic regression tends to be worse than the CBPS. Source: Imai & Ratkovic (2015), JASA.*
 
+*Figure from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 1 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Table 1
+![Table 1](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/curated/table-1-page-3.png)
+
 *Table 1. Orthogonal representation of covariate balancing moment conditions in the two time period case. Source: Imai & Ratkovic (2015), JASA.*
 
+*Table from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Table 2
+![Table 2](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/curated/table-2-page-5.png)
+
 *Table 2. Orthogonal representation of covariate balancing moment conditions in the three time period case using the 2³ factorial experiment framework. Source: Imai & Ratkovic (2015), JASA.*
 
+*Table from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
+
 ### Table 3 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Table 3
+![Table 3](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/curated/table-3-page-10.png)
+
 *Table 3. Estimated average causal effects of negative advertising on candidate's voteshare. Source: Imai & Ratkovic (2015), JASA.*
+
+*Table from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -233,7 +254,7 @@ Stated limitations and caveats from the paper:
 
 ## Connections
 
-- Method root: [ip-weighting](../methods/ip-weighting.md), `[[wiki/methods/marginal-structural-models]]`
+- Method root: [ip-weighting](../methods/ip-weighting.md), [marginal-structural-models](../methods/marginal-structural-models.md)
 - Synthesis (Group A — this paper is a named source): [stable-ip-weight-estimation-2015-2021](../syntheses/stable-ip-weight-estimation-2015-2021.md)
 - IP weighting textbook treatment: [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) (depends-on) — Ch 12 signals this paper as part of the post-textbook methodological frontier on stable IP weight estimation (p. 171)
 - Time-varying treatments textbook treatment: [src-hernan-2020-what-if-ch19-time-varying-treatments](src-hernan-2020-what-if-ch19-time-varying-treatments.md), [src-hernan-2020-what-if-ch20-treatment-confounder-feedback](src-hernan-2020-what-if-ch20-treatment-confounder-feedback.md), [src-hernan-2020-what-if-ch21-g-methods-for-time-varying-treatments](src-hernan-2020-what-if-ch21-g-methods-for-time-varying-treatments.md)
@@ -245,7 +266,7 @@ Stated limitations and caveats from the paper:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Propensity score matching (PSM) vs Inverse probability weighting (IPW)** — This paper develops an improved IPW estimation procedure, not a matching procedure. Both PSM and IPW use the propensity score, but IPW reweights all observations by $`1/P(A|L)`$ (or its stabilized variant) whereas PSM matches treated to control units on the propensity score and discards unmatched units. The CBPS modifies how the propensity score (and hence the weights) are estimated, not the weighting-vs-matching choice. The improvement is in making the IPW weights more robust to treatment model misspecification by incorporating covariate balancing conditions into the estimation.
 
@@ -265,10 +286,6 @@ Related distinctions:
 
 > "The logistic regression produces greater imbalance more than 78% of the time, and this pattern is consistent over time, ranging from 75.6% in time 2 to 81.3% in time 4." (p. 1021-1022)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 Questions raised by the paper but not fully answered (own additions, traceable to the paper's scope):
@@ -278,6 +295,10 @@ Questions raised by the paper but not fully answered (own additions, traceable t
 3. **Nonparametric estimation**: Can the CBPS be combined with nonparametric or semiparametric propensity score estimation (e.g., empirical likelihood, as the authors suggest on p. 1022) to eliminate reliance on logistic regression entirely?
 4. **Double robustness**: The paper notes that because CBPS focuses on weight estimation alone, it can be combined with outcome modeling to achieve double robustness (citing Yu and van der Laan 2006; Graham, Campos de Xavier Pinto, and Egel 2012). How does this combination perform empirically in the longitudinal setting?
 5. **Relationship to later balancing-weight methods**: How does this longitudinal CBPS relate to the entropy balancing (Hainmueller 2012, cited in the paper) and other optimization-based weighting methods that have since been developed for time-dependent confounding? *(Note: Hainmueller 2012 is cited in the paper; subsequent literature on optimal balancing weights is out-of-source context from the vault.)*
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

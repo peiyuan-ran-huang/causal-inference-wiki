@@ -52,21 +52,27 @@ The descriptions below summarize the journal captions. Page headings give journa
 
 ### Fig. 1 (page 181)
 
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/smith-2020-selection-mechanisms/raw/fig-05-page-3.png)
 
 *Four selection structures contrasting exposure-only selection with threats to generalization. [via page-adjacency heuristic, verified against the PDF] Source: Smith (2020), Selection Mechanisms and Their Consequences: Understanding and Addressing Selection Bias, p. 181.*
 
+*Figure from Smith (2020), [original source](https://doi.org/10.1007/s40471-020-00241-6). © its authors or publisher; not covered by this repository's licence.*
+
 ### Fig. 2 (page 182)
 
-*[Figure omitted from the reader edition; see the original source.]* Fig. 2
+![Fig. 2](../source-figures/smith-2020-selection-mechanisms/raw/fig-07-page-4.png)
 
 *Six structures in which conditioning on selection can induce bias within the selected population. Source: Smith (2020), Selection Mechanisms and Their Consequences: Understanding and Addressing Selection Bias, p. 182.*
 
+*Figure from Smith (2020), [original source](https://doi.org/10.1007/s40471-020-00241-6). © its authors or publisher; not covered by this repository's licence.*
+
 ### Fig. 3 (page 183)
 
-*[Figure omitted from the reader edition; see the original source.]* Fig. 3
+![Fig. 3](../source-figures/smith-2020-selection-mechanisms/raw/fig-09-page-5.png)
 
 *Three selection structures for inference about the distribution of the outcome. Source: Smith (2020), Selection Mechanisms and Their Consequences: Understanding and Addressing Selection Bias, p. 183.*
+
+*Figure from Smith (2020), [original source](https://doi.org/10.1007/s40471-020-00241-6). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -88,11 +94,21 @@ Smith focuses on simple exposure–outcome relationships and on selection that t
 
 > "The direction and magnitude of that association can be difficult to predict" (p. 181, on the association induced by conditioning on a collider).
 
-## Personal Notes
-
 ## Open Questions
 
 - In a survival-selected study, which alternative contrast in the review would best match the scientific question, and which data would its identification require?
 - When only selected participants have recorded outcomes, which selection predictors and external distributions could be collected for the graph under study?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+Q1 Source-grounding: yes. The numbered examples, identification conditions, and analytic options are located in the cited review.
+Q2 Out-of-source: yes. Connections point to related wiki pages. Claims about the review use its contents.
+Q3 Term-drift: yes. The page uses the source's target and selected populations, with collider conditioning described as a structural mechanism.
+Q4 Common confusions: yes. The page distinguishes population generalization, collider conditioning, confounding, and survival contrasts.
+Q5 Quantitative fidelity: yes. Page and figure labels and the components of the standardization example are checked against the source. The review is presented without an empirical effect estimate.
+Q6 Negation and qualification fidelity: yes. Adjustment, standardization, model validity, and survival interpretations retain their conditions.
+Q7 Causal vs associational language: yes. The page distinguishes causal effects, descriptive frequencies, and noncausal associations induced by conditioning.
+Q8 Absence of cross-page conflict: yes. The index contained no canonical rows at ingest.
+-->

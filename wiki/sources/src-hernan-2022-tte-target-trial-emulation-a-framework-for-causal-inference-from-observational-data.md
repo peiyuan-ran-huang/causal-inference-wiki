@@ -109,6 +109,7 @@ Verbatim quantitative findings from the worked example (Gupta et al 2021 *JAMA I
 
 The contrast between HR=0.71 (TTE-disciplined) and HR=0.91 (naive ever-vs-never comparison without time-zero synchronization or careful confounding adjustment at time zero) is the paper's central empirical illustration of *why* the framework matters: the same data yield substantively different estimates depending on whether the analysis emulates the target trial: time zero synchronized with eligibility and treatment assignment, and adequate confounding adjustment at time zero.
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The paper's stated limitations (p. 2446-2447, faithful summary):
@@ -120,18 +121,16 @@ The paper's stated limitations (p. 2446-2447, faithful summary):
 
 ## Connections
 
-(Wikilinks to be populated as the wiki grows — none of these target pages exist yet at Phase 1 init.)
-
 - Method root: `[[wiki/methods/target-trial-emulation]]`
 - Identifying assumptions: `[[wiki/assumptions/conditional-exchangeability]]`, `[[wiki/assumptions/positivity]]`, [consistency](../assumptions/consistency.md), `[[wiki/assumptions/no-interference]]`
-- Pitfalls TTE addresses: `[[wiki/pitfalls/immortal-time-bias]]`, `[[wiki/pitfalls/time-zero-misalignment]]`, `[[wiki/pitfalls/prevalent-user-bias]]`
+- Pitfalls TTE addresses: `[[wiki/pitfalls/immortal-time-bias]]`, `[[wiki/concepts/time-zero]]`, `[[wiki/pitfalls/prevalent-user-bias]]`
 - Confounding-adjustment methods: [ip-weighting](../methods/ip-weighting.md), `[[wiki/methods/g-formula]]`, `[[wiki/methods/propensity-score]]`
 - Estimands: `[[wiki/estimands/intention-to-treat]]`, `[[wiki/estimands/per-protocol]]`
-- Related sources (to ingest): Hernán & Robins 2016 *AJE* 183(8):758-764 (the canonical big-data TTE paper, ref 1); Hernán et al 2016 *JCE* 79:70-75 (specifying target trial prevents immortal time bias, ref 4); Gupta et al 2021 *JAMA Intern Med* 181(1):41-51 (the worked example, ref 2)
+- Related sources: Hernán & Robins 2016 *AJE* 183(8):758-764 (the canonical big-data TTE paper, ref 1); Hernán et al 2016 *JCE* 79:70-75 (specifying target trial prevents immortal time bias, ref 4); Gupta et al 2021 *JAMA Intern Med* 181(1):41-51 (the worked example, ref 2)
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ITT (TTE) vs Per-protocol (TTE)** — (General background, not from this paper: ITT analyzes everyone in the original treatment-group assignment regardless of subsequent adherence; per-protocol estimates the effect under sustained adherence.) In the Gupta worked example the **ITT** analysis belongs to the protocol of the target trial ("An intention-to-treat analysis would compare the mortality between groups", paper p. 2447); the emulation then classifies individuals by whether they did or did not start tocilizumab in the first 2 days after ICU admission (p. 2447). (General background, not from this paper: per-protocol analysis would require g-methods or IV adjustment for time-varying confounding by adherence.) A per-protocol analysis is not pursued in the worked example.
 - **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** — (wiki framing, not from this paper: the two are operationally equivalent under potential outcomes, and this page reads the paper as working in the Hernán-Robins paradigm); this paper never explicitly names the assumption. Page-level alias goes to the Hernán-Robins canonical name.
@@ -149,10 +148,6 @@ Related distinctions:
 
 > "Target trials emulated with observational data are necessarily pragmatic trials." (p. 2447)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 Methodological questions raised but not answered by this paper (own author additions, traceable to the paper's scope):
@@ -162,6 +157,10 @@ Methodological questions raised but not answered by this paper (own author addit
 - What is the appropriate ITT-vs-per-protocol decision tree for *chronic disease pharmacoepidemiology* (relevant to the JAHA R2 use case in this vault)?
 - Does the "cloning" mechanism described in the methodological literature (e.g., Cain et al. 2010; Maringe et al. 2020; the paper's own ref 4, Hernán et al. 2016 *J Clin Epidemiol*) extend the worked example's intuition, or change the bias profile?
 - The paper's tocilizumab worked example uses IPW but explicitly notes other adjustment methods (outcome regression, propensity scores) "would have been valid too" (p. 2447). What's the operational rule for choosing between them in practice — is the framework method-agnostic, or are there known failure modes specific to each?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -3,7 +3,7 @@ title: "Causality — Chapter 2: A theory of inferred causation"
 type: source
 tags: [textbook, DAG, causal-discovery, faithfulness, Markov-equivalence, latent-variables]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -51,6 +51,8 @@ Pearl asks which features of a causal graph can be recovered from the conditiona
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.004).
+
 | Figure | Printed page | Role |
 |---|---:|---|
 | 2.1 | 47 | Candidate structures for the sneezing example illustrate minimality and consistency. |
@@ -59,6 +61,24 @@ Pearl asks which features of a causal graph can be recovered from the conditiona
 | 2.4 | 54 | Gives latent alternatives to the sprinkler structure. |
 | 2.5 | 56 | Illustrates the role of temporal information in inferring influence and spurious association. |
 | 2.6 | 62 | Pairs an interactive fork with a latent structure that can emulate it. |
+
+### Figure 2.1 (printed p. 47, PDF p. 7)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 47.* (figure not shown)
+
+### Figure 2.2 (printed p. 53, PDF p. 13)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 53.* (figure not shown)
+
+### Figure 2.3 (printed p. 53, PDF p. 13)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 53.* (figure not shown)
+
+### Figure 2.4 (printed p. 54, PDF p. 14)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 54.* (figure not shown)
+
+### Figure 2.5 (printed p. 56, PDF p. 16)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 56.* (figure not shown)
+
+### Figure 2.6 (printed p. 62, PDF p. 22)
+*Source: Pearl (2009), Causality, Ch. 2, printed p. 62.* (figure not shown)
 
 ## Limitations
 
@@ -82,11 +102,21 @@ Pearl asks which features of a causal graph can be recovered from the conditiona
 
 When the parameters vary with the graph fixed, the stability condition says that “no independence in P can be destroyed” (p. 48, §2.4).
 
-## Personal Notes
-
 ## Open Questions
 
 - For later comparison with Chapter 3, when is an interventional query invariant across members of an observational Markov equivalence class?
 - Which latent structures in the sprinkler example remain equivalent if the observed distribution is also checked for the non-independence constraints discussed in the second-edition postscript?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Grounded IC and IC* in §§2.5–2.6, with the local and statistical-time qualifications in §§2.7–2.8.
+- Q2 yes. The examples each illustrate a distinct issue in the discovery argument.
+- Q3 yes. Used the chapter's distinction between causal Markov, stability, minimality and consistency.
+- Q4 yes. Disambiguated structure comparison, faithfulness and what an IC* mark represents.
+- Q5 yes. Checked print pagination, chapter number, definition numbers, DOI and all six figure locators against the Cambridge PDF.
+- Q6 yes. Scoped the guarantees to the chapter's model class and population distribution and labeled statistical time agreement as a conjecture.
+- Q7 yes. Distinguished the implications of independence patterns from the implications of a causal mechanism.
+- Q8 yes. No conflict found with the linked Chapter 1, DAG, d-separation or collider explanations. No canonical-status page was found in the wiki.
+-->

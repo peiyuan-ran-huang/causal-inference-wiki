@@ -54,33 +54,28 @@ A case attribution is relative to the mechanisms, the represented variables and 
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.012).
+
 ### Figure 10.1 (printed p. 311, PDF p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.1
-*The circuit's first switch can preempt the pathway through the second. Source: Pearl (2009), Causality, Ch. 10, printed p. 311.*
+*The circuit's first switch can preempt the pathway through the second. Source: Pearl (2009), Causality, Ch. 10, printed p. 311.* (figure not shown)
 
 ### Figure 10.2 (printed p. 312, PDF p. 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.2
-*The desert-traveler model separates two intermediate mechanisms. Source: Pearl (2009), Causality, Ch. 10, printed p. 312.*
+*The desert-traveler model separates two intermediate mechanisms. Source: Pearl (2009), Causality, Ch. 10, printed p. 312.* (figure not shown)
 
 ### Figure 10.3 (printed p. 323, PDF p. 15)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.3
-*The probabilistic desert-traveler model includes the uncertain context $`u`$. Source: Pearl (2009), Causality, Ch. 10, printed p. 323.*
+*The probabilistic desert-traveler model includes the uncertain context $`u`$. Source: Pearl (2009), Causality, Ch. 10, printed p. 323.* (figure not shown)
 
 ### Figure 10.4 (printed p. 324, PDF p. 16)
-*[Figure omitted from the reader edition; see the original source.]* Figures 10.4 and 10.5
-*Natural beams at $`u=1`$ (Figure 10.4, upper) and $`u=0`$ (Figure 10.5, lower). The raw export also includes Eq. (10.16). Source: Pearl (2009), Causality, Ch. 10, printed p. 324.*
+*Natural beams at $`u=1`$ (Figure 10.4, upper) and $`u=0`$ (Figure 10.5, lower). The raw export also includes Eq. (10.16). Source: Pearl (2009), Causality, Ch. 10, printed p. 324.* (figure not shown)
 
 ### Figure 10.6 (printed p. 325, PDF p. 17)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.6
-*The two natural beams route light through different paths. Source: Pearl (2009), Causality, Ch. 10, printed p. 325.*
+*The two natural beams route light through different paths. Source: Pearl (2009), Causality, Ch. 10, printed p. 325.* (figure not shown)
 
 ### Figure 10.7 (printed p. 326, PDF p. 18)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.7
-*The full time-indexed causal diagram and the natural beam for the observed fire sequence. Source: Pearl (2009), Causality, Ch. 10, printed p. 326.*
+*The full time-indexed causal diagram and the natural beam for the observed fire sequence. Source: Pearl (2009), Causality, Ch. 10, printed p. 326.* (figure not shown)
 
 ### Figure 10.8 (printed p. 329, PDF p. 21)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10.8
-*The voting-machine graph represents the tally as an intermediate variable. Source: Pearl (2009), Causality, Ch. 10, printed p. 329.*
+*The voting-machine graph represents the tally as an intermediate variable. Source: Pearl (2009), Causality, Ch. 10, printed p. 329.* (figure not shown)
 
 ## Limitations
 
@@ -106,12 +101,12 @@ A case attribution is relative to the mechanisms, the represented variables and 
 
 > "actual causation requires information beyond that of necessity and sufficiency" (p. 309).
 
-## Personal Notes
-
 ## Open Questions
 
 - How should a modeler rank candidate contingencies by normality for a particular attribution question?
 - Which choices of intermediate variables affect the attribution, and which preserve it?
+
+## Personal Notes
 
 <details>
 <summary>AI ingest self-check</summary>

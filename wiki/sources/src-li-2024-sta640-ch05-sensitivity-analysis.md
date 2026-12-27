@@ -112,13 +112,13 @@ Companion vault pages already present:
 - [src-li-2024-sta640-ch03-3-observational-stratification-matching](src-li-2024-sta640-ch03-3-observational-stratification-matching.md) — the matched sample that Rosenbaum's bounds (and the $`\Gamma`$ randomization-inference procedure) start from.
 - [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) — the confounding the entire deck guards against; negative-control and DiD connections tie to the *What If* treatment.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - Chapter 6.1 (instrumental variables) is the alternative route when unconfoundedness is implausible *and* a valid instrument exists; the lagged-outcome / negative-control material connects to difference-in-differences (Chapter 8) and proximal causal inference.
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Confounding vs selection bias** — the entire deck targets **confounding** by an *unmeasured* common cause $`U`$; the negative-control and overlap discussions are careful that the bias being bounded is confounding (a backdoor path through $`U`$), distinct from selection/collider bias (which conditioning *creates*).
 - **Identification vs estimation** — sensitivity analysis sits *upstream* of estimation: it asks whether the *identifying assumption* (unconfoundedness) can fail enough to overturn the conclusion, holding the estimator fixed. The double-negative-control result is the one place identification is *restored*.
@@ -138,10 +138,6 @@ Deck-internal distinctions worth flagging:
 
 > "To explain away larger effects, we need larger bounding factors." / "To explain away larger effects, we need stronger confounding." (slide 51, two bullets on Bradford Hill's strength criterion)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Sensitivity-parameter notation: $`\mathrm{RR}_{ZU}`$ vs $`\mathrm{RR}_{EU}`$.** The deck uses $`\mathrm{RR}_{ZU}`$ (treatment $`Z`$ – confounder $`U`$) and $`\mathrm{RR}_{UY}`$ (confounder $`U`$ – outcome $`Y`$) **consistently** across slides 28–31 (slide 28 only notes in prose that "exposure" and "treatment" are used interchangeably — the *symbol* stays $`\mathrm{RR}_{ZU}`$); the only deviation is the **slide-42 contour-plot axes/legend**, which label the axes $`\mathrm{RR}_{EU}`$ / $`\mathrm{RR}_{UD}`$ while the slide title uses $`\mathrm{RR}_{ZU}`$ / $`\mathrm{RR}_{UY}`$. This page standardizes on $`\mathrm{RR}_{ZU}`$ / $`\mathrm{RR}_{UY}`$, matching the main-result and example slides.
@@ -150,3 +146,8 @@ Deck-internal distinctions worth flagging:
 - **Double-negative-control author name (Wang Miao).** The deck's slide-11 in-text shorthand "Wang et al. 2018" and reference list (slide 55) refer to **Wang Miao, Zhi Geng and Eric J. Tchetgen Tchetgen (2018, *Biometrika* 105:987–993)** — a Chinese name printed given-name-first, so the **surname is Miao** (given name Wang). The correct author-year is therefore **Miao, Geng and Tchetgen (2018)**, used throughout this page; an earlier draft mis-parsed "Wang" as a surname and listed a phantom second citation "Wang, Geng and Tchetgen (2018)" — collapsed here to the single correct entry. (The deck's separate confounding-bridge paper Miao, Shi and Tchetgen, 2018, arXiv:1808.04945, is a distinct work.)
 - **In-text vs reference-list year discrepancies (deck-internal).** The deck is internally inconsistent on two years; this page follows the **reference-list** (and correct real-world) year: **Franks et al.** — slide-25 in-text says 2018, the reflist (slide 56) and the published *JASA* paper say **2020**; **Wang and Krieger** — slide-22 in-text says 2005, slide-52 in-text and the reflist say **2006**. Both reflist years are used above.
 - **In-text reference completeness.** The deck's four reference slides (54–57) are extensive and the in-text citations (Cornfield 1959, Rosenbaum–Rubin 1983, Rosenbaum 1987/2004, Crump 2008, Sofer 2016, Shi 2020, Miao–Geng–Tchetgen 2018, Wang–Krieger 2006, Lin 1998, Imbens 2003, Cinelli–Hazlett 2020, Ichino 2008, Dorie 2016, Franks 2020, Ding–VanderWeele 2014/2016, VanderWeele–Ding 2017, Hammond–Horn 1958, Hill 1965) resolve to the reference list. **Rosenbaum (2002)** is cited in-text (the slide-14 "incomplete review" map and the Rosenbaum's-bounds slides 23–24) but has **no reference-list entry** — the reflist carries Rosenbaum 1987 and 2004 only. **Bross (1966, 1967)** and **Schlesselman (1978)** likewise appear in the slide-14 map and the Cornfield-conditions discussion but are not in the reference list; transcribed as given.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

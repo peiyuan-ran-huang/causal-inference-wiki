@@ -97,10 +97,19 @@ The stated general principle (p. 401): a single unmeasured confounder of a parti
 ## Figures
 
 ### FIGURE (p. 401)
-*[Figure omitted from the reader edition; see the original source.]* FIGURE. Causal diagram with five exposures E1-E5, covariates C, outcome Y, and unmeasured common cause U
+![FIGURE. Causal diagram with five exposures E1-E5, covariates C, outcome Y, and unmeasured common cause U](../source-figures/vanderweele-2017-outcome-wide-epidemiology/raw/fig-01-page-3.png)
+
 *FIGURE. Causal diagram illustrating the confounding challenges that can arise in trying to assess the effects of multiple exposures (E1–E5) on a single outcome (Y) in the presence of measured (C) and unmeasured (U) confounding variables. Source: VanderWeele (2017), Outcome-wide Epidemiology, p. 401.*
 
+*Figure from VanderWeele (2017), [original source](https://doi.org/10.1097/EDE.0000000000000641). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Caption provenance: the Docling sidecar returned caption=null and fig_label=null
+     (manifest extraction_caveats: "1 figures had NO caption (all 3 tiers exhausted)";
+     caption_quality=low-needs-review). Root cause: this paper's sole figure is labelled
+     "FIGURE." with NO number, so the caption/label regexes — which require a digit — did
+     not match. The caption above is HAND-TRANSCRIBED VERBATIM from the source PDF.
+     Locator note: manifest page_no=3 is the PDF page; the journal page is 401 (this is a
+     typeset VOR, so journal pagination is the correct scholarly locator). -->
 
 ## Limitations
 
@@ -135,13 +144,13 @@ The paper states its own limitations mainly in the Discussion (pp. 401–402); t
 
 ## Common confusions
 
-- **Over-adjustment (for a mediator) vs collider bias**. This paper is an unusually clean illustration that the two are **structurally opposite** yet can co-occur: its problem (1) is overadjustment (conditioning on a mediator **removes** a genuine path, leaving a direct effect), while its problem (2) is collider bias (conditioning **opens** a previously-blocked noncausal path and **adds** spurious association). Both arise from putting all exposures in one model, but they are different failures with different consequences — do not collapse them.
-- **Mediator vs collider**. The Figure is precisely the case the row flags as the coincidence: E<sub>4</sub> is simultaneously a **mediator** (on the directed path from E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub> to Y) and a **collider** (a common effect of U and each of E<sub>1</sub>, E<sub>2</sub>, E<sub>3</sub>). That dual role is exactly why adjusting for it does both things at once to E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub>: it truncates *their* total effects (the mediator role) and induces spurious associations in *their* estimates via U (the collider role).
-- **Mediator vs confounder**. The paper's stated consensus — "adjustment should not be made for variables that might be affected by the exposure" when the total effect is desired — is the applied statement of this row: adjust for the confounder (a non-descendant of the exposure), never for the mediator (a descendant).
-- **Collider (role) vs confounder (role)** — **wiki-voice connection, not the paper's framing.** This row completes the triangle the two rows above open (mediator–collider, mediator–confounder, collider–confounder). Roles are **path-relative**, and E<sub>4</sub> illustrates it: on the relevant paths it is both a mediator and a collider. Row 18 names the **Table 2 Fallacy** and the **M-bias structure** as its canonical demonstrations. Note the limit of the analogy: VanderWeele never invokes the traditional "associated with treatment and outcome" confounder definition, and in an exposure-wide model E<sub>4</sub> enters as an *exposure of interest* rather than through any confounder judgment — the role-theoretic reading is the vault's, not his.
-- **Confounding vs selection bias**. The paper's two problems sit on opposite sides of this row: unmeasured U acting on E<sub>4</sub> and Y is *confounding* (a shared cause), whereas the spurious E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub>–Y associations induced by conditioning on E<sub>4</sub> are *selection bias* (conditioning on a shared effect). The paper's phrase "collider stratification bias" belongs to the second.
-- **NDE vs CDE** — **a confusion this page deliberately avoids importing.** VanderWeele writes only "the direct effect ... not through any of the other exposures in the model downstream of it", never *controlled* or *natural* direct effect. Regression adjustment for mediators is often glossed as targeting a controlled direct effect, but the source does not make that identification, so neither does this page. Readers importing NDE/CDE machinery here are adding structure the commentary does not supply.
-- **Causal vs surrogate effect modifier**, and secondarily **confounder vs effect modifier** (row 19) — **wiki-voice inference**: the paper suggests outcome-wide analyses "could also potentially be stratified by gender and age, or by race" (p. 401) without itself framing this as effect modification. Row 8 is the closer fit, since its own worked example (nationality as a marker for underlying genetic/environmental/healthcare factors) is structurally the same move as stratifying by race — the modifier may mark heterogeneity without causing it, which matters for whether such strata transport to a new population.
+- **Over-adjustment (for a mediator) vs collider bias** ([Disambiguation row 17](../../_meta/constitution/disambiguation-dictionary.md#row-17)). This paper is an unusually clean illustration that the two are **structurally opposite** yet can co-occur: its problem (1) is overadjustment (conditioning on a mediator **removes** a genuine path, leaving a direct effect), while its problem (2) is collider bias (conditioning **opens** a previously-blocked noncausal path and **adds** spurious association). Both arise from putting all exposures in one model, but they are different failures with different consequences — do not collapse them.
+- **Mediator vs collider** ([Disambiguation row 21](../../_meta/constitution/disambiguation-dictionary.md#row-21)). The Figure is precisely the case the row flags as the coincidence: E<sub>4</sub> is simultaneously a **mediator** (on the directed path from E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub> to Y) and a **collider** (a common effect of U and each of E<sub>1</sub>, E<sub>2</sub>, E<sub>3</sub>). That dual role is exactly why adjusting for it does both things at once to E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub>: it truncates *their* total effects (the mediator role) and induces spurious associations in *their* estimates via U (the collider role).
+- **Mediator vs confounder** ([Disambiguation row 22](../../_meta/constitution/disambiguation-dictionary.md#row-22)). The paper's stated consensus — "adjustment should not be made for variables that might be affected by the exposure" when the total effect is desired — is the applied statement of this row: adjust for the confounder (a non-descendant of the exposure), never for the mediator (a descendant).
+- **Collider (role) vs confounder (role)** ([Disambiguation row 18](../../_meta/constitution/disambiguation-dictionary.md#row-18)) — **wiki-voice connection, not the paper's framing.** This row completes the triangle the two rows above open (mediator–collider, mediator–confounder, collider–confounder). Roles are **path-relative**, and E<sub>4</sub> illustrates it: on the relevant paths it is both a mediator and a collider. Row 18 names the **Table 2 Fallacy** and the **M-bias structure** as its canonical demonstrations. Note the limit of the analogy: VanderWeele never invokes the traditional "associated with treatment and outcome" confounder definition, and in an exposure-wide model E<sub>4</sub> enters as an *exposure of interest* rather than through any confounder judgment — the role-theoretic reading is the vault's, not his.
+- **Confounding vs selection bias** ([Disambiguation row 7](../../_meta/constitution/disambiguation-dictionary.md#row-7)). The paper's two problems sit on opposite sides of this row: unmeasured U acting on E<sub>4</sub> and Y is *confounding* (a shared cause), whereas the spurious E<sub>1</sub>/E<sub>2</sub>/E<sub>3</sub>–Y associations induced by conditioning on E<sub>4</sub> are *selection bias* (conditioning on a shared effect). The paper's phrase "collider stratification bias" belongs to the second.
+- **NDE vs CDE** ([Disambiguation row 6](../../_meta/constitution/disambiguation-dictionary.md#row-6)) — **a confusion this page deliberately avoids importing.** VanderWeele writes only "the direct effect ... not through any of the other exposures in the model downstream of it", never *controlled* or *natural* direct effect. Regression adjustment for mediators is often glossed as targeting a controlled direct effect, but the source does not make that identification, so neither does this page. Readers importing NDE/CDE machinery here are adding structure the commentary does not supply.
+- **Causal vs surrogate effect modifier** ([Disambiguation row 8](../../_meta/constitution/disambiguation-dictionary.md#row-8)), and secondarily **confounder vs effect modifier** (row 19) — **wiki-voice inference**: the paper suggests outcome-wide analyses "could also potentially be stratified by gender and age, or by race" (p. 401) without itself framing this as effect modification. Row 8 is the closer fit, since its own worked example (nationality as a marker for underlying genetic/environmental/healthcare factors) is structurally the same move as stratifying by race — the modifier may mark heterogeneity without causing it, which matters for whether such strata transport to a new population.
 
 ## Quotes
 
@@ -175,10 +184,6 @@ The paper states its own limitations mainly in the Discussion (pp. 401–402); t
 
 > Focusing on a single exposure certainly does not sweep all problems away. However, I would still maintain that, from the perspective of public health recommendations, and individual decision-making, the outcome-wide approach will be of more direct and immediate benefit. For exposures with both beneficial and detrimental effects, epidemiologists should perhaps be employing such approaches routinely. (p. 402)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Dual-track, Convention 7). -->
-
 ## Open Questions
 
 - The paper asserts a **consensus** that adjustment should not be made for variables affected by the exposure when the total effect is desired, citing [17,18] for the fact that "precise confounding control strategies do vary". How settled is that consensus in 2017 versus now, and does that variation in [17,18] bear on the outcome-wide proposal itself?
@@ -186,6 +191,10 @@ The paper states its own limitations mainly in the Discussion (pp. 401–402); t
 - The "confounder-lagged exposure-wide epidemiologic design" is offered as a possible label for a pattern in [15,16] with an example in [27], but not developed. What are its identification conditions?
 - Multiple testing: the paper mentions multiple-testing control once, as a proviso within the *exposure-wide* setup (p. 399). An outcome-wide study assesses one exposure against many outcomes — what is the corresponding inferential correction, and does the shared covariate set induce dependence across outcome-specific tests?
 - Empirically, has the outcome-wide design been adopted since 2017, and did the confounding-control simplification hold up in practice?
+
+## Personal Notes
+
+<!-- User's reflection zone. AI does not read or write this section (Dual-track, Convention 7). -->
 
 <details>
 <summary>Maintenance history</summary>

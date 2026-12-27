@@ -124,64 +124,106 @@ The text: TabPFN "is surprisingly competitive without any causal tuning, yet Cau
 ## Figures
 
 ### Figure 1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-01-page-1.png)
+
 *Figure 1: Time vs. Performance. Comparison across 310 causal inference tasks from IHDP, ACIC, and Lalonde. CausalPFN achieves the best average rank (by precision in estimation of heterogeneous effect) while being much faster than other baselines. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 1.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-02-page-2.png)
+
 *Figure 2: Traditional Causal Inference vs. CausalPFN. (Left): A domain expert manually builds or selects an estimator for a DGP that they deem appropriate for the given data. (Right): The domain expert simulates diverse DGPs for pre-training, and a transformer learns to amortize causal inference automatically. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 2.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-03-page-5.png)
+
 *Figure 3: Causal Data-Prior Training. At each iteration an index $`\psi_i \sim \pi`$ is sampled (left), yielding the DGP $`P^{\psi_i}(\mathbf{X}, T, \{Y_t\}_{t \in \mathcal{T}}, Y)`$. From this DGP we simulate an observational context $`\mathcal{D}_{\text{obs}}`$ and a query $`(\mathbf{x}, t)`$ with its true $`\mu_t(\mathbf{x}\,;\,\psi_i)`$ (center). Passing $`(\mathbf{x}, t, \mathcal{D}_{\text{obs}})`$ through the transformer predicts the CEPO-PPD $`q_\theta(\cdot \mid \mathbf{x}, t, \mathcal{D}_{\text{obs}})`$ (in yellow), which is derived from an implicit posterior $`\pi(\cdot \mid \mathcal{D}_{\text{obs}})`$ that is never explicitly computed (right). We train $`\theta`$ to minimize the causal data-prior loss (bottom). Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 5.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-04-page-5.png)
+
 *Figure 4: Prior construction. Sample diverse base tables (OpenML or synthetic TabPFN), select covariates $`X`$, draw treatment $`T`$ with a random propensity model, select columns $`\mu_0, \mu_1`$ and add zero-mean noise to form $`Y_0, Y_1`$, and $`Y`$. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 5.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 5 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5
+![Figure 5](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-05-page-7.png)
+
 *Figure 5: Architecture, Training, and Inference Details. (Left): An observational data, and a batch of queries along with their true CEPO values are sampled from the prior. Each observational row forms a context token, while query tokens consist of only the treatment and covariates. (Middle): The context and query tokens are fed into a transformer encoder with an asymmetric attention masking, where both context and query tokens attend only to the context tokens. (Bottom-Right): The output tokens are projected into a 1024-dimensional logit vector and softmaxed to form a discretized CEPO-PPD. Then, the true CEPO value corresponding to each output token is smoothed by adding narrow-width Gaussian, and training is done by minimizing the cross-entropy (histogram) loss. (Top-Right): At inference time, the CEPO-PPD mean is used as the point estimate. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 7.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 6 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6
+![Figure 6](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-06-page-8.png)
+
 *Figure 6: Hill(1) & Hill(2) Qini curves. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 8.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 7 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 7
+![Figure 7](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-07-page-9.png)
+
 *Figure 7: Calibration. (Left): CATE coverage vs. nominal credibility. In-distribution DGPs (blue) lie on or above the diagonal (calibrated/conservative), while OOD DGPs (orange) fall below it (overconfident). (Middle): Across model–DGP pairs, CATE ICE (x-axis) exceeds regression ICE (y-axis). (Right): Temperature scaling based on regression ICE ensures the model is either calibrated or conservative for both in- and out-of-distribution DGPs. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 9.*
+
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
 
 In the middle panel the two y-axis ticks below 0.0 read "0.2" and "0.4" on a page render, with no minus sign visible at that resolution; whether the PDF omits the minus signs is unconfirmed.
 
 ### Figure 8 (page 37)
-*[Figure omitted from the reader edition; see the original source.]* Figure 8
+![Figure 8](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-09-page-37.png)
+
 *Figure 8: CATE and regression calibration curves for synthetic sinusoidal datasets, before calibration. Models are trained on Linear/Sinusoidal (L1)/Sinusoidal (L2) datasets and tested on Linear/Sinusoidal (L1)/Sinusoidal (L2)/Sinusoidal (L3) benchmarks. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 37.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 9 (page 38)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9
+![Figure 9](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-10-page-38.png)
+
 *Figure 9: CATE and regression calibration curves for synthetic sinusoidal datasets, after calibration. Models are trained on Linear/Sinusoidal (L1)/Sinusoidal (L2) datasets and tested on Linear/Sinusoidal (L1)/Sinusoidal (L2)/Sinusoidal (L3) benchmarks. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 38.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 10 (page 38)
-*[Figure omitted from the reader edition; see the original source.]* Figure 10
+![Figure 10](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-11-page-38.png)
+
 *Figure 10: CATE and regression calibration curves for synthetic polynomial datasets, before calibration. Models are trained on Quadratic/Cubic datasets and tested on Quadratic/Cubic/Quartic ones. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 38.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 11 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Figure 11
+![Figure 11](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-12-page-39.png)
+
 *Figure 11: CATE and regression calibration curves for synthetic polynomial datasets, after calibration. Models are trained on Quadratic/Cubic datasets and tested on Quadratic/Cubic/Quartic ones. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 39.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 12 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Figure 12
+![Figure 12](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-13-page-39.png)
+
 *Figure 12: CausalPFN's CATE calibration on sinusoidal datasets, before and after calibration. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 39.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 13 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Figure 13
+![Figure 13](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-14-page-39.png)
+
 *Figure 13: CausalPFN's CATE calibration on polynomial datasets, before and after calibration. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 39.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 14 (page 39)
-*[Figure omitted from the reader edition; see the original source.]* Figure 14
+![Figure 14](../source-figures/balazadeh-meresht-2025-causalpfn-amortized-causal-effect-estimation/raw/fig-15-page-39.png)
+
 *Figure 14: CausalPFN's CATE calibration on standard benchmarks, before and after calibration. Source: Balazadeh Meresht, Kamkari, Thomas, Ma, Li, Cresswell & Krishnan (2025), Adv Neural Inf Process Syst 38:172106–172145, doi:10.52202/085713-5184, p. 39.*
 
+*Figure from Balazadeh Meresht et al. (2025), [original source](https://doi.org/10.52202/085713-5184). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, which here equals the PDF's printed page (no cover sheet). Docling ground truth (raw/) holds 15 crops: the 14 figures (fig-01 to fig-07 = Figures 1-7; fig-09 to fig-15 = Figures 8-14) and fig-08-page-35, a crop of Table 6 (manifest label "Table 6", Tier-1 caption), which is a table, not a figure, and is excluded from this view; Table 6 is cited in ## Results. Algorithm 1 (p. 33) was not extracted as a figure. No publisher furniture was extracted. The manifest has Figure 7 (fig-07) with no caption (all tiers null, low-needs-review) and Tier-3 page-adjacency labels for Figures 1, 11 and 12 (fig-01, fig-12, fig-13), all of which name the correct figure; Docling's Figure 1 caption is truncated after "(by precision in estimation of heterogeneous effect)". The manifest is left unedited (Convention 11). All 15 crops were opened via a labelled contact sheet. Captions are transcribed from the PDF and checked against the renders of PDF pp. 1, 2, 5, 7, 8, 9, 37, 38 and 39. Tables 1-8 were not copied to the manifest (Docling reported 9 tables); Tables 1, 2, 3, 4, 5, 7 and 8 are transcribed or cited in ## Results from page renders, Table 6 in part. Figure-label inventory: 14 figure labels (Figures 1-7 main text, 8-14 Appendix D.7), 8 table labels and 1 algorithm; all 14 figures extracted. -->
 
 ## Limitations
 
@@ -232,14 +274,29 @@ In the middle panel the two y-axis ticks below 0.0 read "0.2" and "0.4" on a pag
 
 > However, direct CATE calibration is impossible because $`\tau(\mathbf{x})`$ is never observed at test-time. (p. 9)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The prior is ignorable by construction, so CausalPFN will return effect estimates for any dataset; what diagnostic, if any, could signal that a real dataset lies outside the prior's support (for example through the regression-calibration error)?
 - Proposition 1 requires the true DGP to be in the prior's support; how much of the strong benchmark performance reflects the closeness of the RealCause-based Lalonde and the IHDP/ACIC generating processes to the OpenML/TabPFN-based prior?
 - The retrieval heuristic for large tables uses a gradient-boosting weak CATE estimate; does that reintroduce the per-dataset model choice the method sets out to remove?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite the paper by printed page (= PDF page); sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries the paper does not cite (STA640 Ch 4.1, 4.2 and 10, Feuerriegel 2024, Liu 2026) are labelled as vault links; the two assumption pages are linked to the paper's own Assumption 1 parts. Cited works without a vault page (Rubin 1974/1978/2005, Rosenbaum and Rubin 1983, Peters et al. 2017, Pearl 2009, Do-PFN 2025, TabPFN) are named in prose only.
+3. Term-drift: yes. Checked against the Disambiguation rows "Individual treatment effect (ITE) vs Conditional average treatment effect (CATE)" (handoff requirement; the paper uses CATE throughout and defines PEHE against CATE values; "ITE" does not occur in the body), "Identification vs Estimation" (handoff requirement; Proposition 1 ties identifiability of the prior to consistency of the estimator, recorded in ## Identification and ## Common confusions) and "Identifiability vs Identifying assumption" (Definition 1 vs Assumption 1, p. 3; identifiability predicated of the prior, p. 28). "Unconfoundedness" and "Positivity" are the paper's labels, linked to the conditional-exchangeability and positivity assumption pages.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Tables 1, 2, 3, 4, 5 and 7 read from 250-dpi crops of PDF pp. 7, 8, 10, 34 and 36; Table 8 from the p. 40 render; Table 6 cells from the p. 35 render. Table 2 and Table 7 averages and the 310-task total checked by arithmetic; CausalPFN's row checked equal across Tables 1, 3 and 8.
+6. Negation & qualification fidelity: yes. Kept: "no guarantees of validity", "never sees the evaluation data", "does not claim that CausalPFN is intrinsically faster than every baseline", "We lack finite-sample theory", "only for regression and classification, not for causal inference", "impossible because τ(x) is never observed".
+7. Causal vs associational language: yes. The paper's "causal effects" wording is attributed to it; benchmark results are reported as error metrics against simulated or semi-synthetic truths; the Hillstrom marketing suggestion is quoted, not restated as a finding.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter: study_design methods-paper. paradigm Rubin: the paper states "We adopt the potential–outcomes framework" (p. 3) citing Rubin 2005, and "backdoor" appears only as a second name for strong ignorability (pp. 1, 10); candidates Rubin / hybrid, first-party text resolves to Rubin. No estimand field: the stated primary estimands are the CEPOs (p. 4), not in the enum; CATE and ATE are both evaluated, so [CATE, ATE] is the alternative left for audit. Author names: bib record (Balazadeh Meresht; Bingru Li; Ma before Li) vs PDF title page (Balazadeh; Benson Li; Li before Ma), both recorded in the header. Locator rendering: PDF pp. 1-10, 22, 26-40 rendered; pp. 11-21 and 23-25 (references, rest of the checklist) from the text layer.
+-->

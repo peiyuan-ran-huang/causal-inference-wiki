@@ -3,7 +3,7 @@ title: "From cutoff to causality: regression discontinuity design for evaluating
 type: source
 tags: [regression-discontinuity, quasi-experimental, policy-evaluation, instrumental-variables]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [schaffer2026cutoffcausalityregression]
 citation_key: schaffer2026cutoffcausalityregression
@@ -43,7 +43,12 @@ Schaffer and Tomlinson report that Xie et al. found no evidence of a discontinui
 
 **Figure 1 (journal p. 835, PDF p. 2).** Hypothetical RDD with eligibility at a running-variable value of 0 or above. Panel (a) shows a jump in treatment exposure, and panel (b) shows a jump in the outcome. Source: Schaffer and Tomlinson (2026), *From cutoff to causality*, p. 835.
 
+### Figure 1 (p. 835)
+![Figure 1](../source-figures/schaffer-2026-aki-alert-regression-discontinuity/curated/fig-01-page-2.png)
 
+*Figure 1. Hypothetical regression discontinuity design where people with a running variable of 0 or above are eligible to be treated, showing the discontinuity in exposure (a) and outcome (b) at the threshold.*
+
+*Figure from Schaffer and Tomlinson (2026), [original source](https://doi.org/10.1016/j.kint.2026.02.011). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -64,13 +69,23 @@ The local estimates may generalize poorly to patients with substantially larger 
 
 > When all assumptions hold, threshold-based assignment can be considered "as-if random" near the cutoff. (p. 837)
 
-## Personal Notes
-
-<!-- User-owned -->
-
 ## Open Questions
 
 - How would a second clinical decision at the same creatinine threshold change the interpretation of the estimated effect?
 - Which data, design or assumptions would support transport to patients with larger creatinine increases?
 
+## Personal Notes
 
+<!-- User-owned -->
+
+
+<!--
+Q1 yes. Main claims are anchored to the journal commentary and its page locators.
+Q2 yes. The Xie study descriptions are attributed to the commentary's account.
+Q3 yes. Running variable, fuzzy RDD, eligibility, receipt and local complier effect retain distinct roles.
+Q4 yes. The page distinguishes assignment from receipt and local from programme-wide effects.
+Q5 yes. The 2014 introduction, 50% within 7 days, and 49% versus 50% example match the PDF.
+Q6 yes. Continuity and interpretation retain their conditions, and absence of evidence is reported as such.
+Q7 yes. Causal interpretations retain the identifying assumptions and local scope.
+Q8 Canonical conflict check: yes. No substantive conflict found with the existing regression-discontinuity and IV references.
+-->

@@ -3,7 +3,7 @@ title: "Applying Mendelian randomization to appraise causality in relationships 
 type: source
 tags: [MR, IV, nutrition, cancer, triangulation, selection-bias]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [wade2022applyingmendelianrandomization]
 citation_key: wade2022applyingmendelianrandomization
@@ -83,12 +83,31 @@ The review also reports a meta-analysis of five supplementation trials with 1,59
 
 ## Figures
 
-
-
 - **Fig. 1** (p. 633, PDF p. 3). IV assumptions in an MR analysis.
 - **Fig. 2** (p. 642, PDF p. 12). MVMR for correlated nutritional exposures.
 - **Fig. 3** (p. 643, PDF p. 13). Restricting to colorectal cancer cases can open a path from BMI to survival through smoking.
 - **Table 1** (pp. 637–639, PDF pp. 7–9). Sensitivity methods, assumptions, strengths, and limitations.
+
+### Figure 1 (p. 633)
+![Figure 1](../source-figures/wade-2022-nutrition-cancer-mr/curated/fig-01-page-3.png)
+
+*Figure 1. Framework and assumptions of Mendelian randomization (MR) analyses.*
+
+*Figure from Wade et al. (2022), [original source](https://doi.org/10.1007/s10552-022-01562-1). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 642)
+![Figure 2](../source-figures/wade-2022-nutrition-cancer-mr/curated/fig-02-page-12.png)
+
+*Figure 2. Multivariable MR for correlated nutritional factors.*
+
+*Figure from Wade et al. (2022), [original source](https://doi.org/10.1007/s10552-022-01562-1). Reproduced under CC BY 4.0.*
+
+### Figure 3 (p. 643)
+![Figure 3](../source-figures/wade-2022-nutrition-cancer-mr/curated/fig-03-page-13.png)
+
+*Figure 3. Directed acyclic graph illustrating selection bias in a Mendelian randomization analysis of cancer prognosis.*
+
+*Figure from Wade et al. (2022), [original source](https://doi.org/10.1007/s10552-022-01562-1). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -115,12 +134,22 @@ The review also reports a meta-analysis of five supplementation trials with 1,59
 
 > "instrument-free exposure" (p. 644)
 
-## Personal Notes
-
 ## Open Questions
 
 - Can larger vitamin D GWASs provide enough biologically credible instruments to investigate the discordance in cancer mortality and test sensitivity to horizontal pleiotropy?
 - Which nutritional exposures have instruments with sufficiently different age-specific associations to inform the timing of interventions?
 - When does the combination of a feasibility trial and MR approximate the intended population and long-term contrast closely enough to prioritize a full trial?
 
+## Personal Notes
 
+
+<!--
+1. Source-grounded claims: yes
+2. Inferences distinguished from source claims: yes
+3. Terminology stable: yes
+4. Common confusions addressed: yes
+5. Numbers and units checked: yes
+6. Qualifications and limitations preserved: yes
+7. Causal and associational language distinguished: yes
+8. No conflict with the checked wiki topics identified: yes
+-->

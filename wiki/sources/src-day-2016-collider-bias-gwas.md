@@ -10,7 +10,7 @@ tags:
   - DAG
   - covariate-adjustment
 created: 2026-07-01
-last_updated: 2026-07-01
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-07-01
@@ -23,7 +23,7 @@ citation_key: day2016robustexamplecollider
 study_design: methods-paper
 doi: 10.1016/j.ajhg.2015.12.019
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-01 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.ajhg.2015.12.019](https://doi.org/10.1016/j.ajhg.2015.12.019)
 
@@ -63,6 +63,17 @@ A key structural point of this example: the collider bias arises from **covariat
 
 **Proportionality of the bias** — among the 694 height-associated SNPs, the beta estimates for sex adjusted for height were almost perfectly correlated with the beta estimates for height adjusted for sex within the UK Biobank sample (Figure 1B, R² = 0.9259). The proportionality between the SNP betas of the two models (after normalising phenotypes to the same variance) was roughly equal to the phenotypic correlation (r) of the two exposures (A and B). Outside the known height loci, there were no SNPs at genome-wide significance for sex-adjusted-for-height that did not also exhibit strong evidence for association with height alone (P<sub>max</sub> = 6 × 10⁻⁷). The authors conclude that collider bias is only a concern when a SNP is significantly associated with the collider phenotype in a univariate model, and that "the extent of this collider bias is almost perfectly inversely related to the strength of the exposure-collider association."
 
+## Figures
+
+### Figure 1 (p. 392)
+![Figure 1](../source-figures/day-2016-collider-bias-gwas/curated/fig-01-page-1.png)
+
+*Figure 1. Induced Collider Bias between Genetic Variants, Height, and Sex*
+
+*Figure from Day et al. (2016), [original source](https://doi.org/10.1016/j.ajhg.2015.12.019). © its authors or publisher; not covered by this repository's licence.*
+
+<!-- Figure 1 (3-panel: (A) schematic collider DAG of Height-Associated SNPs (B) → Height ("Collider", X) ← Sex (A); (B) scatter of sex-adjusted-for-height SNP betas vs height SNP betas, R² = 0.9259; (C) Q-Q plot of genome-wide autosomal test statistics for sex ~ SNP (blue) vs sex ~ SNP + height (red)) is present in the source. The key figure value (R² = 0.9259) is transcribed into ## Results above. -->
+
 ## Limitations
 The Letter contains no formal limitations section. By design, it is a deliberately-constructed extreme example: the sex-and-height case is chosen precisely because the two exposures (sex; autosomal height variants) are known to be causally independent, making the induced association unambiguously spurious. It is therefore a clean *illustration* of collider bias rather than an estimate of how frequently unrecognised collider bias distorts real genetic analyses that adjust for heritable covariates. The demonstration also rests on a single cohort (UK Biobank).
 
@@ -84,10 +95,28 @@ The Letter contains no formal limitations section. By design, it is a deliberate
 
 > "These findings are consistent with what might be expected in the presence of collider bias, suggesting that collider bias is only a concern when a SNP is significantly associated with the collider phenotype in a univariate model." (p. 393)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The example is deliberately extreme (sex and autosomal height variants are known to be causally independent). How frequently does unrecognised collider bias via covariate adjustment distort real GWAS or association analyses that routinely adjust for heritable covariates (e.g., BMI-adjusted or height-adjusted phenotypes)?
 - The authors note bias appears only for SNPs associated with the collider in univariate models. How should this guide covariate-selection heuristics in practice — is checking the unadjusted SNP-covariate association a sufficient safeguard?
 
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
+
+<!--
+Tier 1 light review (2026-07-01):
+Q1 source-grounding: yes — every claim traces to Day et al. 2016 (AJHG 98:392-393); no external sources introduced.
+Q2 out-of-source (no LLM filler): yes — the A/B/X collider framing and the "covariate-adjustment vs selection" distinction are the paper's own framing (Figure 1 schematic) plus the standard collider definition; "linear mixed model" left un-named (paper cites Loh 2015 without naming BOLT-LMM) to avoid over-specification.
+Q3 term-drift vs Disambiguation Dictionary: yes — collider bias / selection bias / confounding used consistently with the dictionary.
+Q4 common-confusions cited: yes — Confounding vs Selection bias row, with the paper-specific covariate-adjustment nuance.
+Q5 quantitative fidelity: yes — all numbers verbatim; scientific notation restored from the rendered PDF page images (the text layer collapses "1.4 3 103" → the true P_min = 1.4 × 10⁻³, and "7 3 1090/1071/1034" → 7 × 10⁻⁹⁰ / 7 × 10⁻⁷¹ / 3 × 10⁻³⁴; P_max = 6 × 10⁻⁷). 142,630; 694/697 (3 missing); 27 SNPs; ~35 expected; 222/694; over 200; R² = 0.9259 all verbatim.
+Q6 negation/qualification fidelity: yes — "could not exclude", "remains unclear", "almost perfectly", "only a concern when", "roughly equal" preserved.
+Q7 causal vs associational language: yes — the paper's "causal effects on height", "induce", "spurious association" preserved; "associated with" not upgraded to causal.
+Q8 cross-page conflict with a canonical page: no — no canonical page contradicted; munafo-2017 and What-If ch8 are consistent siblings.
+8/8 pass, 0 flagged.
+
+Five-question mantra (Step 8 audit):
+- study_design = methods-paper: mantra-triggered (frontmatter classification). candidates = methods-paper / commentary / observational. This is a "Letter to the Editor" (commentary format) that presents ORIGINAL empirical analysis to illustrate a methodological point; it does not propose a new method but demonstrates a bias structure with real data. Classified methods-paper (methodological demonstration, consistent with the sibling munafo2017 collider demonstration also tagged methods-paper). Confidence: medium; defensible alternative "commentary" noted here.
+- paradigm: OMITTED. Collider bias spans the Pearl graphical paradigm (DAG conditioning) and the Robins structural-bias paradigm (Hernán-Robins Ch8); the Letter does not self-identify a paradigm and uses only a simple schematic DAG. Per the mantra (no clean single answer) + Convention 2 (omit uncertain RECOMMENDED fields; post-MVI paradigm is RECOMMENDED not REQUIRED), the field is omitted rather than forced. The sibling munafo2017 also omits paradigm.
+- estimand: OMITTED — the paper demonstrates a bias, makes no estimand claim.
+- No author/school attribution or negative assertion claims requiring hedging beyond the above.
+-->

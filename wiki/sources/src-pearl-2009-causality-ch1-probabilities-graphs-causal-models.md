@@ -3,7 +3,7 @@ title: "Causality — Chapter 1: Introduction to probabilities, graphs, and caus
 type: source
 tags: [textbook, DAG, probability, bayesian-networks, causal-models, counterfactuals]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -57,9 +57,30 @@ The formula uses the causal network and its conditional probability factors. Cha
 
 ## Figures
 
-The publisher PDF contains Figs. 1.1–1.7 on printed pp. 13, 15, 18, 23, 28, 35, and 36, respectively. Figs. 1.2 and 1.4 show the sprinkler network before and after intervention. Figs. 1.6 and 1.7 show the two counterfactual models and their contingency tables. Figure extraction is pending.
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.003).
 
+The publisher PDF contains Figs. 1.1–1.7 on printed pp. 13, 15, 18, 23, 28, 35, and 36, respectively. Figs. 1.2 and 1.4 show the sprinkler network before and after intervention. Figs. 1.6 and 1.7 show the two counterfactual models and their contingency tables.
 
+### Figure 1.1 (printed p. 13, PDF p. 13)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 13.* (figure not shown)
+
+### Figure 1.2 (printed p. 15, PDF p. 15)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 15.* (figure not shown)
+
+### Figure 1.3 (printed p. 18, PDF p. 18)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 18.* (figure not shown)
+
+### Figure 1.4 (printed p. 23, PDF p. 23)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 23.* (figure not shown)
+
+### Figure 1.5 (printed p. 28, PDF p. 28)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 28.* (figure not shown)
+
+### Figure 1.6 (printed p. 35, PDF p. 35)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 35.* (figure not shown)
+
+### Figure 1.7 (printed p. 36, PDF p. 36)
+*Source: Pearl (2009), Causality, Ch. 1, printed p. 36.* (figure not shown)
 
 ## Limitations
 
@@ -75,7 +96,7 @@ The publisher PDF contains Figs. 1.1–1.7 on printed pp. 13, 15, 18, 23, 28, 35
 
 ## Common confusions
 
-- **D-separation and conditional independence.** D-separation is a property of paths in a graph. Conditional independence is a property of a distribution. Markov compatibility supplies the implication from the former to the latter. Inferring graph separation from an independence in a particular distribution needs a further assumption, called faithfulness in the vault's disambiguation dictionary (§1.2.3, pp. 17–19).
+- **D-separation and conditional independence.** D-separation is a property of paths in a graph. Conditional independence is a property of a distribution. Markov compatibility supplies the implication from the former to the latter. Inferring graph separation from an independence in a particular distribution needs a further assumption, called faithfulness in the vault's [disambiguation dictionary](../../_meta/constitution/disambiguation-dictionary.md) (§1.2.3, pp. 17–19).
 - **Conditioning, intervention, and counterfactuals.** Conditioning reweights events in a fixed joint distribution. An intervention changes the equation or factor generating the assigned variable. A counterfactual given factual evidence uses that evidence to update the disturbances before evaluating the modified model (§§1.3.1 and 1.4.4).
 - **Statistical and causal parameters.** Pearl distinguishes quantities defined by the observed joint distribution, such as $`E(Y\mid x)`$, from quantities that call for a causal model, such as the expected value of $`Y`$ when $`X`$ is set to zero (§1.5, pp. 38–40).
 
@@ -83,11 +104,21 @@ The publisher PDF contains Figs. 1.1–1.7 on printed pp. 13, 15, 18, 23, 28, 35
 
 > "Prediction is the simplest of the three, requiring only a specification of a joint distribution function." (p. 38)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which features of the causal graph suffice to identify an intervention distribution from observed variables? See Chapter 3.
 - When only some properties of the functional mechanisms are known, which probabilities of causation can be identified or bounded? See Chapters 8–9.
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Chapter locators ground each substantive claim. Version notes are grounded in the publisher PDF and the author's errata.
+- Q2 yes. Terminology follows the chapter. The vault's faithfulness distinction is attributed to the dictionary.
+- Q3 yes. Checked the terms for d-separation, conditional independence, interventions, and counterfactuals.
+- Q4 yes. The draft distinguishes graph separation from distributional independence and observation from intervention.
+- Q5 yes. Checked printed pp. 33–37 for 0.25, 1/2, and the counterfactual probabilities 0 and 1.
+- Q6 yes. Preserved strict positivity for intersection, Markov compatibility for d-separation, and the assignment-consistent domain of Eq. (1.37).
+- Q7 yes. Population effects and the factual-evidence counterfactual retain their different targets.
+- Q8 yes. The canonical-status scan returned no pages. The relevant cross-verified links are consistent with the chapter summary.
+-->

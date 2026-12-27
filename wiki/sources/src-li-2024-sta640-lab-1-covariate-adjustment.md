@@ -72,7 +72,7 @@ Companion vault pages already present:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **Effect modification vs interaction** — covariate adjustment in an RCT (regression with covariates) targets *precision* of the ATE, not heterogeneity; the lab does not estimate effect modification, only the marginal effect.
 
@@ -85,10 +85,6 @@ Deck-internal distinctions worth flagging:
 
 > "Lab on Analyze Randomized Trials: Balance Check and Covariate Adjustment" (the lab title)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Stated provenance: Peng Ding, not (directly) Fan Li's chapters.** The lab's Introduction explicitly says "the example and code is adapted from **Chapter 6.4 of the textbook *A first course in causal inference* by Peng Ding**" (arXiv:2305.18793). This page records that as the lab's origin; the Chapter-2.1/2.2/3.4 links under §Connections are **course-sequence cross-references** (the lab is the Chapter-2 lab in the STA 640 sequence), *not* the lab's stated derivation — an earlier draft wrongly presented the Fan Li chapters as the source's provenance.
@@ -96,3 +92,8 @@ Deck-internal distinctions worth flagging:
 - **Dataset citation (as the lab states it).** The lab cites the data only as "**Angrist et al. (2009)**" (the `star.dta` file; an experiment on academic incentives/support for college freshmen at a Canadian university), linking `economics.mit.edu/.../AEJ508.pdf`. The full attribution (Angrist, Lang and Oreopoulos, *AEJ: Applied Economics*, 2009) and the `sfsp`-arm expansion are **externally correct but not stated in the lab** — recorded here as background, not asserted as the lab's wording; the data file is referenced but **not downloaded** here. The 0.1 ASD / 1.96 $`t`$ thresholds are the lab's own (no Austin 2011 or other citation appears in the lab).
 - **Lin (2013) year — deck-internal typo.** The lab's prose cites "the interacted regression by **Lin (2013)**" (the correct year of Lin's *Annals of Applied Statistics* paper), while its code comment reads "`#Interacted OLS (Lin, 2023)`" — an apparent typo; this page uses the correct **2013**.
 - **Estimand / paradigm.** `estimand: ATE` (the program's effect on GPA, identified by randomization) and `paradigm: Rubin` (potential outcomes, design-based inference + PS weighting).
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

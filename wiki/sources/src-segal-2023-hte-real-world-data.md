@@ -81,16 +81,21 @@ Figure 1 uses a hypothetical lipid-lowering example. In the top panel's caption,
 Docling emitted three image segments. Page 1 is a cover logo, Figure 1 includes both plots, and the Figure 2 segment contains the input panel only. For Figure 2's predicted outcomes, see the full image on manuscript p. 17.
 
 ### Unlabeled figure 0 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* HHS logo on the manuscript cover
-*HHS Public Access cover logo. Source: author manuscript, p. 1.*
+*HHS Public Access cover logo. Source: author manuscript, p. 1.* (logo, banner or icon, not shown)
 
 ### Figure 1 (page 16)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/segal-2023-hte-real-world-data/raw/fig-02-page-16.png)
+
 *Hypothetical effects of lipid-lowering on myocardial infarction risk across two baseline risk levels. See Limitations for the lower panel label. Source: Jodi B. Segal, Ravi Varadhan, Rolf H.H. Groenwold, Nicholas C. Henderson, Xiaojuan Li, Kaori Nomura, Sigal Kaplan, Shirin Ardeshirrouhanifard, James Heyward, Fredrik Nyberg, and Mehmet Burcu (2023), p. 16.*
 
+*Figure from Segal et al. (2023), [original source](https://doi.org/10.7326/M22-1510). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 17)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2 input panel
+![Figure 2 input panel](../source-figures/segal-2023-hte-real-world-data/raw/fig-03-page-17.png)
+
 *Input panel of the second-line diabetes therapy decision tool for the example patient. The manifest assigns this crop to Figure 2 by page adjacency. The assignment was checked against the full page. Source: Caroline E. El Sanadi, Kevin M. Pantalone, Xinge Ji, and Michael W. Kattan (2021), reproduced in Jodi B. Segal, Ravi Varadhan, Rolf H.H. Groenwold, Nicholas C. Henderson, Xiaojuan Li, Kaori Nomura, Sigal Kaplan, Shirin Ardeshirrouhanifard, James Heyward, Fredrik Nyberg, and Mehmet Burcu (2023), p. 17.*
+
+*Figure from Segal et al. (2023), [original source](https://doi.org/10.7326/M22-1510). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -119,11 +124,21 @@ Docling emitted three image segments. Page 1 is a cover logo, Figure 1 includes 
 
 Page 4, "What Are the Different Objectives of Conducting HTE Analyses?"
 
-## Personal Notes
-
 ## Open Questions
 
 - Which design and balance checks best support a prespecified subgroup contrast when the subgroup is poorly represented in trials and has limited overlap in real-world data?
 - What external evidence would make a newly discovered subgroup actionable for a specific clinical decision?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+Q1 source-grounding: yes
+Q2 out-of-source: yes
+Q3 term-drift: yes
+Q4 common confusions: yes
+Q5 quantitative fidelity: yes
+Q6 negation and qualification fidelity: yes
+Q7 causal and associational language: yes
+Q8 cross-page conflict: yes (pass on the conflict check). No conflict requiring a Knowledge Conflict block was identified. The source-internal caveats are recorded in Limitations.
+-->

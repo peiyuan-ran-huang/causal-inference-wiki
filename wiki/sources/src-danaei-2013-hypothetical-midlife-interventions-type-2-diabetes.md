@@ -119,6 +119,7 @@ Tests for heterogeneity, risk ratio (nondietary, dietary, all): BMI P = 0.06, 0.
 
 **Discussion (p. 126).** "Our results suggest that, in this cohort of U.S. women, 55% of cases of type 2 diabetes could have been prevented by a combination of dietary and nondietary lifestyle modifications" (p. 126). The Diabetes Prevention Program and the Diabetes Prevention Study found a 58% risk reduction from combined diet and physical activity in overweight participants with impaired glucose tolerance, with control-group risks of 29% at 3 years and 23% at 4 years, "much higher than our 9.6% risk at 24 years" (p. 126). No reduction was estimated for quitting smoking, but only 25% of women smoked; comparing everyone "forced" to smoke 20 cigarettes a day with everyone quitting gave a population risk ratio of 1.1 (data not shown) (p. 126). In a previous NHS analysis classifying women as low-risk on five criteria (1986–1996), women in the low-risk group had an average 2-year relative risk of diabetes of 0.09 (95% CI = 0.05 to 0.17) compared with the rest of the cohort, and its authors estimated that "some hypothetical intervention (different from the ones we considered here)" could have prevented 91% of cases (p. 126).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped. Figure-label inventory (pdftotext -layout): 0 article figure labels (eFigures 1-9 are online supplementary content) and 4 table labels; Docling skipped, Tables 2-4 transcribed inline in ## Results and checked against the PDF pp. 4-6 renders (printed pp. 125-127). Table 1 (p. 124) is cited only through the values the text states. -->
 ## Limitations
 
 As stated by the authors (pp. 126–127):
@@ -162,10 +163,6 @@ Source-internal differences, recorded as printed and not reconciled: the abstrac
 
 > However, the interpretation of our estimates for weight loss and exercise is complicated because there are multiple versions of the interventions. (p. 127)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - How much of the joint 55% reduction rests on model extrapolation, given that 0% followed all eight interventions throughout?
@@ -173,4 +170,26 @@ Source-internal differences, recorded as printed and not reconciled: the abstrac
 - Would a dietary substitution specified explicitly (rather than implied by caloric adjustment) change the dietary estimates?
 - **Death: censoring or competing event? (Gate-1 report 0055, R3-N1; eText consulted 2026-10-14.)** The Methods say "We used a Kaplan-Meier estimator that incorporates censoring by death and loss to follow-up", citing ref 38 (Gooley TA, Leisenring W, Crowley J, Storer BE. Estimation of failure probabilities in the presence of competing risks: new representations of old estimators. *Stat Med* 1999;18(6):695–706. PMID 10204198, doi:10.1002/(sici)1097-0258(19990330)18:6<695::aid-sim60>3.0.co;2-o), a paper on competing risks. The supplementary eText (Supplemental Digital Content, http://links.lww.com/EDE/A631; local copy `raw/papers/Danaei - 2013 - hypothetical midlife interventions and type 2 diabetes risk - Suppl.pdf`, p. 1) defines separate indicators for death, N(j), and for "censoring due to loss to follow-up", C(j). Its g-formula conditions on no loss to follow-up throughout, but keeps death in the product through the factors Pr[N(k+1) = 0 | …] and Pr[N(j) = 0 | …] instead of conditioning it away. Read as a formula, this is the structure that treats death as a competing event and only loss to follow-up as censoring, which fits ref 38. This is a reading of the formula's structure: the eText itself does not use the words "competing event", and the Methods wording "censoring by death" is left as the authors wrote it. Open: whether the page's own description of the estimator should be sharpened to the eText (an above-the-cut change, for a later cross-verify cycle). See the Disambiguation Dictionary row *Censoring vs Competing event*.
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-07, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages and Tables 2-4; supplementary content cited only as the main text reports it; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections not cited by the paper are labelled (Jain 2020, Dickerman 2018, Danaei 2013 statins); ref 46 and ref 37 are named as refs.
+3. Term-drift: yes. Checked against "Exposure effect vs Intervention effect" (risks under specified interventions), "SUTVA (the compound) vs Consistency + no-interference" (multiple versions of weight loss and exercise), "Conditional vs Marginal effect measure" (population risk ratios). The paper's "effect" and "associations" kept where used.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output; Tables 2-4 checked against the PDF pp. 4-6 renders. Table 1 values only as stated in the text. Source-internal differences recorded as printed in ## Limitations.
+6. Negation & qualification fidelity: yes. Kept: "did not specify", "did not change the results materially", "cannot be logically excluded", "cannot be directly evaluated", "a necessary condition", "may not be generalizable", "0% followed", "data not shown", "some hypothetical intervention (different from the ones we considered here)".
+7. Causal vs associational language: yes. "estimated to reduce", "could have been prevented" (the g-formula estimates) and the observational studies' "association" kept as worded.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design observational: cohort analysis with the parametric g-formula under hypothetical interventions; the paper does not use the term target trial (0 hits in the text layer) and specifies no trial protocol, so TTE is not assigned, matching batch item 5 (Jain 2020) and unlike item 4 (Dickerman 2018, explicit target trial); TTE is the alternative if the audit reads hypothetical sustained interventions as an implicit emulation.
+- paradigm Robins: OPTIONAL for observational; the estimator is Robins' parametric g-formula (ref 36 Robins and Hernán 2009, ref 43 Robins 1986); no DAG or potential-outcome notation; hybrid not indicated.
+- estimand omitted: the contrast is the population (standardized) 24-year risk under sustained hypothetical interventions vs no intervention; no enum value is named or fits.
+-->

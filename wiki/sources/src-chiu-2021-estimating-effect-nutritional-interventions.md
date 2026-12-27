@@ -92,20 +92,32 @@ Single-food interventions yielded smaller risk differences than the joint interv
 The text layer labels four figures (Figure 1-4, pages 6/8/10/11); all four were extracted by Docling with tier-1 captions (1 page-1 supplemental-notice fragment in `raw/` omitted here). Tables 1-5 are transcribed inline above; supplementary (Fig S1, Tables S1-7) hold the model details.
 
 ### Figure 1 (page 6) — eligibility flowchart (3 cohorts)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/chiu-2021-estimating-effect-nutritional-interventions/raw/fig-02-page-6.png)
+
 *Derivation of the 165,411 eligible individuals (HPFS 32,685; NHS 60,635; NHS II 72,091) from enrolment through the questionnaire/disease/energy-intake exclusions; cohort windows HPFS 1990-2010, NHS 1986-2006, NHS II 1995-2015.*
 
+*Figure from Chiu et al. (2021), [original source](https://doi.org/10.1093/ajcn/nqab100). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (page 8) — estimated 20-y survival curves
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/chiu-2021-estimating-effect-nutritional-interventions/raw/fig-03-page-8.png)
+
 *Estimated survival under hypothetical dietary interventions (no intervention vs joint AHA intervention) per cohort (HPFS, NHS, NHS II), based on the parametric g-formula with baseline, prebaseline, and time-varying covariates.*
 
+*Figure from Chiu et al. (2021), [original source](https://doi.org/10.1093/ajcn/nqab100). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (page 10) — risk difference & risk ratio, multi-food interventions
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/chiu-2021-estimating-effect-nutritional-interventions/raw/fig-04-page-10.png)
+
 *Estimated (A) risk difference and (B) risk ratio of 20-y mortality for multi-food (leave-one-out) dietary strategies vs no intervention, in HPFS, NHS, and NHS II.*
 
+*Figure from Chiu et al. (2021), [original source](https://doi.org/10.1093/ajcn/nqab100). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (page 11) — risk difference & risk ratio, single-food interventions
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/chiu-2021-estimating-effect-nutritional-interventions/raw/fig-05-page-11.png)
+
 *Estimated (A) risk difference and (B) risk ratio of 20-y mortality under several single-food interventions vs no intervention, in HPFS, NHS, and NHS II.*
+
+*Figure from Chiu et al. (2021), [original source](https://doi.org/10.1093/ajcn/nqab100). © its authors or publisher; not covered by this repository's licence.*
 
 ### Tables 1-5 (transcribed inline above)
 *Table 1 = food-based AHA goals; Table 2 = target-trial specification + emulation; Table 3 = baseline characteristics; Table 4 = all-cause-mortality risks; Table 5 = cause-specific mortality.*
@@ -131,14 +143,14 @@ Author-stated (Discussion):
 - [src-tobias-2021-what-would-the-trial-be-dietary-tte](src-tobias-2021-what-would-the-trial-be-dietary-tte.md) — emulating dietary intervention trials (nutrition TTE)
 - [ip-weighting](../methods/ip-weighting.md) — IP weighting (the g-formula's sibling g-method; both target the per-protocol/sustained-adherence effect)
 - [consistency](../assumptions/consistency.md) (assumes) — consistency under the threshold dietary strategies
-- Method (page not yet created): g-formula (uses) — the parametric g-formula
-- Estimand (page not yet created): [per-protocol](../estimands/per-protocol.md) (assumes), [intention-to-treat](../estimands/intention-to-treat.md) (assumes) — the two causal contrasts
+- Method: [g-formula](../methods/g-formula.md) (uses) — the parametric g-formula
+- Estimand: [per-protocol](../estimands/per-protocol.md) (assumes), [intention-to-treat](../estimands/intention-to-treat.md) (assumes) — the two causal contrasts
 - Pitfall: [vague-intervention](../pitfalls/vague-intervention.md) (contradicts) — threshold interventions make sustained dietary strategies well-defined (vs nutrient goals, "less well-defined targets")
 - Related source (not yet ingested): Young, Logan, Robins, Hernán (2019) representative interventions (the intervention-specification lineage)
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ITT vs Per-protocol** — The target-trial protocol co-primaries both, but the paper argues the **per-protocol effect** (mortality risk had everyone *adhered* to the sustained dietary strategy) is "more relevant for setting dietary goals" because, over 20 y, "many individuals deviated" — making the ITT effect (as-assigned) of limited value. The g-formula estimates the (observational analog of the) per-protocol effect; the reported 2-y HR from "conventional analysis" is neither, illustrating the contrast with an ill-defined average time-varying HR.
 - **Confounding vs Selection bias** — distinguished: *confounding* (diet correlated with lifestyle/health, addressed by baseline + time-varying covariate adjustment) vs *selection bias* from incomplete follow-up (questionnaire nonresponse / incomplete dietary responses, addressed within the g-formula's censoring handling).
@@ -156,16 +168,16 @@ Related distinctions:
 
 > "we estimate that adhering to the food-based AHA 2020 Impact Goals reduces the 20-y risk of all-cause mortality." (p. 698, Discussion)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How sensitive is the "whole grains contribute most" finding to residual confounding by overall healthy-eating patterns, given the leave-one-out design cannot fully isolate a single food's causal contribution when foods are correlated?
 2. The per-protocol g-formula estimate relies on the FFQ accurately reflecting *intended* diet under no intervention (an untestable emulation assumption) — how would the estimates change under plausible departures, and can the threshold-intervention framing be validated against any external adherence data?
 3. How does this g-formula sustained-intervention estimate relate quantitatively to an IPW-MSM estimate of the same contrast (cf. the IP-weighting representative-intervention approach in chiu2020, paper #5)?
 4. Given the cohort-age gradient in effect size, how much of the cross-cohort heterogeneity is age-at-intervention-start versus secular/cohort dietary differences?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

@@ -156,12 +156,23 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `wald_estimate <- coef(reduced_form)["proximity"] / coef(first_stage_simple)["proximity"]` (§Healthcare Case Study: Hospital Quality and Recovery Time > R Implementation > chunk 1 (L157))
 
-## Personal Notes
-
 ## Open Questions
 
 - Should `health_consciousness` enter the treatment model (L108–109), as the comment of L113 says it does, so that the adjusted OLS is confounded?
 - Is the "First-stage F-statistic" meant to test `proximity` alone (L20, L140–143)?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 05-IV.Rmd; Connections cite existing vault pages by link; the ch01 row cites index.Rmd L83.
+Q2 out-of-source: yes. "Read from the code" statements follow from the printed code (constant effect, exclusion by construction, health_consciousness absent from the treatment model, income imbalance built in); the fstatistic reading is written conditionally because the file does not display the object. No Mendelian randomization content added.
+Q3 term-drift: yes. Checked before commit against the Disambiguation Dictionary rows Reduced-form effect vs IV-scaled exposure effect, Instrument vs Exposure under test, Estimand vs Estimator / Estimate and ATE vs ATT; the chapter's wording ("the IV estimand" for a hatted ratio) is kept as the source's, with the distinguishing note in ## Common confusions.
+Q4 common confusions: yes. Five entries.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited; -4 is the code's parameter and the prose's stated truth (L117, L228).
+Q6 negation and qualification: yes. "should recover", "may be less precise", "typically shows", "may not generalize" kept; negative assertions carry their search scope (L1-298, Python substring scan).
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no clinical conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found; the What If ch16 page's monotonicity condition is noted as not named here, not as a conflict).
+-->

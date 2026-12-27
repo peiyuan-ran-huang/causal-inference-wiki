@@ -3,7 +3,7 @@ title: "The effect of herpes zoster vaccines on incident dementia in England: Pr
 type: source
 tags: [RDD, IV, observational, protocol, vaccination, dementia]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [walker2026effectherpeszoster]
 citation_key: walker2026effectherpeszoster
@@ -46,11 +46,23 @@ This document is a pre-specified protocol. It gives planned analyses and illustr
 
 ## Figures
 
-
-
 - Figure 1 (p. 6, PDF p. 8) and Figure 2 (p. 7, PDF p. 9) illustrate possible Zostavax and Shingrix patient pathways. The illustrated 1 September 2025 study end and ±2-year age bandwidth are examples.
 - Table 1 (p. 2, PDF p. 4) lists the routine and catch-up programme changes. Supplementary Table 1 (pp. 18–21, PDF pp. 20–23) describes deviations from the Welsh analysis. The link to the Supplementary Table 2 codelist workbook is on p. 21 (PDF p. 23).
-- The two swimmer plots and the first page of Supplementary Table 1 were checked against annotation-hidden PDF renders. Docling extraction was deferred during active paging.
+- The two swimmer plots and the first page of Supplementary Table 1 were checked against annotation-hidden PDF renders.
+
+### Figure 1 (p. 6)
+![Figure 1](../source-figures/walker-2026-herpes-zoster-dementia-rdd-protocol/curated/fig-01-page-8.png)
+
+*Figure 1. Swimmer plot demonstrating potential patient pathways for aim 1 (Zostavax)*
+
+*Figure from Walker et al. (2026), [original source](https://doi.org/10.64898/2026.09.03.26362052). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 7)
+![Figure 2](../source-figures/walker-2026-herpes-zoster-dementia-rdd-protocol/curated/fig-02-page-9.png)
+
+*Figure 2. Swimmer plot demonstrating potential patient pathways for aim 2 (Shingrix)*
+
+*Figure from Walker et al. (2026), [original source](https://doi.org/10.64898/2026.09.03.26362052). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -75,8 +87,6 @@ This document is a pre-specified protocol. It gives planned analyses and illustr
 
 > The recorded diagnosis date therefore reflects the time of clinical ascertainment rather than disease onset. (p. 14)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which Aim 1 birth range, baseline dementia lookback date and follow-up start will be used in the analysis?
@@ -84,4 +94,16 @@ This document is a pre-specified protocol. It gives planned analyses and illustr
 - Which Shingrix index date and minimum age will result from inspecting uptake and vaccine timing?
 - The Covariate balance section specifies monthly age intervals, while the Limitations section describes 3-month intervals (pp. 10, 13). Which interval will be used?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. Main protocol, integrated Supplementary Table 1 and the linked local Supplementary Table 2 support the claims.
+Q2 Out-of-source: yes. The page describes the specified analyses and keeps empirical estimates outside the protocol summary.
+Q3 Term-drift: yes. Eligibility, receipt, risk difference and LATE retain distinct meanings.
+Q4 Common confusions: yes. Separates policy threshold from index date, eligibility from receipt and ascertainment from onset.
+Q5 Quantitative fidelity: yes. Dates, age limits, bandwidths and periods checked against the protocol. Conflicting specifications are reported with their respective locators.
+Q6 Qualifications: yes. Outcome-blind index selection for Shingrix, requirement for an amendment for the age-70 comparison, IV assumptions and unresolved Zostavax inputs are explicit.
+Q7 Causal and associational language: yes. Causal contrasts are planned and conditional on their identifying assumptions.
+Q8 Cross-page conflict: yes. No substantive conflict identified with the linked sources. Conflicting details within the protocol are documented as source ambiguities.
+-->

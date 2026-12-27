@@ -3,7 +3,7 @@ title: "Recombinant shingles vaccination and the risk of cardiovascular events"
 type: source
 tags: [IV, ITT, natural-experiment, propensity-score-matching, vaccination, cardiovascular-outcomes, competing-risks]
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-27
 status: draft
 sources: [corsi-zuelli2026recombinantshinglesvaccination]
 citation_key: corsi-zuelli2026recombinantshinglesvaccination
@@ -79,11 +79,51 @@ Selected entries from Table 1 (journal p. 3614). The table's N is **per matched 
 
 ## Figures
 
-
-
 - Fig. 1 is on PDF p. 2 (journal p. 3613). Table 1 is on PDF p. 3 (journal p. 3614).
 - Extended Data Figs. 1 and 2 are on PDF pp. 10 and 11. Extended Data Fig. 3 is on PDF p. 12, with its caption on p. 13. Extended Data Figs. 4 and 5 are on PDF pp. 14 and 15.
 - Supplementary Tables 1–8 are in the companion Supplementary Information PDF.
+
+### Figure 1 (p. 3613)
+![Figure 1](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/fig-01-page-2.png)
+
+*Figure 1. Association between recombinant shingles vaccine and risk of cardiovascular outcomes within 7 years of vaccination.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
+
+### Extended Data Figure 1 (PDF p. 10)
+![Extended Data Figure 1](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/ed-fig-01-page-10.png)
+
+*Extended Data Figure 1. Association between the recombinant shingles vaccine and risk of cardiovascular events within 7 years of vaccination, stratified by sex.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
+
+### Extended Data Figure 2 (PDF p. 11)
+![Extended Data Figure 2](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/ed-fig-02-page-11.png)
+
+*Extended Data Figure 2. Association between the recombinant shingles vaccine and risks of the individual components of the cardiovascular endpoint within 7 years of vaccination.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
+
+### Extended Data Figure 3 (PDF p. 12)
+![Extended Data Figure 3](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/ed-fig-03-page-12.png)
+
+*Extended Data Figure 3. Association between the recombinant shingles vaccine and risks of secondary outcomes within 7 years of vaccination.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
+
+### Extended Data Figure 4 (PDF p. 14)
+![Extended Data Figure 4](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/ed-fig-04-page-14.png)
+
+*Extended Data Figure 4. Association between the recombinant shingles vaccine and risks of the positive and negative control outcomes within 7 years of vaccination.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
+
+### Extended Data Figure 5 (PDF p. 15)
+![Extended Data Figure 5](../source-figures/corsi-zuelli-2026-shingles-vaccination-cardiovascular-events/curated/ed-fig-05-page-15.png)
+
+*Extended Data Figure 5. Kaplan–Meier curves comparing the recombinant shingles vaccine with the influenza and Tdap vaccines.*
+
+*Figure from Corsi-Zuelli et al. (2026), [original source](https://doi.org/10.1038/s41591-026-04606-0). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -113,10 +153,20 @@ Selected entries from Table 1 (journal p. 3614). The table's N is **per matched 
 
 > "the estimand is best interpreted as the average treatment effect in the overlap population" (Methods, Outcomes, PDF p. 7)
 
-## Personal Notes
-
 ## Open Questions
 
 - How sensitive is the matched period contrast to changes in the vaccinated populations that were specific to shingles vaccination after the recommendations changed?
 - Can the authors clarify the period label in Supplementary Table 7 and the influenza–ischemic-heart-disease confidence interval in Supplementary Table 8, and reconcile the male composite P values in Table 1 and Extended Data Fig. 1b?
 
+## Personal Notes
+
+<!--
+Q1 Source-grounding: yes. Journal text, Methods, Table 1 and Supplementary Tables 1–8 support the source summary.
+Q2 Out-of-source: yes. Methodological distinctions are tied to the reported period contrast and outcome scale. Mechanisms are presented as hypotheses.
+Q3 Term-drift: yes. Calendar period, actual formulation, matched population and RMTL occupy distinct roles.
+Q4 Common confusions: yes. Checked the reduced-form versus IV-scaled distinction against the vault dictionary.
+Q5 Quantitative fidelity: yes. Verified Table 1, sex moderation and the supplement entries used here against the local source. The conflicting table header, anomalous confidence interval and male composite P-value discrepancy are flagged.
+Q6 Negation and qualification: yes. Preserved residual confounding, approximate E-value interpretation, and source limitations.
+Q7 Causal versus associational language: yes. The primary result is described as a matched period association. The authors' causal framework and target are attributed.
+Q8 Absence of cross-page conflict: yes. The directly linked material is consistent with the cohort comparison, assumptions and endpoints described here.
+-->

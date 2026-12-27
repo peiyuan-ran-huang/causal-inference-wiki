@@ -44,7 +44,7 @@ All four points are grounded in [src-hernan-2020-what-if-ch6-graphical-represent
 
 ## Common confusions
 
-- **d-separation vs statistical independence** (Disambiguation Dictionary row 9): the former is a property of the graph, the latter of a distribution. Causal Markov supplies the implication from d-separation to independence; faithfulness supplies the converse. See [d-separation](d-separation.md) and disambiguation-dictionary. (Hernán & Robins 2020 source page, [src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects](../sources/src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md), §Common confusions.)
+- **d-separation vs statistical independence** (Disambiguation Dictionary row 9): the former is a property of the graph, the latter of a distribution. Causal Markov supplies the implication from d-separation to independence; faithfulness supplies the converse. See [d-separation](d-separation.md) and [disambiguation-dictionary](../../_meta/constitution/disambiguation-dictionary.md). (Hernán & Robins 2020 source page, [src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects](../sources/src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md), §Common confusions.)
 - **An arrow's direction vs an effect's sign**: the arrow represents the direction of a direct causal effect, not whether the effect is harmful or protective. (Hernán & Robins 2020 source page, [src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects](../sources/src-hernan-2020-what-if-ch6-graphical-representation-of-causal-effects.md), §Methods and §Limitations.)
 
 ## Connections

@@ -63,7 +63,7 @@ The article itself **never explicitly names** the assumption: it speaks only of 
 
 ## Cross-paradigm equivalence
 
-Related distinctions:
+Per vault `CLAUDE.md` § Disambiguation Dictionary Row 1:
 
 | Paradigm | Canonical name | Form |
 |---|---|---|
@@ -86,7 +86,7 @@ For the censoring extension (Ch 12 §12.6), positivity becomes the joint conditi
 
 ## Common confusions
 
-Related distinctions:
+Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-reference):
 
 - **Row 1 (Conditional exchangeability ↔ No unmeasured confounding)** — operationally equivalent under potential outcomes; canonical landing in Hernán-Robins naming, Rubin name redirects via `## Common confusions` on the assumption page (when authored).
 - **Row 7 (Confounding vs Selection bias)** — both can break exchangeability, but via different mechanisms. Confounding arises from a shared cause of treatment and outcome (open backdoor path); selection bias arises from conditioning on a collider (analytic restriction, censoring, sample selection). The Ch 12 censoring extension treats them as a joint problem requiring `W^{A,C}` weights (Ch 12 §12.6).

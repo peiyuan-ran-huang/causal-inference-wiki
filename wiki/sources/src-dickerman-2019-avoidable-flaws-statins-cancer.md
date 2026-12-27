@@ -132,14 +132,20 @@ The text summarises the site-specific ITT differences as ranging "from −0.3% t
 ## Figures
 
 ### Fig. 1 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 1
+![Fig. 1](../source-figures/dickerman-2019-avoidable-flaws-statins-cancer/raw/fig-05-page-4.png)
+
 *Fig. 1 | Flowchart for selection of eligible individuals from CALIBER for emulating a target trial of statin therapy and cancer risk (1999–2016). Numbers in parentheses represent unique individuals in each group. The presented counts of initiators and non-initiators do not sum to the total number of eligible individuals because some eligible individuals contributed to both groups in different nested emulated trials. Source: Dickerman, García-Albéniz, Logan, Denaxas & Hernán (2019), Nat Med 25:1601–1606, doi:10.1038/s41591-019-0597-x, p. 1604.*
 
+*Figure from Dickerman et al. (2019), [original source](https://doi.org/10.1038/s41591-019-0597-x). © its authors or publisher; not covered by this repository's licence.*
+
 ### Fig. 2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Fig. 2
+![Fig. 2](../source-figures/dickerman-2019-avoidable-flaws-statins-cancer/raw/fig-07-page-5.png)
+
 *Fig. 2 | Standardized cancer-free survival curves comparing statin therapy with no statin therapy, CALIBER, 1999–2016. Observational analog to an intention-to-treat analysis (a) and per-protocol analysis (b). Source: Dickerman, García-Albéniz, Logan, Denaxas & Hernán (2019), Nat Med 25:1601–1606, doi:10.1038/s41591-019-0597-x, p. 1605.*
 
+*Figure from Dickerman et al. (2019), [original source](https://doi.org/10.1038/s41591-019-0597-x). © its authors or publisher; not covered by this repository's licence.*
 
+<!-- Page numbering: each heading's "(page N)" is the manifest page_no, i.e. the PDF page index; captions and body locators use the printed page on PDF pp. 1-6 (1601-1606) and the PDF index elsewhere (Methods PDF pp. 7-8, references p. 9, Extended Data PDF pp. 10-17, Reporting Summary pp. 18-19). Docling ground truth (raw/) holds 14 crops, of which only two are figures: fig-05 is Fig. 1 (the manifest's Tier-3 page-adjacency label calls it "Table 3") and fig-07 is Fig. 2 (manifest label "Fig. 2", Tier 3 "reused"). The other 12 are page furniture, preserved in raw/ and excluded from this view: the red "ANALYSIS" running-header tab (fig-03, fig-04, fig-06, fig-08, fig-09, fig-10, fig-11, fig-12, fig-13; several carry Tier-3 labels such as "Table 1", "Fig. 2", "Fig. 6", "Fig. 8" by page adjacency), the "nature research" logo of the Reporting Summary (fig-14), and two page-1 items (fig-01, fig-02). Extended Data Figs. 1-8 (PDF pp. 10-17) are table-like images that Docling did not crop; they are not in this view. Extended Data Fig. 7 was read from the PDF p. 16 render and is transcribed in ## Results. Table 3 transcribed from the PDF p. 4 render (the layout text layer scrambles its rows); Table 2 values cited from the text layer. Figure-label inventory: 10 figure labels (Figs. 1-2, Extended Data Figs. 1-8) and 3 table labels in the text layer; 2 of 10 figures extracted (count mismatch from the 8 Extended Data images). The supplement .docx holds the same 8 Extended Data images. -->
 
 ## Limitations
 
@@ -184,14 +190,32 @@ As stated by the authors (p. 1605):
 
 > In summary, our findings suggest that statin therapy does not influence cancer incidence and that explicitly emulating a target trial helped us reduce the discrepancies between the effect estimates from observational analyses and randomized trials. (p. 1605)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The diabetes emulation used a single target trial while the cancer emulation used 194 monthly trials; would the diabetes ITT estimate change under the sequential design?
 - The non-initiator group was subsampled to 10% for the bootstrap; how does this interact with the per-protocol CI being much wider than the ITT CI for total cancer?
 - Including prevalent users barely changed the replicated estimate here, possibly because pre-baseline use was not counted towards duration; how large would the prevalent-user contribution be if it were?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite printed pages 1601-1606, Methods/Extended Data PDF pages, tables and figures; sources: holds the one citation_key.
+2. Out-of-source: yes. Connections entries the paper does not cite are labelled (Danaei 2013, Hernán 2025, Fu 2026, Caniglia 2023); Dickerman 2020 is a later paper by the same group (not citable by this one, so not labelled as cited); Hernán & Robins 2016 is ref 1.
+3. Term-drift: yes. Checked against "ITT vs Per-protocol" (per-protocol strategies are dynamic; censoring only for non-clinical deviation), "Sequential trial emulation vs Clone-censor-weight" (sequential side: 194 monthly trials, pooled model; the paper's term is "sequential emulation" / "series of trials"), "Confounding vs Selection bias" (the paper calls prevalent-user inclusion a selection bias and duration classification immortal time bias), "Censoring vs Competing event" (death is a loss-to-follow-up-type end of follow-up in the protocol, not modelled as a competing event; recorded as the paper's protocol).
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Abstract and text numbers checked against pdftotext -enc UTF-8 output. Table 3 transcribed from the PDF p. 4 render (its layout text layer scrambles rows); Fig. 1 numbers checked against the fig-05 crop; Extended Data Fig. 7 from the PDF p. 16 render. Table 2 values from the text layer (two clean columns; age/sex also in the Reporting Summary). Extended Data Figs. 1-6 not transcribed.
+6. Negation & qualification fidelity: yes. Kept: "little indication", "not much confounding by indication is expected", "unlikely to explain", "likely the result of immortal time bias", "possibly because", "expected to be minimal", "not necessarily helpful", "does not influence" (as "our findings suggest").
+7. Causal vs associational language: yes. The paper's "effect" language for its target-trial estimates is kept with its stated assumptions; the replicated estimates are called "apparently protective" / "so-called protective" as the paper does.
+8. Cross-page conflict: no conflict with an existing canonical page; no ## Knowledge Conflict block.
+
+Frontmatter (mantra):
+- study_design TTE: the paper specifies and emulates a target trial (Table 1) and reports its estimates; its methodological argument (avoidable flaws) is made through that application. methods-paper is the alternative.
+- paradigm Robins: candidates Robins / hybrid. Methods are pooled logistic regression, nonstabilized time-varying IP weights for dynamic strategies (ref 39, Hernán, Lanoy, Costagliola & Robins 2006), standardized survival; no DAG, no potential-outcome notation. Scope searched: main text, Methods, Extended Data captions. Matches the sibling Dickerman 2020 and Danaei 2013 pages.
+- estimand [ITT, per-protocol]: Methods name "Causal contrasts (that is, estimands)" as the intention-to-treat effect and the per-protocol effect; both are reported throughout.
+-->

@@ -13,7 +13,7 @@ tags:
   - target-trial-emulation
   - observational
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - dang2023causalroadmapgenerating
@@ -27,7 +27,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1017/cts.2023.635](https://doi.org/10.1017/cts.2023.635)
 
@@ -78,15 +78,23 @@ As a framework paper there are no empirical results; its "outputs" are the struc
 
 ## Figures
 
-Figures/Tables-as-images: fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
+Tables: fidelity owned by the visual confirming audit; recorded here by caption (Convention 11).
 
 ### Figure 1 (p.3) — The Causal Roadmap
+![Figure 1](../source-figures/dang-2023-causal-roadmap/curated/fig-01-page-3.png)
+
 *The Causal Roadmap.* A flow diagram of the seven steps (causal question/model/estimand → observed data → identifiability → statistical estimand → statistical model/estimator → sensitivity analysis → compare designs). Caption footnote: "*The contrast of interest may be additive (e.g., risk difference) or multiplicative (e.g., relative risk)." Source: Dang et al. (2023), Fig. 1, p.3.
 
+*Figure from Dang et al. (2023), [original source](https://doi.org/10.1017/cts.2023.635). Reproduced under CC BY 4.0.*
+
 ### Figure 2 (p.4) — Basic process for generating a causal graph
+![Figure 2](../source-figures/dang-2023-causal-roadmap/curated/fig-02-page-4.png)
+
 *Basic process for generating a causal graph.* Panels build a causal graph for a prospective observational cohort: (a) intervention and outcome variables with the missingness-aware observed outcome $`Y^\star`$; (b) added influencing factors (e.g., age, a biomarker); (c) an unmeasured/healthcare-access example. Caption: "$`Y^\star`$ is equal to the actual outcome value if it was observed and is missing otherwise." Source: Dang et al. (2023), Fig. 2, p.4.
 
-### Tables 1–4
+*Figure from Dang et al. (2023), [original source](https://doi.org/10.1017/cts.2023.635). Reproduced under CC BY 4.0.*
+
+**Tables 1–4**
 Table 1 (p.2) the three companion case-study papers and the Roadmap steps each emphasises; Table 2 (p.4) components of a causal question and estimand per ICH E9(R1) and target trial emulation, with this paper's notation ($`W`$, $`A`$, $`C`$, $`Y`$); Table 3 (p.5) examples of identification assumptions (exchangeability, positivity); Table 4 (p.8) the step-by-step checklist for specifying a study design and analysis plan. Source: Dang et al. (2023).
 
 ## Limitations
@@ -112,7 +120,7 @@ References the page asserts are cited by **this** paper have their reference num
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Estimand vs Estimator vs Estimate** (cf. Disambiguation "Estimand vs Estimator vs Estimate") — the Roadmap is built around exactly this layered distinction: the **causal estimand** (Step 1, a function of potential outcomes), the **statistical estimand** (Step 4, a function of the observed-data distribution), the **estimator** (Step 5, the procedure applied to data, e.g., TMLE), and the resulting **estimate** (e.g., "a 5% decrease in risk"). The paper's insistence on "first define mathematically what we aim to estimate" before choosing a tool is the canonical estimand-before-estimator discipline.
 - **Identification vs Estimation** (cf. Disambiguation "Identification vs Estimation") — Steps 3–4 are pure **identification** (can the causal estimand be written as a function of the observed-data distribution, and what is the **causal gap**?), conceptually prior to and separate from Step 5 **estimation** (choosing a statistically well-behaved estimator). The paper warns against the "start with a tool, then ask what problem it solves" inversion (e.g., reading a causal effect off a Cox-model coefficient) — a classic conflation of estimation machinery with identified estimands.
@@ -126,16 +134,16 @@ Related distinctions:
 > "nearly all [reviewed] studies (95%) had at least one avoidable methodological issue known to incur bias"
 > *(Dang et al. quoting the review by Bykov et al. 2022, ref 106.)*
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - `study_design: commentary` vs `methods-paper`: the article is journal-typed a "Review Article," but its substance is the exposition and **extension** of a methodological framework (the seven-step Roadmap + the outcome-blind-simulation design-comparison step), so `methods-paper` is the closest enum. Hedged inference.
 - `paradigm: hybrid` reflects the Roadmap's explicit integration of **potential-outcome / counterfactual** machinery (Neyman–Rubin estimands $`Y^{a,c}`$, refs 44/45/47) with **graphical** causal models (DAGs/SWIGs, Pearl + Robins, refs 39/46/48–51) and **Robins g-methods / targeted learning** for the causal→statistical estimand translation — a deliberately multi-paradigm framework, hence the hedged `hybrid` tag rather than a single school.
 - `estimand` is intentionally **omitted**: the Roadmap is **estimand-agnostic** (Table 2 lists the average treatment effect, causal relative risk, and subgroup ATEs as examples); the running illustration is a causal risk difference (ATE), but the framework does not commit to one estimand, so no single value is tagged.
 - The pdftotext extract's **math glyph layer is corrupted** (the causal risk difference and statistical estimand render as e.g. `CÃ ¼ PðYa¼1; c¼0 ¼ 1Þ À ...`); the formulas above ($`\Psi^*`$ causal / $`\Psi`$ statistical estimands, $`Y^{a,c}`$, $`Y^\star`$, the $`E_W`$ g-formula contrast) are reconstructed in canonical form and should be confirmed against the intact PDF in the substantive audit. Greek/superscript/missingness-star glyphs are the affected class.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

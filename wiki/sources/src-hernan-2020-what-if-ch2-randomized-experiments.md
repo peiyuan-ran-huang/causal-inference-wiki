@@ -3,7 +3,7 @@ title: "What If — Chapter 2: Randomized experiments"
 type: source
 tags: [textbook, hernan-robins, what-if, ch2, randomization, exchangeability, standardization, IPW]
 created: 2026-05-12
-last_updated: 2026-06-22
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "13-26"
 chapter_pdf_pages: "22-35"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -35,7 +35,7 @@ Chapter 2 directly continues Chapter 1's question: Chapter 1 established that on
 
 **Paradigm note (low confidence — see frontmatter)**: This chapter straddles paradigms. The exchangeability statements $`Y^a \perp\!\!\!\perp A`$ and $`Y^a \perp\!\!\!\perp A | L`$ are Rubin potential-outcomes-style; the IP weighting machinery is Robins-developed (Horvitz-Thompson 1952 cited for survey-sampling origins; Robins 1986/1987 cited for the FRCISTG representation in Figure 2.1); standardization has roots in epidemiology / demography and precedes the parametric g-formula (Ch 13). The `chapter-manifest.yaml` tentatively tagged this chapter `hybrid` (2026-05-03); this page adopts the same tag. The five-question mantra hard gate (CLAUDE.md § Workflow) downgrades `confidence_in_my_understanding` to `low` because (a) multiple plausible paradigm candidates exist (Rubin via $`Y^a \perp\!\!\!\perp A`$; Robins via IPW/FRCISTG), (b) the chapter does not declare a paradigm explicitly, (c) the hybrid label is itself a judgment call rather than a direct citation.
 
-**Estimand note (low confidence)**: The chapter's primary worked estimand is the **marginal causal risk ratio** $`\Pr[Y^{a=1}=1] / \Pr[Y^{a=0}=1]`$ — for a binary outcome, this is the **ATE** on the risk-ratio scale. Stratum-specific causal risk ratios ($`\Pr[Y^{a=1}=1|L=l]`$) are also computed; these correspond to **CATE** estimands. The frontmatter `estimand` field records ATE as the primary estimand; CATE is discussed under §Methods.
+**Estimand note (low confidence)**: The chapter's primary worked estimand is the **marginal causal risk ratio** $`\Pr[Y^{a=1}=1] / \Pr[Y^{a=0}=1]`$ — for a binary outcome, this is the **ATE** on the risk-ratio scale. Stratum-specific causal risk ratios ($`\Pr[Y^{a=1}=1|L=l] / \Pr[Y^{a=0}=1|L=l]`$) are also computed; these correspond to **CATE** estimands. The frontmatter `estimand` field records ATE as the primary estimand; CATE is discussed under §Methods.
 
 ## Methods
 
@@ -105,25 +105,22 @@ Verbatim numbers from the chapter's worked examples.
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 2.1 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2.1
-*Figure 2.1. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.21.*
+*Figure 2.1. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.21.* (figure not shown)
 
 ### Figure 2.2 (page 9)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2.2
-*Figure 2.2. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.21.*
+*Figure 2.2. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.21.* (figure not shown)
 
 ### Figure 2.3 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2.3
-*Figure 2.3. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.22.*
+*Figure 2.3. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.22.* (figure not shown)
 
 ### Table 2.1 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Table 2.1
-*Table 2.1. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.14.*
+*Table 2.1. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.14.* (figure not shown)
 
 ### Table 2.2 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Table 2.2
-*Table 2.2. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.17.*
+*Table 2.2. Source: Hernán & Robins (2020), What If Ch2 Randomized Experiments, p.17.* (figure not shown)
 
 ## Limitations
 
@@ -146,7 +143,7 @@ Forward-references in prose (target pages not yet ingested):
 
 - **Marginal vs conditional exchangeability**: future `wiki/assumptions/conditional-exchangeability.md` (already aliased per CLAUDE.md § Disambiguation Dictionary row 1) should anchor on §2.1–§2.2 of this chapter as a Hernán-Robins-canonical pedagogical source.
 - **Positivity**: future `wiki/assumptions/positivity.md` should cite Technical Point 2.3's explicit statement ("positivity condition is guaranteed to hold in conditionally randomized experiments") plus Ch 3's full formalization.
-- **Standardization**: future `wiki/methods/standardization.md` should anchor on §2.3 as the introductory formula and Ch 13 for parametric extension.
+- **Standardization**: [g-formula](../methods/g-formula.md) anchors on §2.3 as the introductory formula and Ch 13 for parametric extension.
 - **IP weighting**: future `wiki/methods/ip-weighting.md` should anchor on §2.4 + Technical Point 2.2 (IP weight definition) for introduction; Ch 12 for marginal structural model machinery.
 - **FRCISTG**: future `wiki/concepts/frcistg.md` should cite Figure 2.1 here and Robins (1986, 1987) as primary sources.
 - **Mean exchangeability**: future `wiki/concepts/mean-exchangeability.md` should anchor on Technical Point 2.1.
@@ -154,7 +151,7 @@ Forward-references in prose (target pages not yet ingested):
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 1 (Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin))** — Ch 2 formalizes the Hernán-Robins side: $`Y^a \perp\!\!\!\perp A | L`$ for all $`a`$ (§2.2, p.18). The Rubin "no unmeasured confounding" terminology is operationally equivalent under potential outcomes; the vault aliases both to the same canonical page (`wiki/assumptions/conditional-exchangeability.md`). Readers should not treat the two as distinct assumptions.
 - **Disambig row 5 (Propensity score matching vs Inverse probability weighting)** — Ch 2 introduces IPW (§2.4) but not PSM. Both use the propensity score $`\Pr[A=a|L=l]`$ but with different mechanics: PSM resamples (matches treated to control units on the score), while IPW reweights (multiplies each unit's contribution by $`1/f[A|L]`$). PSM discards unmatched units; IPW retains all units but with variable weights. The chapter does not discuss PSM; users seeking the comparison should consult Ch 15 (deferred — propensity scores chapter).
@@ -172,7 +169,7 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "In ideal randomized experiments, association is causation." (p.15)
 
-> "Marginal randomization (design 1) produces both marginal exchangeability and conditional exchangeability, whereas conditional randomization (design 2) produces only conditional exchangeability." (p.18)
+> "[M]arginal randomization (design 1) produces both marginal exchangeability and conditional exchangeability, whereas conditional randomization (design 2) produces only conditional exchangeability." (p.18)
 
 > "When, as here, a counterfactual quantity can be expressed as a function of the distribution (i.e., the probabilities) of the observed data, we say that the counterfactual quantity is identified (or identifiable); otherwise, we say it is unidentified." (p.20)
 
@@ -182,16 +179,16 @@ Chapter-internal terminology disambiguation (should seed future Disambiguation D
 
 > "Why not finish this book here? We have a study design (an ideal randomized experiment) that, when combined with the appropriate analytic method (standardization or IP weighting), allows us to compute average causal effects. Unfortunately, randomized experiments are often unethical, impractical, or untimely [...] Frequently, conducting an observational study is the least bad option." (pp.23–24)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Positivity formalization deferred**: Technical Point 2.3 asserts "positivity condition is guaranteed to hold in conditionally randomized experiments" but does not formalize what positivity means in general (i.e., for observational data where $`f[a|l]`$ may be 0 in some strata). Ch 3 should resolve this; verify when ingested.
 - **Mean vs full exchangeability operational utility**: Technical Point 2.1 establishes mean exchangeability as the operationally-sufficient condition. When does this distinction matter practically? For continuous outcomes, $`Y^a \perp\!\!\!\perp A`$ may fail in variance but hold in mean — the chapter notes this but does not explore consequences for inference.
 - **Standardization-IPW equivalence under model misspecification**: Technical Point 2.3 proves equivalence using true conditional densities $`f[a|l]`$. In practice, both methods estimate $`f[a|l]`$ (IPW) or $`E[Y|A,L]`$ (standardization) from finite data, often using parametric models. Are they still equivalent under model misspecification? The chapter is silent; this is a key topic in Ch 12–13 (parametric IPW + g-formula) and Ch 18 (doubly-robust estimation).
 - **FRCISTG nomenclature**: Robins (1986, 1987) introduced FRCISTG; the chapter pokes fun at the acronym. Has the FRCISTG framework been superseded or extended (e.g., by SWIGs, mentioned in §7 confounding sneak peek)? Track at Ch 7 ingest.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

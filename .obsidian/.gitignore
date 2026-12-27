@@ -1,0 +1,6 @@
+# Window layout, cache, and plugins or plugin settings of the reader's own copy
+workspace*.json
+cache/
+plugins/*
+!plugins/reader-math/
+plugins/reader-math/data.json

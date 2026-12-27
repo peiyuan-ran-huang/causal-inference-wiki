@@ -11,7 +11,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - lipsitch2012negativecontrolexposures
@@ -27,7 +27,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0b013e3182460c23](https://doi.org/10.1097/EDE.0b013e3182460c23)
 
@@ -61,10 +61,14 @@ That is, the observed association between parental smoking during pregnancy and 
 
 ## Figures
 
-Causal diagram (DAG); figure-as-image fidelity owned by the visual confirming audit. Recorded by caption (Convention 11).
+Causal diagram (DAG).
 
 ### Figure (p.351) — ideal negative control exposure B
+![Figure](../source-figures/lipsitch-2012-negative-control-exposures/curated/fig-page-2.png)
+
 *Causal diagram showing an ideal negative control exposure B for use in evaluating studies of the causal relationship between exposure A and outcome Y, with measured confounders L and possible unmeasured confounders U. This figure is simplified from Figure 3 of Reference 2.* (Reference 2 = Lipsitch et al. 2010, [src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md).) Source: Lipsitch et al. (2012), p.351.
+
+*Figure from Lipsitch et al. (2012), [original source](https://doi.org/10.1097/EDE.0b013e3182460c23). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -80,7 +84,7 @@ Causal diagram (DAG); figure-as-image fidelity owned by the visual confirming au
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Why a negative control exposure must be conditioned on the exposure of interest (A)** — an unconditioned B–Y association is *expected even with no U → Y confounding*, because B is associated with A (and hence Y) through B ← U → A → Y. Reading an unconditioned B–Y association as evidence of confounding is a mistake; only the B–Y association **after conditioning on A** is informative about a U → Y arrow.
 - **A "valid" negative control vs one with its own causal route to Y** — paternal smoking is a *candidate* negative control, but it is not guaranteed valid: it can affect Y causally (paternal smoking → maternal passive smoking → outcome), so a non-null B–Y association need not indicate confounding of the maternal effect. Distinguishing a confounding-only control from one with an independent causal path requires subject-matter knowledge — the same "assumption-dependence" caveat as the parent paper ([src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md)).
@@ -91,13 +95,13 @@ Related distinctions:
 
 > "A potential problem with paternal smoking as a negative control for maternal smoking is that paternal smoking causes maternal passive smoking; therefore, paternal smoking might be associated with the outcome causally. Observing an association of paternal smoking with birth weight would thus not invalidate in utero effects interpretation of the maternal smoking-birth weight association in this study. Nonetheless, the lack of association with paternal smoking in the birth weight case is reassuring."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The arrow glyphs in the path expressions (U→Y, A→Y, B←U→A→Y) are reconstructed from the source's typeset arrows (the pdftotext layer renders "→"/"←" as stray digits); the reconstruction is verified against the surrounding prose, which names each arrow.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

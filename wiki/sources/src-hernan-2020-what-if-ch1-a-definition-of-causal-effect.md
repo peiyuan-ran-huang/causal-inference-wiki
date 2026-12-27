@@ -82,17 +82,16 @@ Verbatim numbers from the chapter's two worked examples.
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 1.1 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1.1
-*Figure 1.1. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.11.*
+*Figure 1.1. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.11.* (figure not shown)
 
 ### Table 1.1 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Table 1.1
-*Table 1.1. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.5.*
+*Table 1.1. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.5.* (figure not shown)
 
 ### Table 1.2 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Table 1.2
-*Table 1.2. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.10.*
+*Table 1.2. Source: Hernán & Robins (2020), What If Ch1 A Definition Of Causal Effect, p.10.* (figure not shown)
 
 ## Limitations
 
@@ -105,7 +104,7 @@ Verbatim numbers from the chapter's two worked examples.
 This chapter establishes the foundational notation that downstream wiki pages will cite. Forward-references in prose (no wikilinks until target pages exist):
 
 - **Counterfactual / potential outcomes**: future `wiki/concepts/counterfactual.md` and `wiki/concepts/potential-outcomes.md` should anchor on the formal definition introduced here ($`Y_i^{a=1} \neq Y_i^{a=0}`$).
-- **ATE estimand**: future `wiki/estimands/ate.md` should derive its definition from this chapter's "average causal effect via counterfactual risks" framing.
+- **ATE estimand**: [ate](../estimands/ate.md)
 - **Interference assumption**: future `wiki/assumptions/no-interference.md` (already referenced from `[[wiki/sources/src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data]]` Connections) should cross-link Fine Point 1.1 here as the canonical pedagogical source.
 - **Consistency**: future `wiki/assumptions/consistency.md` should record the chapter's terminology disambiguation (estimator-consistency vs counterfactual-consistency, see Common confusions).
 - **Confounding** (Ch 7 forward): the chapter foreshadows confounding via "those who received heart transplants were, on average, sicker than those who did not receive a transplant".
@@ -115,7 +114,7 @@ Companion vault page already present:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 2 (ATE vs ATT)** — Chapter 1 introduces the **ATE** ($`\Pr[Y^{a=1}=1] - \Pr[Y^{a=0}=1]`$ over the population), but does NOT discuss ATT (the same contrast restricted to the treated). The vault's TTE source page tags `estimand: ITT` precisely because ITT is a different estimand from ATE; readers should not equate "average causal effect" with any specific estimable quantity outside the population-level definition introduced here.
 - **Disambig row 7 (Confounding vs Selection bias)** — The chapter's heart-transplant vignette ("those who received heart transplants were, on average, sicker") foreshadows **confounding** (a shared cause of treatment and outcome), not selection bias. The chapter explicitly punts the formalization to Ch 7.
@@ -136,15 +135,15 @@ Chapter-internal terminology disambiguation (the chapter itself flags this; shou
 
 > "These radically different definitions explain the well-known adage "association is not causation." In our population, there was association because the mortality risk in the treated (7/13) was greater than that in the untreated (3/7). However, there was no causation because the risk if everybody had been treated (10/20) was the same as the risk if everybody had been untreated." (p.12)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Bridging individual to average causal effect**: the chapter establishes that individual causal effects ($`Y_i^{a=1} \neq Y_i^{a=0}`$) are never observable for any single individual (one of the two potential outcomes is always counterfactual). It then defines average causal effect via counterfactual risks. What is the precise epistemic warrant for this leap? The chapter punts to subsequent chapters (Ch 2-3) for identifiability; track when those are ingested whether the bridge is satisfactorily formalized.
 - **Stochastic counterfactuals**: §1.4 notes that counterfactual outcomes can be either deterministic (Zeus has 100% chance of dying if treated) or stochastic (Zeus has 90% chance). When does this distinction materially change identification conditions or estimand interpretation? Technical Point 1.2 promises detail; verify when ingested.
 - **Interference scope**: Fine Point 1.1 catalogs interference as common in contagion / education studies but does not provide formal handling. Subsequent chapters' treatment of interference (and the future `wiki/assumptions/no-interference.md` page) should resolve whether the textbook fully separates this from the broader SUTVA package.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

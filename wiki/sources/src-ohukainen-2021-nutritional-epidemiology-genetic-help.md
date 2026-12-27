@@ -3,7 +3,7 @@ title: Vexed causal inferences in nutritional epidemiology—call for genetic he
 type: source
 tags: [MR, nutrition, mediation, triangulation]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [ohukainen2021vexedcausalinferences]
 citation_key: ohukainen2021vexedcausalinferences
@@ -48,11 +48,23 @@ These are examples the Opinion discusses from other studies.
 
 ## Figures
 
-
-
 - **Figure 1, p. 7 (PDF p. 2).** Schematic of the instrumental variable conditions for univariable MR.
 - **Figure 2, p. 9 (PDF p. 4).** Schematic of dietary exposures, mediators and the direct and indirect pathways under discussion. The authors explicitly describe both figures as schematics.
 - **Table 1, pp. 10–11 (PDF pp. 5–6).** Selected diet-related biomarker–outcome pairs and the observational, MR and trial evidence considered by the authors.
+
+### Figure 1 (p. 7)
+![Figure 1](../source-figures/ohukainen-2021-nutritional-epidemiology-genetic-help/curated/fig-01-page-2.png)
+
+*Figure 1. The fundamental principles and prerequisites for univariable Mendelian randomization analysis to estimate causal relationships.*
+
+*Figure from Ohukainen et al. (2021), [original source](https://doi.org/10.1093/ije/dyab152). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 9)
+![Figure 2](../source-figures/ohukainen-2021-nutritional-epidemiology-genetic-help/curated/fig-02-page-4.png)
+
+*Figure 2. A general schematic illustration of multivariable Mendelian randomization analysis in a mediation scenario to assess direct causal effects of lifestyle-related dietary factors and their indirect causal effects as mediated by physiological and molecular exposures.*
+
+*Figure from Ohukainen et al. (2021), [original source](https://doi.org/10.1093/ije/dyab152). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -75,11 +87,21 @@ Associations with dietary behaviours can be weak and reflect broader diet, lifes
 
 > "Overall, we highlight the importance of appraising known causal biomarkers before any causal interpretations of observational dietary data." (p. 13)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which dietary behaviours have instruments that remain interpretable after accounting for correlated behaviours and reverse causation?
 - When a trial changes a biomarker, what evidence would support carrying the short-term change into a long-term intervention contrast?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Claims and selected examples are linked to the Opinion by printed page, figure or table.
+- Q2 yes. The worked examples are attributed to studies discussed by the Opinion. The open questions are prospective.
+- Q3 yes. The terminology distinguishes genetic associations, instruments, exposure effects and intervention effects.
+- Q4 yes. The page distinguishes GWAS and MR, direct and total effects, and biomarker and intervention effects.
+- Q5 yes. The trait and locus counts, dates and source locators were checked against the journal PDF and the publisher record.
+- Q6 yes. The long-term supplementation interpretation retains its persistence condition. No robust evidence in the cited vitamin D analysis is stated with that qualification.
+- Q7 yes. Observational findings and the causal interpretations under MR assumptions are kept distinct. The food preference example retains the authors' cautious interpretation.
+- Q8 yes. The IV conditions and the interpretation of nutritional proxies are compatible with the linked IV and MR pages.
+-->

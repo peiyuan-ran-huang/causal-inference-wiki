@@ -228,20 +228,32 @@ $`N = 5000`$, 10 covariates, two outcome models (A = linear, B = nonlinear).
 The full-PDF Docling extraction crashed with a Windows access violation (0xC0000005, a memory/render OOM on this 41-page preprint), so the four figures were extracted per-page via a pypdf single-page split + per-page Docling run (the documented per-page-OOM workaround, which isolates the offending page). Captions are reproduced verbatim from the PDF text layer (to preserve the δ glyph, which the per-page Docling caption slot rendered as "-"); the superscript in $`K^{-1/2}`$ is normalized from the text-layer "K−1/2". All four images were visually verified against their captions. (Figures 2 and 3 carry the same caption text in the source — both the Kang and Shafer study — but plot different results.)
 
 ### Figure 1 (PDF p. 14)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/wang-2019-minimal-dispersion-approximately-balancing-weights/raw/fig-01-page-14.png)
+
 *Figure 1: Mean squared error and bootstrapped covariate balance for different values of the tuning parameter δ. In the horizontal axis, δ starts at 0. The vertical dotted line indicates δ = K^(−1/2), where K is the number of basis functions balanced. Selecting δ according to the bootstrapped covariate balance, as in Algorithm 1, often coincides with or neighbors the optimal δ with the smallest error. We recommend choosing values of δ smaller than K^(−1/2) as greater values are likely to break the conditions in Assumption 1. Source: Wang & Zubizarreta (2019), Biometrika.*
 
+*Figure from Wang and Zubizarreta (2019), [original source](https://doi.org/10.1093/biomet/asz050). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (PDF p. 37)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/wang-2019-minimal-dispersion-approximately-balancing-weights/raw/fig-02-page-37.png)
+
 *Figure 2: Bootstrapped covariate balance CS and mean squared error for different values of δ for the average treatment effect on the treated in the Kang and Shafer study. Using CS to select δ as in Algorithm 1 coincides with or neighbors the optimal δ with the smallest error. (The horizontal axis start from δ = 0. The vertical dotted line indicates δ = K^(−1/2), where K is the number of covariates being balanced. We recommend not choosing δ's bigger than K^(−1/2) because they likely break the assumptions required by the asymptotics.) Source: Wang & Zubizarreta (2019), Biometrika.*
 
+*Figure from Wang and Zubizarreta (2019), [original source](https://doi.org/10.1093/biomet/asz050). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (PDF p. 38)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/wang-2019-minimal-dispersion-approximately-balancing-weights/raw/fig-03-page-38.png)
+
 *Figure 3: Bootstrapped covariate balance CS and mean squared error for different values of δ for the average treatment effect on the treated in the Kang and Shafer study. Using CS to select δ as in Algorithm 1 coincides with or neighbors the optimal δ with the smallest error. (The horizontal axis start from δ = 0. The vertical dotted line indicates δ = K^(−1/2), where K is the number of covariates being balanced. We recommend not choosing δ's bigger than K^(−1/2) because they likely break the assumptions required by the asymptotics.) Source: Wang & Zubizarreta (2019), Biometrika.*
 
+*Figure from Wang and Zubizarreta (2019), [original source](https://doi.org/10.1093/biomet/asz050). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (PDF p. 41)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/wang-2019-minimal-dispersion-approximately-balancing-weights/raw/fig-04-page-41.png)
+
 *Figure 4: Bootstrapped covariate balance CS and mean squared error for different values of δ for the average treatment effect on the treated in the Wong and Chan study. Using CS to select δ as in Algorithm 1 coincides with or neighbors the optimal δ with the smallest error, especially in estimating the average treatment effect. (The horizontal axis start from δ = 0. The vertical dotted line indicates δ = K^(−1/2), where K is the number of covariates being balanced. We recommend not choosing δ's bigger than K^(−1/2) because they likely break the assumptions required by the asymptotics.) Source: Wang & Zubizarreta (2019), Biometrika.*
+
+*Figure from Wang and Zubizarreta (2019), [original source](https://doi.org/10.1093/biomet/asz050). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -271,7 +283,7 @@ The paper's stated or implied limitations:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** -- this paper carefully distinguishes the estimand (the population mean $`\bar{Y} = E(Y_i)`$, or equivalently the ATE/ATT), the estimator (the linear weighting estimator $`\hat{Y}_w = \sum w_i Z_i Y_i`$), and the estimate (the specific numerical values from the empirical studies). The dual formulation (Theorem 1) and the oracle inequality (Theorem 4) both operate at the estimator level while their targets are properties of the estimand.
 
@@ -293,10 +305,6 @@ Related distinctions:
 
 > "The theoretical results developed in this work can be extended to matching, where covariates are balanced approximately but with weights that encode an assignment between matched units." (p. 15)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How does the tuning algorithm (Algorithm 1) perform in high-dimensional settings where $`K`$ is much larger than presented in the empirical studies? The paper's simulations use at most 23 covariates (right heart catheterization) or 10 covariates (Wong and Chan); modern observational studies may have hundreds of potential confounders.
@@ -308,6 +316,10 @@ Related distinctions:
 4. How do minimal weights interact with doubly robust estimation? The paper notes that "promising directions for future work include doubly robust estimation (Robins and Rotnitzky, 1995) where propensity score modeling weights can be substituted by minimal weights" (p. 15). Has this been pursued?
 
 5. The connection between minimal weights and $`\ell_1`$-regularized propensity score estimation (Theorem 1) suggests a link to the broader literature on regularized regression for causal inference. What are the implications for variable selection in propensity score models?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

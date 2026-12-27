@@ -3,7 +3,7 @@ title: "TrialEmulation (R package)"
 type: entity
 tags: [TTE, target-trial-emulation, sequential-trial-emulation, ITT, per-protocol, MSM, IPTW, IPCW, software, R, survival-analysis, observational]
 created: 2026-07-25
-last_updated: 2026-11-06
+last_updated: 2026-12-27
 status: cross-verified
 sources: [gravestock2023trialemulationcausalanalysis, keogh2023causalinferencesurvival, limozin2025inferenceproceduressequential, fourati2026practicalguidetarget, danaei2013observationaldatacomparative, danaei2013hypotheticalmidlifeinterventions]
 audit_scope: facts-only
@@ -16,15 +16,15 @@ version_date: 2026-04-10
 doi: 10.32614/CRAN.package.TrialEmulation
 url: https://CRAN.R-project.org/package=TrialEmulation
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-11-06, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # TrialEmulation (R package)
 
 > **Schema status of the three version fields.** `software_version`, `version_date` and `docs_snapshot`
 > are **Layer 2 REQUIRED** on this page as of schema **v2.13** (2026-07-25): the constitution's `entity`
 > block now requires the version triple on any entity page whose `tags` include `software`, with the
-> per-field rules in schema-layer-2 § entity software version
-> triple and the rationale in changelog v2.13. Lint check 1 enforces
+> per-field rules in [schema-layer-2](../../_meta/constitution/schema-layer-2.md) § entity software version
+> triple and the rationale in [changelog](../../_meta/constitution/changelog.md) v2.13. Lint check 1 enforces
 > `version_date` and `docs_snapshot` as ✗-on-missing and `software_version` as ⚠-on-missing (the ⚠ tier
 > exists because a product with no publisher-designated release identifier legitimately omits it — not this package's
 > case). This page carried all three from creation, so the bump required no data change here.
@@ -48,15 +48,15 @@ route (`initiators()` / `data_preparation()` / `trial_msm()`, badged `[Stable]`)
 pipe-able route (`trial_sequence()` and its `set_*` methods, badged `[Experimental]`, and introduced in
 version 0.0.4.0 per the Tier B changelog). The two use **different spellings for the same estimand
 vocabulary**, which is the
-single most error-prone thing about the package for a reader moving between its documentation surfaces.
+thing a reader moving between its documentation surfaces can easily get wrong.
 
 **This page is a software-entity record, not a methods page.** The methodology it operationalizes lives
 on [target trial emulation](../methods/target-trial-emulation.md), [g-methods](../methods/g-methods.md) and
-[ip-weighting](../methods/ip-weighting.md); the estimand choice it exposes is decided on
+[ip-weighting](../methods/ip-weighting.md); the choice between ITT and per-protocol is decided on
 [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md). **Confidence is `low` and that is evidenced, not merely
 cautious** — see § Provenance and verification status: the package has never been executed in this
-vault, and two of the summarised web captures used while building this record turned out to be
-factually wrong against the reference manual.
+vault, and two working notes written from the summarised web captures while building this record
+turned out to be factually wrong against the reference manual.
 
 ## Identity and release metadata
 
@@ -106,14 +106,15 @@ release, so the manual date is never a substitute for the publication date.
 
 **Anchoring channel** (required by the v2.13 coherence rule when a snapshot spans more than one
 channel). `docs_snapshot` holds captures from three surfaces: the **CRAN reference manual for
-0.0.4.11**, the **CRAN index page** for the package, and several **pkgdown project-site articles**. The CRAN manual is the anchor — it is the capture that
+0.0.4.11**, the **CRAN index page** for the package, and the **pkgdown project site** (its NEWS changelog and three
+articles). The CRAN manual is the anchor — it is the capture that
 is itself pinned to release 0.0.4.11, and both `software_version` and `version_date` are read from
 that channel. The CRAN index capture is also version-bearing (it carries the same version and
 publication date) but is not the anchor: it is a registry surface that always describes the *current*
 release, so it corroborates here only because 0.0.4.11 was current at capture. It is nonetheless the
-sole in-snapshot source for the two § Identity rows tagged *(Tier B)*. The pkgdown articles are a
-*mutable* surface: they document the project's current state rather than a named release, so they
-corroborate but never establish a version-bound claim. That is
+sole in-snapshot source for the two § Identity rows tagged *(Tier B)*. The pkgdown pages are a
+*mutable* surface: they document the project's current state rather than a named release, so a
+statement that rests on them alone, such as the release history, is marked *Tier B*. That is
 exactly why this page's Tier A / Tier B split treats the manual as quotable ground truth and the web
 captures as unverified until checked against it.
 
@@ -192,7 +193,8 @@ So the three differ in **whether follow-up is artificially censored** and **whet
 weighted**, not merely in labelling. Those are the *machinery* differences that follow from the choice
 of estimand; the underlying choice itself is what [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) records, and
 that page is emphatic that ITT and per-protocol are two different quantities rather than two estimators
-of one. As-treated is a third contrast that page does not cover as such (see § Common confusions).
+of one. As-treated is a third contrast, which that page names as an estimand only under its row 29 (see
+§ Common confusions).
 
 ### What the manual does and does not say about switching weights and ITT
 
@@ -212,14 +214,15 @@ are disjoint across the interfaces and must not be interchanged.)
 
 **Not documented.** The manual states **no restriction** confining `set_switch_weight_model()` to
 per-protocol analyses in the S4 interface. The evidence here is structural, not a keyword search: the
-entry's Description section contains nothing but the `[Experimental]` badge — no prose whatsoever — so
-there is no sentence in which a restriction could be stated, and every other occurrence of the name in
-the manual is a Contents line, a running head, a Usage signature, a worked example, or an Index alias.
+entry's Description section contains nothing but the `[Experimental]` badge — no prose whatsoever — while
+its Arguments and Value text states no such restriction, and every other occurrence of the name in
+the manual is a Contents line, the topic's own heading, a running head, a Usage signature, a worked
+example, or an Index alias.
 A keyword search would in fact be worthless for this question, and the earlier version of this page
 relied on one: the manual's restriction idiom is *"only provides"* / *"only valid when"* / *"only used
 for"* (as at the `predict` restriction and at `treatment_var`, *"only used for "as treated"
 estimands"*), so searches for phrases like "per-protocol only" or "restrict" return nothing whether or
-not a restriction exists — they miss the two restrictions the manual actually does state. What the S4
+not a restriction exists — they miss the two restrictions just quoted. What the S4
 side actually documents is a **signature list**: a generic `trial_sequence` method taking
 `object, numerator, denominator, model_fitter, eligible_wts_0, eligible_wts_1`, plus a
 `trial_sequence_ITT` method taking the reduced list without the `eligible_wts_*` arguments — and **no**
@@ -230,7 +233,8 @@ pkgdown *New Interface* article, which is a **Tier B** summarised capture in thi
 **unverified against Tier A**; it is not repeated here as a package-documented fact.
 
 **Do not conflate this with the prediction restriction below**, which is real, first-party and quotable.
-The two claims have the same shape — "ITT/PP only" — and blur easily when read side by side.
+The two claims have a similar shape — each limits a function to certain estimands — and blur easily when
+read side by side.
 
 ## What it computes
 
@@ -239,7 +243,7 @@ target trials"*, stored per `set_expansion_options()`, which takes a `chunk_size
 there only as the number of patients per expansion iteration (paraphrased, not quoted: the `-layout`
 extraction interleaves the argument name into the middle of that sentence). The older interface
 documents a large-data rationale for its own `chunk_size`, but conditionally on a `separate_files`
-argument that the S4 route has no counterpart to, so it is not carried across here. Three storage
+argument that the S4 route does not have, so it is not carried across here. Three storage
 back-ends are selectable
 through that same call — `save_to_datatable()` (in memory, and argument-free), `save_to_csv(path)` and
 `save_to_duckdb(path)`, the two file-based back-ends taking only a `path` (the shipped
@@ -247,7 +251,7 @@ through that same call — `save_to_datatable()` (in memory, and argument-free),
 vignette-scale input).
 
 **Weights.** `set_switch_weight_model()` and `set_censor_weight_model()` specify numerator and
-denominator logistic models for stabilised inverse-probability weights — treatment-switching weights and
+denominator models for stabilised inverse-probability weights — treatment-switching weights and
 informative-censoring weights respectively — and `calculate_weights()` fits them.
 `set_censor_weight_model()` takes a `censor_event` column and a `pool_models` argument with values
 `"none"`, `"numerator"` and `"both"`, controlling whether censoring models are pooled across those
@@ -269,20 +273,28 @@ visit"*. The trailing clause is the scope: the exclusion is arm-specific rather 
 outright: for ITT and PP the treatment variable is not user-specified because it *"is automatically
 defined as `assigned_treatment`"*; and *"the modelling of "time" is specified in this model"*, via
 separate `followup_time_terms` and `trial_period_terms` (both defaulting to a quadratic). That second
-point is the sequential-trials-specific requirement — follow-up time *within* a trial and the trial's
-own start period are distinct time axes and both must be modelled.
+point is specific to sequential trials — follow-up time *within* a trial and the trial's own start
+period are distinct time axes, and the model has an argument for each (p. 33 of the manual).
 
-**This is also where baseline confounding control lives, and its default is empty.** The manual opens
-the same Description with *"Any adjustment terms can be specified"*, and the covariate set is the
-`adjustment_terms` argument (older interface: `outcome_cov`, *"a RHS formula with baseline covariates
+**This is also where baseline confounding control lives, and its default is empty.** The manual says in
+the same Description *"Any adjustment terms can be specified"*, and the covariate set is the
+`adjustment_terms` argument (older interface: `outcome_cov`, *"[a] RHS formula with baseline covariates
 to be adjusted for in the marginal structural model for the emulated trials"*). **Both default to
-`~1`** — no adjustment at all — in every signature the manual documents. This matters more than a
-default usually would, because in the sequential-trials-plus-MSM design the weights are not what
-control baseline confounding: per
-[src-keogh-2023-sequential-trials-and-msm](../sources/src-keogh-2023-sequential-trials-and-msm.md), the MSM conditions on covariate history at
-each trial's start to control confounding, while the weights handle treatment switching and artificial
-censoring. A pipeline that fits weight models carefully and leaves `adjustment_terms` at its default is
-therefore not adjusted for baseline confounding at all.
+`~1`** — no user-specified adjustment — in every signature the manual documents. This matters more than a
+default usually would, because in the sequential-trials-plus-MSM design as
+[src-keogh-2023-sequential-trials-and-msm](../sources/src-keogh-2023-sequential-trials-and-msm.md) sets it out the weights are not what
+control baseline confounding: the MSM conditions on covariate history at
+each trial's start to control confounding, while one type of weight handles the artificial censoring
+at a treatment switch and a distinct type handles censoring due to loss to follow-up. Careful weight
+models therefore do not replace the covariate set. In the older interface the outcome-model formula is
+built from `outcome_cov`, `model_var`, `include_followup_time` and `include_trial_period` (p. 44 of the
+manual), so with `outcome_cov` at its default it holds no baseline covariate. In the S4 interface the
+*"[a]djustment terms from numerator models of stabilised weights"* *"must be included in the outcome
+model"* (slot `stabilised_weights_terms`, p. 41 of the manual), so with `adjustment_terms` at its default
+the outcome model is adjusted at most for those terms, and not for covariates that stand only in the
+denominator models. That the interface includes the numerator terms automatically is reported by the
+package's pkgdown *New Interface* article, which is a **Tier B** summarised capture in this vault, and is
+therefore **unverified against Tier A**.
 
 **Fitting and weight modification.** `fit_msm()` fits the marginal structural model over the expanded
 data, taking `weight_cols` and an optional `modify_weights` function; the manual demonstrates
@@ -309,8 +321,8 @@ block gives `predict(object, ...)` with S4 methods for signatures `trial_sequenc
 than belonging to the older route. The absence of a `trial_sequence_AT` method in that same Usage block
 is the S4-side evidence for the restriction quoted above, independent of its older-interface wording.
 (The manual documents no `predict_marginal()` call; whether a deprecated exported symbol of that name
-survives without a `\usage` entry is not something the manual can settle, and would need the installed
-package.) The `predict` methods take `conf_int = TRUE` and
+survives without a `\usage` entry is not something the manual can settle, and would need the package
+itself.) The `predict` methods take `conf_int = TRUE` and
 `samples = 100`, i.e. confidence intervals are obtained by sampling rather than in closed form, and
 `type = c("cum_inc", "survival")`.
 
@@ -324,7 +336,7 @@ object") and `te_model_ex` ("Example of a fitted marginal structural model objec
 *"A data frame with 1939053 rows and 7 variables"* and then enumerates thirteen variables (`id`,
 `trial_period`, `followup_time`, `outcome`, `treatment`, `assigned_treatment`, `weight`, `catvarA`,
 `catvarB`, `catvarC`, `nvarA`, `nvarB`, `nvarC`). This wiki asserts no column count; the discrepancy is
-source-internal and would need the installed package to settle.
+source-internal and would need the package itself to settle.
 
 ## Limitations and cautions
 
@@ -341,7 +353,7 @@ source-internal and would need the installed package to settle.
 - **The modern interface is the experimental one** (see § The two interfaces). The 0.0.4.0 entry in the
   NEWS changelog records the interface as still experimental and liable to change — stated here as
   substance rather than quotation, because the only local capture of the changelog is **Tier B** and its
-  own header declares its bullet wording condensed. The point does not rest on that capture in any case:
+  own header warns that its bullet wording may be condensed. The point does not rest on that capture in any case:
   the `[Experimental]` badges are first-party Tier A throughout.
 - **Machine-learning weight estimation is present but actively discouraged by the authors.** The
   `parsnip_model()` entry carries an explicit warning that data-adaptive estimation of
@@ -349,21 +361,22 @@ source-internal and would need the installed package to settle.
   concludes *"we only recommend using `stats_glm_logit()`"* (§ Quotes). This is a methodological
   caution about valid inference for MSM parameters, not a performance note.
 - **No as-treated prediction at this version** (§ What it computes → Inference).
-- **Identification is entirely the user's problem.** Every weight the package fits is a conditional
-  probability model on measured covariates, and the manual documents no test of any identification
+- **Identification is entirely the user's problem.** The treatment-switching and
+  censoring weights are built from modelled probabilities given measured covariates, and the manual documents no test of any identification
   condition. Whole-file search for `exchangeab`, `positivit`, `propensity`, `confound`, `ignorab`,
   `overlap`, `balance` and `diagnos`: zero occurrences each. Two terms do return hits, neither a test:
   `assum` ×3 is one worked example about an individual staying on treatment, and `consisten` ×1 is the
   `parsnip_model` line about *estimator* consistency (printed `sqrtn`, presumably root-n; see § Quotes),
   not the causal consistency assumption — noted
   because a reader grepping for the assumption would otherwise meet that hit and think the claim
-  overstated. The conditions this design actually needs are enumerated on
+  overstated. The conditions this design needs for the per-protocol effect are enumerated on
   [src-limozin-2025-inference-procedures-sequential-trial-emulation](../sources/src-limozin-2025-inference-procedures-sequential-trial-emulation.md), the vault's
   cross-verified source for this estimation route: no interference, consistency, positivity of
   treatment assignment *and* adherence *and* censoring, and sequential exchangeability (which that
-  source names "sequentially ignorable" — the Dictionary row-1 alias) for both treatment
-  assignment and loss to follow-up. To those it adds one the software equally cannot deliver — the MSM
-  must be correctly specified — which is worth pairing with this page's warning that a converged
+  source names "[s]equentially ignorable" — the Dictionary row-1 alias) for both treatment
+  assignment and loss to follow-up. For the consistency of the estimator, not for identification, it
+  adds a condition the software equally cannot deliver — the MSM must be correctly specified
+  (p. 2012) — which is worth pairing with this page's warning that a converged
   `fit_msm()` is not evidence of an identified effect. See § Common confusions, row 13.
 - **Never executed in this vault.** No claim on this page is grounded in a run of the package. All
   behaviour described here is documentation-grounded, and defaults or semantics could differ in practice.
@@ -373,6 +386,7 @@ source-internal and would need the installed package to settle.
 - [target-trial-emulation](../methods/target-trial-emulation.md) (uses) — the framework this package operationalizes; the
   protocol-level reasoning (eligibility, time zero, strategies, causal contrast) lives there and is
   presupposed, not provided, by the software. The reciprocal link is on that page.
+- [sequential-trial-emulation](../methods/sequential-trial-emulation.md)
 - [ip-weighting](../methods/ip-weighting.md) — the estimation machinery the package fits twice over, for treatment
   switching and for informative censoring.
 - [g-methods](../methods/g-methods.md) — marginal structural models, the family `fit_msm()` / `trial_msm()`
@@ -381,8 +395,8 @@ source-internal and would need the installed package to settle.
   IP weighting of MSMs on the *treatment*-modelling side.
 - [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) — the decision page for the estimand the package's
   `estimand_type` / `estimand` argument selects; note the package adds a third option (as-treated) that
-  the comparison page does not cover *as a third contrast* — it treats as-treated as an analysis sitting
-  beside the two arms, and warns against it in that naive form (see § Common confusions).
+  the comparison page names as an estimand only under its row 29; its two arms are ITT and per-protocol,
+  and it warns against the naive as-treated *analysis* (see § Common confusions).
 - [src-keogh-2023-sequential-trials-and-msm](../sources/src-keogh-2023-sequential-trials-and-msm.md) — the vault's methodological source for the
   sequential-trials-plus-MSM design this package implements.
 - [src-limozin-2025-inference-procedures-sequential-trial-emulation](../sources/src-limozin-2025-inference-procedures-sequential-trial-emulation.md) — the vault's source
@@ -393,26 +407,27 @@ source-internal and would need the installed package to settle.
   `package=` form recorded in § Identity). A **referral only**: that paper does not use, demonstrate or
   benchmark the package, and its supplementary scripts use `RISCA` for g-computation.
 
-*Link reciprocity.* Two of these links are two-way: `target-trial-emulation` (the true Convention 3
-method↔software double link, `uses` ↔ `operationalized-by`) and the Fourati source page, which carried
+*Link reciprocity.* Four of these links are two-way: `target-trial-emulation` (the true Convention 3
+method↔software double link, `uses` ↔ `operationalized-by`), `sequential-trial-emulation` (linked back later),
+`itt-vs-per-protocol` (which links this page in its § Common confusions) and the Fourati source page, which carried
 forward references to this page from its own ingest and so back-links it in three places. The remaining
-five — `ip-weighting`, `g-methods`, `itt-vs-per-protocol`, `keogh-2023` and `limozin-2025` — are
+four — `ip-weighting`, `g-methods`, `keogh-2023` and `limozin-2025` — are
 deliberately one-sided, so that building this page edited no further `cross-verified` page and generated
-no further stale-reverify queue entries. Of those five, only `ip-weighting` and `g-methods` fall inside
-lint check 3's pair set at all — the other three are a comparison page and two source pages, which the
-check does not pair with entities. For those two the resulting ⚠ is a **true positive**, not the
+no further stale-reverify queue entries. Of those four, only `ip-weighting` and `g-methods` fall inside
+lint check 3's pair set at all — the other two are source pages, which the
+check does not pair with entities. For those two method pages the resulting ⚠ is a **true positive**, not the
 person/dataset noise the check's documented limitation describes: this page carries the `software` tag,
 so a `method ↔ software` double link is exactly what Convention 3 asks for, and it is genuinely absent.
 It is left absent as a deliberate scope decision, not because the warning is spurious.
 
 ## Common confusions
 
-Related distinctions:
+Per vault `CLAUDE.md` § Disambiguation Dictionary:
 
 - **Estimand vs Estimator vs Estimate (row 12).** The `estimand_type` / `estimand` argument does not
   merely switch estimator; it changes **which causal quantity** is targeted — ITT ignores post-baseline
   switching, PP artificially censors and reweights, as-treated models all treatment sequences. Reading
-  the argument as an estimator option is the most likely way to misreport what a run produced.
+  the argument as an estimator option misreports what a run produced.
 - **Identification vs Estimation (row 13).** The package is estimation machinery end to end. It supplies
   no identification: it cannot tell whether the covariates entered into its weight models suffice for
   sequential exchangeability, nor whether positivity holds. A converged `fit_msm()` is not evidence of
@@ -426,10 +441,10 @@ Related distinctions:
   the package's argument value makes the distinction operational. [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) uses "as-treated analysis" for comparing by
   treatment *received*, and reports that it is "generally invalid" and "effectively observational" —
   attributing this to Mansournia et al. 2017 and *What If* Fine Point 22.3, and adding that it is not
-  "on its own" a valid per-protocol estimate. The two share a target *class* — a contrast defined by
+  generally a valid per-protocol estimate. The two share a target *class* — a contrast defined by
   treatment **received** rather than assigned — so what separates them is not the estimand but the
-  **estimator** (row 12): the analysis that page condemns leaves the confounding that receipt induces
-  unadjusted, whereas the package fits a marginal structural model over all treatment sequences with
+  **estimator** (row 12): the analysis that page condemns leaves the confounding of received
+  treatment by common causes of receipt and outcome unadjusted, whereas the package fits a marginal structural model over all treatment sequences with
   inverse-probability weights for switching. Two consequences, in both directions. That page's
   invalidity verdict is about the unadjusted analysis and does not transfer to this argument value; and
   the package's weighting does not turn `As-Treated` into the per-protocol estimate that page is asking
@@ -462,8 +477,8 @@ page, like the rest of the vault, carries none); and where the two-column Argume
 an argument *name* into the middle of its own description, that name is removed to restore the printed
 sentence. The last applies to the `trial_sequence` `estimand` quotation below, whose extract line
 carries an intruded `estimand` token; the restored reading was checked against a visual render of the
-printed page. A byte-diff against the extract will differ on exactly those three classes and nothing
-else.
+printed page. A word-by-word comparison with the extract will differ on exactly those three classes and
+nothing else.
 
 > "Implements target trial emulation methods to apply randomized clinical trial design and analysis in
 > an observational setting. Using marginal structural models, it can estimate intention-to-treat and
@@ -523,13 +538,13 @@ split into two fidelity tiers, defined in that folder's `PROVENANCE.md`:
   metadata, statements about other pages); and the methodological framing carried by the linked vault
   method pages, which is where an entity page's causal-inference vocabulary should come from.
 - **Tier B — the five `.md` captures** of the CRAN index page, the NEWS changelog and the pkgdown
-  articles. These were retrieved via WebFetch, which **summarised despite an explicit verbatim
-  request**, so they are paraphrase. Three of the five — the pkgdown article captures — carry a "DO NOT
+  articles. These were retrieved via WebFetch, which **summarised the article pages despite an
+  explicit verbatim request**, so all five are treated as paraphrase. Three of the five — the pkgdown article captures — carry a "DO NOT
   QUOTE FROM THIS FILE" banner; `cran-index.md` and `news.md` instead carry narrower headers claiming
   their *tabular* fields and their version numbers and dates are reliable while their prose is not. The
   blanket rule lives in `PROVENANCE.md`, not in every file header. They are used on this page only for
   (a) version numbers and release dates from NEWS, (b) the two CRAN-registry identifiers tagged Tier B
-  in § Identity, and (c) flagged, attributed statements identified as Tier B in the text.
+  in § Identity and the corroboration of the other rows there, and (c) flagged, attributed statements identified as Tier B in the text.
 
 **Two Tier B-derived working notes were found false against Tier A while this page was being written,
 and were corrected at source on 2026-07-25** (logged in `wiki/log.md` as `[provenance-correction]`).
@@ -537,16 +552,19 @@ One had inverted the S4 signature list for `set_switch_weight_model` **and** att
 only" restriction to the manual that the manual does not state; the other had reported the older
 interface's `estimand_type` as two-valued when the manual documents three. Both errors would have
 propagated onto this page had it been written from the notes rather than re-derived from Tier A. This
-is the direct evidential basis for `confidence_in_my_understanding: low`: a documentation surface that
-produced two false statements in one session, on a package that has never been run here, does not
+is the direct evidential basis for `confidence_in_my_understanding: low`: a documentation surface from
+which two false working notes were written in one session, on a package that has never been run here, does not
 support a higher rating.
 
-**Known unresolved items**, carried to § Open Questions: the six confidence-interval methods (sandwich,
-nonparametric bootstrap, LEF outcome, LEF both, jackknife Wald, jackknife MVN) are documented **only**
-in the pkgdown *Confidence Interval Methods* article — Tier B, and pkgdown-only rather than a
-CRAN-shipped vignette — and are therefore described nowhere on this page as package-documented fact.
+**Known unresolved items**, carried to § Open Questions: the pkgdown *Confidence Interval Methods*
+article — Tier B, and pkgdown-only rather than a CRAN-shipped vignette — lists six confidence-interval
+methods (sandwich, nonparametric bootstrap, LEF outcome, LEF both, jackknife Wald, jackknife MVN). The
+manual itself documents one: simulated draws of the model parameters with the estimated robust covariance
+matrix (`conf_int` and `samples`, pp. 21-22), a matrix it takes from the sandwich estimator (p. 44; for the S4 route, p. 37); this
+matches the first method on that list. The other five stand **only** in that article and are therefore
+described nowhere on this page as package-documented fact.
 Relatedly, CRAN ships **three** vignettes (*Extending-TrialEmulation*, *Getting-Started*, *New
-Interface*) while the pkgdown site lists **four** articles, the extra one being that
+Interface*) while the pkgdown site lists **four** articles (*Tier B*, both counts), the extra one being that
 confidence-intervals article; both counts are correct for their own surface and must not be collapsed.
 
 **A citation that must not be mis-resolved.** The package Description cites "Danaei et al (2013)
@@ -554,33 +572,32 @@ confidence-intervals article; both counts are correct for their own surface and 
 gives only the DOI; the journal identification comes from resolving that DOI, recorded in
 `PROVENANCE.md`, and is therefore neither Tier A nor Tier B.) This is **not** the vault's existing
 `references.bib` entry `danaei2013hypotheticalmidlifeinterventions` (now its own source page,
-[src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes](../sources/src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes.md), status `draft`) —
+[src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes](../sources/src-danaei-2013-hypothetical-midlife-interventions-type-2-diabetes.md)) —
 and it is also not the Danaei/Tavakkoli/Hernán 2012 *American Journal of Epidemiology* paper cited as
 reference 10 by [src-fourati-2026-practical-guide-tte-cardiovascular](../sources/src-fourati-2026-practical-guide-tte-cardiovascular.md). Three distinct
 Danaei items are in play. The SMMR paper, matched by the DOI above, is now ingested as
-[src-danaei-2013-observational-emulation-statin-trials-chd](../sources/src-danaei-2013-observational-emulation-statin-trials-chd.md) (status `draft`); the 2012
+[src-danaei-2013-observational-emulation-statin-trials-chd](../sources/src-danaei-2013-observational-emulation-statin-trials-chd.md); the 2012
 *American Journal of Epidemiology* paper has no source page.
+
+## Open Questions
+
+- Five of the six confidence-interval methods are Tier B only (the sandwich-based one is in the manual, pp. 21-22, 37 and 44). Obtaining them first-party would need a
+  verbatim capture of the pkgdown article — worth doing before
+  any page in this vault describes the package's inference options as fact.
+- Does `set_switch_weight_model()` actually error, warn or silently no-op on a `trial_sequence_ITT`
+  object? The manual documents a reduced-argument method for that class and a general return
+  value (`@switch_weights` set, p. 36), but nothing specific to ITT. Only the package itself, its code
+  read or run, would settle it — and this is precisely the gap that made the false "per-protocol
+  only" note plausible enough to write down.
+- `vignette_switch_data` is described as having 7 variables but 13 are enumerated. Settling this needs
+  the package itself.
+- [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) decides between two of the three estimands this package
+  exposes and names the third, as-treated, as an estimand only under its row 29.
+  Is as-treated worth adding there, or is it better placed on a method page?
+- Nothing here is execution-verified. If this package is ever used for real analysis, this page should
+  be revisited against observed behaviour rather than documentation.
 
 ## Personal Notes
 
 <!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md § Conventions rule 7 Dual-track. -->
 
-## Open Questions
-
-- Should the SMMR Danaei et al. (2013) paper cited in the package Description
-  (`doi:10.1177/0962280211403603`) be ingested? The Description says only that "a description and
-  application of the method can be found in" it — the page claims no stronger status for it — and it is
-  currently absent from the vault, while two *different* Danaei papers are present or referenced.
-- The six confidence-interval methods are Tier B only. Obtaining them first-party would need either the
-  installed package's vignette source or a verbatim capture of the pkgdown article — worth doing before
-  any page in this vault describes the package's inference options as fact.
-- Does `set_switch_weight_model()` actually error, warn or silently no-op on a `trial_sequence_ITT`
-  object? The manual documents a reduced-argument method for that class but states no behaviour. Only
-  running the package would settle it — and this is precisely the gap that made the false "per-protocol
-  only" note plausible enough to write down.
-- `vignette_switch_data` is described as having 7 variables but 13 are enumerated. Settling this needs
-  the installed package.
-- [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) covers two of the three estimands this package exposes.
-  Is as-treated worth adding there, or is it better placed on a method page?
-- Nothing here is execution-verified. If this package is ever used for real analysis, this page should
-  be revisited against observed behaviour rather than documentation.

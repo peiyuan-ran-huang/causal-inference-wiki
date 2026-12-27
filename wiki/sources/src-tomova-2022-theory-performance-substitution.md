@@ -86,8 +86,11 @@ Patterns (Discussion): (1) leave-one-out ≈ energy-partition for **single-compo
 The text layer labels one figure (Figure 1, page 3); Docling extracted it with a tier-1 caption (3 page-1 journal-mark fragments in `raw/` omitted here). Table 1 (9 estimands × 24 models) is transcribed selectively above; Supplemental Tables 1-2 + Supplemental Methods hold the simulation parameters.
 
 ### Figure 1 (page 3) — parametric DAG of the simulated data-generating process
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/tomova-2022-theory-performance-substitution/raw/fig-04-page-3.png)
+
 *Shows the standardized path coefficients; uses the Arnold et al. (2020) deterministic-node notation (double-outlined rectangles / double-lined arrows): total energy intake is fully determined by 7 macronutrient energies, which are in turn fully determined by 45 component variables; total food intake fully determined by 9 food groups.*
+
+*Figure from Tomova et al. (2022), [original source](https://doi.org/10.1093/ajcn/nqac188). Reproduced under CC BY.*
 
 ## Limitations
 
@@ -112,7 +115,7 @@ Author-stated (Limitations and caveats), plus disclosure:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — the paper's core point for substitution: the *same* estimator (leave-one-out or energy partition) targets *different* substitution *estimands* depending on which components are (left) adjusted and on the unit (kcal vs g); "there is hence no single 'relative causal effect' but an array of potential estimands." An estimate is interpretable only against its (often implicit) estimand.
 - **d-separation vs Statistical independence** — total energy (and total food) is a **collider** for its components; conditioning on it (the leave-one-out adjustment) *opens* a path and induces the substitution dependency among unconditioned components — the collider d-separation rule, not a marginal independence.
@@ -130,16 +133,16 @@ Related distinctions:
 
 > "Where estimates from different estimands have been combined, the results may be misleading or meaningless." (p. 1387)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. The "mixed-unit" sign-flip (R7.2, R9.2) is the most alarming result for applied work — how prevalent are grams-while-adjusting-total-energy models in the published substitution literature, and can their (mis)estimands be reverse-engineered post hoc?
 2. Even the all-components model is biased for *foods* because foods are macronutrient composites — does a fully macronutrient-level all-components model recover the food-level substitution effect, and at what precision cost?
 3. How do these estimand pathologies interact with the well-defined-intervention / TTE framing (chiu2021, paper #6) — i.e., does specifying a target trial of dietary *substitution* dissolve the obscure-estimand problem by forcing a unit and a comparator?
 4. Given the disclosed COI and the simulation-only evidence, what real-data demonstration (with a known benchmark) would most convincingly establish the practical magnitude of substitution-model estimand mismatch?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

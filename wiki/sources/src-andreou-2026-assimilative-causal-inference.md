@@ -3,7 +3,7 @@ title: Assimilative causal inference
 type: source
 tags: [causal-discovery, time-series, bayesian-data-assimilation]
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-27
 status: draft
 sources: [andreou2026assimilativecausalinference]
 citation_key: andreou2026assimilativecausalinference
@@ -47,9 +47,40 @@ The inference is relative to the specified dynamics and observation model. Suppl
 - Fig. 3 (p. 6) diagrams the filter and smoother, conditional ACI and the threshold averaging that defines objective CIR.
 - Supplementary Figs. 7–8 show the ENSO reanalysis examples in Section 4.3.3.
 
+### Figure 1 (p. 3)
+![Figure 1](../source-figures/andreou-2026-assimilative-causal-inference/curated/fig-01-page-3.png)
 
+*Figure 1. ACI values and CIRs from y to x at each time instant t for the nonlinear dyad model (1).*
 
-See the [publisher's article](https://www.nature.com/articles/s41467-026-68568-0) and the supplied PDFs for the artwork.
+*Figure from Andreou et al. (2026), [original source](https://doi.org/10.1038/s41467-026-68568-0). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 2 (p. 4)
+![Figure 2](../source-figures/andreou-2026-assimilative-causal-inference/curated/fig-02-page-4.png)
+
+*Figure 2. Conditional ACI values and CIRs of the stochastic conceptual model for the ENSO diversity with $`T_E`$ as the effect variable over a six-year model-simulated period (where EEP EN and MEP EN stand for extreme and moderate EP El Niños, respectively, and LN for La Niña).*
+
+*Figure from Andreou et al. (2026), [original source](https://doi.org/10.1038/s41467-026-68568-0). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 3 (p. 6)
+![Figure 3](../source-figures/andreou-2026-assimilative-causal-inference/curated/fig-03-page-6.png)
+
+*Figure 3. The ACI framework.*
+
+*Figure from Andreou et al. (2026), [original source](https://doi.org/10.1038/s41467-026-68568-0). Reproduced under CC BY-NC-ND 4.0.*
+
+### Supplementary Figure 7 (supplement, PDF p. 29)
+![Supplementary Figure 7](../source-figures/andreou-2026-assimilative-causal-inference/curated/suppl-fig-07-suppl-page-29.png)
+
+*Supplementary Figure 7. Conditional ACI values and CCIRs for some real-world EP events; Similar to Supplementary Figure 5 but the observations are collected from real-world data.*
+
+*Figure from Andreou et al. (2026), [original source](https://doi.org/10.1038/s41467-026-68568-0). Reproduced under CC BY-NC-ND 4.0.*
+
+### Supplementary Figure 8 (supplement, PDF p. 29)
+![Supplementary Figure 8](../source-figures/andreou-2026-assimilative-causal-inference/curated/suppl-fig-08-suppl-page-29.png)
+
+*Supplementary Figure 8. Conditional ACI values and CCIRs for some real-world CP events; Similar to Supplementary Figure 6 but the observations are collected from real-world data.*
+
+*Figure from Andreou et al. (2026), [original source](https://doi.org/10.1038/s41467-026-68568-0). Reproduced under CC BY-NC-ND 4.0.*
 
 ## Limitations
 
@@ -74,11 +105,22 @@ See the [publisher's article](https://www.nature.com/articles/s41467-026-68568-0
 > "ACI requires only a single time series but assumes access to a dynamical model"
 > — Discussion, p. 4.
 
-## Personal Notes
-
 ## Open Questions
 
 - How sensitive are the direction and range of the inferred links to misspecification of the drift, shared noise or observation model?
 - How much does interpolation affect conditional ACI when observations have irregular and variable-specific sampling intervals?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+Q1 Source-grounding: yes. Main and supplementary locators identify the scientific claims.
+Q2 Out-of-source material: yes. The examples, formula and qualifications follow the article and supplement. Wiki connections are labelled as comparisons.
+Q3 Term drift: yes. Filter, smoother, conditional ACI and CIR retain the authors' meanings.
+Q4 Common confusions: yes. The page separates posterior conditioning from an intervention and divergence from duration.
+Q5 Quantitative fidelity: yes. Checked the six-state model, the printed equation labels and the daily/monthly observation schedule.
+Q6 Negation and qualifications: yes. The identification conditions are scoped to the stated model, and robustness claims remain preliminary.
+Q7 Causal and associational wording: yes. The causal terminology is attributed to the diagnostic within the assumed dynamics.
+Q8 Canonical conflict: yes (check passed). No conflict found in the related indexed material on DAGs, confounding and controlled direct effects.
+-->

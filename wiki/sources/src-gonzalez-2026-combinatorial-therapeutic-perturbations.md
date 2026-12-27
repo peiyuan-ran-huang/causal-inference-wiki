@@ -3,7 +3,7 @@ title: "Combinatorial prediction of therapeutic perturbations using causally ins
 type: source
 tags: [causal-machine-learning, perturbation-prediction, drug-discovery, graph-neural-network]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [gonzalez2025combinatorialpredictiontherapeutic]
 citation_key: gonzalez2025combinatorialpredictiontherapeutic
@@ -55,8 +55,6 @@ Wiki interpretation. The experimental prediction task is conditional on an initi
 
 ## Figures
 
-
-
 - Fig. 1 (p. 1010, PDF p. 3). Discovery and response modules, cycle and supervision losses, and proxy-graph message passing.
 - Fig. 2 (p. 1011, PDF p. 4). Direct and library-based prediction and the two holdout designs.
 - Fig. 3 (p. 1012, PDF p. 5). Within-cell-line chemical PPI results, including recovery and shortest-path comparisons.
@@ -66,6 +64,111 @@ Wiki interpretation. The experimental prediction task is conditional on an initi
 - Extended Data Figs. 1–9 (PDF pp. 19–27). Response prediction, genetic PPI benchmarks, sensitivity, external target comparisons and training ablations.
 
 Supplementary Information PDF: `raw/papers/Gonzalez - 2026 - combinatorial prediction of therapeutic perturbations - Suppl (Information).pdf`. Note 2 is p. S4 (PDF p. 5), Table S8 is referenced on p. S19 (PDF p. 20), and Table S13 is p. S23 (PDF p. 24). Separate workbook: `raw/papers/Gonzalez - 2026 - combinatorial prediction of therapeutic perturbations - Suppl (Table 8).xlsx`, sheet `TableS8_Scoring_system`.
+
+### Figure 1 (p. 1010)
+![Figure 1](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-01-page-3.png)
+
+*Figure 1. Overview of PDGrapher.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 2 (p. 1011)
+![Figure 2](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-02-page-4.png)
+
+*Figure 2. Overview of evaluation settings and data splits.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 3 (p. 1012)
+![Figure 3](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-03-page-5.png)
+
+*Figure 3. PDGrapher efficiently predicts chemical perturbagens to shift cells from diseased to treated states in held-out folds containing new samples.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 4 (p. 1014)
+![Figure 4](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-04-page-7.png)
+
+*Figure 4. PDGrapher generalizes to new (previously unseen) cell lines and learns optimal chemical perturbagens in held-out folds that contain both new cell lines and new samples.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 5 (p. 1015)
+![Figure 5](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-05-page-8.png)
+
+*Figure 5. PDGrapher shows robust performance across training strategies, PPI networks and data availability settings.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Figure 6 (p. 1017)
+![Figure 6](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/fig-06-page-10.png)
+
+*Figure 6. PDGrapher's prioritization of lung cancer targets is supported by Open Targets evidence.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 1 (PDF p. 19)
+![Extended Data Figure 1](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-01-page-19.png)
+
+*Extended Data Figure 1. The performance of response prediction within nine cell lines under chemical perturbation.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 2 (PDF p. 20)
+![Extended Data Figure 2](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-02-page-20.png)
+
+*Extended Data Figure 2. PDGrapher efficiently predicts genetic perturbagens to shift cells from diseased to treated states in a random splitting setting within ten cell lines.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 3 (PDF p. 21)
+![Extended Data Figure 3](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-03-page-21.png)
+
+*Extended Data Figure 3. Sensitivity analysis of the PPI used for training PDGrapher.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 4 (PDF p. 22)
+![Extended Data Figure 4](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-04-page-22.png)
+
+*Extended Data Figure 4. PDGrapher has stable performance on the synthetic datasets with various intensities of confounders added on the gene expression.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 5 (PDF p. 23)
+![Extended Data Figure 5](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-05-page-23.png)
+
+*Extended Data Figure 5. PDGrapher has stable performance on the synthetic datasets with various fractions of bridge edges removed.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 6 (PDF p. 24)
+![Extended Data Figure 6](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-06-page-24.png)
+
+*Extended Data Figure 6. PDGrapher's performance is influenced by network incompleteness.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 7 (PDF p. 25)
+![Extended Data Figure 7](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-07-page-25.png)
+
+*Extended Data Figure 7. Comparison of predicted targets from PDGrapher and a random model for lung cancer.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 8 (PDF p. 26)
+![Extended Data Figure 8](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-08-page-26.png)
+
+*Extended Data Figure 8. Unique and common targets predicted by PDGrapher among three cancer types.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
+
+### Extended Data Figure 9 (PDF p. 27)
+![Extended Data Figure 9](../source-figures/gonzalez-2026-combinatorial-therapeutic-perturbations/curated/ed-fig-09-page-27.png)
+
+*Extended Data Figure 9. Ablation studies for loss functions of PDGrapher evaluated by the evidence from Open Targets.*
+
+*Figure from Gonzalez et al. (2025), [original source](https://doi.org/10.1038/s41551-025-01481-x). Reproduced under CC BY-NC-ND 4.0.*
 
 ## Limitations
 
@@ -90,11 +193,21 @@ Supplementary Information PDF: `raw/papers/Gonzalez - 2026 - combinatorial predi
 
 *No direct quotations recorded.*
 
-## Personal Notes
-
 ## Open Questions
 
 - How would a split grouped by compound and target set change the estimates of performance for novel combinations?
 - How could a prospective perturbation experiment compare top-ranked sets with their individual components while specifying dose, timing and the desired response?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. Main text, Figs. 1–6, Supplementary Note 2 and Tables S1–S4, S8 and S13 anchor the account.
+Q2 Out-of-source material: yes. Wiki interpretation, links and open questions are presented as editorial material.
+Q3 Term drift: yes. Perturbagen, causal graph and reference target retain their specified meanings in each setting.
+Q4 Common confusions: yes. The page separates target ranking from response prediction, partial overlap from set recovery, and held-out performance from clinical generalization.
+Q5 Quantitative fidelity: yes. Checked dataset counts, target overlap definition, chemical example percentages and the Open Targets comparison.
+Q6 Negation and qualifications: yes. The no-unobserved-confounding assumption is scoped to the causal formulation, and leave-cell-out testing is scoped to the reported benchmarks.
+Q7 Causal and associational wording: yes. The page treats expression recovery, target proximity and database association as distinct evidence for prioritization.
+Q8 Canonical conflict check: yes. The scoped links align with their definitions. The bubble-encoding issue is internal to the article.
+-->

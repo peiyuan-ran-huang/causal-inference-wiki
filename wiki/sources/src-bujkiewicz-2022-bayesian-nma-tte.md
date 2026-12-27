@@ -3,7 +3,7 @@ title: "Bridging disconnected networks of first and second lines of biologic the
 type: source
 tags: [TTE, NMA, RCT, IPW, bayesian, evidence-synthesis, rheumatoid-arthritis]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [bujkiewicz2022bridgingdisconnectednetworks]
 citation_key: bujkiewicz2022bridgingdisconnectednetworks
@@ -87,11 +87,23 @@ ADA = adalimumab, ETA = etanercept, IFX = infliximab, GOL = golimumab, ABT = aba
 
 ## Figures
 
-
-
 - **Fig. 1 (p. 174, PDF p. 4).** Schematic of pairing two-line sequence arms by size and by treatment differences in both lines.
 - **Fig. 2 (p. 174, PDF p. 4).** Separate first- and second-line networks for RCTs (A), registry emulations (B), and combined evidence (C). Abatacept appears only in the first-line networks. Supplement B, Table B2 lists the contrasts by evidence source and line.
 - **Tables 1–4 (pp. 175–176, PDF pp. 5–6).** Second-line NMA results, with results by methotrexate reference and model summarized above. Supplement B contains two design tables and the confounding diagram (Figure B1). Supplement C contains the model specifications.
+
+### Figure 1 (p. 174)
+![Figure 1](../source-figures/bujkiewicz-2022-bayesian-nma-tte/curated/fig-01-page-4.png)
+
+*Figure 1. Schematic diagram representing the process of matching sequence treatment arms.*
+
+*Figure from Bujkiewicz et al. (2022), [original source](https://doi.org/10.1016/j.jclinepi.2022.06.011). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 174)
+![Figure 2](../source-figures/bujkiewicz-2022-bayesian-nma-tte/curated/fig-02-page-4.png)
+
+*Figure 2. Network diagram for (A) the RCT data, (B) BSRBR-RA data, and (C) combined data; first-line treatments (left) and second-line treatments (right).*
+
+*Figure from Bujkiewicz et al. (2022), [original source](https://doi.org/10.1016/j.jclinepi.2022.06.011). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -115,12 +127,12 @@ ADA = adalimumab, ETA = etanercept, IFX = infliximab, GOL = golimumab, ABT = aba
 
 > We estimated the per-protocol effect in all emulated trials. (p. 173, §2.2.6)
 
-## Personal Notes
-
 ## Open Questions
 
 - How sensitive is the second-line prediction to modelling the outcome definition and study design separately for registry and randomized evidence?
 - How would a protocol with explicit alternative switching rules and measurements of time-varying confounders change the target contrast?
+
+## Personal Notes
 
 <details>
 <summary>AI ingest self-check</summary>

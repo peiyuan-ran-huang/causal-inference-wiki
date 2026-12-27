@@ -3,7 +3,7 @@ title: "Causality — Epilogue: The art and science of cause and effect"
 type: source
 tags: [causal-models, causal-diagrams, intervention, identification, do-calculus, confounding]
 created: 2026-11-25
-last_updated: 2026-11-25
+last_updated: 2026-12-27
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -59,246 +59,184 @@ The displayed result is an identifying functional of observational probabilities
 
 ## Figures
 
-Docling produced 58 raw images from 58 numbered slides. The images cover 55 distinct slides. Slides 28, 39, and 48 are available on printed pp. 414, 420, and 424 of the PDF. Slide 7 is partial, and slides 12, 24, and 57 each have two partial exports. Slide numbers were checked against the images and the PDF because Docling recovered no captions. The captions below describe the content. See printed p. 428 for reproduction credits. The Docling CLI version probe timed out.
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.014).
+
+Docling produced 58 raw images from 58 numbered slides. The images cover 55 distinct slides. Slides 28, 39, and 48 (printed pp. 414, 420, and 424) and the complete slides 7, 12, and 24, whose exports were partial, were cut from the PDF. Slide 57 has two partial exports. Slide numbers were checked against the images and the PDF because Docling recovered no captions. The captions below describe the content. See printed p. 428 for reproduction credits. The Docling CLI version probe timed out.
 
 ### Slide 1 (printed p. 401, PDF p. 1)
-*[Figure omitted from the reader edition; see the original source.]* Slide 1
-*Dürer's engraving of Adam and Eve. Source: Pearl (2009), Causality, Epilogue, printed p. 401.*
+*Dürer's engraving of Adam and Eve. Source: Pearl (2009), Causality, Epilogue, printed p. 401.* (figure not shown)
 
 ### Slide 2 (printed p. 402, PDF p. 2)
-*[Figure omitted from the reader edition; see the original source.]* Slide 2
-*Doré's illustration of the flight of Lot. Source: Pearl (2009), Causality, Epilogue, printed p. 402.*
+*Doré's illustration of the flight of Lot. Source: Pearl (2009), Causality, Epilogue, printed p. 402.* (figure not shown)
 
 ### Slide 3 (printed p. 402, PDF p. 2)
-*[Figure omitted from the reader edition; see the original source.]* Slide 3
-*Egyptian wall painting of a board game. Source: Pearl (2009), Causality, Epilogue, printed p. 402.*
+*Egyptian wall painting of a board game. Source: Pearl (2009), Causality, Epilogue, printed p. 402.* (figure not shown)
 
 ### Slide 4 (printed p. 403, PDF p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Slide 4
-*Illustration accompanying the story of Jonah. Source: Pearl (2009), Causality, Epilogue, printed p. 403.*
+*Illustration accompanying the story of Jonah. Source: Pearl (2009), Causality, Epilogue, printed p. 403.* (figure not shown)
 
 ### Slide 5 (printed p. 403, PDF p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Slide 5
-*A water-powered device. Source: Pearl (2009), Causality, Epilogue, printed p. 403.*
+*A water-powered device. Source: Pearl (2009), Causality, Epilogue, printed p. 403.* (figure not shown)
 
 ### Slide 6 (printed p. 403, PDF p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Slide 6
-*An early lever illustration. Source: Pearl (2009), Causality, Epilogue, printed p. 403.*
+*An early lever illustration. Source: Pearl (2009), Causality, Epilogue, printed p. 403.* (figure not shown)
 
 ### Slide 7 (printed p. 404, PDF p. 4)
-*[Figure omitted from the reader edition; see the original source.]* Slide 7
-*A system of pulleys and wheels. Source: Pearl (2009), Causality, Epilogue, printed p. 404.*
-The export shows the mechanism and label. See the PDF for the text alongside the mechanism.
+*A system of pulleys and wheels. Source: Pearl (2009), Causality, Epilogue, printed p. 404.* (figure not shown)
 
 ### Slide 8 (printed p. 404, PDF p. 4)
-*[Figure omitted from the reader edition; see the original source.]* Slide 8
-*An engraving showing a mechanical arrangement. Source: Pearl (2009), Causality, Epilogue, printed p. 404.*
+*An engraving showing a mechanical arrangement. Source: Pearl (2009), Causality, Epilogue, printed p. 404.* (figure not shown)
 
 ### Slide 9 (printed p. 405, PDF p. 5)
-*[Figure omitted from the reader edition; see the original source.]* Slide 9
-*The title page of Recorde's book. Source: Pearl (2009), Causality, Epilogue, printed p. 405.*
+*The title page of Recorde's book. Source: Pearl (2009), Causality, Epilogue, printed p. 405.* (figure not shown)
 
 ### Slide 10 (printed p. 405, PDF p. 5)
-*[Figure omitted from the reader edition; see the original source.]* Slide 10
-*Portrait of Galileo. Source: Pearl (2009), Causality, Epilogue, printed p. 405.*
+*Portrait of Galileo. Source: Pearl (2009), Causality, Epilogue, printed p. 405.* (figure not shown)
 
 ### Slide 11 (printed p. 406, PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Slide 11
-*Galileo before the Inquisition. Source: Pearl (2009), Causality, Epilogue, printed p. 406.*
+*Galileo before the Inquisition. Source: Pearl (2009), Causality, Epilogue, printed p. 406.* (figure not shown)
 
 ### Slide 12 (printed p. 406, PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Slide 12, export 1
-*[Figure omitted from the reader edition; see the original source.]* Slide 12, export 2
-*Title page of Galileo's Discourses. Source: Pearl (2009), Causality, Epilogue, printed p. 406.*
-The exports show the device from the title page and its slide number. See the PDF for the full title page.
+*Title page of Galileo's Discourses. Source: Pearl (2009), Causality, Epilogue, printed p. 406.* (figure not shown)
 
 ### Slide 13 (printed p. 407, PDF p. 7)
-*[Figure omitted from the reader edition; see the original source.]* Slide 13
-*A slide illustrating Galileo's use of algebra. Source: Pearl (2009), Causality, Epilogue, printed p. 407.*
+*A slide illustrating Galileo's use of algebra. Source: Pearl (2009), Causality, Epilogue, printed p. 407.* (figure not shown)
 
 ### Slide 14 (printed p. 407, PDF p. 7)
-*[Figure omitted from the reader edition; see the original source.]* Slide 14
-*A drawing with a proposed mechanical arrangement. Source: Pearl (2009), Causality, Epilogue, printed p. 407.*
+*A drawing with a proposed mechanical arrangement. Source: Pearl (2009), Causality, Epilogue, printed p. 407.* (figure not shown)
 
 ### Slide 15 (printed p. 408, PDF p. 8)
-*[Figure omitted from the reader edition; see the original source.]* Slide 15
-*A geometric illustration of a physical process. Source: Pearl (2009), Causality, Epilogue, printed p. 408.*
+*A geometric illustration of a physical process. Source: Pearl (2009), Causality, Epilogue, printed p. 408.* (figure not shown)
 
 ### Slide 16 (printed p. 408, PDF p. 8)
-*[Figure omitted from the reader edition; see the original source.]* Slide 16
-*Portrait of David Hume. Source: Pearl (2009), Causality, Epilogue, printed p. 408.*
+*Portrait of David Hume. Source: Pearl (2009), Causality, Epilogue, printed p. 408.* (figure not shown)
 
 ### Slide 17 (printed p. 409, PDF p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Slide 17
-*Title page of Hume's Treatise. Source: Pearl (2009), Causality, Epilogue, printed p. 409.*
+*Title page of Hume's Treatise. Source: Pearl (2009), Causality, Epilogue, printed p. 409.* (figure not shown)
 
 ### Slide 18 (printed p. 409, PDF p. 9)
-*[Figure omitted from the reader edition; see the original source.]* Slide 18
-*Hume's text on the regular conjunction of flame and heat. Source: Pearl (2009), Causality, Epilogue, printed p. 409.*
+*Hume's text on the regular conjunction of flame and heat. Source: Pearl (2009), Causality, Epilogue, printed p. 409.* (figure not shown)
 
 ### Slide 19 (printed p. 410, PDF p. 10)
-*[Figure omitted from the reader edition; see the original source.]* Slide 19
-*Russell and Suppes on the place of causality in physics. Source: Pearl (2009), Causality, Epilogue, printed p. 410.*
+*Russell and Suppes on the place of causality in physics. Source: Pearl (2009), Causality, Epilogue, printed p. 410.* (figure not shown)
 
 ### Slide 20 (printed p. 410, PDF p. 10)
-*[Figure omitted from the reader edition; see the original source.]* Slide 20
-*Portrait of Francis Galton. Source: Pearl (2009), Causality, Epilogue, printed p. 410.*
+*Portrait of Francis Galton. Source: Pearl (2009), Causality, Epilogue, printed p. 410.* (figure not shown)
 
 ### Slide 21 (printed p. 411, PDF p. 11)
-*[Figure omitted from the reader edition; see the original source.]* Slide 21
-*An image from Galton's work on correlation. Source: Pearl (2009), Causality, Epilogue, printed p. 411.*
+*An image from Galton's work on correlation. Source: Pearl (2009), Causality, Epilogue, printed p. 411.* (figure not shown)
 
 ### Slide 22 (printed p. 411, PDF p. 11)
-*[Figure omitted from the reader edition; see the original source.]* Slide 22
-*Portrait of Karl Pearson. Source: Pearl (2009), Causality, Epilogue, printed p. 411.*
+*Portrait of Karl Pearson. Source: Pearl (2009), Causality, Epilogue, printed p. 411.* (figure not shown)
 
 ### Slide 23 (printed p. 412, PDF p. 12)
-*[Figure omitted from the reader edition; see the original source.]* Slide 23
-*Portrait of Ronald Fisher. Source: Pearl (2009), Causality, Epilogue, printed p. 412.*
+*Portrait of Karl Pearson. Source: Pearl (2009), Causality, Epilogue, printed p. 412.* (figure not shown)
 
 ### Slide 24 (printed p. 412, PDF p. 12)
-*[Figure omitted from the reader edition; see the original source.]* Slide 24, export 1
-*[Figure omitted from the reader edition; see the original source.]* Slide 24, export 2
-*Pearson's symbolic contingency table reproduced on a lecture slide. Source: Pearl (2009), Causality, Epilogue, printed p. 412.*
-The exports show the slide number and table. See the PDF for the original heading and surrounding text.
+*Pearson's symbolic contingency table reproduced on a lecture slide. Source: Pearl (2009), Causality, Epilogue, printed p. 412.* (figure not shown)
 
 ### Slide 25 (printed p. 413, PDF p. 13)
-*[Figure omitted from the reader edition; see the original source.]* Slide 25
-*Photograph accompanying the discussion of statistical views on causation. Source: Pearl (2009), Causality, Epilogue, printed p. 413.*
+*Photograph accompanying the discussion of statistical views on causation. Source: Pearl (2009), Causality, Epilogue, printed p. 413.* (figure not shown)
 
 ### Slide 26 (printed p. 413, PDF p. 13)
-*[Figure omitted from the reader edition; see the original source.]* Slide 26
-*A robot exploring its surroundings. Source: Pearl (2009), Causality, Epilogue, printed p. 413.*
+*A robot exploring its surroundings. Source: Pearl (2009), Causality, Epilogue, printed p. 413.* (figure not shown)
 
 ### Slide 27 (printed p. 414, PDF p. 14)
-*[Figure omitted from the reader edition; see the original source.]* Slide 27
-*A robot interacting with a person. Source: Pearl (2009), Causality, Epilogue, printed p. 414.*
+*A robot interacting with a person. Source: Pearl (2009), Causality, Epilogue, printed p. 414.* (figure not shown)
 
 ### Slide 28 (printed p. 414, PDF p. 14)
-*An example of a faulty inference from a rule about wet grass. Source: Pearl (2009), Causality, Epilogue, printed p. 414.*
-See the publisher PDF for this slide.
+*An example of a faulty inference from a rule about wet grass. Source: Pearl (2009), Causality, Epilogue, printed p. 414.* (figure not shown)
 
 ### Slide 29 (printed p. 415, PDF p. 15)
-*[Figure omitted from the reader edition; see the original source.]* Slide 29
-*A logic circuit with separately manipulable components. Source: Pearl (2009), Causality, Epilogue, printed p. 415.*
+*A logic circuit with separately manipulable components. Source: Pearl (2009), Causality, Epilogue, printed p. 415.* (figure not shown)
 
 ### Slide 30 (printed p. 415, PDF p. 15)
-*[Figure omitted from the reader edition; see the original source.]* Slide 30
-*Wright's path diagram for guinea-pig coat patterns. Source: Pearl (2009), Causality, Epilogue, printed p. 415.*
+*Wright's path diagram for guinea-pig coat patterns. Source: Pearl (2009), Causality, Epilogue, printed p. 415.* (figure not shown)
 
 ### Slide 31 (printed p. 416, PDF p. 16)
-*[Figure omitted from the reader edition; see the original source.]* Slide 31
-*Illustration introducing understanding under hypothetical changes. Source: Pearl (2009), Causality, Epilogue, printed p. 416.*
+*Illustration introducing understanding under hypothetical changes. Source: Pearl (2009), Causality, Epilogue, printed p. 416.* (figure not shown)
 
 ### Slide 32 (printed p. 416, PDF p. 16)
-*[Figure omitted from the reader edition; see the original source.]* Slide 32
-*Algebraically equivalent equations with two distinct circuit diagrams. Source: Pearl (2009), Causality, Epilogue, printed p. 416.*
+*Algebraically equivalent equations with two distinct circuit diagrams. Source: Pearl (2009), Causality, Epilogue, printed p. 416.* (figure not shown)
 
 ### Slide 33 (printed p. 417, PDF p. 17)
-*[Figure omitted from the reader edition; see the original source.]* Slide 33
-*The results of setting the middle variable to zero in each circuit. Source: Pearl (2009), Causality, Epilogue, printed p. 417.*
+*The results of setting the middle variable to zero in each circuit. Source: Pearl (2009), Causality, Epilogue, printed p. 417.* (figure not shown)
 
 ### Slide 34 (printed p. 417, PDF p. 17)
-*[Figure omitted from the reader edition; see the original source.]* Slide 34
-*Treatment and recovery graphs with natural and randomized assignment. Source: Pearl (2009), Causality, Epilogue, printed p. 417.*
+*Treatment and recovery graphs with natural and randomized assignment. Source: Pearl (2009), Causality, Epilogue, printed p. 417.* (figure not shown)
 
 ### Slide 35 (printed p. 418, PDF p. 18)
-*[Figure omitted from the reader edition; see the original source.]* Slide 35
-*The taxation graph in the historical data and under a policy change. Source: Pearl (2009), Causality, Epilogue, printed p. 418.*
+*The taxation graph in the historical data and under a policy change. Source: Pearl (2009), Causality, Epilogue, printed p. 418.* (figure not shown)
 
 ### Slide 36 (printed p. 418, PDF p. 18)
-*[Figure omitted from the reader edition; see the original source.]* Slide 36
-*Descartes' drawing used to motivate the model-boundary example. Source: Pearl (2009), Causality, Epilogue, printed p. 418.*
+*Descartes' drawing used to motivate the model-boundary example. Source: Pearl (2009), Causality, Epilogue, printed p. 418.* (figure not shown)
 
 ### Slide 37 (printed p. 419, PDF p. 19)
-*[Figure omitted from the reader edition; see the original source.]* Slide 37
-*A boundary that places the external object outside the system. Source: Pearl (2009), Causality, Epilogue, printed p. 419.*
+*A boundary that places the external object outside the system. Source: Pearl (2009), Causality, Epilogue, printed p. 419.* (figure not shown)
 
 ### Slide 38 (printed p. 419, PDF p. 19)
-*[Figure omitted from the reader edition; see the original source.]* Slide 38
-*A different boundary used to illustrate a different causal direction. Source: Pearl (2009), Causality, Epilogue, printed p. 419.*
+*A different boundary used to illustrate a different causal direction. Source: Pearl (2009), Causality, Epilogue, printed p. 419.* (figure not shown)
 
 ### Slide 39 (printed p. 420, PDF p. 20)
-*The lecture's summary of ingredients of a causal model. Source: Pearl (2009), Causality, Epilogue, printed p. 420.*
-See the publisher PDF for this slide.
+*The lecture's summary of ingredients of a causal model. Source: Pearl (2009), Causality, Epilogue, printed p. 420.* (figure not shown)
 
 ### Slide 40 (printed p. 420, PDF p. 20)
-*[Figure omitted from the reader edition; see the original source.]* Slide 40
-*Illustration accompanying the discussion of observation. Source: Pearl (2009), Causality, Epilogue, printed p. 420.*
+*Illustration accompanying the discussion of observation. Source: Pearl (2009), Causality, Epilogue, printed p. 420.* (figure not shown)
 
 ### Slide 41 (printed p. 421, PDF p. 21)
-*[Figure omitted from the reader edition; see the original source.]* Slide 41
-*Illustration accompanying the discussion of intervention. Source: Pearl (2009), Causality, Epilogue, printed p. 421.*
+*Illustration accompanying the discussion of intervention. Source: Pearl (2009), Causality, Epilogue, printed p. 421.* (figure not shown)
 
 ### Slide 42 (printed p. 421, PDF p. 21)
-*[Figure omitted from the reader edition; see the original source.]* Slide 42
-*A laboratory illustrating observation and intervention together. Source: Pearl (2009), Causality, Epilogue, printed p. 421.*
+*A laboratory illustrating observation and intervention together. Source: Pearl (2009), Causality, Epilogue, printed p. 421.* (figure not shown)
 
 ### Slide 43 (printed p. 422, PDF p. 22)
-*[Figure omitted from the reader edition; see the original source.]* Slide 43
-*Seeing wet grass and making it wet pose different probability queries. Source: Pearl (2009), Causality, Epilogue, printed p. 422.*
+*Seeing wet grass and making it wet pose different probability queries. Source: Pearl (2009), Causality, Epilogue, printed p. 422.* (figure not shown)
 
 ### Slide 44 (printed p. 422, PDF p. 22)
-*[Figure omitted from the reader edition; see the original source.]* Slide 44
-*The multiplication analogy for defining the new operator and its rules. Source: Pearl (2009), Causality, Epilogue, printed p. 422.*
+*The multiplication analogy for defining the new operator and its rules. Source: Pearl (2009), Causality, Epilogue, printed p. 422.* (figure not shown)
 
 ### Slide 45 (printed p. 423, PDF p. 23)
-*[Figure omitted from the reader edition; see the original source.]* Slide 45
-*The three transformations of the causal calculus and their graphical conditions. Source: Pearl (2009), Causality, Epilogue, printed p. 423.*
+*The three transformations of the causal calculus and their graphical conditions. Source: Pearl (2009), Causality, Epilogue, printed p. 423.* (figure not shown)
 
 ### Slide 46 (printed p. 423, PDF p. 23)
-*[Figure omitted from the reader edition; see the original source.]* Slide 46
-*Four graphs for the smoking–cancer example, including the model with measured tar. Source: Pearl (2009), Causality, Epilogue, printed p. 423.*
+*Four graphs for the smoking–cancer example, including the model with measured tar. Source: Pearl (2009), Causality, Epilogue, printed p. 423.* (figure not shown)
 
 ### Slide 47 (printed p. 424, PDF p. 24)
-*[Figure omitted from the reader edition; see the original source.]* Slide 47
-*The front-door derivation for the refined graph. Source: Pearl (2009), Causality, Epilogue, printed p. 424.*
+*The front-door derivation for the refined graph. Source: Pearl (2009), Causality, Epilogue, printed p. 424.* (figure not shown)
 
 ### Slide 48 (printed p. 424, PDF p. 24)
-*The reversal motivating the covariate-selection problem. Source: Pearl (2009), Causality, Epilogue, printed p. 424.*
-See the publisher PDF for this slide.
+*The reversal motivating the covariate-selection problem. Source: Pearl (2009), Causality, Epilogue, printed p. 424.* (figure not shown)
 
 ### Slide 49 (printed p. 424, PDF p. 24)
-*[Figure omitted from the reader edition; see the original source.]* Slide 49
-*The fish-net analogy for the Berkeley example. Source: Pearl (2009), Causality, Epilogue, printed p. 424.*
+*The fish-net analogy for the Berkeley example. Source: Pearl (2009), Causality, Epilogue, printed p. 424.* (figure not shown)
 
 ### Slide 50 (printed p. 425, PDF p. 25)
-*[Figure omitted from the reader edition; see the original source.]* Slide 50
-*A causal graph and the task of choosing measurements. Source: Pearl (2009), Causality, Epilogue, printed p. 425.*
+*A causal graph and the task of choosing measurements. Source: Pearl (2009), Causality, Epilogue, printed p. 425.* (figure not shown)
 
 ### Slide 51 (printed p. 425, PDF p. 25)
-*[Figure omitted from the reader edition; see the original source.]* Slide 51
-*Step 1 checks the candidate variables' descendant status. Source: Pearl (2009), Causality, Epilogue, printed p. 425.*
+*Step 1 checks the candidate variables' descendant status. Source: Pearl (2009), Causality, Epilogue, printed p. 425.* (figure not shown)
 
 ### Slide 52 (printed p. 425, PDF p. 25)
-*[Figure omitted from the reader edition; see the original source.]* Slide 52
-*Step 2 removes non-ancestors of the query and candidate variables. Source: Pearl (2009), Causality, Epilogue, printed p. 425.*
+*Step 2 removes non-ancestors of the query and candidate variables. Source: Pearl (2009), Causality, Epilogue, printed p. 425.* (figure not shown)
 
 ### Slide 53 (printed p. 426, PDF p. 26)
-*[Figure omitted from the reader edition; see the original source.]* Slide 53
-*Step 3 removes arrows out of the exposure. Source: Pearl (2009), Causality, Epilogue, printed p. 426.*
+*Step 3 removes arrows out of the exposure. Source: Pearl (2009), Causality, Epilogue, printed p. 426.* (figure not shown)
 
 ### Slide 54 (printed p. 426, PDF p. 26)
-*[Figure omitted from the reader edition; see the original source.]* Slide 54
-*Step 4 joins parents that share a child. Source: Pearl (2009), Causality, Epilogue, printed p. 426.*
+*Step 4 joins parents that share a child. Source: Pearl (2009), Causality, Epilogue, printed p. 426.* (figure not shown)
 
 ### Slide 55 (printed p. 426, PDF p. 26)
-*[Figure omitted from the reader edition; see the original source.]* Slide 55
-*Step 5 replaces directed edges with undirected edges. Source: Pearl (2009), Causality, Epilogue, printed p. 426.*
+*Step 5 replaces directed edges with undirected edges. Source: Pearl (2009), Causality, Epilogue, printed p. 426.* (figure not shown)
 
 ### Slide 56 (printed p. 427, PDF p. 27)
-*[Figure omitted from the reader edition; see the original source.]* Slide 56
-*Step 6 removes the candidates and checks whether exposure and outcome disconnect. Source: Pearl (2009), Causality, Epilogue, printed p. 427.*
+*Step 6 removes the candidates and checks whether exposure and outcome disconnect. Source: Pearl (2009), Causality, Epilogue, printed p. 427.* (figure not shown)
 
 ### Slide 57 (printed p. 427, PDF p. 27)
-*[Figure omitted from the reader edition; see the original source.]* Slide 57, export 1
-*[Figure omitted from the reader edition; see the original source.]* Slide 57, export 2
 *A child using an abacus. Source: Pearl (2009), Causality, Epilogue, printed p. 427.*
-The photograph and slide number are in separate exports. The PDF also shows the caption.
+The photograph and slide number are in separate exports. The PDF also shows the caption. (figure not shown)
 
 ### Slide 58 (printed p. 428, PDF p. 28)
-*[Figure omitted from the reader edition; see the original source.]* Slide 58
-*Closing illustration accompanying the discussion of the power of symbols. Source: Pearl (2009), Causality, Epilogue, printed p. 428.*
+*Closing illustration accompanying the discussion of the power of symbols. Source: Pearl (2009), Causality, Epilogue, printed p. 428.* (figure not shown)
 
 ## Limitations
 
@@ -326,11 +264,21 @@ The photograph and slide number are in separate exports. The PDF also shows the 
 
 > "intervention amounts to a surgery on equations (guided by a diagram)" (p. 417)
 
-## Personal Notes
-
 ## Open Questions
 
 - For a substantive application of the tar example, what additional mechanisms or measurement errors would change the identification result?
 - Which parts of a policy model can be defended as invariant when changing how the policy variable is set?
 
+## Personal Notes
 
+
+<!--
+- Q1 yes. The lecture account, graph operations, and examples have printed page and slide locators. Bibliographic context is attributed to its source.
+- Q2 yes. Historical interpretations are attributed to Pearl, with the date discrepancy and the Berkeley publication and observation years distinguished.
+- Q3 yes. Used conditioning, intervention, d-separation, backdoor, identification, and covariate adjustment within the dictionary's scope.
+- Q4 yes. Distinguished observation from intervention, algebraic constraints from autonomous mechanisms, and identification from checking a causal model.
+- Q5 yes. Circuit inputs and outcomes and the front-door formula were checked against the slide images.
+- Q6 yes. The front-door and adjustment results are conditioned on the declared graph, and the lecture's explicit assumption about mediation by tar is preserved.
+- Q7 yes. Reversal is described as a statistical result, while the causal statements concern interventions in the stated graphs.
+- Q8 yes. The live index showed draft entries and no canonical rows for the conflict check. Related pages are linked for navigation.
+-->

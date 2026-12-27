@@ -69,13 +69,13 @@ Companion vault pages already present:
 - [src-li-2024-sta640-ch06-1-instrumental-variables](src-li-2024-sta640-ch06-1-instrumental-variables.md) — the noncompliance / CACE / LATE framework the flu encouragement design instantiates (encouragement as the instrument).
 - [src-li-2024-sta640-ch10-bayesian-causal](src-li-2024-sta640-ch10-bayesian-causal.md) (uses) — the Bayesian mixture-model / posterior-predictive-imputation machinery (Imbens and Rubin) that `PStrata` implements.
 
-Forward-references in prose (target pages not yet ingested):
+Forward-references in prose:
 
 - The truncation-by-death and survival principal-stratification settings connect to the causal-survival lab (Lab 5) and Chapter 11's dependent-censoring discussion.
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 - **ITT vs per-protocol** — the encouragement design's ITT (effect of the *reminder*) differs from the complier-specific **CACE** (effect of *vaccination* among compliers); `PStrata` targets the latter via the latent strata, not a naive per-protocol comparison.
 - **Identifiability vs identifying assumption** — the strata are latent (not point-identified without assumptions); **monotonicity** and **exclusion restriction** (the `*`/omitted-stratum encoding) are the *identifying assumptions* that make the CACE estimable.
@@ -89,12 +89,13 @@ Deck-internal distinctions worth flagging:
 
 > "Principal Stratification Analysis with the PStrata package" (lab title; authors Fan Li and Bo Liu, 2023-12-01)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Lab artifact (HTML; internal title "Lab 6").** This is an R-Markdown computing lab rendered to HTML (`lab-4-principal-stratification.html`); `source_pdf` points to the `.html` file and `deck_pages` is omitted. Its **internal title is "Lab 6"** (course-internal numbering), but it is the **fourth** lab in this batch's `labs/` folder — `deck_chapter: "lab-4"` follows the batch/file order, with the "Lab 6" title recorded here.
 - **Estimand field set to `LATE`.** The lab's identified estimand is the **complier average causal effect (CACE = LATE)** — the complier-stratum principal causal effect; the never-taker / always-taker PCEs are zero by the exclusion restriction, and the general object is the **PCE** (not a schema enum value), so `estimand: LATE` is used (matching Chapter 6.2). `paradigm: Rubin` (potential outcomes, principal strata, Bayesian mixture).
 - **Dataset / package citations.** The lab states the flu data (`flu-clean.txt`) was "originally studied by Mcdonald, Hui, and Tierney (1992) and subsequently reanalyzed by Hirano et al. (2000)" — both attributions are kept above (an earlier draft dropped the 1992 original-study citation and expanded "Hirano et al." to the four-author "Hirano, Imbens, Rubin and Zhou" form, which is externally correct but beyond the lab's "et al." wording). The lab prints "**Mcdonald**"; the conventional spelling **McDonald** is used in prose above. The companion file is referenced but **not downloaded** here. The **`PStrata`** package is by **Fan Li and Bo Liu** (per the lab header); the full citation form **Liu and Li (2023), arXiv:2304.02740, CRAN** is external enrichment (the lab itself just uses the package), the same software introduced in Chapter 6.2.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
+

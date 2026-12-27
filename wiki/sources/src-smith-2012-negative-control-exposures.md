@@ -11,7 +11,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-06-16
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - smith2012negativecontrolexposures
@@ -26,7 +26,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0b013e318245912c](https://doi.org/10.1097/EDE.0b013e318245912c)
 
@@ -59,13 +59,21 @@ Davey Smith concludes that the use of negative controls could be usefully expand
 
 ## Figures
 
-Bar charts (illustrative; figure-as-image fidelity owned by the visual confirming audit). Recorded by caption (Convention 11).
+Bar charts (illustrative).
 
 ### Figure 1 (p.350) — maternal vs paternal smoking on offspring birthweight
+![Figure 1](../source-figures/smith-2012-negative-control-exposures/curated/fig-01-page-1.png)
+
 *Effect of maternal and paternal smoking on offspring birthweight (difference in birthweight between offspring of smokers and nonsmokers in grams).* Bars shown unadjusted and with mutual adjustment, for mothers and fathers. Source: Davey Smith (2012), p.350.
 
+*Figure from Smith (2012), [original source](https://doi.org/10.1097/EDE.0b013e318245912c). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (p.350) — maternal vs paternal smoking on offspring BMI
+![Figure 2](../source-figures/smith-2012-negative-control-exposures/curated/fig-02-page-1.png)
+
 *Effect of maternal and paternal smoking during pregnancy on offspring body mass index (difference in body mass index between offspring of smokers and nonsmokers in kg/m²).* Bars shown unadjusted and with mutual adjustment, for mothers and fathers. Source: Davey Smith (2012), p.350.
+
+*Figure from Smith (2012), [original source](https://doi.org/10.1097/EDE.0b013e318245912c). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -80,7 +88,7 @@ Bar charts (illustrative; figure-as-image fidelity owned by the visual confirmin
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **Negative control exposure vs negative control outcome** — Davey Smith's paternal-smoking example is specifically a negative control **exposure** (the *exposure* is swapped for one that should not act through the hypothesised intrauterine mechanism), the type Lipsitch et al. said lacked a worked example — distinct from a negative control *outcome* (where the *outcome* is swapped). The paternal exposure shares the maternal exposure's confounding structure but is not expected to have the intrauterine effect.
 - **Confounding (shared familial / genetic) vs a true intrauterine causal effect** — the whole design turns on distinguishing a maternal-exposure association that is *confounded* (shared environment or transmitted genotype, which would also produce a paternal association) from one that is *causal and intrauterine* (maternal-specific, surviving mutual adjustment). Concordant paternal and maternal associations indicate the former; a maternal-specific association indicates the latter.
@@ -91,13 +99,13 @@ Related distinctions:
 
 > "As Lipsitch and colleagues argue, the use of negative controls could be usefully expanded in epidemiology. If associations are found with such controls, this does not invalidate the observation under interrogation but does encourage further intense scrutiny of potential biases and confounding that may underlie what is seen."
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The exact figures' numeric values (birthweight differences in grams; BMI differences in kg/m²) are presented only as bar charts; the page records the qualitative pattern the author draws, not bar-by-bar values.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

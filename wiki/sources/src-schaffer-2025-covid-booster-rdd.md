@@ -3,7 +3,7 @@ title: "Effect of the 2022 COVID-19 booster vaccination campaign in people aged 
 type: source
 tags: [regression-discontinuity, IV, vaccination, observational]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [schaffer2025effect2022covid19]
 citation_key: schaffer2025effect2022covid19
@@ -64,7 +64,68 @@ The sharp estimates were similar with other index dates or when excluding people
 
 Main Tables 1–4 are on journal pp. 4–5 and 7. Supplementary Tables 1–2 report exclusions and outcome codes. Supplementary Tables 3–7 contain the sensitivity and fuzzy estimates.
 
+### Figure 1 (p. 3)
+![Figure 1](../source-figures/schaffer-2025-covid-booster-rdd/curated/fig-01-page-3.png)
 
+*Figure 1. Coverage (%) of COVID-19 autumn booster by age.*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 6)
+![Figure 2](../source-figures/schaffer-2025-covid-booster-rdd/curated/fig-02-page-6.png)
+
+*Figure 2. Predicted values (dashed line) and 95 % confidence interval (shaded area) from sharp regression discontinuity analysis of 6-week outcomes by age in 3-month intervals with 26 November as the index date.*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Figure 3 (p. 8)
+![Figure 3](../source-figures/schaffer-2025-covid-booster-rdd/curated/fig-03-page-8.png)
+
+*Figure 3. Estimated difference in 6-week outcome risk per 100,000 among people aged 50 years using different index dates.*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 1 (supplement, PDF p. 5)
+![Supplementary Figure 1](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-01-suppl-page-5.png)
+
+*Supplementary Figure 1. Sex relative frequency distribution by age in 3-month intervals based on age at 3 September 2022*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 2 (supplement, PDF p. 5)
+![Supplementary Figure 2](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-02-suppl-page-5.png)
+
+*Supplementary Figure 2. IMD relative frequency distribution by age in 3-month intervals based on age at 3 September 2022*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 3 (supplement, PDF p. 6)
+![Supplementary Figure 3](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-03-suppl-page-6.png)
+
+*Supplementary Figure 3. Ethnicity relative frequency distribution by age in 3-month intervals based on age at 3 September 2022*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 4 (supplement, PDF p. 7)
+![Supplementary Figure 4](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-04-suppl-page-7.png)
+
+*Supplementary Figure 4. Region relative frequency distribution by age in 3-month intervals based on age at 3 September 2022*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 5 (supplement, PDF p. 8)
+![Supplementary Figure 5](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-05-suppl-page-8.png)
+
+*Supplementary Figure 5. Relative frequency distribution of previous number of COVID-19 vaccine doses by age in 3-month intervals based on age at 3 September 2022*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
+
+### Supplementary Figure 6 (supplement, PDF p. 8)
+![Supplementary Figure 6](../source-figures/schaffer-2025-covid-booster-rdd/curated/suppl-fig-06-suppl-page-8.png)
+
+*Supplementary Figure 6. Coverage of 2022/23 influenza vaccination by 26 November 2023 by age in 3-month intervals*
+
+*Figure from Schaffer et al. (2025), [original source](https://doi.org/10.1016/j.vaccine.2025.127257). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -86,11 +147,21 @@ The study had few severe COVID-19 events in this relatively low-risk cohort with
 
 > "The monotonicity assumption is untestable, but likely to hold in our study." (p. 3)
 
-## Personal Notes
-
 ## Open Questions
 
 - How much of the local outcome contrast could be attributed separately to the COVID-19 booster and influenza vaccination if their eligibility rules differed and both vaccines were completely captured?
 - How might indirect protection across the age cutoff affect the local eligibility contrast?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. Methods, results, and limitations are tied to the article and appendix.
+Q2 Out-of-source: yes. The possible influenza pathway is phrased conditionally from the study's eligibility and exclusion-restriction discussion.
+Q3 Term-drift: yes. The assignment effect, receipt effect, and compliance type are distinguished.
+Q4 Common confusions: yes. Local fitted jumps are distinguished from grouped risks and imprecise estimates from a precise null.
+Q5 Quantitative fidelity: yes. Printed primary estimates, uptake, and fuzzy results were checked.
+Q6 Negation and qualification fidelity: yes. The scope of the measured covariates and assumptions is explicit.
+Q7 Causal versus associational language: yes. Counterfactual interpretation is conditional on the design assumptions.
+Q8 Cross-page conflict: yes. No substantive conflict surfaced in the relevant threshold and IV references.
+-->

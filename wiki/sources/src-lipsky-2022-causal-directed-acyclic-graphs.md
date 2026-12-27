@@ -12,7 +12,7 @@ tags:
   - bias
   - methods-paper
 created: 2026-06-25
-last_updated: 2026-07-03
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
@@ -26,7 +26,7 @@ study_design: methods-paper
 doi: 10.1001/jama.2022.1816
 paradigm: Pearl
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-03, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jama.2022.1816](https://doi.org/10.1001/jama.2022.1816)
 
@@ -70,6 +70,15 @@ Interpretation: by providing a detailed causal DAG, "Ramirez et al made the assu
 
 (This primer reports no sample sizes, effect sizes, confidence intervals, or p-values of its own — it is conceptual.)
 
+## Figures
+
+### Figure (p. 1083)
+![Figure](../source-figures/lipsky-2022-causal-directed-acyclic-graphs/curated/fig-page-1.png)
+
+*Figure. Example of Directed and Nondirected Paths*
+
+*Figure from Lipsky and Greenland (2022), [original source](https://doi.org/10.1001/jama.2022.1816). © its authors or publisher; not covered by this repository's licence.*
+
 ## Limitations
 The authors' stated limitations of causal DAGs (verbatim or close paraphrase):
 
@@ -98,13 +107,13 @@ The authors' stated limitations of causal DAGs (verbatim or close paraphrase):
 
 > "Causal DAGs do not indicate the magnitude of biases or their interplay with random errors." (p. 1084)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - The primer states DAGs "do not indicate the magnitude of biases or their interplay with random errors" — leaving open how this qualitative tool pairs with *quantitative* bias analysis and random-error assessment (a complementary need the source flags but does not develop).
 - It notes DAGs "can become complex, especially if there are repeated measures" — the time-varying / repeated-measures setting is named as a cumbersome case but not worked through here.
 - The relationship between this graphical (Pearl-paradigm) bias-identification apparatus and the potential-outcomes / exchangeability vocabulary used elsewhere in the vault is a natural cross-paradigm bridge worth a dedicated page.
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>

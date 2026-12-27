@@ -3,7 +3,7 @@ title: "Rethinking medication safety in pregnancy and infancy: how target trial 
 type: source
 tags: [TTE, pharmacoepidemiology, pregnancy, infants, medication-safety, real-world-data]
 created: 2026-11-23
-last_updated: 2026-11-23
+last_updated: 2026-12-27
 status: draft
 sources: [hu2025rethinkingmedicationsafety]
 citation_key: hu2025rethinkingmedicationsafety
@@ -57,7 +57,12 @@ The question, outcome row, and §2.4 refer to obesity, while the causal-contrast
 
 ## Figures
 
+### Figure (p. 3)
+![Figure](../source-figures/hu-2025-tte-medication-safety-pregnancy-infancy/curated/fig-page-3.png)
 
+*Figure. Target trial emulation of medication use and its causal effects on children's outcomes.*
+
+*Figure from Hu et al. (2025), [original source](https://doi.org/10.1016/j.jclinepi.2025.111747). © its authors or publisher; not covered by this repository's licence.*
 
 **Figure (p. 3).** The single unnumbered figure pairs a timeline from preconception to school entry with a causal diagram for maternal and child medication exposure and child health outcomes. The outcome-code inconsistency between the legend and the main text is recorded under Limitations.
 
@@ -85,12 +90,22 @@ The question, outcome row, and §2.4 refer to obesity, while the causal-contrast
 
 > No data was used for the research described in the article. (p. 6, Data availability)
 
-## Personal Notes
-
 ## Open Questions
 
 - For an implementable antidepressant protocol, what eligibility and initiation window would include both strategies, and when would maternal eligibility, strategy assignment, and follow-up be aligned?
 - Which outcome should define the causal contrast and analysis in Table 1? How would the protocol address pregnancy losses before follow-up of children can begin?
 - The authors propose linking records, data harmonization, open science, and broader representation (pp. 5–6, §§3–4). Which linked data would capture treatment histories, confounders, competing events, and child outcomes for a specific emulation?
 
+## Personal Notes
 
+
+<!--
+Q1 Source-grounding: yes. The commentary and two illustrations are anchored to the journal PDF.
+Q2 Out-of-source: yes. Design concerns are phrased as questions or attributed to the published specifications.
+Q3 Term-drift: yes. The text separates hypothetical assignment, observational emulation, and outcome follow-up.
+Q4 Common confusions: yes. The distinctions are mapped to the example protocol and timing at birth.
+Q5 Quantitative fidelity: yes. The eligibility age range and age at follow-up end match Table 1. No numerical effect is attributed to the example.
+Q6 Negation and qualification: yes. The published outcome and coding inconsistencies are preserved, and the absence of data is attributed to the article.
+Q7 Causal and associational language: yes. The example causal question and proposed methods are separated from findings.
+Q8 Cross-page conflict: yes. No contradiction was found in the directly linked entries. The internal source discrepancies are recorded above.
+-->

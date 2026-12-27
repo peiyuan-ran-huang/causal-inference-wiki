@@ -169,24 +169,39 @@ Data from Blackwell (2013): 114 US elections held 2000-2006 (58 US Senate, 56 gu
 The full-PDF Docling extraction crashed with a Windows access violation (0xC0000005, a memory/render OOM on this 52-page preprint), so the five figures were extracted per-page via a pypdf single-page split + per-page Docling run (the documented per-page-OOM workaround). Figure 2 (page 26) was recovered in a follow-up single-page run after the initial page-scan regex missed its caption. Captions are reproduced verbatim from the PDF text layer (to preserve δ/λ glyphs). All five images were visually verified against their captions.
 
 ### Figure 1 (PDF p. 25)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-01-page-25.png)
+
 *Figure 1: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
 
+*Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 2 (PDF p. 26)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-02-page-26.png)
+
 *Figure 2: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000, in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
 
+*Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 3 (PDF p. 28)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3
+![Figure 3](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-03-page-28.png)
+
 *Figure 3: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 1500 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
 
+*Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 4 (PDF p. 29)
-*[Figure omitted from the reader edition; see the original source.]* Figure 4
+![Figure 4](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-04-page-29.png)
+
 *Figure 4: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 3,000 in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ = 0, . . . , 3,000, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
 
+*Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
+
 ### Figure 5 (PDF p. 32)
-*[Figure omitted from the reader edition; see the original source.]* Figure 5
+![Figure 5](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-05-page-32.png)
+
 *Figure 5: Mean computational time in seconds of KOW (solid), CBPS with full covariate matrix (dashed), and CBPS with the low-rank approximation of the full matrix (dotted) over time periods when n = 100, p = 3 and T = 2, . . . , 10 (left panel) and over number of covariates, when n = 100, T = 5 and p = 3, . . . , 8 (right panel). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+
+*Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
@@ -202,14 +217,14 @@ The paper's own stated limitations and caveats (Section 8, p. 42-43, faithful su
 
 - Method root: [ip-weighting](../methods/ip-weighting.md) — KOW is proposed as an alternative to standard IPW for MSMs
 - Identifying assumptions: [conditional-exchangeability](../assumptions/conditional-exchangeability.md), [positivity](../assumptions/positivity.md), [consistency](../assumptions/consistency.md), no-interference
-- Related methods: marginal-structural-models, propensity-score
-- Pitfalls addressed: extreme-weights, treatment-model-misspecification
+- Related methods: [marginal-structural-models](../methods/marginal-structural-models.md), [propensity-score](../methods/propensity-score.md)
+- Pitfalls addressed: extreme-weights, [model-misspecification](../pitfalls/model-misspecification.md)
 - Synthesis: [stable-ip-weight-estimation-2015-2021](../syntheses/stable-ip-weight-estimation-2015-2021.md) (uses) — KOW contributes to the literature on stable IP weight estimation methods
 - Related sources: Robins et al. (2000) foundational MSM paper; Imai and Ratkovic (2015) CBPS for MSMs; Hernán et al. (2000, 2001, 2002) MSM applications in HIV; Cole and Hernán (2008) constructing IPW for MSMs
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — The paper's estimand is the MSM parameter $`\boldsymbol{\beta}`$ defined through $`E[Y(\bar{a})] = g(\bar{a}, \boldsymbol{\beta})`$, which is a population-level causal quantity (the estimand). KOW is the estimator: it produces weights that are plugged into WLS to yield the point estimate $`\hat{\boldsymbol{\beta}}`$. The paper compares estimators (KOW, IPTW, sIPTW, CBPS) targeting the same estimand but differing in how they construct weights.
 - **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** — The paper uses the term "sequential ignorability" (eq. 2, p. 7), citing both Imbens and Rubin (2015) and Hernán and Robins (2010). Sequential ignorability is the time-varying extension of conditional exchangeability: at each time point $`t`$, the potential outcome is independent of treatment assignment given the treatment and confounder history up to $`t`$.
@@ -225,10 +240,6 @@ Related distinctions:
 
 > "In summary, KOW was less affected by the total number of time periods and covariates compared with CBPS with full and low-rank approximation matrix." (p. 31)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 1. How does KOW perform relative to more recent doubly-robust or targeted learning approaches (e.g., TMLE) for MSMs in the longitudinal setting? The paper compares only against IPTW, sIPTW, and CBPS.
@@ -236,6 +247,10 @@ Related distinctions:
 3. What is the finite-sample behavior of KOW when the number of time periods $`T`$ is large relative to $`n`$? The HIV application had $`T = 8`$ with $`n = 344`$, but more extreme ratios were not explored.
 4. The paper requires Gurobi (commercial) and Matlab. Is there an open-source implementation, and how does solver choice affect computational performance?
 5. How does KOW extend to continuous or multi-valued treatments in the time-varying setting, beyond the binary treatment case studied here?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

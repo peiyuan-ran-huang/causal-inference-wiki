@@ -48,12 +48,18 @@ The outcomes of this methodological review are properties of located documents. 
 ## Figures
 
 ### Figure 1 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/gao-2026-effect-modification-ipdma/raw/fig-05-page-5.png)
+
 *Flow Diagram of Study Selection. Source: Gao, Li, Liu, Zhao, Asadollahifar, K. Yang, Shi, Daneshmand, Xu, Yao, F. Yang, Xue, Tian, Zhang, and Guyatt (2026), Effect Modification Analyses in Individual Participant Data Meta-Analyses: A Systematic Review, p. 5.*
 
+*Figure from Gao et al. (2026), [original source](https://doi.org/10.1001/jamanetworkopen.2026.8810). Reproduced under CC BY.*
+
 ### Figure 2 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/gao-2026-effect-modification-ipdma/raw/fig-07-page-7.png)
+
 *Bar Graphs of Planning and Reporting Effect Modification Analyses. Source: Gao, Li, Liu, Zhao, Asadollahifar, K. Yang, Shi, Daneshmand, Xu, Yao, F. Yang, Xue, Tian, Zhang, and Guyatt (2026), Effect Modification Analyses in Individual Participant Data Meta-Analyses: A Systematic Review, p. 7.*
+
+*Figure from Gao et al. (2026), [original source](https://doi.org/10.1001/jamanetworkopen.2026.8810). Reproduced under CC BY.*
 
 The journal PDF contains Tables 1–3 on pp. 6, 8, and 10. Supplement 1 provides eFigures 1–2 and eTables 1–9.
 
@@ -81,12 +87,23 @@ The journal PDF contains Tables 1–3 on pp. 6, 8, and 10. Supplement 1 provides
 
 > "Reviewing the study protocol is necessary for confident judgments regarding prespecification." (p. 2)
 
-## Personal Notes
-
 ## Open Questions
 
 - How often does a pair switch its specific model or analytic level from protocol to report when the modifier and outcome can be matched?
 - How would concordance change with more recent protocols or a larger set of Cochrane pairs?
 - Can a dedicated reporting guideline or protocol template improve the documentation and explanation of changes?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+
+Q1 Source grounding: yes. Main PDF pp. 1–11 and Supplement 1 support the substantive claims and the local comparison of denominators.
+Q2 No out-of-source claims: yes. Connections are topic links and open questions are framed as questions.
+Q3 Term drift: yes. Distinguished reported prespecification, plan matching, interaction testing, and analytic level.
+Q4 Common confusions: yes. Separated report claims from protocol evidence and within-trial from between-trial information.
+Q5 Quantitative fidelity: yes. Checked Table 1, Table 2, Figure 1, the main text, and eTables 4, 6, and 8. Identified unequal denominators and preserved the printed 291 alongside its subgroup counts.
+Q6 Negations and qualifications: yes. Preserved relative-effect scope for binary outcomes, non-comparability, and search and reporting constraints.
+Q7 Causal language: yes. Descriptive review estimates are scoped to documents and the trial effect analyses remain treatment-effect analyses.
+Q8 Absence of cross-page conflict: yes. The index has no canonical rows. Source-internal discrepancies are described separately.
+-->

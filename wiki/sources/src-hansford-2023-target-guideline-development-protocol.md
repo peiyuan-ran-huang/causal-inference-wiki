@@ -3,7 +3,7 @@ title: "Development of the TrAnsparent ReportinG of observational studies Emulat
 type: source
 tags: [target-trial-emulation, TARGET, reporting-guideline, methods-paper]
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-27
 status: draft
 sources: [hansford2023developmenttransparentreporting]
 citation_key: hansford2023developmenttransparentreporting
@@ -48,10 +48,22 @@ The article presents the development protocol and two diagrams (pp. 2–3). The 
 
 ## Figures
 
-
-
 - **Figure 1 (p. 2).** The same seven protocol components link specification to emulation.
 - **Figure 2 (p. 3).** The workflow runs from the systematic review to candidate items and surveys, consensus, piloting, and implementation.
+
+### Figure 1 (p. 2)
+![Figure 1](../source-figures/hansford-2023-target-guideline-development-protocol/curated/fig-01-page-2.png)
+
+*Figure 1. Elements relevant to both the specification and emulation of the target trial described by Hernán and Robins.*
+
+*Figure from Hansford et al. (2023), [original source](https://doi.org/10.1136/bmjopen-2023-074626). Reproduced under CC BY 4.0.*
+
+### Figure 2 (p. 3)
+![Figure 2](../source-figures/hansford-2023-target-guideline-development-protocol/curated/fig-02-page-3.png)
+
+*Figure 2. Workflow for the development of the TARGET guideline. TARGET, TrAnsparent ReportinG of studies Emulating a Target trial.*
+
+*Figure from Hansford et al. (2023), [original source](https://doi.org/10.1136/bmjopen-2023-074626). Reproduced under CC BY 4.0.*
 
 ## Limitations
 
@@ -74,11 +86,21 @@ The article presents the development protocol and two diagrams (pp. 2–3). The 
 
 > We will develop the TARGET guideline in five stages (p. 2)
 
-## Personal Notes
-
 ## Open Questions
 
 - Which candidate items changed between the surveys, the consensus meeting, and piloting?
 - How much does TARGET use improve the reporting of both trial specification and emulation in practice?
 
+## Personal Notes
 
+
+<!--
+1. yes — The protocol supplies the five-stage plan and seven framework elements. The Connections links identify the original framework and later publications.
+2. yes — Planned procedures stay within the protocol. Links to later papers identify their subject without importing their results.
+3. yes — Target trial specification, observational emulation, causal contrast, and reporting keep their distinct meanings.
+4. yes — The draft separates specification from emulation, ratings from voting, and the protocol from the review and final guidance.
+5. yes — Five stages, seven elements, two surveys, 1–9 scale, 2-day meeting, 20–30 pilot participants, registration date, and approval identifier check against the PDF. The 2012–2022 filter is under MEDLINE in Supplemental Material 2.
+6. yes — The draft preserves the explicit-emulation criterion, review exclusions, the condition for an anonymized vote, and the condition for further piloting.
+7. yes — The reporting guideline development protocol supplies no intervention effect estimate. Causal contrasts refer to the emulations.
+8. yes — No cross-page conflict found with the cited framework, the Stage 1 review, or the final TARGET statement.
+-->

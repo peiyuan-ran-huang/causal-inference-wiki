@@ -62,25 +62,22 @@ Chapter 6 of Judea Pearl's *Causality* (2nd ed., 2009) applies Chapter 3's inter
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.008).
+
 ### Figure 6.1 (printed p. 175, PDF p. 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.1
-*Recovery rates under treatment ($`C`$) and control ($`\neg C`$) for males, females, and combined. Source: Judea Pearl (2009), Causality, Chapter 6, p. 175.*
+*Recovery rates under treatment ($`C`$) and control ($`\neg C`$) for males, females, and combined. Source: Judea Pearl (2009), Causality, Chapter 6, p. 175.* (figure not shown)
 
 ### Figure 6.2 (printed p. 178, PDF p. 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.2
-*Three causal models capable of generating the data in Figure 6.1. Model (a) dictates use of the gender-specific tables, whereas (b) and (c) dictate use of the combined table. Source: Judea Pearl (2009), Causality, Chapter 6, p. 178.*
+*Three causal models capable of generating the data in Figure 6.1. Model (a) dictates use of the gender-specific tables, whereas (b) and (c) dictate use of the combined table. Source: Judea Pearl (2009), Causality, Chapter 6, p. 178.* (figure not shown)
 
 ### Figure 6.3 (printed p. 186, PDF p. 14)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.3
-*$`X`$ and $`Y`$ are not confounded, though $`Z`$ is associated with both. Source: Judea Pearl (2009), Causality, Chapter 6, p. 186.*
+*$`X`$ and $`Y`$ are not confounded, though $`Z`$ is associated with both. Source: Judea Pearl (2009), Causality, Chapter 6, p. 186.* (figure not shown)
 
 ### Figure 6.4 (printed p. 188, PDF p. 16)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.4
-*$`Z`$ is associated with both $`X`$ and $`Y`$, yet the effect of $`X`$ on $`Y`$ is not confounded (when $`r=-\alpha\gamma`$). Source: Judea Pearl (2009), Causality, Chapter 6, p. 188.*
+*$`Z`$ is associated with both $`X`$ and $`Y`$, yet the effect of $`X`$ on $`Y`$ is not confounded (when $`r=-\alpha\gamma`$). Source: Judea Pearl (2009), Causality, Chapter 6, p. 188.* (figure not shown)
 
 ### Figure 6.5 (printed p. 195, PDF p. 23)
-*[Figure omitted from the reader edition; see the original source.]* Figure 6.5
-*$`Z`$ may be unassociated with both $`X`$ and $`Y`$ and still be a confounder (i.e., a member of every sufficient set). Source: Judea Pearl (2009), Causality, Chapter 6, p. 195.*
+*$`Z`$ may be unassociated with both $`X`$ and $`Y`$ and still be a confounder (i.e., a member of every sufficient set). Source: Judea Pearl (2009), Causality, Chapter 6, p. 195.* (figure not shown)
 
 The displayed captions were checked against the printed source. Figures 6.1 and 6.4 contain caption transcription errors in the extraction manifest. The manifest and image files preserve the extraction record.
 
@@ -108,11 +105,21 @@ The displayed captions were checked against the printed source. Figures 6.1 and 
 
 > "provided that the action does not change the distribution of the subpopulations." (p. 181, Theorem 6.1.1)
 
-## Personal Notes
-
 ## Open Questions
 
 - Example 6.3.3 verifies cancellation for the linear regression slope and describes it as no-confounding under Eq. (6.10). Which further disturbance assumptions would make that cancellation hold for the full conditional distributions?
 - For Theorem 6.4.4, check the exact scope of the 'may possibly affect' condition against note 20's directed-path wording when using the screen with a partially specified causal model.
 
+## Personal Notes
 
+<!--
+## __ingest_review
+- Q1 yes. Checked the claims against Chapter 6, Definitions 6.2.1–6.2.2 and 6.4.1–6.4.2, Theorems 6.1.1 and 6.4.3–6.4.4, and Corollary 6.5.2.
+- Q2 yes. The numerical and graph examples come from the chapter. The correction to Eq. (6.10) is explicitly attributed to the author's errata.
+- Q3 yes. Preserves the distinction between causal effects and associations, confounding and collider bias, and marginal and conditional quantities.
+- Q4 yes. Distinguishes observation from intervention, collapsibility from confounding, and graphical roles from associational screening.
+- Q5 yes. Checked the six recovery counts, denominators, rates, probability 1/2, and cancellation coefficient against source pages.
+- Q6 yes. Preserves common weights, statistical support, acyclicity, covariate eligibility, the direction of the operational test, note 19's common-ancestor qualification, and the strict-positivity qualification.
+- Q7 yes. Labels Figure 6.1 as observed and conditions causal interpretations on the Figure 6.2 models.
+- Q8 yes. No conflict found in the canonical-status rows in the live index.
+-->

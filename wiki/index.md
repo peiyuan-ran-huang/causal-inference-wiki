@@ -4,18 +4,24 @@
 
 Every content page, grouped by page type, with its status.
 
-## Method pages (6)
+## Method pages (12)
 
 | Page | Title | Status |
 | --- | --- | --- |
 | [clone-censor-weight](methods/clone-censor-weight.md) | Clone-censor-weight | draft |
+| [doubly-robust-estimation](methods/doubly-robust-estimation.md) | Doubly robust estimation | draft |
+| [g-estimation](methods/g-estimation.md) | g-estimation of structural nested models | draft |
+| [g-formula](methods/g-formula.md) | g-formula (standardization and the parametric g-formula) | draft |
 | [g-methods](methods/g-methods.md) | g-methods | cross-verified |
 | [instrumental-variable-estimation](methods/instrumental-variable-estimation.md) | Instrumental variable estimation and Mendelian randomization | cross-verified |
 | [ip-weighting](methods/ip-weighting.md) | IP weighting (inverse probability weighting) | cross-verified |
+| [marginal-structural-models](methods/marginal-structural-models.md) | Marginal structural models | audit-passed |
+| [propensity-score](methods/propensity-score.md) | Propensity score | audit-passed |
 | [sequential-trial-emulation](methods/sequential-trial-emulation.md) | Sequential trial emulation | draft |
 | [target-trial-emulation](methods/target-trial-emulation.md) | Target trial emulation | cross-verified |
+| [tmle](methods/tmle.md) | Targeted maximum likelihood estimation (TMLE) | audit-passed |
 
-## Concept pages (11)
+## Concept pages (12)
 
 | Page | Title | Status |
 | --- | --- | --- |
@@ -30,6 +36,7 @@ Every content page, grouped by page type, with its status.
 | [selection-bias](concepts/selection-bias.md) | Selection bias | cross-verified |
 | [time-zero](concepts/time-zero.md) | Time zero | cross-verified |
 | [treatment-confounder-feedback](concepts/treatment-confounder-feedback.md) | Treatment-confounder feedback | cross-verified |
+| [triangulation](concepts/triangulation.md) | Triangulation | audit-passed |
 
 ## Assumption pages (3)
 
@@ -39,15 +46,16 @@ Every content page, grouped by page type, with its status.
 | [consistency](assumptions/consistency.md) | Consistency (counterfactual consistency) | cross-verified |
 | [positivity](assumptions/positivity.md) | Positivity (experimental treatment assignment) | cross-verified |
 
-## Estimand pages (3)
+## Estimand pages (4)
 
 | Page | Title | Status |
 | --- | --- | --- |
+| [ate](estimands/ate.md) | Average treatment effect (ATE) | audit-passed |
 | [controlled-direct-effect](estimands/controlled-direct-effect.md) | Controlled direct effect (CDE) | cross-verified |
 | [intention-to-treat](estimands/intention-to-treat.md) | Intention-to-treat effect (ITT) | cross-verified |
 | [per-protocol](estimands/per-protocol.md) | Per-protocol effect | cross-verified |
 
-## Comparison pages (6)
+## Comparison pages (7)
 
 | Page | Title | Status |
 | --- | --- | --- |
@@ -57,25 +65,30 @@ Every content page, grouped by page type, with its status.
 | [ipw-vs-g-formula-vs-g-estimation](comparisons/ipw-vs-g-formula-vs-g-estimation.md) | IPW vs g-formula vs g-estimation | cross-verified |
 | [itt-vs-per-protocol](comparisons/itt-vs-per-protocol.md) | ITT vs per-protocol | cross-verified |
 | [psm-vs-ipw](comparisons/psm-vs-ipw.md) | PSM vs IPW | cross-verified |
+| [sequential-trials-vs-clone-censor-weight](comparisons/sequential-trials-vs-clone-censor-weight.md) | Sequential trials vs clone-censor-weight | cross-verified |
 
-## Pitfall pages (6)
+## Pitfall pages (7)
 
 | Page | Title | Status |
 | --- | --- | --- |
 | [collider-bias](pitfalls/collider-bias.md) | Collider bias (conditioning on a common effect) | cross-verified |
 | [collider-stratification-bias](pitfalls/collider-stratification-bias.md) | Collider-stratification bias | cross-verified |
 | [immortal-time-bias](pitfalls/immortal-time-bias.md) | Immortal time bias | cross-verified |
+| [model-misspecification](pitfalls/model-misspecification.md) | Model misspecification | draft |
 | [overadjustment](pitfalls/overadjustment.md) | Overadjustment | cross-verified |
 | [prevalent-user-bias](pitfalls/prevalent-user-bias.md) | Prevalent-user bias | cross-verified |
 | [vague-intervention](pitfalls/vague-intervention.md) | Vague intervention (ill-defined intervention / multiple versions of treatment) | cross-verified |
 
-## Synthesis pages (4)
+## Synthesis pages (7)
 
 | Page | Title | Status |
 | --- | --- | --- |
+| [tte-rct-benchmarking-and-concordance](syntheses/tte-rct-benchmarking-and-concordance.md) | Benchmarking target trial emulations against randomized trials: concordance and its limits | draft |
+| [catalogue-of-bias-crosswalk](syntheses/catalogue-of-bias-crosswalk.md) | Catalogue of Bias: crosswalk from 83 names to structures | draft |
 | [conditional-exchangeability-cross-paradigm](syntheses/conditional-exchangeability-cross-paradigm.md) | Conditional exchangeability: cross-paradigm overview from Hernán-Robins source pages | archived |
 | [intervention-specification-ambiguity](syntheses/intervention-specification-ambiguity.md) | Intervention specification ambiguity (vague intervention / multiple versions of treatment) | cross-verified |
 | [stable-ip-weight-estimation-2015-2021](syntheses/stable-ip-weight-estimation-2015-2021.md) | Stable IP weight estimation: methodological frontier 2015-2021 | cross-verified |
+| [target-trial-emulation-in-pregnancy](syntheses/target-trial-emulation-in-pregnancy.md) | Target trial emulation in pregnancy and perinatal pharmacoepidemiology | cross-verified |
 | [selection-collider-bias-family](syntheses/selection-collider-bias-family.md) | The selection/collider bias family: one mechanism, many disguises | cross-verified |
 
 ## Entity pages (1)
@@ -84,7 +97,7 @@ Every content page, grouped by page type, with its status.
 | --- | --- | --- |
 | [trial-emulation-r-package](entities/trial-emulation-r-package.md) | TrialEmulation (R package) | cross-verified |
 
-## Source pages (240)
+## Source pages (250)
 
 | Page | Title | Status |
 | --- | --- | --- |
@@ -120,6 +133,16 @@ Every content page, grouped by page type, with its status.
 | [src-cannas-2019-matching-clustered-data-cmatching](sources/src-cannas-2019-matching-clustered-data-cmatching.md) | Matching with clustered data: the CMatching package in R | cross-verified |
 | [src-carnegie-2020-nutritional-psychiatry-mr](sources/src-carnegie-2020-nutritional-psychiatry-mr.md) | Mendelian randomisation for nutritional psychiatry | draft |
 | [src-cashin-2025-target-statement-transparent-reporting-tte](sources/src-cashin-2025-target-statement-transparent-reporting-tte.md) | Transparent Reporting of Observational Studies Emulating a Target Trial—The TARGET Statement | cross-verified |
+| [src-catalogue-of-bias-2026-g01-confounding-and-treatment-choice](sources/src-catalogue-of-bias-2026-g01-confounding-and-treatment-choice.md) | Catalogue of Bias, group 1: confounding and treatment choice | cross-verified |
+| [src-catalogue-of-bias-2026-g02-time-and-comparison-group](sources/src-catalogue-of-bias-2026-g02-time-and-comparison-group.md) | Catalogue of Bias, group 2: time and comparison group | cross-verified |
+| [src-catalogue-of-bias-2026-g03-selection-of-participants](sources/src-catalogue-of-bias-2026-g03-selection-of-participants.md) | Catalogue of Bias, group 3: selection of participants | cross-verified |
+| [src-catalogue-of-bias-2026-g04-conduct-of-trials](sources/src-catalogue-of-bias-2026-g04-conduct-of-trials.md) | Catalogue of Bias, group 4: conduct of trials | cross-verified |
+| [src-catalogue-of-bias-2026-g05-measurement-by-observers-and-instruments](sources/src-catalogue-of-bias-2026-g05-measurement-by-observers-and-instruments.md) | Catalogue of Bias, group 5: measurement by observers and instruments | cross-verified |
+| [src-catalogue-of-bias-2026-g06-participants-reports-and-reactions](sources/src-catalogue-of-bias-2026-g06-participants-reports-and-reactions.md) | Catalogue of Bias, group 6: participants' reports and reactions, and how disease comes to light | cross-verified |
+| [src-catalogue-of-bias-2026-g07-diagnostic-accuracy-studies](sources/src-catalogue-of-bias-2026-g07-diagnostic-accuracy-studies.md) | Catalogue of Bias, group 7: diagnostic accuracy studies | cross-verified |
+| [src-catalogue-of-bias-2026-g08-reporting-and-dissemination](sources/src-catalogue-of-bias-2026-g08-reporting-and-dissemination.md) | Catalogue of Bias, group 8: reporting and dissemination | cross-verified |
+| [src-catalogue-of-bias-2026-g09-judgement-rhetoric-and-influence](sources/src-catalogue-of-bias-2026-g09-judgement-rhetoric-and-influence.md) | Catalogue of Bias, group 9: judgement, rhetoric and influence | cross-verified |
+| [src-catalogue-of-bias-2026-g10-people-and-prestige](sources/src-catalogue-of-bias-2026-g10-people-and-prestige.md) | Catalogue of Bias, group 10: people and prestige | cross-verified |
 | [src-chen-2026-general-parametric-hte](sources/src-chen-2026-general-parametric-hte.md) | Comparing methods to assess treatment effect heterogeneity in general parametric regression models | draft |
 | [src-chiodo-2023-tte-perinatal-pharmacoepidemiology](sources/src-chiodo-2023-tte-perinatal-pharmacoepidemiology.md) | Emulating a Target Trial in Perinatal Pharmacoepidemiology: Challenges and Methodological Approaches | cross-verified |
 | [src-chiu-2020-intergenerational-exposure-interventions](sources/src-chiu-2020-intergenerational-exposure-interventions.md) | Effects of intergenerational exposure interventions on adolescent outcomes: An application of inverse probability weighting to longitudinal pre-birth cohort data | cross-verified |

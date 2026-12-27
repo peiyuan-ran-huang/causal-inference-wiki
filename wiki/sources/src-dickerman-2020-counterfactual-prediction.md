@@ -68,6 +68,7 @@ This is a commentary with no empirical results. The key normative claims are:
 - **Data requirements for factual prediction**: only high-quality data on eligibility criteria, baseline predictors, and outcome(s) over follow-up, and no unverifiable assumptions.
 - **Validation asymmetry**: for factual prediction, data can evaluate prediction accuracy (e.g., training/validation split); for counterfactual prediction, accuracy cannot be evaluated from the data because predictions depend on unverifiable assumptions.
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 The authors do not state explicit limitations (the paper is a 3-page commentary). Implicit limitations include:
 
@@ -98,19 +99,29 @@ The authors do not state explicit limitations (the paper is a 3-page commentary)
 
 > "When doing counterfactual prediction, one cannot use the data to evaluate the accuracy of the predictions, precisely because they depend on unverifiable assumptions." (p. 616)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How does the factual-vs-counterfactual estimand classification relate to the ICH E9(R1) addendum's estimand framework? The authors note the distinction "is not always clear" in the addendum.
 - What are the practical criteria for deciding when treatment-pattern variation is large enough to warrant counterfactual prediction over factual prediction (the "only weakly effective or only a small proportion of individuals is treated" threshold)?
 - How does the "victims of their own success" phenomenon interact with model recalibration approaches -- can recalibration recover factual prediction performance, or does it fundamentally require counterfactual framing?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
 
 - 2026-06-09 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 9 fixes applied: DK-D6-01/02 accent on Hernán (TL;DR + Background); DK-D3-01 restored "(hypothetical)" qualifier; DK-D3-03 restored counterfactual subjunctive "had everyone received"; DK-D3-04 "outcome(s)" + "and no" (Results factual-prediction bullet); DK-D2-01/02 restored omitted opening words in two block quotes; NEW-1 restored "outcome(s) over follow-up, and no" (Identification section); NEW-2 restored "But" in embedded Results quote. 2 cosmetic fixes skipped as no-change-needed (DK-D3-02 item-4 split, DK-D8-01 title case). status unchanged (audit-passed); audited_on/audited_by refreshed.
 - 2026-06-21 — [hardening-sweep] (full-80 batch3, audit-only — status stays ai-verified): clean. 3 blind finders returned 0 candidates; main-agent ch7-lesson spot-check found 0 multi-year citations and no section cross-ref anomaly (3-page commentary). Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch3.md`.
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes — all claims trace to the 3-page commentary text.
+Q2 out-of-source (no LLM filler): no — post-audit correction: "collider-like structure" gloss in ## Connections and Dahabreh & Bibbins-Domingo (2024) connection were out-of-source; both removed.
+Q3 term-drift vs Disambiguation Dictionary: yes — terminology (counterfactual prediction, estimand, sequential exchangeability, g-formula, IPW, target trial) consistent with dictionary entries.
+Q4 common-confusions cited: yes — two Disambiguation Dictionary rows cited (Estimand vs Estimator vs Estimate; Identification vs Estimation), both directly relevant.
+Q5 quantitative fidelity (verbatim numbers): yes — no quantitative results in this commentary; the paper contains no empirical numbers to transcribe. NIH grant numbers (K99 CA248335, R37 AI102634) faithfully omitted as non-analytic.
+Q6 negation/qualification fidelity: yes — key qualifications preserved ("not only", "riskier than", "cannot use the data to evaluate", "only if we are willing to make assumptions whose validity cannot be verified").
+Q7 causal-vs-associational language preserved: yes — the paper's own causal language ("counterfactual prediction", "hypothetical intervention", "causal inference") preserved; associational language ("associated with a lower risk of death", "associated with a higher risk of death") in the heart-failure example preserved without upgrade.
+Q8 cross-page conflict with a canonical page: no — no contradictions with existing canonical pages detected.
+-->
 
 </details>
-

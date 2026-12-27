@@ -52,40 +52,59 @@ The authors give conditional exchangeability, consistency and positivity as iden
 The main PDF contains three numbered figures. This extraction contains Figures 1–2, two publisher front-matter graphics and five small elements from Figure 3. Read the complete three-step workflow on p. 8. The supplement's Figures S1–S3 remain in the separate PDF on pp. 17–19. The main-text Table 2 spans pp. 4–5.
 
 ### Unlabeled figure 0 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* International Epidemiological Association logo
-*International Epidemiological Association logo. Source: publisher front matter of Komura, Bargagli-Stoffi, Arah and Inoue (2026), p. 1.*
+*International Epidemiological Association logo. Source: publisher front matter of Komura, Bargagli-Stoffi, Arah and Inoue (2026), p. 1.* (logo, banner or icon, not shown)
 
 ### Unlabeled figure 1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* ORCID icon
-*ORCID icon. Source: publisher front matter of Komura, Bargagli-Stoffi, Arah and Inoue (2026), p. 1.*
+*ORCID icon. Source: publisher front matter of Komura, Bargagli-Stoffi, Arah and Inoue (2026), p. 1.* (logo, banner or icon, not shown)
 
 ### Figure 1 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 1
+![Figure 1](../source-figures/komura-2026-machine-learning-hte/raw/fig-03-page-6.png)
+
 *Illustration of meta-learner algorithms (also called meta-algorithms). Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Estimating and discovering heterogeneous treatment effects using machine learning in epidemiological studies, p. 6.*
 
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
+
 ### Figure 2 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 2
+![Figure 2](../source-figures/komura-2026-machine-learning-hte/raw/fig-04-page-7.png)
+
 *Illustration of causal tree (A), honesty (B), and cross-fitting (C). Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Estimating and discovering heterogeneous treatment effects using machine learning in epidemiological studies, p. 7.*
 
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
+
 ### Figure 3 (page 8, arrow fragment)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3 arrow
+![Figure 3 arrow](../source-figures/komura-2026-machine-learning-hte/raw/fig-05-page-8.png)
+
 *Workflow arrow [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
+
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
 
 ### Figure 3 (page 8, second arrow fragment)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3 second arrow
+![Figure 3 second arrow](../source-figures/komura-2026-machine-learning-hte/raw/fig-06-page-8.png)
+
 *Workflow arrow [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
 
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
+
 ### Figure 3 (page 8, estimation graphic)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3 estimation graphic
+![Figure 3 estimation graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-07-page-8.png)
+
 *Graphic for step 1, CATE estimation. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
 
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
+
 ### Figure 3 (page 8, calibration graphic)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3 calibration graphic
+![Figure 3 calibration graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-08-page-8.png)
+
 *Graphic for step 2, calibration [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
 
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
+
 ### Figure 3 (page 8, discovery graphic)
-*[Figure omitted from the reader edition; see the original source.]* Figure 3 discovery graphic
+![Figure 3 discovery graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-09-page-8.png)
+
 *Graphic for step 3, discovery of HTE insights [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
+
+*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
 
 ## Limitations
 
@@ -111,11 +130,21 @@ The main PDF contains three numbered figures. This extraction contains Figures 1
 
 — p. 8, Heterogeneity of HTE.
 
-## Personal Notes
-
 ## Open Questions
 
 - What outcome unit was intended for the vertical axis of Supplementary Figure S2, given the score-point annotation and the percentage-point label?
 - How well would the quintile ordering and covariate profiles replicate in another cohort or under a different definition of the index-wave exposure?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+Q1 Source grounding: yes. Main-text and supplement locators accompany definitions, methods, and selected results.
+Q2 Out-of-source material: yes. Interpretations are scoped to the tutorial and its worked example.
+Q3 Term drift: yes. The additive CATE follows the paper's potential-outcome definition.
+Q4 Common confusions: yes. Granular CATE, individual effects, predictive importance and causal interaction are distinguished.
+Q5 Quantitative fidelity: yes. The Q5 annotation and conflicting axis label are both recorded. No scale conversion was inferred.
+Q6 Negation and qualifications: yes. The matching restrictions, estimation conditions and exploratory purpose are preserved.
+Q7 Causal versus associational language: yes. The HRS application is described as exploratory and observational.
+Q8 Cross-page conflict: yes. No canonical-status conflict surfaced in the index check.
+-->

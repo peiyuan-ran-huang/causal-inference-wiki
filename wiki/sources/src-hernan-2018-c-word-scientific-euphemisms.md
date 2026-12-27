@@ -59,6 +59,7 @@ The paper's deliverable is a normative argument, not empirical findings. The key
 - **Confounding is a causal concept**: "Confounding is a causal concept that does not apply to associations. There is no such thing as a 'spurious association' unless we use the term to mean an association that cannot be causally interpreted -- but then the goal of the analysis would be causal, not associational."
 - **Confounder coefficients are not causally interpretable**: "The parameters for the confounders cannot be causally interpreted because we do not adjust for the confounders of the confounders, and the adjustment variables may include mediators of the confounder effects, including the treatment itself" (Ref 18, Westreich & Greenland 2013, the Table 2 fallacy).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 The paper is a commentary and does not present formal limitations. Two implicit limitations can be noted from the text:
 
@@ -68,7 +69,7 @@ The paper is a commentary and does not present formal limitations. Two implicit 
 ## Connections
 - [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) -- Dahabreh & Bibbins-Domingo (2024) propose a 6-question framework for when and how causal language may be used in observational studies, building directly on the argument Hernán makes here.
 - [confounding](../concepts/confounding.md) (depends-on) -- confounding is a central concept; the paper argues it is a causal concept inapplicable to purely associational analyses.
-- target-trial -- the target trial is presented as the operational tool for sharpening causal questions and guiding confounder selection.
+- [target-trial-emulation](../methods/target-trial-emulation.md) -- the target trial is presented as the operational tool for sharpening causal questions and guiding confounder selection.
 - [collider](../concepts/collider.md) -- the paper warns that automatic variable selection lacking causal knowledge may introduce bias (Refs 9-14) and lead to apparent paradoxes (Refs 15-17, including Berkson's fallacy); collider bias is an underlying mechanism discussed in the cited references.
 - table-2-fallacy -- cited (Ref 18, Westreich & Greenland 2013) as an example of misinterpreting confounder coefficients causally.
 - [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) -- foundational text on causal inference in observational studies from the same author.
@@ -88,20 +89,30 @@ The paper is a commentary and does not present formal limitations. Two implicit 
 
 > "If your thinking clearly separates association from causation, make sure your writing does too." (p. 618)
 
-## Personal Notes
-<!-- user reflection zone; AI does not read or write here -->
-
 ## Open Questions
 - How has the editorial landscape changed since 2018? Have major journals (JAMA, BMJ, Lancet) adopted explicit policies permitting causal language in observational studies, or does the proscription persist?
 - What is the relationship between Hernán's argument here and the subsequent Dahabreh & Bibbins-Domingo (2024) JAMA framework -- did the C-Word commentary directly catalyze JAMA's policy shift?
 - The paper cites Rothman (1986) as making a similar argument "more than 30 years ago." What has changed in the methodological toolkit (target trials, DAGs, g-methods) that makes the argument more actionable now than in 1986?
+
+## Personal Notes
+<!-- user reflection zone; AI does not read or write here -->
 
 <details>
 <summary>Maintenance history</summary>
 
 - 2026-06-21 — [hardening-sweep] (full-80 batch4, audit-only — status stays ai-verified; beyond-cosmetic edits → queued for stale-reverify): 2 confirmed page-locator fixes, both PDF-confirmed (printed p.618 = PDF p.3): §Quotes both CONCLUSIONS quotes — "…make 'causal' into a dirty word…" and "If your thinking clearly separates association from causation, make sure your writing does too." — were cited "(p. 619)" but both sit in the CONCLUSIONS section on printed p.618 (p.619 holds only references 10-19). Corrected both to "(p. 618)". Report: `_meta/audit-reports/2026-06-21-hardening-sweep-full80-batch4.md`.
 
-
+<!--
+Tier 1 light review (2026-06-07):
+Q1 source-grounding: yes (post-audit fix) — after removing out-of-source terms "exchangeability" and "instruments" (C1, M1), all remaining claims trace to hernan2018cwordscientificeuphemisms.
+Q2 out-of-source (no LLM filler): yes (post-audit fix) — "exchangeability" (from broader Hernan-Robins framework) and "instruments" (from causal inference curriculum) were removed; remaining content is source-grounded.
+Q3 term-drift vs Disambiguation Dictionary: yes — "confounding," "association," "causal effect," "target trial" used consistently with vault terminology.
+Q4 common-confusions cited: yes — three Disambiguation Dictionary rows cited (Estimand vs Estimator vs Estimate; Identification vs Estimation; Confounding vs Selection bias).
+Q5 quantitative fidelity (verbatim numbers): yes — the only number is the illustrative risk ratio of 0.8 and the hypothetical 20% reduction, both copied verbatim from the paper.
+Q6 negation/qualification fidelity: yes — "cannot definitely prove causation" preserved as the paper's characterization of the truism; "there is no guarantee" preserved verbatim; "may be" qualifications retained.
+Q7 causal-vs-associational language preserved: yes — the paper's own distinction between causal goals and associational methods is the central argument and is preserved without upgrading or downgrading.
+Q8 cross-page conflict with a canonical page: no — no conflict detected with existing canonical pages.
+-->
 - 2026-06-09 — Full re-verification against the raw PDF by Fable 5 multi-agent audit (verify -> adversarial confirm -> fix -> confirming re-audit). 5 fixes applied: (D6-01) corrected Refs 4-6 attribution from "target trial concept" to "infeasibility argument" and added Ref 7 for target trial; (D4-01) restored qualifier "that do not incorporate sufficient subject-matter knowledge" in two locations; (D3-01) corrected Refs 9/15-17 citation grouping to match PDF's two distinct groups; (D3-02) removed out-of-source "collider" attribution, reframed as cited-reference mechanism; (D3-03) distinguished Rothman's and Savitz's specific contributions. 1 structural fix applied: (D9-01) converted non-canonical ## __ingest_review to ## Wiki Log. status unchanged (audit-passed); audited_on/audited_by refreshed.
 
 </details>

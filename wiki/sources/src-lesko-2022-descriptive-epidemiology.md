@@ -70,6 +70,7 @@ Adapted from the 19 items in Table 1 (pp. 2064–2065).
 | 18 | Discuss possible selection and measurement biases, their direction and magnitude, and steps taken to address them. Consider quantitative bias analysis. |
 | 19 | Interpret differences across strata cautiously, keep descriptive interpretations descriptive, and explain how the findings could inform practice. |
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 A convenience sample can differ from its target on unmeasured characteristics. Without a clear sampling frame, authors may not know how many rows are missing from the ideal dataset. Measurement error, competing events, and incomplete observation of person-time require different considerations. The authors recommend leading with unadjusted descriptive results and justifying and interpreting adjustments when they are used (pp. 2065–2069).
@@ -90,11 +91,21 @@ A convenience sample can differ from its target on unmeasured characteristics. W
 
 > "The estimand for descriptive analyses is a function of the outcomes that occurred for everyone in the target population." (p. 2063)
 
-## Personal Notes
-
 ## Open Questions
 
 - What external information on care visits would help assess misclassification of linkage to care in the surveillance example?
 - How sensitive would the point prevalence estimate be to the chosen measurement window and assumptions about people without a viral load measurement?
 
+## Personal Notes
 
+<!--
+## __ingest_review
+Q1 Source-grounding: yes. The publisher PDF and cited pages support the framework, worked example, and checklist.
+Q2 Out-of-source: yes. The manuscript's cited Baltimore results are labelled as prior work. Unresolved choices are phrased as questions.
+Q3 Term-drift: yes. Estimand, estimate, censoring, and competing-event language follow the vault distinctions, with the authors' conditional risk scoped to their example.
+Q4 Common confusions: yes. The draft distinguishes estimand types, target and sampled populations, and measures of occurrence.
+Q5 Quantitative fidelity: yes. Date, eligibility thresholds, Table 1 item numbers, and prior Baltimore results match the source.
+Q6 Negation and qualifications: yes. Sampling and missingness assumptions, the intervention defining conditional risk, and the measurement-window trade-off remain explicit.
+Q7 Causal versus associational language: yes. Actual-outcome summaries, hypothetical risks, and causal contrasts remain distinguished.
+Q8 Absence of cross-page conflict: yes. The index contained no canonical entries.
+-->

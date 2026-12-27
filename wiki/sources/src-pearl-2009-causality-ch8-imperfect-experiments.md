@@ -74,61 +74,45 @@ Tables 8.1 (p. 278) and 8.2 (p. 279), grouped by joint values of assignment, rec
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://doi.org/10.1017/CBO9780511803161.010).
+
 Figure labels and captions were checked against the publisher PDF and are paraphrased here. Docling assigned Table 8.2 to the combined crop of that table and Figure 8.7 by page adjacency. The publisher label identifies the histogram in that crop. Both tables are transcribed in Results.
 
 ### Figure 8.1 (printed p. 262, PDF p. 4)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.1
-
-Causal graph of randomized assignment, received treatment and response under partial compliance. Source: Pearl (2009), p. 262.
+Causal graph of randomized assignment, received treatment and response under partial compliance. Source: Pearl (2009), p. 262. (figure not shown)
 
 ### Figure 8.2 (printed p. 264, PDF p. 6)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.2
-
-Four equivalence classes of the latent factors, one for each binary response mapping. Source: Pearl (2009), p. 264.
+Four equivalence classes of the latent factors, one for each binary response mapping. Source: Pearl (2009), p. 264. (figure not shown)
 
 ### Figure 8.3 (printed p. 266, PDF p. 8)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.3
-
-Equivalent graph using the finite-state response variables. Source: Pearl (2009), p. 266.
+Equivalent graph using the finite-state response variables. Source: Pearl (2009), p. 266. (figure not shown)
 
 ### Figure 8.4 (printed p. 276, PDF p. 18)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.4
-
-Bayesian graph linking the shared class proportions, individual records and population treatment effect. Source: Pearl (2009), p. 276.
+Bayesian graph linking the shared class proportions, individual records and population treatment effect. Source: Pearl (2009), p. 276. (figure not shown)
 
 ### Figure 8.5 (printed p. 277, PDF p. 19)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.5
-
-Induced prior distributions of ACE under the flat and skewed class-weight priors. Source: Pearl (2009), p. 277.
+Induced prior distributions of ACE under the flat and skewed class-weight priors. Source: Pearl (2009), p. 277. (figure not shown)
 
 ### Figure 8.6 (printed p. 278, PDF p. 20)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.6
-
-ACE posteriors for 10, 100, 1,000 and 10,000 subjects under the flat prior (a–d) and skewed prior (e–h). Source: Pearl (2009), p. 278.
+ACE posteriors for 10, 100, 1,000 and 10,000 subjects under the flat prior (a–d) and skewed prior (e–h). Source: Pearl (2009), p. 278. (figure not shown)
 
 ### Figure 8.7 (printed p. 279, PDF p. 21)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.7
-
-Lipid-study posteriors under the flat (a) and skewed (b) priors. This raw crop includes Table 8.2 above the plot. Source: Pearl (2009), p. 279.
+Lipid-study posteriors under the flat (a) and skewed (b) priors. This raw crop includes Table 8.2 above the plot. Source: Pearl (2009), p. 279. (figure not shown)
 
 ### Figure 8.8 (printed p. 279, PDF p. 21)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.8
-
-Vitamin A posteriors under the flat (a) and skewed (b) priors. Source: Pearl (2009), p. 279.
+Vitamin A posteriors under the flat (a) and skewed (b) priors. Source: Pearl (2009), p. 279. (figure not shown)
 
 ### Figure 8.9 (printed p. 280, PDF p. 22)
 
-*[Figure omitted from the reader edition; see the original source.]* Figure 8.9
-
-Prior (a–b) and posterior (c–d) distributions for Joe's counterfactual query. The flat prior is on the left. Source: Pearl (2009), p. 280.
+Prior (a–b) and posterior (c–d) distributions for Joe's counterfactual query. The flat prior is on the left. Source: Pearl (2009), p. 280. (figure not shown)
 
 ## Limitations
 
@@ -155,12 +139,12 @@ Prior (a–b) and posterior (c–d) distributions for Joe's counterfactual query
 
 > "The width of the sharp bounds in (8.14ab) can be substantially narrower, though." — p. 269
 
-## Personal Notes
-
 ## Open Questions
 
 - The author errata entries on pp. 267–272 concern the sign, index, assignment symbol and ACE labels. The p. 271 ratio also uses $`0.610`$ while the displayed uptake cells sum to $`0.612`$. Confirm the intended reporting precision if using the ETT numerically. The Table 8.2 counts give $`0.758`$ when used directly in Eq. (8.20).
 - Check how the denominator discrepancy on p. 280 relates to the implementation behind Figure 8.9. The printed class list, the recomputed large-sample bounds and the ratio implied by those classes agree. The sampler code underlying the figure was not inspected.
+
+## Personal Notes
 
 <details>
 <summary>AI ingest self-check</summary>

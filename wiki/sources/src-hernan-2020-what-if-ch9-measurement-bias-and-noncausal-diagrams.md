@@ -140,81 +140,64 @@ Chapter 9 is methodological / conceptual and reports no empirical effect estimat
 
 ## Figures
 
+> The figures of this book are not shown in this public edition, out of respect for the copyright of its authors and publisher. The captions are kept, and the figures can be seen in [the book itself](https://miguelhernan.org/whatifbook).
+
 ### Figure 9.1 (page 1)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.1
-*Figure 9.1. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.125.*
+*Figure 9.1. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.125.* (figure not shown)
 
 ### Figure 9.2 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.2
-*Figure 9.2. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.126.*
+*Figure 9.2. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.126.* (figure not shown)
 
 ### Figure 9.3 (page 2)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.3
-*Figure 9.3. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.126.*
+*Figure 9.3. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.126.* (figure not shown)
 
 ### Figure 9.4 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.4
-*Figure 9.4. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.*
+*Figure 9.4. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.* (figure not shown)
 
 ### Figure 9.5 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.5
-*Figure 9.5. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.*
+*Figure 9.5. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.* (figure not shown)
 
 ### Figure 9.6 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.6
-*Figure 9.6. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.*
+*Figure 9.6. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.* (figure not shown)
 
 ### Figure 9.7 (page 3)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.7
-*Figure 9.7. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.*
+*Figure 9.7. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.127.* (figure not shown)
 
 ### Figure 9.8 (page 4)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.8
-*Figure 9.8. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.128.*
+*Figure 9.8. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.128.* (figure not shown)
 
 ### Figure 9.9 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.9
-*Figure 9.9. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.129.*
+*Figure 9.9. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.129.* (figure not shown)
 
 ### Figure 9.10 (page 5)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.10
-*Figure 9.10. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.129.*
+*Figure 9.10. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.129.* (figure not shown)
 
 ### Figure 9.11 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.11
-*Figure 9.11. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.130.*
+*Figure 9.11. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.130.* (figure not shown)
 
 ### Figure 9.12 (page 6)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.12
-*Figure 9.12. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.130.*
+*Figure 9.12. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.130.* (figure not shown)
 
 ### Figure 9.13 (page 7)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.13
-*Figure 9.13. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.131.*
+*Figure 9.13. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.131.* (figure not shown)
 
 ### Figure 9.14 (page 8)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.14
-*Figure 9.14. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.132.*
+*Figure 9.14. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.132.* (figure not shown)
 
 ### Figure 9.15 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.15
-*Figure 9.15. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.*
+*Figure 9.15. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.* (figure not shown)
 
 ### Figure 9.16 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.16
-*Figure 9.16. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.*
+*Figure 9.16. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.* (figure not shown)
 
 ### Figure 9.17 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.17
-*Figure 9.17. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.*
+*Figure 9.17. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.* (figure not shown)
 
 ### Figure 9.18 (page 11)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.18
-*Figure 9.18. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.*
+*Figure 9.18. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.135.* (figure not shown)
 
 ### Figure 9.19 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Figure 9.19
-*Figure 9.19. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.136.*
+*Figure 9.19. Source: Hernán & Robins (2020), What If Ch9 Measurement Bias And Noncausal Diagrams, p.136.* (figure not shown)
 
 ## Limitations
 
@@ -248,11 +231,11 @@ Assumptions:
 Methods:
 
 - [ip-weighting](../methods/ip-weighting.md) — §9.3; mismeasured $`L^*`$ defeats IP-weighted backdoor adjustment.
-- standardization-g-formula — §9.3; mismeasured $`L^*`$ defeats standardization; §9.6 identifying formula adjusting for $`L`$.
+- [g-formula](../methods/g-formula.md) — §9.3; mismeasured $`L^*`$ defeats standardization; §9.6 identifying formula adjusting for $`L`$.
 
 Estimands:
 
-- ate — chapter's identification target, $`\Pr[Y^{a=1}=1]`$ vs $`\Pr[Y^{a=0}=1]`$.
+- [ate](../estimands/ate.md) — chapter's identification target, $`\Pr[Y^{a=1}=1]`$ vs $`\Pr[Y^{a=0}=1]`$.
 
 Related source pages:
 
@@ -263,11 +246,11 @@ Related source pages:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md §Disambiguation Dictionary (canonical paired-concept reference) and Tier 1 Q4 requirement:
 
-- **d-separation vs statistical independence** — §9.2 reads the *independence* of measurement errors $`U_A`$ and $`U_Y`$ directly off the graph by d-separation ("the path between them is blocked by colliders, either $`A^*`$ or $`Y^*`$"); the resulting statistical independence of the errors follows under faithfulness. A purely topological criterion delivers a substantive claim about the joint error distribution.
-- **Confounding vs selection bias** — §9.2's opening contrasts all three structural biases: confounding = common causes; selection bias = conditioning on common effects; **measurement bias = a separate phenomenon with no single structure**. The chapter's added wrinkle is that a *mismeasured collider* (Figure 9.10) converts a measurement issue into selection bias, and a *mismeasured confounder* (Figures 9.8–9.9) is re-describable as unmeasured confounding — the three biases are distinct but can shade into one another through mismeasurement.
-- **Effect modification vs interaction** — §9.3's **apparent effect modification**: differential mismeasurement of the confounder $`L`$ (true and measured coincide in $`L^*=1`$ but not $`L^*=0`$) makes $`L^*`$ look like an effect modifier under the sharp null, "even though no effect modification by the true confounder $`L`$ exists." A spurious effect-modification finding produced by a measurement artifact, not a real modifier.
+- **d-separation vs statistical independence** ([Disambiguation row 9](../../_meta/constitution/disambiguation-dictionary.md#row-9)) — §9.2 reads the *independence* of measurement errors $`U_A`$ and $`U_Y`$ directly off the graph by d-separation ("the path between them is blocked by colliders, either $`A^*`$ or $`Y^*`$"); the resulting statistical independence of the errors follows under faithfulness. A purely topological criterion delivers a substantive claim about the joint error distribution.
+- **Confounding vs selection bias** ([Disambiguation row 7](../../_meta/constitution/disambiguation-dictionary.md#row-7)) — §9.2's opening contrasts all three structural biases: confounding = common causes; selection bias = conditioning on common effects; **measurement bias = a separate phenomenon with no single structure**. The chapter's added wrinkle is that a *mismeasured collider* (Figure 9.10) converts a measurement issue into selection bias, and a *mismeasured confounder* (Figures 9.8–9.9) is re-describable as unmeasured confounding — the three biases are distinct but can shade into one another through mismeasurement.
+- **Effect modification vs interaction** ([Disambiguation row 10](../../_meta/constitution/disambiguation-dictionary.md#row-10)) — §9.3's **apparent effect modification**: differential mismeasurement of the confounder $`L`$ (true and measured coincide in $`L^*=1`$ but not $`L^*=0`$) makes $`L^*`$ look like an effect modifier under the sharp null, "even though no effect modification by the true confounder $`L`$ exists." A spurious effect-modification finding produced by a measurement artifact, not a real modifier.
 - **Construct vs measure ($`A`$ vs $`A^*`$)** (chapter-internal, §9.1) — the psychology literature's distinction: $`A`$ is the unobserved "construct" of interest (true drug use), $`A^*`$ the observed "measure" or "indicator" (medical-record statin use). Inference targets $`A`$ but is computed from $`A^*`$; conflating them is the root of measurement bias.
 - **Independent vs nondifferential measurement error** (chapter-internal, Technical Point 9.1) — two *separate* properties, often confused. **Independence** concerns whether the treatment and outcome errors covary ($`f(e_Y,e_A)=f(e_Y)f(e_A)`$); **nondifferentiality** concerns whether an error depends on the *true value of the other variable* ($`f(e_A\mid Y)=f(e_A)`$). An error can be independent yet differential (Figures 9.4–9.5) or dependent yet nondifferential (Figure 9.3); the two axes cross to give four types.
 - **Causal DAG vs "noncausal" diagram** (chapter-internal, §9.5) — a *causal DAG* (Hernán-Robins's restricted usage) is one in which **every** arrow has a well-defined-intervention interpretation; a **"noncausal" diagram** contains at least one arrow (e.g., obesity $`\to`$ death) for which no well-defined intervention exists, so its counterfactual is undefined. Much of the applied literature calls both "causal diagrams" — hence the scare-quotes.
@@ -295,10 +278,6 @@ Direct verbatim quotes (page numbers refer to the book; pdf-page mapping per `ch
 
 > "Therefore, in the remainder of this book, except for several well sign-posted exceptions, we will assume all DAGs are strictly causal in the sense that every arrow on the DAG represents a sufficiently well-defined intervention." — §9.6
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - **Q1**: The chapter asserts (Fine Point 9.1) that even independent nondifferential measurement error can reverse a trend for ordinal/continuous treatments when the conditional mean of $`A^*`$ given $`A`$ is nonmonotonic, citing Dosemeci-Wacholder-Lubin (1990) and Weinberg-Umbach-Greenland (1994). Is this trend-reversal result worth a dedicated pitfalls page (it directly contradicts the widespread "nondifferential error only biases toward the null" heuristic)? Defer to Tier 2 / user judgment.
@@ -306,6 +285,10 @@ Direct verbatim quotes (page numbers refer to the book; pdf-page mapping per `ch
 - **Q3**: The §9.5–§9.6 "noncausal arrows" material is foundational and heavily forward-references SWIGs (Technical Point 21.12), the front-door formula (Technical Point 7.4), recursive substitution (Technical Point 6.2), and path-specific effects (Chapter 23). Several of these target chapters are not yet ingested. Sequence them so the cross-chapter wikilinks resolve, and revisit whether the FFRCISTG / Richardson-Robins (2013) discussion warrants its own page.
 - **Q4**: Is `paradigm: hybrid` or a single-school tag the better Tier-2 promotion target for ch9? Argument for hybrid: the measurement-error diagnosis is graph-theoretic (Pearl-adjacent) but the §9.4–§9.6 well-defined-intervention / FFRCISTG / SWIG / front-door material is squarely Robins-school — ch9 may be the *most* visibly hybrid chapter of Part I. Argument for a single label: the headline title-level contribution ("noncausal" diagrams) is a Robins-school argument about counterfactual well-definedness. Defer to Tier 2.
 - **Q5**: Forward-references to sequence in the ingest queue so cross-chapter wikilinks resolve: Chapter 23 (path-specific effects, for the Fine Point 9.5 deferred proof), Chapter 21 (SWIGs / Technical Point 21.12), Chapter 7 (Figures 7.1/7.2/7.8/7.14 — already ingested). Concept pages measurement-bias, measurement-error, misclassification, well-defined-intervention are forward-references (dead wikilinks until authored), consistent with the lint check 5 pre-ingest forward-reference noise pattern.
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md §Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

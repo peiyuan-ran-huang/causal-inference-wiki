@@ -150,8 +150,6 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `data$wt <- with(data, ifelse(treatment == 1, 1/pscore, 1/(1-pscore)))` (§Inverse Probability Weighting (IPW) > chunk 3 (L77))
 
-## Personal Notes
-
 ## Open Questions
 
 - Is L70 meant to be a difference of weighted means between the treated and control groups, as the code estimates?
@@ -159,4 +157,17 @@ Code excerpts (short, verbatim; chunk locators as above):
 - What does `data_obs` (L83) refer to?
 - Which package versions does the code assume? None is stated.
 
+## Personal Notes
 
+
+<!--
+Tier 1 light review, ingest 2026-11-16, claude(claude-opus-5-5): 8 questions -> 8/8 pass, 0 flagged.
+Q1 source-grounding: yes. Every claim cites a line of 03-Weighting.Rmd; Connections cite existing vault pages by link.
+Q2 out-of-source: yes. Statements marked "read from the code" or "read from the printed formula" follow from the file (the constant effect of 2, the matching model forms, the L70 weighted mean); no outside knowledge of MatchIt or survey defaults is used; the reference list is named, not checked.
+Q3 term-drift: yes. Ignorability, overlap and positivity are mapped to the vault's conditional exchangeability and positivity pages; "Consistency If" is distinguished from the consistency assumption.
+Q4 common confusions: yes. Six entries in ## Common confusions.
+Q5 quantitative fidelity: yes. Every design value and line number re-read against the .Rmd; no run output is cited.
+Q6 negation and qualification: yes. "if either model", "interpretable under the assumption of balance", "normally" kept; negative assertions carry their search scope.
+Q7 causal vs associational: yes. "effect" means the effect built into the simulation; no substantive conclusion is drawn.
+Q8 cross-page conflict: yes (no conflict with a canonical page found).
+-->

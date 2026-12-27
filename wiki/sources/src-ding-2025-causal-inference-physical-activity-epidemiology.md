@@ -69,6 +69,7 @@ The editorial also cites:
 5. **Analysis of the effect of complex exposures** -- using a single PA measurement for causal conclusions ignoring time-varying confounding; recommends marginal structural models under the counterfactual framework (ref 11).
 6. **Interpretation** -- findings interpreted beyond what methodology supports; recommends transparency about research question, hypothesis, estimates, and interpretive limits (refs 20, 21).
 
+<!-- no figures extracted; this source is a 3-page editorial with one table (Table 1) and no figures -->
 ## Limitations
 
 The authors acknowledge several limitations and scope boundaries:

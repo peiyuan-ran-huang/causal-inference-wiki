@@ -129,22 +129,34 @@ The authors also stress that "a lack of evidence does not indicate evidence *aga
 ## Figures
 
 ### Fig 1 (page 10)
-*[Figure omitted from the reader edition; see the original source.]* Fig 1
+![Fig 1](../source-figures/sharp-2026-parental-prenatal-influences-child-health-multicohort/raw/fig-13-page-10.png)
+
 *Fig 1. Summary of parental exposures in EPoCH. Percentages are the exposed sample pooled across all contributing cohorts, divided by the total non-missing sample pooled across those cohorts. SEP, socioeconomic position. Source: Sharp, Lawlor, Easey, Kundu, Elhakeem, Hone, McEachan, Magnus, Havdahl & Relton (2026), PLoS Med 23(7):e1005153, doi:10.1371/journal.pmed.1005153, p. 10.*
 
+*Figure from Sharp et al. (2026), [original source](https://doi.org/10.1371/journal.pmed.1005153). Reproduced under CC BY.*
+
 ### Fig 2 (page 12)
-*[Figure omitted from the reader edition; see the original source.]* Fig 2
+![Fig 2](../source-figures/sharp-2026-parental-prenatal-influences-child-health-multicohort/raw/fig-16-page-12.png)
+
 *Fig 2. Summary of results by exposure and outcome class. Presented for the standard regression model with adjustment for co-parent's exposure (model 2b). Dark green indicates the strongest evidence (FDR<0.05) of a larger-than-small effect (D>0.2). SEP, Socioeconomic Position; BMI, Body Mass Index; SDQ, Strengths and Difficulties Questionnaire; CBCL, Child Behavioural Checklist; M-CHAT, Modified Checklist for Autism in Toddlers; SCQ, Social Communication Questionnaire; SCDC, Skuse Social Communication Scores; ASQ, Ages and Stages Questionnaire; LDL, Low Density Lipoprotein; HDL, High Density Lipoprotein; IL6, Interleukin-6; IL7, Interleukin-7; Apo-A1, Apolipoprotein A1; Apo-B, Apolipoprotein B. Source: Sharp, Lawlor, Easey, Kundu, Elhakeem, Hone, McEachan, Magnus, Havdahl & Relton (2026), PLoS Med 23(7):e1005153, doi:10.1371/journal.pmed.1005153, p. 12.*
 
+*Figure from Sharp et al. (2026), [original source](https://doi.org/10.1371/journal.pmed.1005153). Reproduced under CC BY.*
+
 ### Fig 3 (page 13)
-*[Figure omitted from the reader edition; see the original source.]* Fig 3
+![Fig 3](../source-figures/sharp-2026-parental-prenatal-influences-child-health-multicohort/raw/fig-18-page-13.png)
+
 *Fig 3. Triangulation of evidence for effects of parental health behaviours during pregnancy. MVR, multivariable regression (model 2b); PC, parental comparison negative control (model 2b); MR, mendelian randomisation-informed genetic risk score (model 2a); D, dose–response (model 2b); PN, postnatal comparison negative control (model 3b); T, triangulation summary indicating the number of lines of evidence across different analytical approaches that agree on the direction of association and have regression P<0.05. BMI, Body Mass Index; SDQ, Strengths and Difficulties Questionnaire; CBCL, Child Behavioural Checklist; M-CHAT, Modified Checklist for Autism in Toddlers; SCQ, Social Communication Questionnaire; SCDC, Skuse Social Communication Scores; ASQ, Ages and Stages Questionnaire; LDL, Low Density Lipoprotein; HDL, High Density Lipoprotein; IL6, Interleukin-6; IL7, Interleukin-7; Apo-A1, Apolipoprotein A1; Apo-B, Apolipoprotein B. Source: Sharp, Lawlor, Easey, Kundu, Elhakeem, Hone, McEachan, Magnus, Havdahl & Relton (2026), PLoS Med 23(7):e1005153, doi:10.1371/journal.pmed.1005153, pp. 13–14.*
 
+*Figure from Sharp et al. (2026), [original source](https://doi.org/10.1371/journal.pmed.1005153). Reproduced under CC BY.*
+
 ### Fig 4 (page 14)
-*[Figure omitted from the reader edition; see the original source.]* Fig 4
+![Fig 4](../source-figures/sharp-2026-parental-prenatal-influences-child-health-multicohort/raw/fig-20-page-14.png)
+
 *Fig 4. Screenshots from EPoCH Explorer. (A) The navigation bar and top of the welcome page. (B) An interactive volcano plot comparing maternal to partner estimates for smoking and psychosocial outcomes. (C) An interactive Manhattan plot showing the distribution of P-values by exposure class for all psychosocial outcomes. (D) A 'Deep Dive' summary of the results from model 2B, including a verbal interpretation of results and an interactive forest plot. EPoCH Explorer can be accessed at: https://gcsharp.shinyapps.io/EPoCH/. Source: Sharp, Lawlor, Easey, Kundu, Elhakeem, Hone, McEachan, Magnus, Havdahl & Relton (2026), PLoS Med 23(7):e1005153, doi:10.1371/journal.pmed.1005153, p. 14.*
 
+*Figure from Sharp et al. (2026), [original source](https://doi.org/10.1371/journal.pmed.1005153). Reproduced under CC BY.*
 
+<!-- Page numbering: PLOS prints the PDF page index as the page number, so each heading's "(page N)" (manifest page_no) and each caption's "p. N" coincide; Fig 3's caption runs from p. 13 onto p. 14. Docling recorded no caption for any of the four figures; captions are transcribed from the PDF text layer, with Fig 2's checked against the page render. Docling ground truth (raw/) holds 27 items: these 4 figures (one item each; Fig 4's panels A-D were not split), 21 copies of the per-page PLOS Medicine header logo (fig-01 and fig-04 to fig-12, fig-14, fig-15, fig-17, fig-19, fig-21 to fig-27, one per page 1-21), and 2 page-1 badges (fig-02 "Check for updates", fig-03 "Open access"); all 23 are non-substantive, preserved in raw/ and excluded from this view. Two of the header logos (fig-09-page-7, fig-10-page-8) carry Tier-3 page-adjacency labels "Table 1" / "Table 2" in the manifest; they are logos, not the tables. Tables 1 and 2 are not in the manifest and are summarised in ## Methods from the page renders (pp. 7-8). Figure-label inventory: 4 labelled figures in the text layer vs 4 labelled figures extracted. Supplement figures (S1 Figs A-B, S2 Figs A-B, S3 DAG Figs A-E, S7 Figs A-F) are embedded images in the .docx files and were not extracted or viewed. -->
 
 ## Limitations
 
@@ -192,14 +204,31 @@ Source-internal inconsistencies, recorded as printed: the sample-size range diff
 
 > Our findings suggest that there is no strong scientific rationale to focus exclusively on maternal influences. (p. 17)
 
-## Personal Notes
-
-<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
-
 ## Open Questions
 
 - The Limitations' sample-size range (35–256,387, mean 17,326) differs from the Results' (35 to 232,139, mean 18,554); which population of analyses does each describe?
 - The partner comparison is excluded from partner triangulation; how should the two partner exceptions (smoking-social communication difficulties, alcohol-internalising traits), where the partner estimate was further from the null than the maternal one, be weighed without that line?
 - The GRS line uses model 2a (no child-GRS adjustment), which S3 says may be overestimated by transmitted direct genetic effects; how many of the five-line results would survive with model 4b at adequate power?
 
+## Personal Notes
 
+<!-- User's reflection zone. AI does not read or write this section (Convention 7). -->
+
+<!--
+## __ingest_review
+
+Tier 1 light review (2026-10-06, drafted_by claude(claude-opus-5-5), ingest-only session):
+
+1. Source-grounding: yes. Claims cite main-article pages or a named supplement file (S1, S2, S3, S4, S7); sources: holds the one citation_key. S file identity was confirmed from each converted file's own first lines (s001 cohorts, s002 data availability, s003 statistical analysis, s004 protocol, s007 additional results), not from the PLOS filename pattern.
+2. Out-of-source: yes. Connections entries the paper does not cite (Lipsitch 2010, Weisskopf 2016, vault method/concept pages) are labelled as vault links.
+3. Term-drift: yes. Checked against the Disambiguation rows "Reduced-form effect vs IV-scaled exposure effect" (the GRS analyses are reduced form, no Wald ratio), "Mediator vs Collider" (models 4a/4b), and "Confounding vs Selection bias" (complete-case missingness, live-birth bias); wording follows the paper.
+4. Common confusions: yes. Section present; row citations not required on source pages (v2.23).
+5. Quantitative fidelity: yes. Main-text numbers checked against page renders (pp. 2, 7, 8, 9, 11, 12, 15, 16, 17); pp. 3-6, 10, 13-14 numbers from the pdftotext layer. The p. 15 P-value printed "2 × 1 0-46" (a typesetting gap) is written 2 × 10⁻⁴⁶. Supplement numbers (S3 thresholds 10 and 3, factor 0.5513; S1 P < 5 × 10⁻⁸) from the markitdown conversion only. Source-internal inconsistencies (sample-size range, timepoint counts, S-file cross-references, early-onset age) recorded as printed in ## Limitations, not reconciled.
+6. Negation & qualification fidelity: yes. Kept: "No exclusions were made based on any other variable", "We did not calculate an MR estimator", "does not apply in reverse", "a lack of evidence does not indicate evidence against", the S4 "BEFORE any models were run" / "NOT prompted by findings" statement, no multiple imputation, miscarriage/stillbirth not examined, partner comparison excluded from partner triangulation, "possibly due to low statistical power".
+7. Causal vs associational language: yes. The paper's "association" / "lines of evidence" / "evidence suggestive of a causal effect" register is kept; the Discussion's "maternal smoking increasing small for gestational age..." appears only as a quotation of p. 15.
+8. Cross-page conflict: no conflict with existing negative-control or triangulation pages; no ## Knowledge Conflict block.
+
+Frontmatter: no paradigm field (OPTIONAL for study_design observational; the paper makes no paradigm claim: DAGs are used only to check covariate choices, and the IV assumptions are stated verbally), consistent with the vault's two other observational source pages. No estimand field: the "direct effect of the parental exposure during pregnancy" hypothesis is an intrauterine-mechanism claim, and models 4a/4b are a mediator-adjusted sensitivity analysis, not a formally defined CDE/NDE.
+
+P1-P2 cross-link: this page links back to src-madley-dowd-2020-assortative-mating-prenatal-negative-control (ref 39). That page (batch_10 P2, committed earlier this session) names "Sharp et al. 2026, PLoS Med" in prose only, because this page did not exist when it was written; the audit session may turn that mention into a wikilink.
+-->

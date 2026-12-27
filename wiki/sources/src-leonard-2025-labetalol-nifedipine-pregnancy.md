@@ -3,7 +3,7 @@ title: "Comparative effectiveness and safety of labetalol versus nifedipine for 
 type: source
 tags: [TTE, RWE, pregnancy, chronic-hypertension, labetalol, nifedipine, IPTW, pharmacoepidemiology, claims-data, selection-bias, ITT]
 created: 2026-06-20
-last_updated: 2026-06-20
+last_updated: 2026-12-27
 status: cross-verified
 sources: [leonard2025comparativeeffectivenesssafety]
 citation_key: leonard2025comparativeeffectivenesssafety
@@ -18,7 +18,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.jacadv.2025.102054](https://doi.org/10.1016/j.jacadv.2025.102054) · [PubMed 40772922](https://pubmed.ncbi.nlm.nih.gov/40772922/)
 
@@ -88,22 +88,52 @@ Emulation targets the **intention-to-treat effect** of initiating nifedipine vs 
 
 ## Figures
 
-
+<!-- Key data tables (1, 3, 4) transcribed inline; the Suppl (.docx) appendix folds here per Convention 11. -->
 
 ### Figure 1 (p. 5) — Selection of study sample
+![Figure 1](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/fig-01-page-5.png)
+
 *CONSORT-style flow from 4,698,174 births (Feb 1 2008 – Dec 31 2022) → 75,676 with chronic hypertension → 6,724 new users initiating labetalol or nifedipine in the first 20 weeks, with exclusion counts at each step (continuous-enrollment, pharmacy-coverage, chronic-hypertension-dx, treatment, dual-treatment [n=197], prior-antihypertensive [n=16,434], missing-region [n=60]). Source: Leonard et al. (2025), JACC Adv 4(9):102054, p.5.*
 
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
+
 ### Figure 2 (p. 7) — Risk ratios (forest plot), nifedipine vs labetalol (reference)
+![Figure 2](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/fig-02-page-7.png)
+
 *Forest plot of RR (95% CI) for the six outcomes (adverse pregnancy outcome, preeclampsia severe/eclampsia, medically indicated preterm birth, placental abruption, stillbirth, SGA) under Unadjusted, IPTW-Adjusted, and hdPS-Adjusted models; reference line at RR=1.0. Source: Leonard et al. (2025), p.7.*
 
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
+
 ### Figure 3 (p. 8) — Risk differences (forest plot), nifedipine vs labetalol (reference)
+![Figure 3](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/fig-03-page-8.png)
+
 *Forest plot of RD per 100 births (95% CI) for the six outcomes under the three models; reference line at RD=0. Source: Leonard et al. (2025), p.8.*
 
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
+
 ### Central Illustration (p. 10) — Labetalol vs nifedipine summary
+![Central Illustration](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/central-illustration-page-10.png)
+
 *Visual summary: 6,724 individuals (5,504 labetalol / 1,220 nifedipine); effectiveness 42% vs 44% adverse pregnancy outcome; safety 13% vs 12% SGA; the RR forest plot; conclusion "First-line medications for chronic hypertension in pregnancy had similar effectiveness and safety in a U.S. commercial claims database, 2007-2022." Source: Leonard et al. (2025), p.10.*
 
-### Supplementary materials
-*Supplemental Tables 1-4 (antihypertensive-washout detail; study-variable ICD codes/medication-windows; post-weighting balance; exposure-model summaries) + Supplemental Figures 1-2 (confounder DAG; covariate balance / love plot). The `… (Suppl).docx` appendix folds here per Convention 11; image/table backfill deferred to the inward phase.*
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
+
+**Supplementary materials**
+*Supplemental Tables 1-4 (antihypertensive-washout detail; study-variable ICD codes/medication-windows; post-weighting balance; exposure-model summaries) + Supplemental Figures 1-2 (confounder DAG; histogram of the propensity scores by exposure group). The `… (Suppl).docx` appendix folds here per Convention 11.*
+
+### Supplemental Figure 1 (supplement, Word file)
+![Supplemental Figure 1](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/suppl-fig-01-docx.png)
+
+*Supplemental Figure 1. Directed acyclic graph*
+
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
+
+### Supplemental Figure 2 (supplement, Word file)
+![Supplemental Figure 2](../source-figures/leonard-2025-labetalol-nifedipine-pregnancy/curated/suppl-fig-02-docx.png)
+
+*Supplemental Figure 2. Histogram of the propensity scores by exposure group. Red = nifedipine. Blue = labetalol.*
+
+*Figure from Leonard et al. (2025), [original source](https://doi.org/10.1016/j.jacadv.2025.102054). Reproduced under CC BY-NC-ND 4.0.*
 
 ## Limitations
 
@@ -124,7 +154,7 @@ Author-stated:
 
 ## Common confusions
 
-Related distinctions:
+Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
 - **ITT vs per-protocol (TTE)** — the causal contrast here is explicitly **intention-to-treat** ("observational equivalent to intention-to-treat effects", Table 1): individuals are analyzed by their *initiated* agent regardless of subsequent adherence/switching, so the estimate is the effect of treatment **strategy initiation**, not of sustained adherence (which would require a per-protocol analysis with g-methods/IPW for time-varying adherence confounding).
 - **Confounding vs selection bias** — the paper carefully separates the two threats: **confounding by indication** (a shared cause of treatment choice and outcome — hypertension severity — addressed by new-user active-comparator design + IPTW/hdPS) versus **selection bias** induced by conditioning on a post-treatment collider (live birth/stillbirth restriction). Different mechanisms, different remedies; the authors argue the selection bias is minimal for the direct effect.
@@ -139,22 +169,22 @@ Related distinctions:
 
 > "Given the similar effectiveness and safety of these 2 medications, the selection of agent should be based on patient and physician preference, in consideration of potential side effects, differences in regimen, and access." (p. 11, Conclusions)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - The emulation targets the **ITT-analogue** effect of *initiation*; a per-protocol (sustained-use) contrast was not estimated, and adherence in pregnancy is known to be low (ref 42) — how much would non-adherence dilute an as-initiated comparison of two interchangeable first-line agents?
 - The **conditioning-on-birth** selection-bias argument rests on early losses being non-differential by treatment; this is asserted, not tested. A live-birth-restricted design's bias for the *total* (vs direct) effect remains an open methodological question for pregnancy TTEs (shared with [src-wood-2023-treatment-decision-design](src-wood-2023-treatment-decision-design.md) and [src-chiodo-2023-tte-perinatal-pharmacoepidemiology](src-chiodo-2023-tte-perinatal-pharmacoepidemiology.md)).
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>
 
 - 2026-06-21 [hardening-sweep]: clean (0 confirmed; F1/F2/F3 finders clean; ref-17 HD2024-followup clarification re-verified and held — the correct-pattern model for ditosto's ref-1 fix). (report _meta/audit-reports/2026-06-21-hardening-sweep-leonard-2025.md)
 
+<!-- Tier-1 8Q light review (per CLAUDE.md §Workflow rules) -->
+
 </details>
-
-
 
 

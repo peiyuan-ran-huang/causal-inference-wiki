@@ -82,6 +82,7 @@ This is a purely conceptual paper with no empirical data, simulation results, or
 
 The paper also gives a job training example: if there were 3 instructors in a job training program ($`K_1 = \{1, 2, 3\}`$) and each trainee were assigned with probability 1/3 to each, then the stochastic potential outcome $`Y_j(1)`$ would take values $`Y_j(1, k_1 = 1)`$, $`Y_j(1, k_1 = 2)`$, or $`Y_j(1, k_1 = 3)`$, each with probability 1/3 (p. 883). In such cases, the stochastic nature of the potential outcomes effectively circumvents the need for (C1), and the consistency assumption for $`Y_j(1)`$ could then simply be stated as $`Y_j(1) = Y_j`$ when $`X_j = 1`$, with $`Y_j(1)`$ and $`Y_j`$ both conceived of as random variables (p. 883).
 
+<!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
 
 The paper is a brief report responding to Cole and Frangakis (2009) and does not present formal limitations. Several implicit caveats can be identified from the text:
@@ -123,10 +124,6 @@ The paper is a brief report responding to Cole and Frangakis (2009) and does not
 
 > "On matters of choice, the econometrics literature on causality [...] is certainly ahead of the literature in epidemiology or statistics. However, this may well be due to the fact that exposure to particulate matter, for instance, is not chosen in the same way or with the same intentionality as a job training program." (p. 881)
 
-## Personal Notes
-
-<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
-
 ## Open Questions
 
 - How does VanderWeele's (C1)/(C2) decomposition relate to Hernán and Robins' later treatment in What If (2020), which decomposes SUTVA into consistency + no interference but does not separately name "treatment-variation irrelevance"? Are these the same decomposition under different names, or do they differ in scope?
@@ -134,6 +131,10 @@ The paper is a brief report responding to Cole and Frangakis (2009) and does not
 - The stochastic counterfactual extension (allowing potential outcomes to be random variables) is mentioned briefly. How does this relate to the subsequent literature on stochastic interventions (Diaz & van der Laan 2012; Haneuse & Rotnitzky 2013)?
 - VanderWeele states that (C1) can hold without (C2) and vice versa. What are concrete, well-known empirical examples where one holds but not the other?
 - The paper does not discuss time-varying treatments; how does the (C1)/(C2) decomposition extend to longitudinal settings where treatment is administered at multiple time points?
+
+## Personal Notes
+
+<!-- User personal reflection zone. AI never reads or writes this section per CLAUDE.md Conventions rule 7 Dual-track. -->
 
 <details>
 <summary>Maintenance history</summary>

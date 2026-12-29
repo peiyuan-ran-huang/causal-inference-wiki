@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 3.3: Stratification and matching"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, stratification, subclassification, matching, propensity-score, nearest-neighbor, bias-corrected-matching, ATE]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Observational Studies - Stratification and Matching"
 deck_pages: 19
 deck_authored: 2026-01-28
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -61,7 +61,7 @@ giving the matching estimator $`\hat\tau^{m}_{\text{ATE}} = \sum_i (\hat Y_i(1) 
 
 **Variance of NN matching (slide 9).** With fixed $`M`$ and replacement, the **bootstrap** estimate of the matching estimator's standard error is generally **biased** (Abadie and Imbens, 2008) — intuitively, the bootstrap fails to reproduce the distribution of how many times each unit is used as a match. For Abadie and Imbens (2006) the slide has "Normal approximation to asymptotic variance of NN matching estimators". Matching estimators are generally not efficient; combining matching with regression adjustment is usually more efficient.
 
-**Bias-corrected matching (slides 10–11).** Combining matching with regression (i) corrects bias from residual imbalance and (ii) increases efficiency; bias correction via regression on the matched sample is an old idea in Rubin (1973). With $`\mu_z(x) = \mathbb{E}[Y(z) \mid X = x]`$ and $`\hat\mu_z(X_i)`$ a regression estimator (e.g. OLS), **Abadie and Imbens (2011, JBES)** estimate the bias of $`\hat\tau^m`$ by $`\hat B = \sum_i^N \hat B_i / N`$ with $`\hat B_i = (2Z_i - 1)\frac{1}{M}\sum_{j \in \mathcal{M}_i}[\hat\mu_{1 - Z_i}(X_i) - \hat\mu_{1 - Z_i}(X_j)]`$ (for a treated unit, slide 10 prints $`\hat B_i = \sum_{j \in \mathcal{M}_i}[\hat\mu_0(X_i) - \hat\mu_0(X_j)]`$; the factor $`1/M`$ of the general formula is missing there), giving the bias-corrected estimator $`\hat\tau^{mbc} = \hat\tau^m - \hat B`$. **Lin, Ding and Han (2023, Econometrica)** give $`\hat\tau^{mbc} = \sum_i^N \hat\psi_i / N`$ with
+**Bias-corrected matching (slides 10–11).** Combining matching with regression is meant to (i) correct for bias from residual imbalance and (ii) increase efficiency; bias correction via regression on the matched sample is an old idea in Rubin (1973). With $`\mu_z(x) = \mathbb{E}[Y(z) \mid X = x]`$ and $`\hat\mu_z(X_i)`$ a regression estimator (e.g. OLS), **Abadie and Imbens (2011, JBES)** estimate the bias of $`\hat\tau^m`$ by $`\hat B = \sum_i^N \hat B_i / N`$ with $`\hat B_i = (2Z_i - 1)\frac{1}{M}\sum_{j \in \mathcal{M}_i}[\hat\mu_{1 - Z_i}(X_i) - \hat\mu_{1 - Z_i}(X_j)]`$ (for a treated unit, slide 10 prints $`\hat B_i = \sum_{j \in \mathcal{M}_i}[\hat\mu_0(X_i) - \hat\mu_0(X_j)]`$; the factor $`1/M`$ of the general formula is missing there), giving the bias-corrected estimator $`\hat\tau^{mbc} = \hat\tau^m - \hat B`$. **Lin, Ding and Han (2023, Econometrica)** give $`\hat\tau^{mbc} = \sum_i^N \hat\psi_i / N`$ with
 ```math
 \hat\psi_i = \hat\mu_1(X_i) - \hat\mu_0(X_i) + (2Z_i - 1)\Big(1 + \frac{K_i}{M}\Big)[Y_i - \hat\mu_{Z_i}(X_i)],
 ```

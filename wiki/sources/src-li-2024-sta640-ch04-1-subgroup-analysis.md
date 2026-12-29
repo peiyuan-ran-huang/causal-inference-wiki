@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 4.1: Treatment effect heterogeneity — causal subgr
 type: source
 tags: [slides, STA640, fan-li, duke, heterogeneity, CATE, subgroup-analysis, effect-modification, ITE, propensity-score, IPW, personalized-medicine]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Treatment Effect Heterogeneity: Causal Subgroup Analysis"
 deck_pages: 26
 deck_authored: 2024-02-27
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -79,10 +79,18 @@ A teaching deck; the empirical content is one applied case study.
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted:
 
 - **Connect-S plot (slide 24).** The $`K \times P`$ subgroup-balance visualization for the COMPARE UF study (rows = subgroup variables, columns = confounders, dot shade = imbalance), in three panels: Logistic-Main IPW, GBM IPW and Post-LASSO OW; its construction is described in prose under §Methods.
 - **Subgroup-effect forest plot (slide 26).** The case-study *results*: UFS-QoL Total at 1 year, mean difference (95% CI) myomectomy − hysterectomy across the Age / Severity / EQ5D-VAS / Duration / Uterine-Volume strata, comparing two estimators — **Logistic-Main IPW** (black squares) vs **Post-LASSO OW** (grey circles); summarized under §Results.
+
+### Slide 24
+*STA 640, Chapter 4.1, slide 24. Slide title: "Connect S plot: example of COMPARE UF". Source named on the slide: Yang et al. 2021.* (figure not shown)
+
+### Slide 26
+*STA 640, Chapter 4.1, slide 26. Slide title: "Case study of subgroup analysis - COMPARE UF". Source named on the slide: Yang et al. 2021.* (figure not shown)
 
 ## Limitations
 

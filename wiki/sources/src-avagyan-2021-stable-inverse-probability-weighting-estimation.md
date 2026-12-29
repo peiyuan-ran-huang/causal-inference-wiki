@@ -14,7 +14,7 @@ tags:
   - propensity-score
   - AIPW
 created: 2026-06-06
-last_updated: 2026-06-22
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -29,7 +29,7 @@ doi: 10.1111/sjos.12542
 paradigm: Robins
 estimand: ATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1111/sjos.12542](https://doi.org/10.1111/sjos.12542)
 
@@ -47,13 +47,13 @@ Inverse probability weighting (IPW) is widely used in causal inference to adjust
 
 Despite its popularity, IPW has important drawbacks. The method is sensitive to the estimation method for the propensity score: MLE-based propensity scores can produce highly volatile and unstable weights, especially when some treated subjects have very low estimated probability of treatment given their covariates (Kang & Schafer, 2007; Ridgeway & McCaffrey, 2007; Zubizarreta, 2015). These unstable weights substantially increase finite-sample bias and variance of the weighted estimators (Robins et al., 2007; Seaman & White, 2013). The instability problem is "especially problematic in longitudinal studies, where inverse probability weights are often accumulated as a product of inverse weights across time" (p. 1047).
 
-Several methods have been proposed for stable weight estimation in fixed time-period (point treatment) studies: entropy balancing (Hainmueller, 2012), covariate balancing propensity score (CBPS; Imai & Ratkovic, 2014), stable balancing weights (SBW; Zubizarreta, 2015), covariate association eliminating weights (Yiu & Su, 2018). However, "relatively few have been designed for longitudinal studies" (p. 1047) -- exceptions include Han (2016) and Kallus & Santacatterina (2018). The paper positions its contribution as filling this gap by extending calibration estimation ideas from the survey sampling literature (Deville & Sarndal, 1992) to the longitudinal causal inference setting.
+Several methods have been proposed for stable weight estimation in fixed time-period (point treatment) studies: entropy balancing (Hainmueller, 2012), covariate balancing propensity score (CBPS; Imai & Ratkovic, 2014), stable balancing weights (SBW; Zubizarreta, 2015), covariate association eliminating weights (Yiu & Su, 2018). However, "[r]elatively few have been designed for longitudinal studies" (p. 1047) -- exceptions include Han (2016) and Kallus & Santacatterina (2018). The paper positions its contribution as filling this gap by extending calibration estimation ideas from the survey sampling literature (Deville & Sarndal, 1992) to the longitudinal causal inference setting.
 
 ## Methods
 
 ### Target estimand
 
-The paper targets the estimation of the **counterfactual mean** $`\phi = E(Y^{\bar{r}})`$ under a chosen treatment regime $`\bar{r} = (r_0, \ldots, r_T)`$ in a longitudinal setting with $`T+1`$ time periods (p. 1048). The abstract frames this as "estimation of the average effect of time-varying dichotomous exposure on outcome" (p. 1046). In the MSM extension (Section 6), the target becomes the MSM coefficients $`\rho = (\rho_0, \ldots, \rho_{T+1})`$ parameterizing $`E(Y^{\bar{r}}) = \rho_0 + \sum_{t=0}^{T} \rho_{t+1} r_t`$ (p. 1060).
+The paper targets the estimation of the **counterfactual mean** $`\phi = E(Y^{\bar{r}})`$ under a chosen treatment regime $`\bar{r} = (r_0, \ldots, r_T)`$ in a longitudinal setting with $`T+1`$ time periods (pp. 1048-1049). The abstract frames this as "estimation of the average effect of time-varying dichotomous exposure on outcome" (p. 1046). In the MSM extension (Section 6), the target becomes the MSM coefficients $`\rho = (\rho_0, \ldots, \rho_{T+1})`$ parameterizing $`E(Y^{\bar{r}}) = \rho_0 + \sum_{t=0}^{T} \rho_{t+1} r_t`$ (p. 1060).
 
 ### Standard IPW estimation (Section 2)
 
@@ -69,7 +69,7 @@ For the **longitudinal** case: $`R_{t,i}`$ is binary treatment at time $`t`$, $`
 \hat{\phi}_{\text{IPW}}(\hat{\eta}) = \frac{1}{n} \sum_{i=1}^{n} \frac{I(R_{0,i} = r_0) \cdots I(R_{T,i} = r_T) Y_i}{\hat{\pi}_{0,i}^{r_0}(1 - \hat{\pi}_{0,i})^{1-r_0} \cdots \hat{\pi}_{T,i}^{r_T}(1 - \hat{\pi}_{T,i})^{1-r_T}}
 ```
 
-The paper emphasizes that "the choice of estimation method for the nuisance parameters can drastically affect the performance" (p. 1049) because MLE does not guarantee stability of the product weights.
+The paper emphasizes that "[t]he choice of estimation method for the nuisance parameters can drastically affect the performance" (p. 1049) because MLE does not guarantee stability of the product weights.
 
 ### Proposed methodology: SEAVE (Section 3)
 
@@ -81,7 +81,7 @@ The paper emphasizes that "the choice of estimation method for the nuisance para
 
 These are called **calibration equations** because they originate from the survey sampling literature on calibration weighting (Deville & Sarndal, 1992; Kott & Liao, 2012; Wu, 2003).
 
-Three key properties of these estimating equations (pp. 1050-1051):
+Three key properties of these estimating equations (p. 1050):
 
 1. **Efficiency and robustness**: When the outcome mean is linear in $`X`$ (i.e., $`E(Y | R = r, X) = m(\beta_r, X) = \beta_r'(1, X')'`$), the IPW estimator using these calibration-derived weights equals the augmented IPW (AIPW) estimator, which is doubly robust (DR) -- consistent if either the propensity score or the outcome model is correctly specified (Scharfstein et al., 1999).
 
@@ -89,7 +89,7 @@ Three key properties of these estimating equations (pp. 1050-1051):
 
 3. **Estimand-adaptive**: Crucially, depending on whether the target is $`E(Y^1)`$ or $`E(Y^0)`$, different estimating equations are solved (Equations 4 vs 5, p. 1049). This ensures stability of weights specifically for the estimand being targeted -- a feature the authors highlight as distinguishing SEAVE from other approaches.
 
-**Longitudinal case (Section 3.2)**: The proposal is extended to logistic propensity score models $`\pi_t(\gamma_t; \bar{X}_t) = \text{expit}(\gamma_t'(1, \bar{X}_t')')`$ with time-varying parameters $`\gamma_0, \ldots, \gamma_T`$. The system of estimating equations (Equation 6, p. 1050-1051) enforces stability at each time point by requiring inverse probability weights at each period to satisfy calibration conditions. These equations ensure (p. 1051):
+**Longitudinal case (Section 3.2)**: The proposal is extended to logistic propensity score models $`\pi_t(\gamma_t; \bar{X}_t) = \text{expit}(\gamma_t'(1, \bar{X}_t')')`$ with time-varying parameters $`\gamma_0, \ldots, \gamma_T`$. The system of estimating equations (Equation 6, p. 1050-1051) enforces stability at each time point by requiring inverse probability weights at each period to satisfy calibration conditions. For the regime $`\bar{r} = (1, \ldots, 1)`$, taken for simplicity, these equations ensure (p. 1051):
 
 - At any time point $`t = 0, \ldots, T`$, the sum of the cumulative inverse weights equals $`n`$ (Equation 7, p. 1051):
 
@@ -97,7 +97,7 @@ Three key properties of these estimating equations (pp. 1050-1051):
 \sum_{i=1}^{n} \frac{R_{0,i} \cdots R_{t,i}}{\hat{\pi}_{0,i} \cdots \hat{\pi}_{t,i}} = n
 ```
 
-- Covariate balancing conditions hold at each time point (Equation 8, p. 1051):
+- Covariate balancing conditions hold at each time point $`t > 0`$ (Equation 8, p. 1051):
 
 ```math
 \sum_{i=1}^{n} \frac{R_{0,i} \cdots R_{t,i}}{\hat{\pi}_{0,i} \cdots \hat{\pi}_{t,i}} X_{k,i} = \sum_{i=1}^{n} \frac{R_{0,i} \cdots R_{t-1,i}}{\hat{\pi}_{0,i} \cdots \hat{\pi}_{t-1,i}} X_{k,i}
@@ -105,7 +105,7 @@ Three key properties of these estimating equations (pp. 1050-1051):
 
 for the set of covariates $`X_k`$ at time point $`k = 0, \ldots, t`$.
 
-**Remark 1** (p. 1052): When the number of time periods is large, not all historical covariates can be included. A subset $`W_t`$ of $`\bar{X}_t`$ can be used instead, with the propensity score model $`P(R_t = 1 | W_t, \bar{R}_{t-1}) = \pi_t^*(\gamma_t^*, W_t)`$.
+**Remark 1** (p. 1052): When the number of time periods is large, it is likely that some historical covariates cannot be included. A set $`W_t`$, containing $`X_t`$ and a subset of the covariates in $`\bar{X}_{t-1}`$, can be used instead, with the propensity score model $`P(R_t = 1 | W_t, \bar{R}_{t-1}) = \pi_t^*(\gamma_t^*, W_t)`$.
 
 **Remark 2** (p. 1055): When convergence is not attained for SEAVE's estimating equations, the authors recommend penalizing the estimating function with a ridge penalty $`\epsilon \gamma_t`$ where $`\epsilon`$ is a small positive value (e.g., $`\epsilon = 0.001`$).
 
@@ -123,23 +123,23 @@ For MSMs of the form $`E(Y^{\bar{r}}) = \rho_0 + \sum_{t=0}^{T} \rho_{t+1} r_t`$
 
 - **SBW** (Zubizarreta, 2015): Directly estimates weights via convex optimization, simultaneously minimizing variance and balancing covariates under a tolerance. Designed for fixed time-period settings only.
 
-- **Han (2016)**: Calibrated estimating equations for longitudinal studies with dropout, targeting AIPW efficiency rather than weight stability directly. Unlike SEAVE, requires estimation of $`E(Y | X_{t-1})`$ and calibrated propensity scores are not guaranteed to lie in $`(0, 1)`$.
+- **Han (2016)**: Calibrated estimating equations for longitudinal studies with dropout, targeting AIPW efficiency rather than weight stability directly. Unlike SEAVE, requires estimation of $`E(Y | \bar{X}_{t-1})`$ and calibrated propensity scores are not guaranteed to lie in $`(0, 1)`$.
 
-- **KOW** (Kallus & Santacatterina, 2018): Kernel optimal weighting for MSMs, directly estimating inverse weights via quadratic optimization balancing time-dependent confounders with kernels, without involving a propensity score model.
+- **KOW** (Kallus & Santacatterina, 2018): Kernel optimal weighting for MSMs, directly estimating inverse weights via quadratic optimization balancing time-dependent confounders with kernels while controlling the precision of the MSM.
 
 ## Identification
 
 The paper relies on the following identifying assumptions (stated explicitly pp. 1048-1049):
 
-- **Sequential exchangeability** (sequential randomization): At each time point $`t`$, the potential outcome $`Y^{\bar{r}}`$ is conditionally independent of the treatment $`R_t`$ given the history of covariates and prior treatments -- formally, $`Y^{\bar{r}} \perp\!\!\!\perp R_t \mid \bar{X}_t, \bar{R}_{t-1} = \bar{r}_{t-1}`$ for $`\bar{r}_t = (r_0, \ldots, r_t)`$ where $`r_j \in \{0, 1\}`$ for $`j = 0, \ldots, t`$. The paper states this "is the assumption of sequential randomization" (p. 1048), citing Robins (1986, 1999).
+- **Sequential exchangeability** (sequential randomization): At each time point $`t`$, the potential outcome $`Y^{\bar{r}}`$ is conditionally independent of the treatment $`R_t`$ given the history of covariates and prior treatments -- formally, $`Y^{\bar{r}} \perp\!\!\!\perp R_t \mid \bar{X}_t, \bar{R}_{t-1} = \bar{r}_{t-1}`$ for $`\bar{r}_t = (r_0, \ldots, r_t)`$ where $`r_j \in \{0, 1\}`$ for $`j = 0, \ldots, t`$. The paper calls this "the assumption of sequential randomization" (p. 1048), citing Robins (1986, 1999).
 
 - **No unmeasured confounding** (point treatment case): $`Y^r \perp\!\!\!\perp R \mid X`$ for $`r \in \{0, 1\}`$ (p. 1048), citing Rosenbaum & Rubin (1983). "It is assumed that there is no unmeasured confounding" (p. 1048).
 
-- **Positivity**: The propensity score $`\pi(\gamma; X)`$ is "bounded away from zero and one with probability one" (p. 1048). Similarly in the longitudinal case, $`\pi_t(\gamma_t; \bar{X}_t) \in (0, 1)`$ at each time point (p. 1049).
+- **Positivity**: The propensity score $`\pi(\gamma; X)`$ is "bounded away from zero and one with probability one" (p. 1048). Similarly in the longitudinal case, $`\pi_t(\gamma_t; \bar{X}_t) \in (0, 1)`$ at each time point (p. 1048).
 
 - **Consistency** (implicit, not explicitly named): The paper does not explicitly enumerate the consistency assumption (SUTVA), but it is implicit in the potential outcomes framework used throughout -- the notation $`Y^r`$ presupposes that the observed outcome under treatment $`r`$ equals the potential outcome $`Y^r`$.
 
-- **Correct propensity score model specification**: The paper assumes "the propensity score obeys a logistic regression model" (p. 1048) and that this model is correctly specified. The AIPW connection provides double robustness (consistency if either the propensity or outcome model is correct), but the weight stability properties of SEAVE specifically require correct propensity score model specification.
+- **Propensity score model specification**: The IPW estimator "is consistent if the propensity score model is correctly specified" (p. 1048). With SEAVE weights it equals the AIPW estimator when the outcome model is linear, and is then consistent if either the propensity score model or that linear outcome model is correctly specified (p. 1050). The weight stability constraints follow from the estimating equations themselves (pp. 1050-1051).
 
 ## Results
 
@@ -163,11 +163,11 @@ Estimators compared: Horvitz-Thompson IPW and sample-bounded IPW (SB-IPW), each 
 | IPW(CBPS) | 2000 | 0.0002 | 0.131 | 0.064 | 0.132 | 0.100 / 0.090 | 0.935 / 0.894 |
 | IPW(SEAVE) | 2000 | -0.0001 | 0.066 | 0.042 | 0.066 | 0.087 / 0.063 | 0.984 / 0.931 |
 
-SEAVE shows lower RMSE and MAE than MLE and CBPS across all sample sizes. Coverage with corrected standard errors is closer to nominal for SEAVE (p. 1057).
+SEAVE shows lower RMSE and MAE than MLE and CBPS across all sample sizes. Coverage with corrected standard errors is closer to nominal for SEAVE "for most of the considered settings" (p. 1057); not, for example, against IPW(MLE) at $`n = 500`$.
 
 **Scenario 2** (3 time periods, Table 2, p. 1059): Estimating $`E(Y^{(1,1,1)})`$, $`n = 500, 1000, 2000`$. No convergence was attained for SEAVE in 24 of 1000 runs at $`n = 500`$. Results pattern similar to Scenario 1: SEAVE provides lower RMSE and MAE. At $`n = 2000`$: IPW(SEAVE) Bias = -0.003, RMSE = 0.095, MAE = 0.062, COV (corrected) = 0.927; vs IPW(MLE) Bias = 0.003, RMSE = 0.190, MAE = 0.074, COV (corrected) = 0.920.
 
-**Scenario 3** (2 time periods with instrumental variables, Tables 3-4, pp. 1060-1061): Estimating $`E(Y^{(1,1)})`$, $`n = 3000, 6000`$. This scenario, previously used by Imai & Ratkovic (2015), includes instrumental variables. MLE and CBPS provide the lowest bias for IPW and SB-IPW respectively, but "both methods provide high RMSE and MAE as a result of high variability in the estimated inverse weights" (p. 1057). With additional balancing conditions (Table 4), SEAVE performance improves substantially: at $`n = 6000`$, IPW(SEAVE) Bias = -0.029, RMSE = 1.879, MAE = 1.306 vs IPW(MLE) Bias = 0.324, RMSE = 21.35, MAE = 10.17 (p. 1061).
+**Scenario 3** (2 time periods with instrumental variables, Tables 3-4, pp. 1060-1061): Estimating $`E(Y^{(1,1)})`$, $`n = 3000, 6000`$. This scenario, previously used by Imai & Ratkovic (2015) with three time periods, includes instrumental variables; it is cut to two periods for the convergence of SEAVE, and smaller sample sizes "lead to unidentified estimates of the proposed method" (p. 1057). MLE and CBPS provide the lowest bias for IPW and SB-IPW respectively, but "both methods provide high RMSE and MAE as a result of high variability in the estimated inverse weights" (p. 1057). With additional balancing conditions (Table 4), SEAVE performance improves substantially: at $`n = 6000`$, IPW(SEAVE) Bias = -0.029, RMSE = 1.879, MAE = 1.306 vs IPW(MLE) Bias = 0.324, RMSE = 21.35, MAE = 10.17 (p. 1061).
 
 ### MSM simulation (Section 6, Table 5, p. 1063)
 
@@ -181,7 +181,7 @@ The data come from Blackwell (2013): 114 US election races from 2000-2006, 5-wee
 
 **Two time periods** (Table 6, p. 1064): Under regime $`\bar{r} = (1,1)`$ (negative both weeks), all three methods yield similar estimates (MLE: 48.56, CBPS: 48.86, SEAVE: 49.07 for IPW estimator). Under $`\bar{r} = (0,0)`$ (positive both weeks), SEAVE shows relatively lower corrected standard error: MLE SE = 1.733, CBPS SE = 7.623, SEAVE SE = 0.897. "The results show that under the regime $`\bar{r} = (0, 0)`$ the inverse probability weights estimated using the proposed SEAVE approach are slightly more stable than those estimated using MLE or CBPS methods" (p. 1062).
 
-**Three time periods** (Table 7, p. 1064): Under $`\bar{r} = (0,0,0)`$, SEAVE again shows lower corrected SE (0.946) vs MLE (9.695) and CBPS (34.58). Under this regime, "the proposed SEAVE method shows relatively lower corrected standard error" (p. 1064). CBPS provides propensity score estimates close to one with three time periods, "which leads to extreme target estimates and standard errors" (Remark 4, p. 1064).
+**Three time periods** (Table 7, p. 1064): Under $`\bar{r} = (0,0,0)`$, SEAVE again shows lower corrected SE for the IPW estimator (0.946) vs MLE (9.695) and CBPS (34.58). Under this regime, "the proposed SEAVE method shows relatively lower corrected standard error" (p. 1064). CBPS provides propensity score estimates close to one with three time periods, "which leads to extreme target estimates and standard errors for the IPW estimator" (Table 7 footnote, p. 1064).
 
 <!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
@@ -192,11 +192,9 @@ The paper's own stated limitations (Section 8, p. 1065):
 
 2. **Scalability with time periods and confounders**: "The proposed approach may therefore not be flexible in problems where the number of time periods is large or there are many confounders in the study" (p. 1065).
 
-3. **Convergence issues**: Remark 2 (p. 1055) notes that convergence is not always attained. The authors recommend a ridge penalty as a workaround. In simulation Scenario 2 at $`n = 500`$, no convergence was attained in 24 of 1000 runs (Table 2 footnote, p. 1059). In Scenario 3 with additional balancing conditions, no convergence in 1 of 1000 runs at $`n = 3000`$ (Table 4 footnote, p. 1061).
+3. **Convergence issues**: Remark 2 (p. 1055) notes that convergence is not always attained. The authors recommend a ridge penalty as a workaround. In simulation Scenario 2 at $`n = 500`$, no convergence was attained in 24 of 1000 runs (Table 2 footnote, p. 1059). In Scenario 3 with additional balancing conditions, no convergence in 1 of 1000 runs at $`n = 3000`$ (Table 4 footnote, p. 1061). The application uses at most three of the five time periods, since using all five "leads to convergence issues for the considered approaches" (p. 1064).
 
-4. **Propensity score model dependence**: The method still requires correct specification of the propensity score model (logistic regression). The AIPW connection provides double robustness when the outcome model is also specified, but the weight stability guarantees depend on the propensity model.
-
-5. **Future work**: The authors suggest applying generalized method of moments (GMM; Hansen et al., 1996) to solve the estimating equations simultaneously, "which will significantly increase the usability of the proposed method in settings such as the estimation of MSMs" (p. 1065).
+4. **Future work**: The authors suggest applying generalized method of moments (GMM; Hansen et al., 1996) to solve the estimating equations simultaneously, which "will significantly increase the usability of the proposed method in settings such as the estimation of MSMs" (p. 1065).
 
 ## Connections
 
@@ -210,16 +208,16 @@ The paper's own stated limitations (Section 8, p. 1065):
 - Pitfall: extreme-weights -- the central problem this paper addresses
 - Related source (vault): [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) -- What If Ch12 discusses IP weighting and MSMs; cites Avagyan & Vansteelandt 2021 as part of the active research frontier on stable weight estimation (p. 171)
 - Synthesis (Group A): [stable-ip-weight-estimation-2015-2021](../syntheses/stable-ip-weight-estimation-2015-2021.md) -- this paper is one of five Group A sources feeding this synthesis page
-- Related source (not yet ingested): Imai & Ratkovic 2015 -- robust estimation of inverse probability weights for MSMs, the CBPS longitudinal extension this paper compares against
+- Related source (not yet ingested): Imai & Ratkovic 2015 -- robust estimation of inverse probability weights for MSMs, the longitudinal extension of CBPS, discussed in Section 4 (p. 1053); the simulations use "exactly identified" CBPS, estimated for each period (p. 1055)
 - Related source (not yet ingested): Kallus & Santacatterina 2018 -- kernel optimal weighting for MSMs, an alternative approach to stable longitudinal weights
 
 ## Common confusions
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **Estimand vs Estimator vs Estimate** -- This paper carefully distinguishes between the estimand (the counterfactual mean $`\phi = E(Y^{\bar{r}})`$ or MSM coefficients $`\rho`$), the estimators (Horvitz-Thompson IPW, sample-bounded IPW, AIPW), and the nuisance parameter estimation method (MLE, CBPS, SEAVE) that indexes the weights. A key contribution is showing that the *nuisance parameter estimation method* (not the estimator formula itself) dramatically affects the performance of the estimator. The paper's title feature -- estimand-adaptivity -- means the nuisance parameter estimating equations change depending on which estimand is targeted.
+- **Estimand vs Estimator vs Estimate** -- This paper carefully distinguishes between the estimand (the counterfactual mean $`\phi = E(Y^{\bar{r}})`$ or MSM coefficients $`\rho`$), the estimators (Horvitz-Thompson IPW, sample-bounded IPW, AIPW), and the nuisance parameter estimation method (MLE, CBPS, SEAVE) that indexes the weights. The paper stresses that the choice of the *nuisance parameter estimation method* "can drastically affect" the performance of the estimator (p. 1049). Its key feature -- estimand-adaptivity -- means the nuisance parameter estimating equations change depending on which estimand is targeted.
 
-- **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** -- The paper uses both terminologies: "no unmeasured confounding (Rosenbaum & Rubin, 1983)" in the point treatment case (p. 1048) and "the assumption of sequential randomization holds (Robins, 1986, 1999)" in the longitudinal case (p. 1048). These are operationally equivalent under potential outcomes; the paper's usage reflects the Robins paradigm lineage.
+- **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** -- The paper does not use the term exchangeability; it writes "no unmeasured confounding (Rosenbaum & Rubin, 1983)" in the point treatment case (p. 1048) and "the assumption of sequential randomization holds (Robins, 1986, 1999)" in the longitudinal case (p. 1048). The second is the counterpart of the first for a time-varying treatment: it conditions, at each time point, on the history of covariates and exposures.
 
 - **PSM vs IPW** -- The paper exclusively uses IPW (not propensity score matching). The innovation is in *how* the propensity score nuisance parameter is estimated (MLE vs CBPS vs SEAVE), not in how the propensity score is used. All approaches use the propensity score to construct inverse probability weights; none match on the propensity score.
 

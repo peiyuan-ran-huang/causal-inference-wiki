@@ -3,7 +3,7 @@ title: "Comparative effectiveness and safety of labetalol versus nifedipine for 
 type: source
 tags: [TTE, RWE, pregnancy, chronic-hypertension, labetalol, nifedipine, IPTW, pharmacoepidemiology, claims-data, selection-bias, ITT]
 created: 2026-06-20
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 sources: [leonard2025comparativeeffectivenesssafety]
 citation_key: leonard2025comparativeeffectivenesssafety
@@ -18,7 +18,7 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.jacadv.2025.102054](https://doi.org/10.1016/j.jacadv.2025.102054) · [PubMed 40772922](https://pubmed.ncbi.nlm.nih.gov/40772922/)
 
@@ -84,7 +84,7 @@ Emulation targets the **intention-to-treat effect** of initiating nifedipine vs 
 | Stillbirth | 0.50 (−0.45 to 1.44) | 0.39 (−0.56 to 1.34) | −0.09 (−0.95 to 0.78) |
 | Small for gestational age | −0.71 (−2.74 to 1.31) | −0.26 (−2.33 to 1.81) | −0.63 (−2.67 to 1.40) |
 
-**Subgroups**: Among **625** individuals with preexisting diabetes (Table 5; nifedipine n=149, labetalol n=476), composite IPTW-adjusted RR **0.99 (0.82-1.19)**; preeclampsia incidence marginally higher (48% vs 43%) and medically indicated preterm birth marginally lower (16% vs 20%) with nifedipine but imprecise; SGA RR 1.23 (0.74-2.04). Among **2,286** with comorbidity score ≥5 (Table 6; nifedipine n=472, labetalol n=1,814), composite IPTW-adjusted RR **1.00 (0.90-1.12)**; SGA RR 0.90 (0.69-1.18). Post hoc, among 5,062 (75%) who initiated before 14 weeks, preeclampsia incidence was 35% (labetalol) vs 36% (nifedipine).
+**Subgroups**: Among **625** individuals with preexisting diabetes (Table 5; nifedipine n=149, labetalol n=476), composite IPTW-adjusted RR **0.99 (0.82-1.19)**; incidence of severe preeclampsia/eclampsia marginally higher (48% vs 43%) and medically indicated preterm birth marginally lower (16% vs 20%) with nifedipine but imprecise; SGA RR 1.23 (0.74-2.04). Among **2,286** with comorbidity score ≥5 (Table 6; nifedipine n=472, labetalol n=1,814), composite IPTW-adjusted RR **1.00 (0.90-1.12)**; SGA RR 0.90 (0.69-1.18). Post hoc, among 5,062 (75%) who initiated before 14 weeks, incidence of severe preeclampsia/eclampsia was 35% (labetalol) vs 36% (nifedipine).
 
 ## Figures
 
@@ -142,22 +142,22 @@ Author-stated:
 - **Generalizability**: a large contemporary U.S. **commercially insured** sample; generalizability to the publicly insured (Medicaid) population and other countries is unknown.
 - **No race/ethnicity or other sociodemographic data** in the claims source, precluding those subgroup analyses (prior trial data did not suggest effectiveness differences for Black vs non-Black individuals).
 - **Selection bias from conditioning on birth**: restriction to live births/stillbirths excludes early pregnancy losses; conditioning on birth (post-treatment-initiation event) can cause selection bias, though the *direct effect* estimate should be valid since early losses are not expected to be differential by treatment.
-- **Confounding by indication** (hypertension severity, e.g., pre-treatment BP, could drive the treatment decision) — minimized by the new-user active-comparator design and robust confounder balancing; comparable measured severity-correlated characteristics argue against meaningful channeling.
+- **Confounding by indication** (hypertension severity, e.g., pre-treatment BP, could drive the treatment decision) — minimized by the new-user active-comparator design and robust balancing of measured confounders; comparable measured severity-correlated characteristics argue against meaningful channeling.
 
 ## Connections
 
 - [src-hernandez-diaz-2022-emulating-target-trial-pregnancy](src-hernandez-diaz-2022-emulating-target-trial-pregnancy.md) — the pregnancy-TTE methods companion (Hernández-Díaz co-authors both); supplies the framework for emulating interventions initiated during pregnancy with healthcare databases. (In Leonard's reference list this framework appears as ref 17, the 2024 "authors respond" follow-up [Epidemiology 2024;35(3):e10, doi:10.1097/EDE.0000000000001710]; the wikilink points to the original 2022 paper.)
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) — the canonical target-trial-emulation framework (cited ref 18) operationalized in this applied study.
 - [src-wood-2023-treatment-decision-design](src-wood-2023-treatment-decision-design.md) and [src-chiodo-2023-tte-perinatal-pharmacoepidemiology](src-chiodo-2023-tte-perinatal-pharmacoepidemiology.md) — the perinatal/pregnancy-pharmacoepi TTE cluster (treatment-decision design; perinatal-pharmacoepi emulation challenges) this paper extends.
-- [src-wang-2023-rct-duplicate-32-trials](src-wang-2023-rct-duplicate-32-trials.md) — RWE-vs-RCT benchmarking; this study is an RWE TTE whose real-world analogue to the **CHAP** trial (Tita et al. 2022, NEJM, ref 20) the discussion benchmarks against (the composite outcome was aligned to CHAP).
+- [src-wang-2023-rct-duplicate-32-trials](src-wang-2023-rct-duplicate-32-trials.md) — RWE-vs-RCT benchmarking; this study is an RWE TTE whose discussion cites a secondary analysis, by drug prescribed, of the **CHAP** trial (Tita et al. 2022, NEJM, ref 20; the composite outcome was aligned to CHAP).
 - Referenced in prose (not ingested): **CHAP trial** (Tita AT et al., *N Engl J Med* 2022;386:1781-1792, ref 20); **Schneeweiss et al.** hdPS (ref 29); **Crump et al.** propensity-score trimming/overlap (Biometrika 2009, ref 27).
 
 ## Common confusions
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
-- **ITT vs per-protocol (TTE)** — the causal contrast here is explicitly **intention-to-treat** ("observational equivalent to intention-to-treat effects", Table 1): individuals are analyzed by their *initiated* agent regardless of subsequent adherence/switching, so the estimate is the effect of treatment **strategy initiation**, not of sustained adherence (which would require a per-protocol analysis with g-methods/IPW for time-varying adherence confounding).
-- **Confounding vs selection bias** — the paper carefully separates the two threats: **confounding by indication** (a shared cause of treatment choice and outcome — hypertension severity — addressed by new-user active-comparator design + IPTW/hdPS) versus **selection bias** induced by conditioning on a post-treatment collider (live birth/stillbirth restriction). Different mechanisms, different remedies; the authors argue the selection bias is minimal for the direct effect.
+- **ITT vs per-protocol (TTE)** — the causal contrast here is explicitly **intention-to-treat** ("observational equivalent to intention-to-treat effects", Table 1): individuals are analyzed by their *initiated* agent regardless of subsequent adherence/switching, so the estimate is the effect of treatment **strategy initiation**, not of sustained adherence (which would require a per-protocol analysis with g-methods/IPW for time-varying prognostic factors that also bear on adherence).
+- **Confounding vs selection bias** — the paper carefully separates the two threats: **confounding by indication** (a possible shared cause of treatment choice and outcome — hypertension severity — addressed by new-user active-comparator design + IPTW/hdPS) versus **selection bias** induced by conditioning on a post-treatment collider (live birth/stillbirth restriction). Different mechanisms, different remedies; the authors argue that the direct effect estimate should be valid despite the selection, as they do not expect early losses to differ by treatment.
 
 ## Quotes
 

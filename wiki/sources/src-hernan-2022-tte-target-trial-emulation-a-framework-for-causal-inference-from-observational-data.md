@@ -12,7 +12,7 @@ tags:
   - confounding
   - JAMA-guide
 created: 2026-04-30
-last_updated: 2026-11-11
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
@@ -28,7 +28,7 @@ estimand: ITT
 doi: 10.1001/jama.2022.21383
 pmid: 36508210
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-11 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-11 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jama.2022.21383](https://doi.org/10.1001/jama.2022.21383) · [PubMed 36508210](https://pubmed.ncbi.nlm.nih.gov/36508210/)
 
@@ -76,7 +76,7 @@ The paper specifies the protocol elements that define the causal estimand plus t
 
 ### Cloning mechanism for ambiguous initiation windows (paper, p. 2446)
 
-When a treatment strategy specifies an initiation window (e.g., the tocilizumab group "could have the drug started within 2 days of ICU admission"), patients not yet treated during the window could plausibly belong to either treatment group. To avoid immortal time bias and respect time-zero alignment, such patients may be *cloned* and represented in both treatment groups until either the window closes or treatment is started. The paper introduces the mechanism by name, citing ref 3 (Yadav & Lewis 2021 *JAMA* 325(7):686-687, on immortal time bias) and ref 4 (Hernán et al 2016 *J Clin Epidemiol*) for the underlying argument; it does not formalize the censoring/weighting machinery (it points to refs 3-4).
+When a treatment strategy specifies an initiation window (e.g., the tocilizumab group "could have the drug started within 2 days of ICU admission"), patients not yet treated during the window could plausibly belong to either treatment group. To avoid immortal time bias and respect time-zero alignment, such patients may be *cloned* and represented in both treatment groups until either the window closes or treatment is started. The paper introduces the mechanism by name, citing ref 3 (Yadav & Lewis 2021 *JAMA* 325(7):686-687, on immortal time bias) and ref 4 (Hernán et al 2016 *J Clin Epidemiol*) for the underlying argument; it does not formalize the censoring/weighting machinery.
 
 ## Identification
 
@@ -95,7 +95,7 @@ That is, the framework's claim is **bias decomposition + design correction**, no
 
 ## Results
 
-Verbatim quantitative findings from the worked example (Gupta et al 2021 *JAMA Intern Med* 181(1):41-51, ref 2):
+Verbatim quantitative findings from the worked example (Gupta et al 2021 *JAMA Intern Med* 181(1):41-51, ref 2; the paper cites no reference for the reanalysis):
 
 | Quantity | Value | Source location |
 |---|---|---|

@@ -16,7 +16,7 @@ tags:
   - cohort
   - observational
 created: 2026-10-07
-last_updated: 2026-10-15
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-10-14
@@ -31,7 +31,7 @@ doi: 10.1093/aje/kws478
 paradigm: Robins
 drafted_by: claude(claude-opus-5-5)
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-10-15 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-10-15 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/aje/kws478](https://doi.org/10.1093/aje/kws478)
 
@@ -124,7 +124,7 @@ Women, fatal CHD (Table 3): no intervention 1.7%, 0 fish 1.9%; ≥5 servings/wee
 
 **Model checks and sensitivity analyses (p. 387).** Predicted means under no intervention were similar to the observed means for all time-varying variables (Web Figures 2 and 3). Estimates did not materially change with restricted cubic splines for diet, a 2-stage model for fish intake (women) or continuous fish (men), adjustment for a baseline healthy-behaviour score, or a different modelling order. Fish intake was missing in 8% (HPFS) and 4.8% (NHS) of eligible periods and carried forward; censoring at first missing intake gave similar estimates (data not shown). Conventional pooled logistic estimates were "qualitatively similar to ours, though conventional estimates for men were further from the null" (p. 387).
 
-**Discussion (pp. 387–389).** The authors "estimated a 15% reduction in CHD risk among women, but not men, for a change in midlife to sustained consumption of 2 or more servings of fish per week compared with no fish consumption over a 22-year period" (p. 387). Prior NHS and HPFS analyses comparing >5 servings/week with <1 serving/month gave hazard ratios of 0.69 (95% CI: 0.52, 0.93) and 1.14 (0.86, 1.51) (refs 29, 30), and a meta-analysis of 13 cohorts gave a CHD-mortality hazard ratio of 0.62 (0.46, 0.82) (ref 4), but "None of these observational analyses attempted to estimate the effects of fish interventions starting in middle age or later" (p. 389). The sex difference "could be consistent with a lack of beneficial effect of fish intake in men"; alternatively, men may have made "heart healthy" dietary changes in response to slightly elevated risk factors, imperfectly captured, "which would result in upward biased estimates due to residual confounding" (p. 389).
+**Discussion (pp. 387–389).** The authors "estimated a 15% reduction in CHD risk among women, but not men, for a change in midlife to sustained consumption of 2 or more servings of fish per week compared with no fish consumption over a 22-year period" (p. 387). Prior NHS and HPFS analyses comparing >5 servings/week with <1 serving/month gave hazard ratios of 0.69 (95% CI: 0.52, 0.93) and 1.14 (0.86, 1.51) (refs 29, 30), and a meta-analysis of 13 cohorts gave a CHD-mortality hazard ratio of 0.62 (0.46, 0.82) for 5 servings/week versus <1 serving/month and "found no differences by sex" (ref 4), but "None of these observational analyses attempted to estimate the effects of fish interventions starting in middle age or later" (p. 389). The sex difference "could be consistent with a lack of beneficial effect of fish intake in men"; alternatively, men may have made "heart healthy" dietary changes in response to slightly elevated risk factors, imperfectly captured, "which would result in upward biased estimates due to residual confounding" (p. 389).
 
 ## Figures
 

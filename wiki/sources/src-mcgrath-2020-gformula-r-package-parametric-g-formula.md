@@ -12,13 +12,13 @@ tags:
   - R
   - Monte-Carlo
 created: 2026-06-21
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-21
 audited_by: opus-confirming-audit-v1
-cross_model_verified_by: codex(gpt-5.5)
-cross_model_verified_on: 2026-06-22
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-28
 sources:
   - mcgrath2020gformulapackageestimating
 citation_key: mcgrath2020gformulapackageestimating
@@ -27,7 +27,7 @@ paradigm: Robins
 estimand: per-protocol
 doi: 10.1016/j.patter.2020.100008
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.patter.2020.100008](https://doi.org/10.1016/j.patter.2020.100008)
 

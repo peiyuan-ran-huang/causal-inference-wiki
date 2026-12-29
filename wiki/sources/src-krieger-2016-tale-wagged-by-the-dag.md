@@ -10,7 +10,7 @@ tags:
   - collider-bias
   - inference-to-the-best-explanation
 created: 2026-06-07
-last_updated: 2026-06-22
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -23,7 +23,7 @@ citation_key: krieger2016talewaggeddag
 study_design: commentary
 doi: 10.1093/ije/dyw114
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ije/dyw114](https://doi.org/10.1093/ije/dyw114)
 
@@ -47,9 +47,9 @@ This is a conceptual essay (commentary), not an empirical study. Its argumentati
 ## Identification
 The paper does not apply a specific identification strategy. Rather, it discusses how identification assumptions can be inadequate or misleading when the underlying causal conceptualization is wrong:
 
-- **Collider bias**: The birthweight paradox section discusses how DAG-based analyses concluded the paradox was due to collider bias (conditioning on birthweight, an intermediate), but an alternative biological explanation exists -- that low-birthweight infants unexposed to smoking may have experienced "stochastic semi-disasters" unrelated to and much worse than those imposed by smoking (p. 1797). The DAGs for collider bias and for heterogeneity of low-birthweight phenotypes "have a similar structure" (p. 1797, citing VanderWeele et al. 2012), so a DAG alone cannot adjudicate between them.
+- **Collider bias**: The birthweight paradox section discusses how DAG-based analyses concluded the paradox was due to collider bias (conditioning on birthweight, an intermediate), but an alternative biological explanation exists -- that low-birthweight infants unexposed to smoking may have experienced harms (e.g., "stochastic semi-disasters") unrelated to and much worse than those imposed by smoking (p. 1797). The DAGs for collider bias and for heterogeneity of low-birthweight phenotypes "have a similar structure" (p. 1797, citing VanderWeele et al. 2012), so a DAG alone cannot adjudicate between them.
 
-- **Manipulability and counterfactuals**: The paper challenges the premise that if an exposure "cannot be 'manipulated' (and, in effect, be randomized in principle, if not in actuality), it cannot produce 'causal effects'" (p. 1788). The pellagra example demonstrates that "whether or not people had the technology to isolate and manipulate levels of Vitamin B3, its absence and presence still produced causal effects" (p. 1797).
+- **Manipulability and counterfactuals**: The paper challenges the premise that if an exposure "cannot be 'manipulated' (and, in effect, be randomized in principle, if not in actuality), it cannot produce 'causal effects'" (p. 1788). The pellagra example demonstrates that "whether or not people had the technology to isolate and manipulate levels of Vitamin B3, its absence and presence still produced causal effects" (pp. 1796-1797).
 
 - **Triangulation as identification strategy**: Rather than relying on a single identification framework, the authors advocate that "epidemiologists should employ diverse study designs, each involving different and unrelated potential biases, and test our hypotheses in different populations and in different historical periods, to see if results are robust to the confounding structures encountered and the analytical methods used" (Key Messages, p. 1788). Textbox 3 provides concrete triangulation examples for smoking and birthweight using eight different approaches (observational studies, cross-contextual comparisons, negative control studies, within-sibship studies, children of twins, Mendelian randomization, non-genetic IVs, and RCTs), each with distinct assumptions.
 
@@ -68,7 +68,7 @@ This is a normative commentary; there are no empirical effect estimates. The pri
 
 ## Figures
 
-Two figures were extracted from the source PDF via per-page Docling (`extract-figures.py`, Docling 2.94.0; whole-PDF Docling OOM'd on this 22-page PDF, so figure pages 3 and 6 were split out with pypdf and run single-page). Both images were visually verified against their captions. Figure 1 is a two-panel figure (A: published articles; B: citations) that Docling extracted as two separate panel images; they were vertically stacked into one image to match the source's single-figure presentation. Captions were transcribed from the PDF text layer (watermark sidebar text stripped; the Web-of-Science query "TS = (...)" mojibake "=" restored).
+Two figures were extracted from the source PDF via per-page Docling (`extract-figures.py`, Docling 2.94.0; whole-PDF Docling OOM'd on this 22-page PDF, so figure pages 3 and 6 were split out with pypdf and run single-page). Both images were visually verified against their captions. Figure 1 is a two-panel figure (the printed caption seems to have the panels reversed: read by eye, the bars of B add up to the 558 articles of p. 1787, while A reaches about 2,800 in 2015 alone; this wiki's observation) that Docling extracted as two separate panel images; they were vertically stacked into one image to match the source's single-figure presentation. Captions were transcribed from the PDF text layer (watermark sidebar text stripped; the Web-of-Science query "TS = (...)" mojibake "=" restored).
 
 ### Figure 1 (page 3)
 ![Figure 1](../source-figures/krieger-2016-tale-wagged-by-the-dag/raw/fig-01-page-3.png)
@@ -85,13 +85,13 @@ Two figures were extracted from the source PDF via per-page Docling (`extract-fi
 *Figure from Krieger and Davey Smith (2016), [original source](https://doi.org/10.1093/ije/dyw114). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
-The authors acknowledge several limitations of their own argument (implicit or stated):
+Limits of the argument, stated by the authors unless marked otherwise:
 
 - They "deliberately have not offered one prescription for how epidemiologists can best infer causation. No such prescription exists" (p. 1802). IBE, like any framework, does not provide algorithmic certainty.
 - They do not "suggest that some approaches (e.g. use of DAGs where appropriate) be ruled out of court and banished to the dog-house" (p. 1802). Their argument is against exclusivity, not against DAGs per se.
-- IBE relies on abductive/defeasible reasoning, which "does not and cannot afford the same pristine certainty provided by deductive reasoning" (p. 1792).
-- The paper notes that "no single study, however beautifully designed, can unequivocally demonstrate causation" (p. 1803).
-- The paper does not provide a formal operationalization of IBE for epidemiological practice; it is a conceptual advocacy piece rather than a methodological toolkit.
+- IBE relies on abductive/defeasible reasoning, which "does not and cannot afford the same pristine certainty provided by deductive reasoning" (pp. 1791-1792).
+- The paper notes that "[n]o single study, however beautifully designed, can unequivocally demonstrate causation" (p. 1803).
+- (This wiki's remark) The paper does not provide a formal operationalization of IBE for epidemiological practice; it is a conceptual advocacy piece rather than a methodological toolkit.
 
 ## Connections
 - [collider](../concepts/collider.md) (depends-on) -- the birthweight paradox section critically examines collider bias as an explanation
@@ -106,8 +106,8 @@ The authors acknowledge several limitations of their own argument (implicit or s
 - [selection-bias](../concepts/selection-bias.md) -- collider/selection bias is a central example in the birthweight paradox discussion
 
 ## Common confusions
-- **Confounding vs Selection bias** (Disambiguation Dictionary) -- the birthweight paradox section directly engages this distinction: the apparent protective effect of maternal smoking for low-birthweight infant mortality was attributed to collider bias (a form of selection bias from conditioning on an intermediate, birthweight), distinct from confounding by a shared common cause. The paper argues that even after recognising the collider structure, a deeper biological explanation (heterogeneity of low-birthweight phenotypes) may be needed.
-- **d-separation vs Statistical independence** (Disambiguation Dictionary) -- the paper's argument about DAG underdetermination is adjacent to this distinction: "profoundly different causal pathways can result in two distinct groups nevertheless exhibiting the same state -- and a DAG, by itself, cannot resolve which hypothesized pathways, if any, are correct" (p. 1797). The paper's point is about causal model underdetermination (multiple DAGs with different causal structures can produce identical observable states), rather than specifically about the Markov/faithfulness assumptions linking d-separation to statistical independence, but the underlying tension -- that graphical structure alone does not uniquely determine the data-generating process -- is related.
+- **Confounding vs Selection bias** (Disambiguation Dictionary) -- the birthweight paradox section is relevant to this distinction, though it does not draw it: the apparent protective effect of maternal smoking for low-birthweight infant mortality was attributed to collider bias, which the paper describes as "introduction of confounding by an unmeasured factor due to stratifying or conditioning on an intermediate factor (in this case birthweight)" (p. 1797). The paper argues that even after recognising the collider structure, a deeper biological explanation (heterogeneity of low-birthweight phenotypes) may be needed.
+- **d-separation vs Statistical independence** (Disambiguation Dictionary) -- the paper's argument about DAG underdetermination is adjacent to this distinction: "profoundly different causal pathways can result in two distinct groups nevertheless exhibiting the same state -- and a DAG, by itself, cannot resolve which hypothesized pathways, if any, are correct" (p. 1797). The paper's point is about causal model underdetermination, rather than specifically about the Markov/faithfulness assumptions linking d-separation to statistical independence, but the underlying tension -- that graphical structure alone does not uniquely determine the data-generating process -- is related.
 
 ## Quotes
 > "In our view, no one causal approach should drive the questions asked or delimit what counts as useful evidence. Robust causal inference instead comprises a complex narrative, created by scientists appraising, from diverse perspectives, different strands of evidence produced by myriad methods." (p. 1789)

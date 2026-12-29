@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 2.2: Randomized experiments — covariate balance an
 type: source
 tags: [slides, STA640, fan-li, duke, RCT, covariate-balance, SMD, ANCOVA, covariate-adjustment, stratification, ATE, efficiency]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Randomized Experiments: Covariate Balance and Adjustment"
 deck_pages: 56
 deck_authored: 2026-02-04
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -82,7 +82,18 @@ The deck has no original empirical results; it develops illustrative examples (n
 
 ## Figures
 
-This deck's figures are pedagogically illustrative, among them a Love plot of SMDs (Framingham, slide 8), a BestAIR table of baseline characteristics (slide 5), and the bee-stings "Randomization Distributions" boxplot (slide 15, with vs. without blocking). The pedagogically essential numbers (BestAIR arm sizes; bee-stings $`T^{\text{obs}} = 12`$, $`p = 0.04`$) are transcribed verbatim under §Results. Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmap figures are curated for this deck — the boxplot's content is captured in prose under §Results.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+This deck's figures are pedagogically illustrative, among them a Love plot of SMDs (Framingham, slide 8), a BestAIR table of baseline characteristics (slide 5), and the bee-stings "Randomization Distributions" boxplot (slide 15, with vs. without blocking). The pedagogically essential numbers (BestAIR arm sizes; bee-stings $`T^{\text{obs}} = 12`$, $`p = 0.04`$) are transcribed verbatim under §Results.
+
+### Slide 8
+*STA 640, Chapter 2.2, slide 8. Slide title: "Love Plot of SMDs in Framingham Study".* (figure not shown)
+
+### Slide 12
+*STA 640, Chapter 2.2, slide 12. Slide title: "Stratified Experiments: Bee Stings Example".* (figure not shown)
+
+### Slide 15
+*STA 640, Chapter 2.2, slide 15. Slide title: "Bee Stings Example: Fisher's test".* (figure not shown)
 
 ## Limitations
 

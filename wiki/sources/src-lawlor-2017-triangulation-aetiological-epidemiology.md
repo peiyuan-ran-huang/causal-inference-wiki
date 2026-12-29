@@ -11,20 +11,20 @@ tags:
   - methods-paper
   - negative-control
 created: 2026-06-07
-last_updated: 2026-12-24
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
 audited_by: fable5-reverify-v1
-cross_model_verified_by: codex(gpt-5.5)
-cross_model_verified_on: 2026-06-22
+cross_model_verified_by: fable-different-evidence-path
+cross_model_verified_on: 2026-12-29
 sources:
   - lawlor2017triangulationaetiologicalepidemiology
 citation_key: lawlor2017triangulationaetiologicalepidemiology
 study_design: methods-paper
 doi: 10.1093/ije/dyw314
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-24, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model. On 2026-12-29 it passed a fallback check by Fable, a Claude-family model, which read rendered pages of the source in a fresh context because the GPT check was unavailable; this is not a check by a different model family. The last full pass of that check had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ije/dyw314](https://doi.org/10.1093/ije/dyw314)
 

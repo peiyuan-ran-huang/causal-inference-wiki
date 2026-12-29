@@ -3,7 +3,7 @@ title: "What If — Chapter 1: A definition of causal effect"
 type: source
 tags: [textbook, hernan-robins, what-if, ch1, counterfactual, potential-outcomes]
 created: 2026-05-02
-last_updated: 2026-06-11
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "3-12"
 chapter_pdf_pages: "12-21"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -27,7 +27,7 @@ chapter_pdf_pages: "12-21"
 
 ## TL;DR
 
-Foundational chapter that introduces the formal definition of an **individual causal effect** via potential outcomes (treatment $`A`$ has a causal effect on individual $`i`$ iff $`Y_i^{a=1} \neq Y_i^{a=0}`$) and the **average causal effect** in a population via counterfactual risks ($`\Pr[Y^{a=1}=1] \neq \Pr[Y^{a=0}=1]`$). Demonstrates association ≠ causation through the recurring 20-person Zeus heart-transplant vignette, where causal risk ratio = 1 (no causal effect) but the associational risk in the treated (7/13) exceeds that in the untreated (3/7).
+Foundational chapter that introduces the formal definition of an **individual causal effect** via potential outcomes (treatment $`A`$ has a causal effect on individual $`i`$ iff $`Y_i^{a=1} \neq Y_i^{a=0}`$) and the **average causal effect** in a population via counterfactual risks ($`\Pr[Y^{a=1}=1] \neq \Pr[Y^{a=0}=1]`$). Demonstrates association ≠ causation through the recurring 20-person Zeus heart-transplant vignette, where causal risk ratio = 1 (no average causal effect, although 12 of the 20 have an individual causal effect, p.6) but the associational risk in the treated (7/13) exceeds that in the untreated (3/7).
 
 ## Background
 
@@ -53,10 +53,10 @@ For a textbook chapter, this section captures the conceptual apparatus rather th
 
 ## Identification
 
-Chapter 1 introduces but does not formally name the identifying assumptions; their full formalization is deferred to Chapter 3. Two assumption-adjacent concepts ARE introduced explicitly here:
+Besides consistency (below), two assumption-adjacent concepts are introduced explicitly here:
 
 1. **No interference (Fine Point 1.1, p.5)** — the counterfactual $`Y_i^a`$ is well defined only if individual $`i`$'s counterfactual outcome under treatment value $`a`$ does not depend on other individuals' treatment values. The chapter notes interference is common in studies that deal with contagious agents or educational programs.
-2. **Deterministic vs nondeterministic counterfactuals (§1.4, p.9-10)** — the chapter notes a second source of random error beyond sampling: counterfactual outcomes themselves may be stochastic (e.g., Zeus has a 90% chance of dying if treated and a 10% chance of dying if untreated, versus the deterministic case of 100% and 0%). The framework can accommodate either; details deferred to Technical Point 1.2.
+2. **Deterministic vs nondeterministic counterfactuals (§1.4, p.9-10)** — the chapter notes a second source of random error beyond sampling: counterfactual outcomes themselves may be stochastic (e.g., Zeus has a 90% chance of dying if treated and a 10% chance of dying if untreated, versus the deterministic case of 100% and 0%). The chapter assumes deterministic counterfactuals (p.9); Technical Point 1.2 treats the nondeterministic case.
 
 Consistency is formally introduced in this chapter (p.4, "The equality $`Y = Y^A`$ is referred to as *consistency*") and further disambiguated from estimator-consistency in a sidebar (p.9, see Common confusions). Exchangeability and positivity are not mentioned in Chapter 1; all three assumptions are formalized together in Ch 3.
 
@@ -64,14 +64,14 @@ Consistency is formally introduced in this chapter (p.4, "The equality $`Y = Y^A
 
 Verbatim numbers from the chapter's two worked examples.
 
-**Zeus 20-person example** (§1.2, §1.5):
+**Zeus 20-person example** (§1.2, §1.3, §1.5):
 - Causal risk under treatment: $`\Pr[Y^{a=1}=1] = 10/20 = 0.5`$
 - Causal risk under no treatment: $`\Pr[Y^{a=0}=1] = 10/20 = 0.5`$
 - Causal risk difference: $`0.5 - 0.5 = 0`$
 - Causal risk ratio: $`0.5 / 0.5 = 1`$ → **no average causal effect**
 - Associational risk in the treated (those who actually received transplant): $`7/13`$
 - Associational risk in the untreated: $`3/7`$
-- Source verbatim (p.12): "the mortality risk in the treated (7/13) was greater than that in the untreated (3/7)" — i.e., association exists despite zero causal effect.
+- Source verbatim (p.12): "the mortality risk in the treated (7/13) was greater than that in the untreated (3/7)" — i.e., association exists despite zero average causal effect.
 
 **Number-needed-to-treat example (Fine Point 1.2, p.8)**:
 - Hypothetical population of 100 million patients
@@ -97,7 +97,7 @@ Verbatim numbers from the chapter's two worked examples.
 
 - **Author-stated scope (p.3)**: "Since you already understand the definition of causal effect and the difference between association and causation, do not expect to gain deep conceptual insights from this chapter. Rather, the purpose of this chapter is to introduce mathematical notation that formalizes the causal intuition that you already possess."
 - **Foreshadowed gap (p.12)**: "Causal inference requires data like the hypothetical data in Table 1.1, but all we can ever expect to have is real world data like those in Table 1.2. The question is then under which conditions real world data can be used for causal inference. The next chapter provides one answer: conduct a randomized experiment."
-- The chapter does NOT cover: identifying assumptions formally (Ch 3), effect modification beyond a definition (Ch 4), interaction (Ch 5), graphical models (Ch 6), confounding (Ch 7), selection bias (Ch 8), measurement bias (Ch 9), random variability beyond a brief mention (Ch 10), or any modeling / estimation machinery (Part II).
+- The chapter does NOT cover: identifying assumptions formally (Ch 3), effect modification (Ch 4), interaction (Ch 5), graphical models (Ch 6), confounding (Ch 7), selection bias (Ch 8), measurement bias (Ch 9), random variability beyond a brief mention (Ch 10), or any modeling / estimation machinery (Part II).
 
 ## Connections
 
@@ -107,7 +107,7 @@ This chapter establishes the foundational notation that downstream wiki pages wi
 - **ATE estimand**: [ate](../estimands/ate.md)
 - **Interference assumption**: future `wiki/assumptions/no-interference.md` (already referenced from `[[wiki/sources/src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data]]` Connections) should cross-link Fine Point 1.1 here as the canonical pedagogical source.
 - **Consistency**: future `wiki/assumptions/consistency.md` should record the chapter's terminology disambiguation (estimator-consistency vs counterfactual-consistency, see Common confusions).
-- **Confounding** (Ch 7 forward): the chapter foreshadows confounding via "those who received heart transplants were, on average, sicker than those who did not receive a transplant".
+- **Confounding** (Ch 7 forward): the chapter foreshadows confounding: the discrepancy between causation and association "would not be surprising if those who received heart transplants were, on average, sicker than those who did not receive a transplant" (p.12).
 
 Companion vault page already present:
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) — Hernán, Wang, Leaf 2022 TTE paper applies the foundations introduced here to target trial emulation; the TTE construct itself is anchored on the counterfactual framework formalized in this chapter and its sequel (Ch 3.6 introduces "the target trial").
@@ -117,7 +117,7 @@ Companion vault page already present:
 Per CLAUDE.md § Disambiguation Dictionary cross-reference (Tier 1 Q4 mandatory):
 
 - **Disambig row 2 (ATE vs ATT)** — Chapter 1 introduces the **ATE** ($`\Pr[Y^{a=1}=1] - \Pr[Y^{a=0}=1]`$ over the population), but does NOT discuss ATT (the same contrast restricted to the treated). The vault's TTE source page tags `estimand: ITT` precisely because ITT is a different estimand from ATE; readers should not equate "average causal effect" with any specific estimable quantity outside the population-level definition introduced here.
-- **Disambig row 7 (Confounding vs Selection bias)** — The chapter's heart-transplant vignette ("those who received heart transplants were, on average, sicker") foreshadows **confounding** (a shared cause of treatment and outcome), not selection bias. The chapter explicitly punts the formalization to Ch 7.
+- **Disambig row 7 (Confounding vs Selection bias)** — The chapter's heart-transplant vignette (a discrepancy that "would not be surprising if those who received heart transplants were, on average, sicker", p.12) foreshadows **confounding** (a shared cause of treatment and outcome), not selection bias. The chapter explicitly punts the formalization to Ch 7.
 
 Chapter-internal terminology disambiguation (the chapter itself flags this; should seed a future Disambiguation Dictionary row):
 

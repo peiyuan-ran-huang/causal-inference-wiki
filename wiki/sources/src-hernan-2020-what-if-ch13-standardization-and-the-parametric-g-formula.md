@@ -8,8 +8,8 @@ status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
 audited_by: fable5-reverify-v1
-cross_model_verified_by: codex(gpt-6)
-cross_model_verified_on: 2026-12-23
+cross_model_verified_by: codex(GPT-6)
+cross_model_verified_on: 2026-12-27
 sources: [hernan2020causalinferencewhat]
 citation_key: hernan2020causalinferencewhat
 study_design: textbook-chapter
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "175-186"
 chapter_pdf_pages: "184-195"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-27 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -112,7 +112,7 @@ The §13.4 conclusion (p. 180, after the Technical Point 13.1 box): "After round
 The chapter foregrounds two structural caveats that cut across these classes:
 
 - **Structural positivity** (Fine Point 13.1, p. 176): its lack "precludes the identification of the average causal effect in the entire population when using IP weighting". Standardization needs positivity too: when `Pr[A=a|L=l] = 0` and `Pr[L=l] > 0`, the conditional mean outcome `E[Y|A=a, L=l]` is undefined. With standardization one can ignore this if one is willing to rely on parametric extrapolation, smoothing across the empty stratum, under the assumption that the outcome model is correctly specified to extrapolate beyond the data (p. 182, side margin). Fine Point 13.1 says that this smoothing introduces bias, so that nominal 95% CIs "will cover the true effect less than 95% of the time". The standard error of the treatment effect is generally smaller for standardization than for IP weighting under violations or near-violations of positivity, but "the difference in the biases may swamp the differences in standard errors" (p. 176).
-- **Empirical untestability of the validity conditions** (p. 183; exchangeability, positivity, consistency, no measurement error and no model misspecification): "These conditions are not empirically testable because we lack of data on the distribution of the counterfactual outcomes." The chapter prescribes sensitivity analyses to explore robustness — citing negative outcome controls (p. 183 points to Technical Point 7.5; the Ch 7 text checked has none after 7.4 and treats them in Technical Point 7.3), g-estimation (Fine Point 14.2), selection-bias sensitivity (Fine Point 12.1), model-misspecification sensitivity (§11.5), quantitative bias analysis (Fine Point 10.2), and, sometimes, IV (Ch 16) as alternative-assumption analyses. (§11.5 and Fine Point 10.2 are the numbers p. 183 gives; Ch 10 and Ch 11 were not available to the cross-verification, so these two targets were not checked there.) Proximal causal inference (Technical Point 7.3) and the front-door criterion (Technical Point 7.4) are noted as alternative identification strategies under unmeasured confounding.
+- **Empirical untestability of the validity conditions** (p. 183; exchangeability, positivity, consistency, no measurement error and no model misspecification): "These conditions are not empirically testable because we lack of data on the distribution of the counterfactual outcomes." The chapter prescribes sensitivity analyses to explore robustness — citing negative outcome controls (p. 183 points to Technical Point 7.5; the Ch 7 text checked has none after 7.4 and treats them in Technical Point 7.3), g-estimation (Fine Point 14.2), selection-bias sensitivity (Fine Point 12.1), model-misspecification sensitivity (§11.5), quantitative bias analysis (Fine Point 10.2), and, sometimes, IV (Ch 16) as alternative-assumption analyses. Proximal causal inference (Technical Point 7.3) and the front-door criterion (Technical Point 7.4) are noted as alternative identification strategies under unmeasured confounding.
 
 A methodological caveat on dependence on intervention specification (cited from Hernán 2016, p. 182 side margin): the numerical estimate depends on the exact intervention being emulated — important when estimates are used to guide policy or clinical decisions.
 
@@ -154,7 +154,7 @@ Sister chapters:
 
 - [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) — IP weighting twin; same NHEFS example, same identifiability conditions, complementary modelling target
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — TTE chapter, which calls for g-methods to adjust for time-varying factors and for IP weighting to handle the censoring that cloning introduces
-- [src-hernan-2020-what-if-ch1-a-definition-of-causal-effect](src-hernan-2020-what-if-ch1-a-definition-of-causal-effect.md) — counterfactual / potential-outcome foundations (Ch 1 itself not checked here)
+- [src-hernan-2020-what-if-ch1-a-definition-of-causal-effect](src-hernan-2020-what-if-ch1-a-definition-of-causal-effect.md) — counterfactual / potential-outcome foundations
 
 ## Common confusions
 

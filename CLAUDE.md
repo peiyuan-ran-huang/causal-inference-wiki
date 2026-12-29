@@ -78,7 +78,7 @@ The numbers are fixed, because pages refer to them. 📖 `conventions.md` for th
 11. **Pictures from a source** stand in `wiki/source-figures/<page name without src->/` and remain the rights holder's. Drawings of the wiki's own are Mermaid or formulas in the page.
 12. **Links** are relative Markdown links, `[text](../methods/ip-weighting.md)`; also to the rules.
 13. **Source files** are named `<Surname> - <Year> - <keywords>.pdf`; the year is never guessed.
-14. **Quotations** are word for word, with straight quotation marks and a place (`p. 12`, `§ 3.1`). A changed first letter stands in square brackets: `"[T]he …"`.
+14. **Quotations** are word for word, with straight quotation marks and a place (`p. 12`, `§ 3.1`). A changed first letter stands in square brackets: `"[T]he …"`. Brackets may also mark another short adjustment that leaves the meaning unchanged, such as added words or a word ending: `"align[ing]"`.
 
 ## Status
 

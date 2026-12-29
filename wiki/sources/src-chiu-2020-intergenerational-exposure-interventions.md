@@ -16,7 +16,7 @@ tags:
   - causal-inference
   - observational
 created: 2026-06-16
-last_updated: 2026-07-03
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -31,7 +31,7 @@ doi: 10.1111/ppe.12646
 paradigm: Robins
 estimand: ATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-03, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1111/ppe.12646](https://doi.org/10.1111/ppe.12646)
 
@@ -41,16 +41,16 @@ estimand: ATE
 
 ## TL;DR
 
-A **methodology article** illustrating, step by step, how to use **inverse probability (IP) weighting of a marginal structural model (MSM)** to estimate the effect of *time-varying, multi-level* exposure interventions — sugar-sweetened-beverage (SSB) consumption from pregnancy through early childhood — on **early-adolescent BMI z-score**, using the Project Viva pre-birth cohort. The exposure contrast is a **representative intervention** (Young et al. 2019): "maintain daily SSB at or below 0.5 servings/day" vs "above 0.5" across six intervals. Standard multivariable regression fails here because time-varying confounders (e.g., newborn size) are themselves affected by prior exposure (treatment-confounder feedback); g-methods recover the effect. The headline estimate is a **−0.94 (95% CI −1.52, −0.08)** lower mean adolescent BMI z-score under the lower-SSB intervention, an effect **mostly explained by the childhood window**. The paper is explicitly framed as a reusable resource (with annotated SAS code).
+A **methodology article** illustrating, step by step, how to use **inverse probability (IP) weighting of a marginal structural model (MSM)** to estimate the effect of *time-varying, multi-level* exposure interventions — sugar-sweetened-beverage (SSB) consumption from pregnancy through early childhood — on **early-adolescent BMI z-score**, using the Project Viva pre-birth cohort. The exposure contrast is a **representative intervention** (Young et al. 2019): maintaining daily SSB consumption at or below 0.5 servings/day vs above 0.5 across six intervals. Standard multivariable regression fails here because time-varying confounders (e.g., newborn size) are themselves affected by prior exposure (treatment-confounder feedback); g-methods may recover the effect. The headline estimate is a **−0.94 (95% CI −1.52, −0.08)** lower mean adolescent BMI z-score under the lower-SSB intervention, an effect **mostly explained by the childhood window**. The paper is explicitly framed as a reusable resource (with annotated SAS code).
 
 ## Background
 
-Many paediatric causal questions concern effects of time-varying continuous (multi-level) pre- and postnatal exposures on later offspring outcomes. SSB consumption is associated with weight gain in childhood/adulthood, and randomised SSB-reduction trials in 4-11-year-olds and adolescents show short-term weight loss; developmental-programming hypotheses motivate asking whether reducing SSB in specific early-life windows lowers adolescent BMI. Randomised trials are costly and slow, so pre-birth cohorts (e.g., Project Viva) are an alternative. The key methodological problem: **standard multivariable regression "may fail to have a causal interpretation when time-varying confounders are, themselves, affected by past exposure"** — e.g., newborn size is a confounder for the childhood-SSB→adolescent-adiposity effect but is itself affected by prenatal exposure. **g-methods** ("g" for generalised; parametric g-computation, IP weighting, doubly robust methods) recover time-varying effects in this setting. Few resources had focused on g-methods for (pre-)birth cohorts with multi-level exposures — the gap this paper fills.
+Many paediatric causal questions concern effects of time-varying continuous (multi-level) pre- and postnatal exposures on later offspring outcomes. SSB consumption is associated with weight gain in childhood/adulthood, and randomised SSB-reduction trials in 4-11-year-olds and adolescents show short-term weight loss; developmental-programming hypotheses motivate asking whether reducing SSB in specific early-life windows lowers adolescent BMI. Randomised trials are costly and slow, so pre-birth cohorts (e.g., Project Viva) are an alternative. The key methodological problem: **standard multivariable regression "may fail to have a causal interpretation when time-varying confounders are, themselves, affected by past exposure"** — e.g., newborn size is a confounder for the childhood-SSB→adolescent-adiposity effect but is itself affected by prenatal exposure. **g-methods** ("g" for generalised; parametric g-computation, IP weighting, doubly robust methods) may recover time-varying effects in this setting. Few resources had focused on g-methods for (pre-)birth cohorts with multi-level exposures — the gap this paper fills.
 
 ## Methods
 
 ### Causal question and target estimand
-The effect on mean early-adolescent BMI z-score of different time-varying interventions on SSB consumption (mother's through pregnancy, offspring's through childhood). The contrast is a **representative intervention** (a class that maintains a multi-level exposure within a pre-specified range over time; Young et al. 2019): intervention 1 = "maintain daily SSB at or below x servings/day", intervention 2 = "maintain above x", with x = 0.5 for the primary analysis (chosen because most children consumed < 1 serving/day; higher cut-offs cause near-positivity violations). Under a representative intervention, exposure is assigned by "randomly drawing a value from the distribution of SSB servings on that day in the observed study population amongst those who previously maintained SSB at or below x ... and have the same measured confounder and SSB history as that individual." The **average causal effect** is $`E[Y^{\bar{r}=(1,\ldots,1)}] - E[Y^{\bar{r}=(0,\ldots,0)}]`$ — a population mean-difference contrast (hence `estimand: ATE`); all interventions implicitly also "eliminate censoring."
+The effect on mean early-adolescent BMI z-score of different time-varying interventions on SSB consumption (mother's through pregnancy, offspring's through childhood). The contrast is a **representative intervention** (a class that maintains a multi-level exposure within a pre-specified range over time; Young et al. 2019): intervention 1 = "maintain daily SSB consumption at or below x servings/day", intervention 2 = "maintain above x", with x = 0.5 for the primary analysis (chosen because most children consumed < 1 serving/day; higher cut-offs cause near-positivity violations). Under a representative intervention, exposure is assigned by "randomly drawing a value from the distribution of SSB servings on that day in the observed study population amongst those who previously maintained SSB at or below x ... and have the same measured confounder and SSB history as that individual." The **average causal effect** is $`E[Y^{\bar{r}=(1,\ldots,1)}] - E[Y^{\bar{r}=(0,\ldots,0)}]`$ — a population mean-difference contrast (hence `estimand: ATE`); all interventions implicitly also eliminate censoring.
 
 ### Target trial framing (§2.2)
 Ideally a trial would recruit a large random sample of mothers at conception, randomise half to intervention 1 and half to 2, with perfect adherence and no censoring; the causal effect is the between-arm mean BMI z-score difference. To identify *sensitivity periods*, two extra arms apply the intervention-1 rule in pregnancy then intervention-2 in childhood and vice versa.
@@ -60,8 +60,8 @@ Project Viva enrolled **2670** pregnant women (Eastern Massachusetts, 1999-2002)
 
 ### IP-weighted estimation algorithm (§2.5, four steps)
 1. **Dataset construction**: intervals $`k = 0,\ldots,K{+}1`$ with $`K = 5`$ ($`k=0`$ early-pregnancy FFQ, $`k=1`$ late-pregnancy, $`k=2{-}5`$ the 3/4/5/6-year questionnaires); $`A_k`$ = SSB servings/day; $`L_k`$ = interval-$`k`$ confounders (Table 1); $`R_k = \mathbb{1}(A_k \le x)`$; $`C_{k+1}`$ = censoring indicator. Wide format; assumed temporal order $`(C_k, L_k, A_k)`$.
-2. **Weight computation**: a stabilised **exposure weight** $`W^r_i`$ (denominator = probability of the participant's exposure-range $`R_k`$ given uncensored history, exposure $`A_{i,k-1}`$ and confounders $`L_{i,k}`$; numerator conditions instead on range-history $`R_{i,k-1}`$ and a baseline-confounder subset $`V`$ — chosen as all of $`L_0`$) and a **censoring weight** $`W^c_i`$ (probability of remaining uncensored). Overall $`W_i = W^r_i \times W^c_i`$; weights truncated at the 99th percentile; censored participants get weight 0 (but contribute to weight estimation up to censoring). Unbiasedness requires only correct denominator models.
-3. **Weighted outcome regression**: fit a weighted linear regression of $`Y`$ (adolescent BMI z-score) on functions of $`R_1,\ldots,R_5`$ and $`V`$, recovering the MSM coefficients $`\beta`$ for $`E[Y^{\bar{r}} \mid V]`$.
+2. **Weight computation**: a stabilised **exposure weight** $`W^r_i`$ (denominator = probability of the participant's exposure-range $`R_k`$ given uncensored history, exposure history $`\bar A_{i,k-1}`$ and confounder history $`\bar L_{i,k}`$; numerator conditions instead on range-history $`\bar R_{i,k-1}`$ and a baseline-confounder subset $`V`$ — chosen as all of $`L_0`$) and a **censoring weight** $`W^c_i`$ (probability of remaining uncensored). Overall $`W_i = W^r_i \times W^c_i`$; weights truncated at the 99th percentile; censored participants get weight 0 (but contribute to weight estimation up to censoring). Unbiasedness requires only correct denominator models.
+3. **Weighted outcome regression**: fit a weighted linear regression of $`Y`$ (adolescent BMI z-score) on functions of $`R_0,\ldots,R_5`$ and $`V`$ (the prose on p. 370 prints R1 through R5; equation (4) runs from k = 0 to 5), recovering the MSM coefficients $`\beta`$ for $`E[Y^{\bar{r}} \mid V]`$.
 4. **Estimating means/differences**: the sum $`\hat\beta_1+\cdots+\hat\beta_6`$ estimates the all-intervals contrast; window-specific effects sum the relevant $`\beta`$'s (pregnancy = $`\hat\beta_1+\hat\beta_2`$; early childhood = $`\hat\beta_3+\hat\beta_4+\hat\beta_5+\hat\beta_6`$). 95% CIs via **non-parametric bootstrap (500 resamples)**.
 
 IP-weighted estimates were compared against two unweighted linear regressions (baseline-only; baseline + post-baseline). Annotated SAS code is in the supplement.
@@ -69,7 +69,7 @@ IP-weighted estimates were compared against two unweighted linear regressions (b
 ## Identification
 
 The causal interpretation requires (stated explicitly, §2.4 / §2.5.4 / §4.4):
-- **No unmeasured confounding and no selection bias due to censoring, given measured covariates** (i.e., sequential **exchangeability**) — encoded in the Figure-1 DAG by the absence of an arrow from the unmeasured risk factor $`U`$ into SSB exposure at any time; the authors call this "a strong assumption in Project Viva" that "reasonably fails."
+- **No unmeasured confounding and no selection bias due to censoring, given measured covariates** (i.e., sequential **exchangeability**) — the no-unmeasured-confounding part is encoded in the Figure-1 DAG by the absence of an arrow from the unmeasured risk factor $`U`$ into SSB exposure at any time; the authors call this "a strong assumption in Project Viva" that "reasonably fails."
 - **Positivity** — sufficient support for the interventions (the reason x = 0.5 rather than a higher cut-off, which would cause near-positivity violations).
 - **Consistency**.
 - **Correctly specified weight-denominator models and the MSM**, and **no measurement error**.
@@ -94,7 +94,7 @@ The all-intervals effect is therefore **mostly explained by the childhood window
 
 ## Figures
 
-The text layer labels one figure (Figure 1, page 4) — a pure-vector causal DAG Docling silently skipped (only the TABLE 1 image was captured on p.4, among 23 mostly-fragment extractions). It was rendered via pdftocairo and added as `raw/fig-24-page-4.png` (manifest idx 23, backfill), visually verified against the source PDF. Tables 1-4 are transcribed inline above; supplementary e-materials hold annotated SAS code.
+The text layer labels one figure (Figure 1, page 4) — a pure-vector causal DAG Docling silently skipped (only the TABLE 1 image was captured on p.4, among 23 mostly-fragment extractions). It was rendered via pdftocairo and added as `raw/fig-24-page-4.png` (manifest idx 23, backfill), visually verified against the source PDF. Key values of Tables 3-4 are given above; supplementary e-materials hold annotated SAS code.
 
 ### Figure 1 (page 4) — causal DAG (Project Viva, simplified)
 ![Figure 1](../source-figures/chiu-2020-intergenerational-exposure-interventions/raw/fig-24-page-4.png)
@@ -103,18 +103,19 @@ The text layer labels one figure (Figure 1, page 4) — a pure-vector causal DAG
 
 *Figure from Chiu et al. (2020), [original source](https://doi.org/10.1111/ppe.12646). © its authors or publisher; not covered by this repository's licence.*
 
-### Tables 1-4 (transcribed inline)
-*Table 1 = per-interval confounder choices $`L_k`$; Table 2 = baseline characteristics of the 1584 participants; Table 3 = IP-weighted estimates + sensitivity analyses; Table 4 = standard-regression vs IP-weighted comparison. Key values transcribed in Methods/Results above.*
+### Tables 1-4 (key values of Tables 3-4 given above)
+*Table 1 = per-interval confounder choices $`L_k`$; Table 2 = baseline characteristics of the 1584 participants; Table 3 = IP-weighted estimates + sensitivity analyses; Table 4 = standard-regression vs IP-weighted comparison. Key values of Tables 3-4 are given in Results above.*
 
 ## Limitations
 
-Author-stated (§4.3 *Limitations of the data*; the interval-length sensitivity is drawn from §3/§4.1):
+Author-stated (§4.3 *Limitations of the data*; the 75% is from §3, the interval-length sensitivity from §3/§4.1, the pregnancy-loss point from Supplemental Materials 2, its count of 46 from §2.5.1):
 
-1. **No-unmeasured-confounding "reasonably fails"** — only limited diet measures at 4-6 years were available in Project Viva.
+1. **No unmeasured confounding and selection bias "reasonably fails"** — for example, only limited diet measures at 4-6 years were available in Project Viva.
 2. **Exposure measurement error** — SSB consumption was self-reported and aggregated over year-long intervals, failing to capture within-interval exposure and confounder changes.
 3. **High attrition / censoring** — 75% censored; few participants consistently returned questionnaires, which motivated limiting interventions to *early childhood* (not through adolescence).
 4. **Sensitivity analysis for assumption violations is underdeveloped** for cohorts like Project Viva under realistically complex DAGs.
-5. **Interval-length sensitivity** — the estimate is materially sensitive to measurement-interval length (wider intervals attenuate), reflecting information loss.
+5. **Interval-length sensitivity** — the estimate is materially sensitive to measurement-interval length (wider intervals attenuate).
+6. **Pregnancy loss treated as censoring** — 46 women had no later covariate measurements because of pregnancy loss. Treating fetal loss as censoring gives the estimates "the problematic interpretation" of effects under an additional intervention that "eliminates fetal loss"; the supplement calls such interventions "ill-defined (violating the required consistency assumption)".
 
 ## Connections
 
@@ -128,14 +129,14 @@ Author-stated (§4.3 *Limitations of the data*; the interval-length sensitivity 
 - [consistency](../assumptions/consistency.md) (assumes) — a stated identifying assumption
 - Assumption: [positivity](../assumptions/positivity.md) (assumes) — drives the x = 0.5 cut-off choice
 - Assumption (page not yet created): sequential-exchangeability (assumes) — no unmeasured confounding/selection given measured covariates
-- [src-young-2018-ipw-representative-interventions](src-young-2018-ipw-representative-interventions.md) — Young JG, Logan RW, Robins JM, Hernán MA (2019) *JASA* "Inverse probability weighted estimation of risk under representative interventions" (ref 25) — defines the representative-intervention estimand class used here.
+- [src-young-2018-ipw-representative-interventions](src-young-2018-ipw-representative-interventions.md) — Young JG, Logan RW, Robins JM, Hernán MA (2019) *JASA* "Inverse probability weighted estimation of risk under representative interventions in observational studies" (ref 25) — defines the representative-intervention estimand class used here.
 - Related source (in this batch): Chiu et al. (2021) "Estimating the effect of nutritional interventions using observational data" (paper #6) — same author, the generalizing nutrition-TTE methods companion
 
 ## Common confusions
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **Estimand vs Estimator vs Estimate** — The paper cleanly separates the **estimand** (the counterfactual mean contrast $`E[Y^{\bar r=1}]-E[Y^{\bar r=0}]`$ under the representative intervention, parameterized by the MSM), the **estimator** (IP-weighting of the MSM), and the **estimate** (−0.94). The IP-weighting *algorithm choices* (interval length, cut-off x, weight-model specification) affect the estimate without changing the estimand.
+- **Estimand vs Estimator vs Estimate** — In this paper's analysis: the **estimand** (the counterfactual mean contrast $`E[Y^{\bar r=1}]-E[Y^{\bar r=0}]`$ under the representative intervention, parameterized by the MSM), the **estimator** (IP-weighting of the MSM), and the **estimate** (−0.94).
 - **Conditional exchangeability vs No unmeasured confounding** — the paper uses both interchangeably: "no unmeasured confounding and selection bias ... given measured covariates (ie exchangeability)" (§2.4), the Hernán-Robins reading where the (sequential) exchangeability statement *is* the no-unmeasured-confounding assumption.
 - **Conditional vs Marginal effect measure** — the target is a **marginal** structural model: $`E[Y^{\bar r}]`$ is a population (marginal) counterfactual mean, not a covariate-conditional effect. The paper notes population-level and $`V`$-conditional effects coincide here only because the MSM has no $`r_k \times V`$ interactions and linear models are collapsible — so the marginal/conditional coincidence here is condition-specific, not the general case.
 

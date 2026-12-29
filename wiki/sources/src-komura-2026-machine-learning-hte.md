@@ -3,7 +3,7 @@ title: "Estimating and discovering heterogeneous treatment effects using machine
 type: source
 tags: [HTE, CATE, machine-learning, effect-measure-modification, causal-forest]
 created: 2026-11-21
-last_updated: 2026-11-21
+last_updated: 2026-12-29
 status: draft
 sources: [komura2026estimatingdiscoveringheterogeneous]
 citation_key: komura2026estimatingdiscoveringheterogeneous
@@ -49,7 +49,7 @@ The authors give conditional exchangeability, consistency and positivity as iden
 
 ## Figures
 
-The main PDF contains three numbered figures. This extraction contains Figures 1–2, two publisher front-matter graphics and five small elements from Figure 3. Read the complete three-step workflow on p. 8. The supplement's Figures S1–S3 remain in the separate PDF on pp. 17–19. The main-text Table 2 spans pp. 4–5.
+The main PDF contains three numbered figures. All three are shown here, after two publisher front-matter graphics. Figure 3 is one picture cut from p. 8, because the automatic extraction had returned only five fragments of it. The supplement's Figures S1–S3 remain in the separate PDF on pp. 17–19. The main-text Table 2 spans pp. 4–5.
 
 ### Unlabeled figure 0 (page 1)
 *International Epidemiological Association logo. Source: publisher front matter of Komura, Bargagli-Stoffi, Arah and Inoue (2026), p. 1.* (logo, banner or icon, not shown)
@@ -71,38 +71,10 @@ The main PDF contains three numbered figures. This extraction contains Figures 1
 
 *Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
 
-### Figure 3 (page 8, arrow fragment)
-![Figure 3 arrow](../source-figures/komura-2026-machine-learning-hte/raw/fig-05-page-8.png)
+### Figure 3 (page 8)
+![Figure 3](../source-figures/komura-2026-machine-learning-hte/curated/fig-03-page-8.png)
 
-*Workflow arrow [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
-
-*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
-
-### Figure 3 (page 8, second arrow fragment)
-![Figure 3 second arrow](../source-figures/komura-2026-machine-learning-hte/raw/fig-06-page-8.png)
-
-*Workflow arrow [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
-
-*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
-
-### Figure 3 (page 8, estimation graphic)
-![Figure 3 estimation graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-07-page-8.png)
-
-*Graphic for step 1, CATE estimation. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
-
-*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
-
-### Figure 3 (page 8, calibration graphic)
-![Figure 3 calibration graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-08-page-8.png)
-
-*Graphic for step 2, calibration [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
-
-*Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
-
-### Figure 3 (page 8, discovery graphic)
-![Figure 3 discovery graphic](../source-figures/komura-2026-machine-learning-hte/raw/fig-09-page-8.png)
-
-*Graphic for step 3, discovery of HTE insights [caption matched via page-adjacency heuristic]. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Figure 3, p. 8.*
+*The flow of estimating and discovering heterogeneous treatment effects using machine learning algorithms. Source: Komura, Bargagli-Stoffi, Arah and Inoue (2026), Estimating and discovering heterogeneous treatment effects using machine learning in epidemiological studies, p. 8.*
 
 *Figure from Komura et al. (2026), [original source](https://doi.org/10.1093/ije/dyag092). Reproduced under CC BY-NC 4.0.*
 

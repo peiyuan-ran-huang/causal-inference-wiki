@@ -14,7 +14,7 @@ tags:
   - time-varying-treatment
   - longitudinal
 created: 2026-06-06
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -29,7 +29,7 @@ doi: 10.1080/01621459.2014.956872
 paradigm: Robins
 estimand: ATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1080/01621459.2014.956872](https://doi.org/10.1080/01621459.2014.956872)
 
@@ -39,13 +39,13 @@ estimand: ATE
 
 ## TL;DR
 
-Extends the covariate balancing propensity score (CBPS) methodology of Imai and Ratkovic (2014) from the cross-sectional setting to longitudinal data for marginal structural models (MSMs). Instead of fitting a standard logistic regression for the treatment assignment model at each time period, the CBPS estimates inverse probability weights by directly solving covariate balancing moment conditions via GMM, making the resulting weights robust to misspecification of the treatment assignment model. A low-rank approximation is proposed to address the exponential growth of balancing conditions with the number of time periods. Simulation and empirical studies show the CBPS significantly reduces bias and RMSE compared to standard logistic regression when the treatment model is misspecified.
+Extends the covariate balancing propensity score (CBPS) methodology of Imai and Ratkovic (2014) from the cross-sectional setting to longitudinal data for marginal structural models (MSMs). Instead of fitting a standard logistic regression for the treatment assignment model at each time period, the CBPS estimates inverse probability weights by directly solving covariate balancing moment conditions via GMM, making the resulting weights robust to misspecification of the treatment assignment model. A low-rank approximation is proposed to address the exponential growth of balancing conditions with the number of time periods. Simulation studies show the CBPS significantly reduces bias and RMSE compared to standard logistic regression when the treatment model is misspecified.
 
 ## Background
 
 Since their introduction by Robins (1999), marginal structural models (MSMs) have become a popular tool for causal inference from longitudinal data. MSMs can adjust for time-dependent observed confounders affected by prior treatment — a setting where standard regression models fail due to the "post-treatment bias" problem. The article that popularized MSMs in epidemiology (Robins, Hernán, and Brumback 2000) has more than 1000 Google citations as of March 2014 (p. 1013).
 
-A main practical difficulty of MSMs is the required estimation of inverse probability weights. The weights are typically the product of propensity scores estimated separately at each time period, making MSMs highly sensitive to misspecification of the treatment assignment model even when the number of time periods is moderate (p. 1013; citing Mortimer et al. 2005; Kang and Schafer 2007; Cole and Hernán 2008; Lefebvre, Delaney, and Platt 2008; Howe et al. 2011). The effect of misspecification propagates across time periods because the inverse probability weight is the product of period-specific propensity scores.
+A main practical difficulty of MSMs is the required estimation of inverse probability weights. The weights are typically the product of propensity scores estimated separately at each time period, so MSMs can be highly sensitive to misspecification of the treatment assignment model even when the number of time periods is moderate (p. 1013; citing Mortimer et al. 2005; Kang and Schafer 2007; Cole and Hernán 2008; Lefebvre, Delaney, and Platt 2008; Howe et al. 2011). The effect of misspecification can propagate across time periods because the inverse probability weight is the product of period-specific propensity scores.
 
 The CBPS was first introduced by Imai and Ratkovic (2014) for the cross-sectional case. In that setting, the key idea is to estimate the propensity score such that covariate balance conditions are satisfied, using the balancing conditions as estimating equations. This paper generalizes that idea to the longitudinal setting, where the balancing conditions become more complex because they must hold across all potential combinations of current and future treatment conditions given the past treatment sequence.
 
@@ -127,13 +127,13 @@ Dynamic treatment regimes with $`J`$ time periods are a special case of $`J`$ mu
 
 The paper relies on the following identifying assumptions (stated in Section 2, p. 1014):
 
-- **Sequential ignorability** (Eq. 1, p. 1014): $`Y_i(\bar{t}_J) \perp\!\!\!\perp T_{ij} \mid \bar{T}_{i,j-1} = \bar{t}_{j-1}, \bar{X}_{ij} = \bar{x}_j`$ at any time period $`j`$ for a given treatment history $`\bar{t}_j`$ and covariate history $`\bar{x}_j`$. This is the longitudinal generalization of conditional exchangeability (no unmeasured confounding at each time point, given the observed treatment and covariate history).
+- **Sequential ignorability** (Eq. 1, p. 1014): $`Y_i(\bar{t}_J) \perp\!\!\!\perp T_{ij} \mid \bar{T}_{i,j-1} = \bar{t}_{j-1}, \bar{X}_{ij} = \bar{x}_j`$ at any time period $`j`$ for a given treatment history $`\bar{t}_J`$ and covariate history $`\bar{x}_j`$. This is the longitudinal generalization of conditional exchangeability (no unmeasured confounding at each time point, given the observed treatment and covariate history).
 
 - **Positivity** (Eq. 2, p. 1014): $`0 < \Pr(T_{ij} = 1 \mid \bar{T}_{i,j-1} = \bar{t}_{j-1}, \bar{X}_{ij} = \bar{x}_j) < 1`$ at any time period $`j`$. The conditional probability of treatment is bounded away from zero and one.
 
 - **Consistency**: "the observed outcome is given by $`Y_i = Y_i(\bar{T}_J)`$" (p. 1014) — the potential outcomes are linked to the observed outcome via the actually received treatment sequence.
 
-- **No interference between units**: "this assumption excludes the possible interference between units (but not between time periods), implying that the potential values of outcome and covariates are not influenced by the treatment history of other units" (p. 1014). The paper explicitly notes that it allows interference between time periods (i.e., past treatment can affect current covariates and outcomes) but not between units.
+- **No interference between units** (part of the consistency assumption): "[t]he assumption excludes the possible interference between units (but not between time periods), implying that the potential values of outcome and covariates are not influenced by the treatment history of other units" (p. 1014). The paper explicitly notes that it allows interference between time periods (i.e., past treatment can affect current covariates and outcomes) but not between units.
 
 Under these assumptions, Robins (1999) showed that IPW can be used to consistently estimate $`\mathbb{E}\{Y_i(\bar{t}_J)\}`$ for any treatment sequence.
 
@@ -141,7 +141,7 @@ Under these assumptions, Robins (1999) showed that IPW can be used to consistent
 
 ### Simulation studies (Section 4)
 
-Four simulation scenarios with $`J = 3`$ time periods, sample sizes $`n \in \{500, 1000, 2500, 5000\}`$, and 2500 simulated datasets per scenario. Three methods compared: standard logistic regression (GLM), CBPS with optimal covariance matrix, and CBPS with low-rank approximation (CBPS-Approximate).
+Four simulation scenarios with $`J = 3`$ time periods, sample sizes $`n \in \{500, 1000, 2500, 5000\}`$, and 2500 simulated datasets. Three methods compared: standard logistic regression (GLM), CBPS with optimal covariance matrix, and CBPS with low-rank approximation (CBPS-Approximate).
 
 **Data-generating process**: Two structures for the treatment assignment model, illustrated in Figure 1 (p. 1017):
 - Simulation 1 (Figure 1a): simple lag structure — treatment depends on exogenous covariates and the immediately previous treatment level only.
@@ -150,7 +150,7 @@ Four simulation scenarios with $`J = 3`$ time periods, sample sizes $`n \in \{50
 Two covariate specifications per simulation: correct covariates vs. nonlinearly transformed covariates (to simulate functional form misspecification).
 
 **Simulation 1 results (Figure 2, p. 1018)**:
-- Correct model specification (rows 1, 3): all methods have small bias and RMSE. "CBPS is slightly more efficient than the GLM" (p. 1019), consistent with the Hirano, Imbens, and Ridder (2003) overparameterization efficiency result.
+- Correct model specification (rows 1, 3): all methods have small bias and RMSE, except that CBPS-Approximate has a greater bias than the other methods for one parameter in a small sample (p. 1019). "CBPS is slightly more efficient than the GLM" (p. 1019), consistent with the Hirano, Imbens, and Ridder (2003) overparameterization efficiency result.
 - Misspecified model (rows 2, 4): "the bias and RMSE are large and even grow in sample size for GLM" (p. 1020). CBPS and CBPS-Approximate have "much smaller bias and RMSE across parameters" and "do not grow in sample size" (p. 1020).
 
 **Simulation 2 results (Figure 3, p. 1020)**:
@@ -183,15 +183,15 @@ Application to Blackwell's (2013) negative campaign advertising dataset from pol
 
 (* indicates statistical significance at the 0.05 level; standard errors in parentheses; all results based on weighted linear regressions.)
 
-Key empirical findings (p. 1022):
-- "When using the CBPS and CBPS-Approximate, the effects of negative advertisement are estimated appear to be more strongly negative than the GLM: the magnitude of estimates effects is larger and standard errors tend to be smaller."
+Key empirical findings (p. 1022); the authors call the results "somewhat similar across the methods" before they turn to the differences:
+- "[W]hen using the CBPS and CBPS-Approximate, the effects of negative advertisement are estimated appear to be more strongly negative than the GLM: the magnitude of estimates effects is larger and standard errors tend to be smaller."
 - "$`R^2`$ and $`F`$ statistics are also greater when the weights are estimated using the CBPS and CBPS-Approximate."
-- "The low-rank approximation approach for the CBPS does not alter the results significantly."
-- The computational time for the full CBPS was seven times longer than for CBPS-Approximate (p. 1021).
+- "[T]he low-rank approximation approach for the CBPS does not alter the results significantly."
+- The computational time for the full CBPS was seven times as long as for CBPS-Approximate (p. 1021).
 
 ## Figures
 
-Four figures were extracted from the source PDF via `extract-figures.py` (Docling 2.94.0); all four captions auto-matched at Tier 1 (Docling's primary caption slot) and all four images were visually verified against their captions. Three additional tables (Table 1, Table 2, Table 3) were backfilled as PNG renders from the Docling-detected bounding boxes (2026-06-09). Captions below reproduce the source with minor extraction spacing artifacts normalized (e.g., math spacing, the degree sign). Fidelity note: the auto-extracted image for Figure 3 captures the three coefficient-estimate columns but not the fourth (mean-potential-outcome) column its caption describes (Docling dropped that panel); this is flagged inline below.
+Four figures were extracted from the source PDF via `extract-figures.py` (Docling 2.94.0); all four captions auto-matched at Tier 1 (Docling's primary caption slot) and all four images were visually verified against their captions. Three additional tables (Table 1, Table 2, Table 3) were backfilled as PNG renders from the Docling-detected bounding boxes (2026-06-09). Captions below reproduce the source with minor extraction spacing artifacts normalized (e.g., math spacing, the degree sign). Fidelity note: the auto-extracted image for Figure 3 captures the three coefficient-estimate columns but not the fourth (mean-potential-outcome) column its caption describes: the published figure itself has only three columns. This is flagged inline below.
 
 ### Figure 1 (PDF p. 5)
 ![Figure 1](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-01-page-5.png)
@@ -210,7 +210,7 @@ Four figures were extracted from the source PDF via `extract-figures.py` (Doclin
 ### Figure 3 (PDF p. 8)
 ![Figure 3](../source-figures/imai-2015-robust-estimation-of-inverse-probability-weights/raw/fig-03-page-8.png)
 
-*Figure 3. Impact of treatment assignment model misspecification based on simulations with incorrect lag structure. Two cases are considered. In the first scenario, the lag structure is incorrectly specified. In the latter scenario, additionally the functional form is misspecified by transforming covariates. The first three columns show the bias and root mean squared error (RMSE) for the estimated regression coefficients of the three treatment variables (one for each of the three time periods) from the marginal structural model. The final column presents the bias and RMSE for the estimated mean potential outcome, E(Y_i(t_1, t_2, t_3)), averaged across eight unique treatment sequences. Overall, CBPS (thick solid lines) and CBPS-Approximate (thick dash lines) outperform the GLM (thin dot-dashed lines) when the model is misspecified. The dotted lines represent the results for the estimates based on the true weights. Source: Imai & Ratkovic (2015), JASA. (Extraction note: the image above shows the three coefficient columns; the fourth mean-potential-outcome column described in the caption was not captured by the auto-extraction.)*
+*Figure 3. Impact of treatment assignment model misspecification based on simulations with incorrect lag structure. Two cases are considered. In the first scenario, the lag structure is incorrectly specified. In the latter scenario, additionally the functional form is misspecified by transforming covariates. The first three columns show the bias and root mean squared error (RMSE) for the estimated regression coefficients of the three treatment variables (one for each of the three time periods) from the marginal structural model. The final column presents the bias and RMSE for the estimated mean potential outcome, E(Y_i(t_1, t_2, t_3)), averaged across eight unique treatment sequences. Overall, CBPS (thick solid lines) and CBPS-Approximate (thick dash lines) outperform the GLM (thin dot-dashed lines) when the model is misspecified. The dotted lines represent the results for the estimates based on the true weights. Source: Imai & Ratkovic (2015), JASA. (Note: the published figure shows only the three coefficient columns, although its caption describes a fourth.)*
 
 *Figure from Imai and Ratkovic (2015), [original source](https://doi.org/10.1080/01621459.2014.956872). © its authors or publisher; not covered by this repository's licence.*
 
@@ -250,7 +250,7 @@ Stated limitations and caveats from the paper:
 2. **Binary treatment only**: The method as presented applies to binary treatments at each time period. The paper does not discuss extension to continuous treatments; the binary-only scope is evident from the method's design (treatment histories are elements of $`\{0,1\}^J`$) but is not explicitly flagged by the authors as a limitation or future direction.
 3. **Low-rank approximation is not fully efficient**: "when this assumption [zero correlation across balance conditions] does not hold, the resulting GMM estimator is still consistent but no longer efficient" (p. 1018). However, empirical performance "is not greatly affected by this approximation especially in a large sample size."
 4. **Moment selection**: "the application of moment selection methods may be useful" when the number of time periods is large and the data become sparse (p. 1022) — this is noted as an open research direction.
-5. **Parametric treatment assignment model still required**: The CBPS improves robustness to functional form misspecification within a parametric model class (logistic regression), but the parametric form must still be specified. The authors identify nonparametric estimation via empirical likelihood as "one possible future research agenda" where "better covariate balance might be achieved" (p. 1022), framing it as a future direction rather than a limitation of the current work.
+5. **Parametric treatment assignment model still required**: The CBPS improves robustness to functional form misspecification within a parametric model class (logistic regression), but the parametric form must still be specified. The authors identify nonparametric estimation via empirical likelihood as "[o]ne possible future research agenda" where "better covariate balance might be achieved" (p. 1022), framing it as a future direction rather than a limitation of the current work.
 
 ## Connections
 
@@ -272,13 +272,13 @@ Per CLAUDE.md §Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ATE vs ATT** — The paper targets the marginal mean potential outcome $`\mathbb{E}\{Y_i(\bar{t}_J)\}`$ for all possible treatment sequences $`\bar{t}_J`$, which corresponds to ATE (the average treatment effect over the entire population). ATT would restrict estimation to the treated subgroup. MSMs as described here estimate population-level effects via IPW, not treatment-group-restricted effects.
 
-- **Estimand vs Estimator vs Estimate** — A central theme of the paper is the distinction between the estimand (the marginal mean potential outcome or the MSM regression coefficient) and the estimator (how the IPW weights are computed). The CBPS proposes a different estimator (GMM-based propensity score estimation incorporating balance conditions) for the same estimand that standard logistic regression targets. The paper's contribution is entirely at the estimator level: making MSM weight estimation more robust, not redefining the causal estimand.
+- **Estimand vs Estimator vs Estimate** — The estimand here is the marginal mean potential outcome or the MSM regression coefficient; how the IPW weights are computed belongs to the estimator. The CBPS proposes a different estimator (GMM-based propensity score estimation incorporating balance conditions) for the same estimand that standard logistic regression targets. The paper's contribution is entirely at the estimator level: making MSM weight estimation more robust, not redefining the causal estimand.
 
 ## Quotes
 
-> "Despite their theoretical appeal, a main practical difficulty of MSMs is the required estimation of inverse probability weights. Using simulation and empirical studies, a number of previous studies have found that MSMs can be highly sensitive to misspecification of treatment assignment model even when the number of time periods is moderate." (p. 1013)
+> "Despite their theoretical appeal, a main practical difficulty of MSMs is the required estimation of inverse probability weights. Using simulation and empirical studies, a number of previous studies have found that MSMs can be highly sensitive to misspecification of treatment assignment model even when the number of time periods is moderate [...]." (p. 1013)
 
-> "The key idea of the CBPS is to estimate the propensity score such that the resulting covariate balance is improved. Therefore, the CBPS is robust in the sense that even under a misspecified treatment assignment model, the covariate balancing conditions, which are used as estimating equations, are improved." (p. 1015)
+> "The key idea of the CBPS is to estimate the propensity score such that the resulting covariate balance is improved. Therefore, the CBPS is robust in the sense that even under a misspecified treatment assignment model, the covariate balancing conditions, which are used as estimating equations, are improved." (p. 1014)
 
 > "We show that, at every time period, MSM weights must balance across all potential future treatment assignments, conditional on the past treatment assignment." (p. 1013)
 

@@ -179,15 +179,15 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `# For visualization we'll train nuisance models on the full sample (WARNING: not cross-fit)` (§Cardiovascular Disease Prevention: A DML Case Study > chunk 4 (L303))
 
-## Personal Notes
-
 ## Open Questions
 
-- What does $\theta_0$ of the constant-effect partially linear model target when, as in this simulation, the effect varies with baseline SBP, age, prior CVD and kidney disease (L27 vs L119–123)?
+- What does $`\theta_0`$ of the constant-effect partially linear model target when, as in this simulation, the effect varies with baseline SBP, age, prior CVD and kidney disease (L27 vs L119–123)?
 - What is the sample value of `mean(individual_effects)` under seed 2024, and how does it compare with the constant -3.5 and the prose's "approximately 3.5 percentage points" (L369)? Answering needs a run of the code, which is outside the source.
 - Which "manual calculation" does L226 mean?
 - The chapter's own reference list is absent; the route to a primary citation for DML is not given in this chapter.
 - Licence of the author's text and code is unverified (ADR 0020, decision g).
+
+## Personal Notes
 
 <!--
 ## __ingest_review

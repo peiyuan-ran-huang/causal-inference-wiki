@@ -3,7 +3,7 @@ title: "IPW vs g-formula vs g-estimation"
 type: comparison
 tags: [g-methods, g-formula, IPW, MSM, g-estimation, SNMM, standardization, doubly-robust, g-null-paradox, model-misspecification, effect-modification, sensitivity-analysis, time-varying-treatment, observational]
 created: 2026-07-06
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-07-07
@@ -13,7 +13,7 @@ cross_model_verified_on: 2026-07-07
 sources: [hernan2020causalinferencewhat, mcgrath2020gformulapackageestimating]
 paradigm: Robins
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-07 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-07 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # IPW vs g-formula vs g-estimation
 
@@ -89,7 +89,7 @@ Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-re
 - **Estimand vs Estimator vs Estimate (row 12).** This whole page compares *estimators*. In the marginal case the estimand is one and the same ($`E[Y^{a=1}]-E[Y^{a=0}]`$); the estimators are weight-and-fit, expand-predict-average, and grid-search-for-$`\alpha_1{=}0`$; the estimates are the NHEFS numbers in the table above.
 - **Identification vs Estimation (row 13).** Choosing among the three is an *estimation* decision. Identification is settled by the assumptions before any method runs; no g-method rescues a non-identified effect, and under treatment-confounder feedback the effect stays identified where the assumptions hold, while traditional estimators generally fail (Ch 20; [g-methods](../methods/g-methods.md)).
 - **Conditional vs Marginal effect measure (row 11).** The sharpest substantive difference among the three: g-estimation's native target is conditional on $`L`$, that of the other two is marginal, in the population or a subset (Ch 14, §14.1, p. 187, and §14.6, p. 196). Comparing a structural-nested estimate against an MSM estimate without checking for effect modification can conflate the two measures.
-- **g-formula vs g-computation vs g-estimation** (Dictionary-expansion candidate carried from the Ch 13, Ch 14, and Ch 21 source pages). "g-formula" and "g-computation" name the *same* method — the one compared here as standardization; g-estimation is a *different* g-method, not a synonym (Ch 13, p. 181, side margin; Ch 14).
+- **g-formula vs g-computation vs g-estimation** (row 53). "g-formula" and "g-computation" name the *same* method — the one compared here as standardization; g-estimation is a *different* g-method, not a synonym (Ch 13, p. 181, side margin; Ch 14).
 
 ## Connections
 

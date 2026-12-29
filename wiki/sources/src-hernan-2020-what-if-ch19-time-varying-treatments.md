@@ -3,13 +3,13 @@ title: "What If — Chapter 19: Time-varying treatments"
 type: source
 tags: [textbook-chapter, hernan-robins, what-if, causal-inference, time-varying-treatment, treatment-strategies, sequential-exchangeability, g-methods, SWIG, dynamic-treatment-regime, confounding, IPW]
 created: 2026-06-01
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
 audited_by: fable5-reverify-v1
-cross_model_verified_by: codex(GPT-6)
-cross_model_verified_on: 2026-12-23
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-28
 sources: [hernan2020causalinferencewhat]
 citation_key: hernan2020causalinferencewhat
 study_design: textbook-chapter
@@ -19,7 +19,7 @@ url: https://miguelhernan.org/whatifbook
 chapter_pages: "255-266"
 chapter_pdf_pages: "1-12"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://miguelhernan.org/whatifbook)
 
@@ -159,7 +159,7 @@ Specific numerical examples from the HIV study are hypothetical illustrations, n
 Stated and structural caveats from the chapter:
 
 1. **Simplified two-time-point diagrams** (p. 258). The causal diagrams show only `k = 0` and `k = 1` "[f]or simplicity"; the full HIV example runs over monthly treatment times `k = 0, 1, ..., K` with `K = 59` (a 60-month follow-up, outcome at `K + 1 = 60`) (p. 255-256). Perfect adherence to the assigned treatment is also assumed throughout (p. 258).
-2. **Loss to follow-up and measurement error provisionally assumed away** (p. 255 margins). The chapter will "provisionally assume that no individuals were lost to follow-up or died during this period, and we will also assume that all variables were perfectly measured." One example departs from this: in Figure 19.4, `L_1` is CD4 cell count measured with some error (p. 260). Elsewhere in the book: censoring in Ch 21 §21.5, measurement bias in Ch 9. (Ch 2 and Ch 9 were not available to the cross-verification, so two targets were not checked there: Technical Point 2.1, named under Sequential exchangeability above, which is the number this chapter itself gives on p. 262, and Ch 9 for measurement bias.)
+2. **Loss to follow-up and measurement error provisionally assumed away** (p. 255 margins). The chapter will "provisionally assume that no individuals were lost to follow-up or died during this period, and we will also assume that all variables were perfectly measured." One example departs from this: in Figure 19.4, `L_1` is CD4 cell count measured with some error (p. 260). Elsewhere in the book: censoring in Ch 21 §21.5, measurement bias in Ch 9.
 3. **No empirical data analysis.** Unlike the Part II g-methods chapters (Ch 12-14), Ch 19 is entirely conceptual and notational. There are no NHEFS estimates, no programs, and no confidence intervals. Ch 20 shows why traditional adjustment methods fail, and Ch 21 develops the g-methods.
 4. **Sequential exchangeability cannot be empirically verified** (p. 259, 265). "[I]t is impossible to show empirically whether an observational study is represented by the causal diagram in either Figure 19.2 or Figure 19.3" (p. 259). "No form of sequential exchangeability is guaranteed to hold in observational studies" (p. 265).
 5. **Fixed-time outcome assumed** (p. 256 margin). The chapter considers "an outcome measured at a fixed time"; however, "the concepts discussed in this chapter also apply to time-varying outcomes and failure time outcomes (see Technical Point 21.8)." (The number is as printed on p. 256; in the Ch 21 text checked, the failure time material is in Technical Point 21.10.)
@@ -173,7 +173,7 @@ Sister chapters (Part III introduction + Part II g-methods triad):
 
 - [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) — IP weighting and marginal structural models; Ch 19 previews that g-methods (IP weighting, standardization, g-estimation) are the appropriate approach to adjust for time-varying confounders (p. 260, 266)
 - [src-hernan-2020-what-if-ch13-standardization-and-the-parametric-g-formula](src-hernan-2020-what-if-ch13-standardization-and-the-parametric-g-formula.md) — the parametric g-formula; Ch 19 names the g-formula (standardization) as one of the methods that "appropriately adjust for treatment and covariate history" (p. 260)
-- [src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models](src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models.md) — g-estimation; Ch 19 names it as one of the three g-methods for time-varying treatments (p. 260)
+- [src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models](src-hernan-2020-what-if-ch14-g-estimation-of-structural-nested-models.md) — g-estimation; Ch 19 names it as one of the methods that "appropriately adjust for treatment and covariate history" (p. 260)
 - [src-hernan-2020-what-if-ch20-treatment-confounder-feedback](src-hernan-2020-what-if-ch20-treatment-confounder-feedback.md) — forward reference; the next chapter explains "why g-methods are the appropriate approach to adjust for time-varying confounders" (p. 266)
 - [src-hernan-2020-what-if-ch21-g-methods-for-time-varying-treatments](src-hernan-2020-what-if-ch21-g-methods-for-time-varying-treatments.md) — forward reference; estimation of causal effects of time-varying treatments using g-methods
 - [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) — backdoor criterion (Ch 7); Ch 19 presents the generalized backdoor criterion for time-varying treatments (Pearl and Robins 1995 for static strategies, extended to dynamic strategies by Robins 1997a; p. 261 margin)
@@ -193,7 +193,7 @@ Concepts / pitfalls:
 - swig — Single World Intervention Graphs used throughout 19.5 to check exchangeability via d-separation
 - time-varying-confounder — defined in 19.6 as covariates needed to block backdoor paths at several or all times `k`
 - [treatment-confounder-feedback](../concepts/treatment-confounder-feedback.md) — the subject of the next chapter, to which the close of 19.6 points for the reason why g-methods are the appropriate approach
-- [conditional-exchangeability-cross-paradigm](../syntheses/conditional-exchangeability-cross-paradigm.md) — sequential exchangeability is the time-varying generalization of conditional exchangeability; this chapter contributes the multi-form taxonomy (static vs full sequential exchangeability, Technical Point 19.3)
+- [conditional-exchangeability-cross-paradigm](../syntheses/conditional-exchangeability-cross-paradigm.md) — sequential exchangeability is the time-varying generalization of conditional exchangeability; this chapter contributes the multi-form taxonomy (static sequential exchangeability, p. 263, vs full sequential exchangeability, Technical Point 19.3, p. 262)
 
 ## Common confusions
 

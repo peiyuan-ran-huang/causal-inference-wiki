@@ -15,13 +15,13 @@ tags:
   - cloning
   - observational
 created: 2026-06-25
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
 audited_by: opus-confirming-ci-audit-wf-v1
-cross_model_verified_by: codex(GPT-6)
-cross_model_verified_on: 2026-12-23
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-29
 sources:
   - fu2026startingrightaligning
 citation_key: fu2026startingrightaligning
@@ -30,7 +30,7 @@ doi: 10.1136/bmj-2025-084909
 paradigm: Robins
 estimand: [ITT, per-protocol]
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-29 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bmj-2025-084909](https://doi.org/10.1136/bmj-2025-084909)
 
@@ -128,7 +128,7 @@ The article is explicit about what time-zero alignment does and does not deliver
 - [immortal-time-bias](../pitfalls/immortal-time-bias.md) · [ip-weighting](../methods/ip-weighting.md) (uses) · [g-formula](../methods/g-formula.md) (uses) · [sequential-trial-emulation](../methods/sequential-trial-emulation.md) · [clone-censor-weight](../methods/clone-censor-weight.md) · [intention-to-treat](../estimands/intention-to-treat.md) · [per-protocol](../estimands/per-protocol.md) — the design bias prevented, the two per-protocol adjustment methods, the two structuring approaches, and the two causal contrasts.
 
 ## Common confusions
-- **ITT vs Per-protocol** (Disambiguation Dictionary) — this article centres **both** as the target trial's typical causal contrasts and shows how each is emulated: the ITT effect (effect of *assignment*) preserves the randomisation-style comparison of strategy groups at time zero (with baseline-confounder adjustment in observational data), whereas the per protocol effect (effect of *adhering* to the assigned strategy) can be estimated via **censoring at non-adherence plus adjustment for baseline and time-varying prognostic factors associated with adherence** (e.g., IP weighting), or, as an alternative, the plug-in g-formula — in line with the dictionary's distinction (which also allows IV adjustment, not mentioned in the article) that per-protocol "requires g-methods or IV adjustment for time-varying confounding by adherence." The article's target trial 3 adds the nuance that when clones are assigned to different strategies, the ITT/assignment effect "is not relevant" and "the effect of interest is typically a per protocol effect."
+- **ITT vs Per-protocol** (Disambiguation Dictionary) — this article centres **both** as the target trial's typical causal contrasts and shows how each is emulated: the ITT effect (effect of *assignment*) preserves the randomisation-style comparison of strategy groups at time zero (with baseline-confounder adjustment in observational data), whereas the per protocol effect (effect of *adhering* to the assigned strategy) can be estimated via **censoring at non-adherence plus adjustment for baseline and time-varying prognostic factors associated with adherence** (e.g., IP weighting), or, as an alternative, the plug-in g-formula — in line with the dictionary's distinction (which also names IV estimation, not mentioned in the article) that per-protocol "generally requires adjustment for prognostic factors that also bear on adherence, at baseline and during follow-up". The article's target trial 3 adds the nuance that when clones are assigned to different strategies, the ITT/assignment effect "is not relevant" and "the effect of interest is typically a per protocol effect."
 - **Confounding vs Selection bias** (Disambiguation Dictionary) — the article keeps these mechanisms distinct. Time-zero misalignment can generate **selection bias / immortal time** (a *design*-induced problem from how follow-up is constructed), which alignment prevents; informative **censoring** likewise "introduces selection bias if the censoring is related to risk factors for the outcome." **Confounding** is a separate, residual problem (on this page's gloss, bias from shared causes of treatment and outcome; the article does not define the term) that alignment does *not* address — it "does not protect against … unmeasured confounding" and typically requires high-quality data, along with correct adjustment. The paper's own split is design biases versus data inadequacies, of which unmeasured confounding is one.
 
 ## Quotes

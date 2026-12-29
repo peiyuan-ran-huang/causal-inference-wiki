@@ -13,7 +13,7 @@ tags:
   - bias-structures
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -27,7 +27,7 @@ study_design: methods-paper
 doi: 10.1136/bmjmed-2025-001336
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bmjmed-2025-001336](https://doi.org/10.1136/bmjmed-2025-001336)
 
@@ -41,7 +41,7 @@ Unblinded (open-label) treatment assignment — intrinsic to **pragmatic randomi
 
 ## Background
 
-Pragmatic randomised trials and observational analyses that emulate them (target trial emulations) are increasingly used to assess treatment effectiveness and safety. A core feature of both — regardless of randomisation — is **unblinded (open-label) treatment assignment**: pragmatic trials often deliberately avoid blinding so the evidence reflects real-world conditions where patients and clinicians know the treatment, some interventions (lifestyle, surgical) cannot be blinded, and observational analyses cannot be blinded by definition. When investigators, patients, or treating clinicians know which treatment is assigned, that knowledge can bias outcome determination — **detection bias**. The paper notes this bias has been acknowledged but **little guidance exists** on approaches to gauge the extent of the problem; it revisits the definition, gives published examples, and explains why and how negative control outcomes assess it.
+Pragmatic randomised trials and observational analyses that emulate them (target trial emulations) are increasingly used to assess treatment effectiveness and safety. A core feature of both — regardless of randomisation — is **unblinded (open-label) treatment assignment**: one motivation for not blinding pragmatic trials is that the evidence reflects real-world conditions where patients and clinicians know the treatment, some interventions (lifestyle, surgical) might not be amenable to blinding, and observational analyses cannot be blinded by definition. When investigators, patients, or treating clinicians know which treatment is assigned, that knowledge can bias outcome determination — **detection bias**. The paper notes this bias has been acknowledged but **little guidance exists** on approaches to gauge the extent of the problem; it revisits the definition, gives published examples, and explains why and how negative control outcomes assess it.
 
 ## Methods
 
@@ -53,7 +53,7 @@ The structural account (Figure 1, a directed acyclic graph) sets up the aim of e
 
 ### Which outcomes are susceptible
 
-All outcomes **except all-cause mortality** can be influenced by detection bias to some degree. Susceptibility increases as outcomes become less severe, more asymptomatic, and more subjective (Table 1, § Results). The **method of outcome collection** also matters: questionnaires and investigator telephone calls are prone to recall/probing effects (easily modified by knowing the treatment, since collected within the study), whereas outcomes from **routine data sources** (electronic health records, registers) are less influenced by study participation — differential recording there requires the patient or provider to *actively* change behaviour as a consequence of the assigned treatment.
+All outcomes **except all-cause mortality** can be influenced by detection bias to some degree. In the authors' proposed ordering, susceptibility increases as outcomes become less severe, more asymptomatic, and more subjective (Table 1, § Results). The **method of outcome collection** also matters: questionnaires and investigator telephone calls are prone to recall/probing effects (easily modified by knowing the treatment, since collected within the study), whereas outcomes from **routine data sources** (electronic health records, registers) are less likely to be influenced by study participation — differential recording there requires the patient or provider to *actively* change behaviour as a consequence of the assigned treatment.
 
 ## Identification
 
@@ -88,17 +88,17 @@ This is a methods/guidance paper; its "results" are the framework's outputs — 
 
 ### Three published examples of detection bias (Figure 2)
 
-- **(A) Surgical masks and respiratory infection** — a pragmatic trial of wearing surgical masks in public to reduce respiratory infection (Solberg et al. 2024, *BMJ*); participants were randomised to mask use, the outcome was a symptom questionnaire at 14 days, and investigators were blinded but participants were not. Wearing a mask likely affected healthcare-seeking behaviour and symptom reporting (e.g., those assigned to masks felt more protected and were less likely to attribute non-specific symptoms to a respiratory infection), which could partly explain the lower reported odds of respiratory symptoms — particularly as the largest benefit was in the subgroup who at baseline believed masks were beneficial.
+- **(A) Surgical masks and respiratory infection** — a pragmatic trial of wearing surgical masks in public to reduce respiratory infection (Solberg et al. 2024, *BMJ*); participants were randomised to mask use, the outcome was a symptom questionnaire at 14 days, and investigators were blinded but participants were not. Wearing a mask likely affected healthcare-seeking behaviour and symptom reporting (e.g., those assigned to masks could be less likely to attribute non-specific symptoms to a respiratory infection because they felt more protected), which could partly explain the lower reported odds of respiratory symptoms — particularly as the largest benefit was in the subgroup who at baseline believed masks were beneficial.
 - **(B) Statins and diabetes** — an observational target-trial emulation estimated an increased diabetes risk among statin initiators (Danaei et al. 2013). Statin initiators may have sought care more (attributing new symptoms to the drug) or received more monitoring appointments, increasing diabetes-screening opportunities, so the diabetes-diagnosis likelihood could be artificially higher.
-- **(C) Stopping mineralocorticoid receptor antagonists (MRAs) and hyperkalaemia** — a target-trial emulation of stopping versus continuing MRAs in chronic kidney disease with hyperkalaemia (Trevisan et al. 2021). Because eligibility required hyperkalaemia (possibly MRA-induced) and hyperkalaemia is asymptomatic unless extreme, continued MRA users undergo more routine testing → more testing → higher probability of detecting recurrent hyperkalaemia even absent a true difference.
+- **(C) Stopping mineralocorticoid receptor antagonists (MRAs) and hyperkalaemia** — a target-trial emulation of stopping versus continuing MRAs in chronic kidney disease with hyperkalaemia (Trevisan et al. 2021). Because eligibility required hyperkalaemia (possibly MRA-induced) and hyperkalaemia is asymptomatic unless extreme, continued MRA users would undergo more routine testing → more testing → higher probability of detecting recurrent hyperkalaemia even absent a true difference.
 
 ### Selecting an NCO to assess detection bias
 
 The NCO must be **determined comparably** with the outcome of interest; being at the **same level in Table 1** increases the chance of sharing determinants of ascertainment. Worked guidance:
-- **Major stroke** (symptomatic, life-threatening) → **major traumatic fractures** as NCO (both need immediate hospital care, similar reporting/recording likelihood); a null treatment–fracture association suggests detection bias is likely absent or negligible.
-- For the **statins–diabetes** study, investigators used **peptic ulcers** (a symptom-based diagnosis) — appropriate for *symptomatic* diabetes but **suboptimal** for *asymptomatic* (screening-detected) diabetes (Figure 3B); only partially effective if all diabetes diagnoses are included.
-- For the **MRA–hyperkalaemia** study, **bone fractures** were used — but hyperkalaemia is asymptomatic/blood-measured whereas fractures are symptomatic/emergency, so they do not share determinants (Figure 3C); a better NCO would be **another laboratory value** (e.g., cholesterol or liver function tests) that MRAs do not plausibly affect but that would also be tested in MRA users.
-- **Symptomatic covid-19** (e.g., evaluating covid-19 vaccines) → **symptomatic influenza/other respiratory infection** (overlapping symptoms and coinciding diagnostic pathways); hypertension would be a poor NCO (different determinants of testing).
+- **Major stroke** (symptomatic, life-threatening) → **major traumatic fractures** as NCO, if the treatment has no plausible effect on fractures (both need immediate hospital care, similar reporting/recording likelihood); a null treatment–fracture association suggests detection bias is likely absent or negligible.
+- For the **statins–diabetes** study, investigators used **peptic ulcers** (generally a symptom-based diagnosis) — likely appropriate for *symptomatic* diabetes but **suboptimal** for *asymptomatic* (screening-detected) diabetes (Figure 3B); only partially effective if all diabetes diagnoses are included.
+- For the **MRA–hyperkalaemia** study, **bone fractures** were used — but hyperkalaemia is asymptomatic/blood-measured whereas fractures are generally symptomatic and often require emergency care, so they do not share determinants (Figure 3C); a better NCO might be **another laboratory value** (e.g., cholesterol or liver function tests) that MRAs do not plausibly affect but that would likely also be tested in MRA users.
+- **Symptomatic covid-19** (e.g., evaluating covid-19 vaccines) → **symptomatic influenza/other respiratory infection** (overlapping symptoms and coinciding diagnostic pathways); hypertension would likely be a poor NCO (different determinants of testing).
 - **Alternative**: use the **main outcome itself, measured during a period of no plausible effect** (e.g., covid-19 in the two weeks after vaccination, before antibodies form) — the advantage is that the determinants of detection are *known* to be the same.
 
 An NCO must be **reasonably frequent** (low precision complicates interpretation); no formal frequency threshold exists — a subject-matter judgment call. A prespecified NCO analysis should still be performed, acknowledging low precision as a limitation. Figure 4 gives a decision flowchart for assessing detection bias with NCOs.
@@ -129,7 +129,7 @@ _Detection bias. The treatment, A, directly affects the true outcome, Y, but als
 ### Figure 4 (page 5) — assessment flowchart
 ![Figure 4](../source-figures/nunez-2025-detection-bias-negative-control-outcomes/curated/fig-04-page-5.png)
 
-*Considerations when assessing the presence of detection bias with negative control outcomes.* (Decision flowchart: concern for detection bias → select NCO with similar determinants of ascertainment → if unavailable, state detection-bias possibility as a limitation; else perform the same analytic procedures as the main analysis → null estimate = negligible concern; non-null estimate = evidence of residual bias, and if additional concern for confounding, consider the NCO's confounding structure.) Source: Núñez & Matthews (2025), p.5.
+*Considerations when assessing the presence of detection bias with negative control outcomes.* (Decision flowchart: concern for detection bias → select NCO with similar determinants of ascertainment → if unavailable, state detection-bias possibility as a limitation; if additional concern for confounding, consider the NCO's confounding structure; perform the same analytic procedures as the main analysis → null estimate = negligible concern; non-null estimate = evidence of residual bias.) Source: Núñez & Matthews (2025), p.5.
 
 *Figure from Núñez and Matthews (2025), [original source](https://doi.org/10.1136/bmjmed-2025-001336). Reproduced under CC BY 4.0.*
 
@@ -144,10 +144,10 @@ _Detection bias. The treatment, A, directly affects the true outcome, Y, but als
 
 Author-stated caveats on using NCOs to assess detection bias:
 
-1. **Detection bias must be the primary suspected source** — attributing any treatment–NCO association to detection bias requires that detection bias (not, e.g., confounding) be the primary suspected source. Figure 5 depicts detection bias coexisting with unmeasured confounding $`U`$; the paper notes an inverse association between outcome severity and detection bias, while the **severity–confounding relationship is likely monotonic** (more severe outcomes such as death or cancer are more complex, affected by more $`U`$ variables, and thus more confounded).
-2. **NCO ideally backed by empirical evidence of a negligible treatment effect** — challenging for new treatments with many unknown effects (e.g., GLP-1 agonists, SGLT2 inhibitors, new antiretrovirals); the justification for a chosen NCO and supporting references should be clearly stated.
+1. **Detection bias must be the primary suspected source** — attributing any treatment–NCO association to detection bias requires that detection bias (not, e.g., confounding) be the primary suspected source. Figure 5 depicts detection bias coexisting with unmeasured confounding $`U`$; the paper notes an inverse association between outcome severity and detection bias, while the **severity–confounding relationship is likely monotonic** (more severe outcomes such as death or cancer are likely more complex, affected by more $`U`$ variables, and thus more confounded).
+2. **NCO ideally backed by empirical evidence of a negligible treatment effect** — which might be challenging for new treatments with many unknown effects (e.g., GLP-1 agonists, SGLT2 inhibitors, new antiretrovirals); the justification for a chosen NCO and supporting references should be clearly stated.
 3. **NCOs not at the same Table-1 level but sharing some determinants** (as in Figure 3B) — can be reasonable if it is acknowledged the outcomes are not perfectly comparable; **a found association indicates detection bias, but lack of association does not rule it out**.
-4. **NCOs may be unavailable or too different** (Figure 3C) — if possible, **blinding should be incorporated at the pragmatic-trial planning stage** when detection bias is a concern, or an NCO analysis discussed/included at planning; in observational analyses with pre-existing data, the possibility of detection bias should be acknowledged as a limitation when a convincing NCO is unavailable.
+4. **NCOs may be unavailable or too different** (Figure 3C) — if possible, **blinding should be incorporated at the pragmatic-trial planning stage** when detection bias is a concern, or an NCO analysis could be discussed and included at planning; in observational analyses with pre-existing data, the possibility of detection bias should be acknowledged as a limitation when a convincing NCO is unavailable.
 
 ## Connections
 
@@ -162,9 +162,9 @@ Author-stated caveats on using NCOs to assess detection bias:
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **Confounding vs Selection bias** — the paper makes detection bias a **third, distinct mechanism**: not a *shared cause* of treatment and outcome (confounding), nor *conditioning on a collider* (selection bias), but a **measurement/ascertainment** bias in which knowledge of treatment distorts how $`Y`$ is recorded as $`Y^*`$. The paper explicitly treats **residual confounding as a competing explanation** for any treatment–NCO association (relevant to the per-protocol but not the intention-to-treat effect), so the three mechanisms must be kept apart when interpreting an NCO.
-- **Detection bias vs performance bias** (in-paper distinction, not yet a Disambiguation row) — both arise under unblinding, but **detection bias** concerns *outcome ascertainment* (often an expected, appropriate behavioural response to a known treatment), whereas **performance bias** concerns *differential quality of care* between arms (possibly from poor/unethical practice). Conflating them misattributes the remedy: NCOs target detection bias, not performance bias.
-- **ITT vs Per-protocol (TTE)** — the paper notes residual confounding (a competing concern alongside detection bias) threatens the **per-protocol** effect but not the **intention-to-treat** effect of a randomised trial; the choice of estimand changes which competing biases an NCO analysis must rule out.
+- **Confounding vs Selection bias** — the paper makes detection bias a **third, distinct mechanism**: not a *shared cause* of treatment and outcome (confounding), nor *conditioning on a collider* (selection bias), but a **measurement/ascertainment** bias in which knowledge of treatment distorts how $`Y`$ is recorded as $`Y^*`$. The paper explicitly treats **residual confounding as a competing explanation** for any treatment–NCO association (in a randomised trial, relevant to the per-protocol but not the intention-to-treat effect), so the three mechanisms must be kept apart when interpreting an NCO.
+- **Detection bias vs performance bias** (in-paper distinction, not yet a Disambiguation row) — both arise under unblinding, but **detection bias** concerns *outcome ascertainment* (often an expected, appropriate behavioural response to a known treatment), whereas **performance bias** concerns *differential quality of care* between arms (possibly from poor/unethical practice). The paper proposes NCOs for assessing detection bias.
+- **ITT vs Per-protocol (TTE)** — the paper notes residual confounding (a competing concern alongside detection bias) threatens the **per-protocol** effect but not the **intention-to-treat** effect of a randomised trial; the choice of estimand changes which competing biases must be considered when an NCO analysis is interpreted.
 
 ## Quotes
 

@@ -17,7 +17,7 @@ tags:
   - causal-inference
   - observational
 created: 2026-06-16
-last_updated: 2026-11-18
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -32,7 +32,7 @@ doi: 10.1097/EDE.0000000000001562
 paradigm: Robins
 estimand: [ITT, per-protocol]
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-17 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-11-18, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-17 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001562](https://doi.org/10.1097/EDE.0000000000001562)
 
@@ -73,7 +73,7 @@ The paper is itself a methods/framework paper (no primary data analysis); the CO
 
 - **Gestational age at administrative end of follow-up**: the enrolment-to-end period must cover a term pregnancy (>39 weeks); otherwise, if only completed pregnancies are included in the analyses, short pregnancies (spontaneous abortions, preterm births) would be overrepresented towards the end of the study period. Operationally, the authors propose that one can require enrolment only if LMP is ≥12 months before the administrative end of follow-up (≈9 months for a term pregnancy + ~3 months for outcome ascertainment); the period would need to be extended for outcomes that need longer to diagnose (e.g., neurodevelopmental outcomes); e.g., a trial ending December 2022 ends recruitment December 2021 (Figure 1).
 
-- **Pregnancy losses as competing events**: losses are competing events for later outcomes. The authors propose reporting the risk of livebirth together with the joint and conditional probabilities of neonatal outcomes (e.g., the joint risk of "having a livebirth and admission to a neonatal intensive care unit (NICU)" and the conditional risk of NICU admission among livebirths); continuous outcomes (e.g., birth weight) are undefined after a loss. Restricting to livebirths can distort causal interpretation — the extreme being **terathanasia**, where an intervention causing immediately lethal malformations makes exposed embryos with the malformation die before the malformation is diagnosed, so the trial may find a *lower* malformation risk among exposed livebirths, and the inference would then be that the intervention is protective when it is harmful.
+- **Pregnancy losses as competing events**: losses are competing events for later outcomes. The authors propose reporting the risk of livebirth together with the joint and conditional probabilities of neonatal outcomes (e.g., the joint risk of "having a livebirth and admission to a neonatal intensive care unit (NICU)" and the conditional risk of NICU admission among livebirths); continuous outcomes (e.g., birth weight) are undefined after a loss. Restricting to livebirths can distort causal interpretation — the extreme being **terathanasia**, where an intervention causing immediately lethal malformations makes exposed embryos with the malformation die before the malformation is diagnosed, so the trial may find a *lower* malformation risk among exposed livebirths, and the inference would then be that the intervention reduces the risk of the malformation when it increases it. "Even if the study is not restricted to livebirths, pregnancy losses may prevent the ascertainment of malformations", so the prevalence identified at birth may underestimate the true risk (pp. 240–241).
 
 - **Periconceptional trials may be specified but not easily carried out**: assigning at conception is impractical (time of conception is unknown/uncontrolled), but such trials *may still be* emulated from databases that record accurate treatment and LMP dates (which allow identification of exposures initiated in the weeks following conception, even when the pregnancy had not yet been diagnosed).
 
@@ -87,7 +87,7 @@ The paper is itself a methods/framework paper (no primary data analysis); the CO
 | 4 | Follow-up | Starts at assignment; ends at the earliest of: outcome of interest, 140 days after LMP (for spontaneous abortions), 90 days after birth (for other outcomes), pregnancy loss (for safety outcomes), death, or loss to follow-up |
 | 5 | Outcomes | Effectiveness: lab-confirmed maternal/infant COVID-19 and severe COVID-19 (hospitalization, ICU, death). Safety: major congenital malformation, spontaneous abortion, other maternal/infant complications |
 | 6 | Causal contrast | Intention-to-treat effect **and** per-protocol effect |
-| 7 | Analysis | ITT: compare cumulative incidences by assigned group via risk differences/ratios (vaccine effectiveness = 1 − risk/hazard ratio); estimate via Kaplan-Meier or pooled logistic model; adjust for loss-to-follow-up selection bias. Per-protocol: same but censor at protocol deviation + adjust for adherence predictors (IPW, standardization, or — with only baseline covariates — matching/outcome regression). Subgroup analyses by gestational age; 95% CIs by bootstrapping |
+| 7 | Analysis | ITT: compare cumulative incidences by assigned group via risk differences/ratios (vaccine effectiveness = 1 − risk/hazard ratio); estimate via Kaplan-Meier or pooled logistic model; adjust for loss-to-follow-up selection bias. Per-protocol: same but censor at protocol deviation + adjust for adherence predictors, both under the assumption that the measured variables include approximately all risk factors that predict loss to follow-up or adherence (IPW, standardization, or — with only baseline covariates — matching/outcome regression). Subgroup analyses by gestational age; 95% CIs by bootstrapping |
 
 ### Emulation and component-specific challenges (Table 2 + text)
 
@@ -130,12 +130,12 @@ The text layer labels one figure (Figure 1, page 3); Docling extracted it with a
 
 ## Limitations
 
-Author-stated (Discussion) and inherent:
+Author-stated:
 
 1. **Some biases may be unavoidable** — e.g., bias due to missing data and residual confounding; healthcare databases "typically lack information on behavioral and lifestyle factors." (The paper hedges this as "may be unavoidable," Abstract/Discussion — not a definitive assertion.)
 2. **Gestational-age ascertainment** — a reliable LMP-estimation algorithm for *pregnancy losses* "has yet to be developed"; in the absence of Z3A codes, studies have often assigned fixed gestational ages, risking exposure misclassification.
 3. **Continuous-enrollment selection bias** — conditioning on continuous enrollment (needed for pregnancy identification and mother-infant linkage) is a post-assignment factor that can bias estimates even under the null, if vaccination is associated with continuous coverage or a successful linkage, and these are in turn associated with the outcomes (the authors hope the bias is small after adjustment for baseline variables).
-4. **Scope of the worked example** — it treats a *simple* scenario (a point intervention + a sustained strategy of not receiving any vaccine doses during the follow-up); more complex *dynamic* sustained strategies are harder, since emulating target trials of sustained treatment strategies "generally requires detailed longitudinal information on time-varying treatments and confounders, as well as the use of g-methods in the presence of treatment-confounder feedback."
+4. **Scope of the worked example** — it treats a *simple* scenario (a point intervention + a sustained strategy of not receiving any vaccine doses during the follow-up); it makes "the simplifying assumption that confounders measured at baseline were sufficient to estimate the comparative effect of interest", yet emulating target trials of sustained treatment strategies "generally requires detailed longitudinal information on time-varying treatments and confounders, as well as the use of g-methods in the presence of treatment-confounder feedback."
 5. **Competing-events handling is unsettled** — the proposed livebirth-risk + joint/conditional-probability reporting is offered "[u]ntil a consensus is reached on how to handle competing events in pregnancy trials".
 
 ## Connections
@@ -160,7 +160,7 @@ Author-stated (Discussion) and inherent:
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ITT vs Per-protocol** — The paper's target trial specifies both as its causal contrasts of interest, without designating either as primary (its emulation targets only the observational analog of the per-protocol effect) and is explicit about the distinction: the ITT effect compares groups *as assigned* (ignoring adherence), while the per-protocol effect compares them under sustained adherence — emulated by censoring at deviation and adjusting for adherence predictors (the "[o]bservational analog of the per-protocol effect"). In the target trial, neither is read off naively: ITT requires loss-to-follow-up adjustment, per-protocol additionally requires adherence-predictor adjustment.
-- **Confounding vs Selection bias** — The paper separates the two threats structurally: *confounding* arises from non-comparable treatment groups (handled by baseline-covariate adjustment and matching; the paper lists residual confounding among the biases that may be unavoidable), whereas *selection bias* arises from conditioning on post-assignment factors such as continuous enrollment or loss to follow-up (addressable by IPW for selection). Immortal time bias is treated as a design/time-zero problem distinct from both.
+- **Confounding vs Selection bias** — The paper separates the two threats structurally: *confounding* arises from non-comparable treatment groups (handled by baseline-covariate adjustment and matching; the paper lists residual confounding among the biases that may be unavoidable), whereas *selection bias* arises from conditioning on post-assignment factors such as continuous enrollment or loss to follow-up. Immortal time bias is treated as a design/time-zero problem distinct from both.
 - **Conditional exchangeability vs No unmeasured confounding** — the assignment-is-random-conditional-on-baseline-covariates assumption is the exchangeability condition; the paper's worry that "[v]accinated and unvaccinated individuals may differ on risk factors not recorded in the database" is precisely the *no unmeasured confounding* reading of the same assumption.
 
 ## Quotes

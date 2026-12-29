@@ -4,17 +4,17 @@ This is the public reader edition of a wiki on causal inference methods in epide
 
 In short:
 
-- Every content page was drafted by an AI model, and 230 of the 303 have passed both AI checks described below.
+- Every content page was drafted by an AI model, and 231 of the 303 have passed both AI checks described below.
 - The wiki is still at the test stage, so please check a claim against the original source before you cite it.
 - Corrections and suggestions are welcome: see [Feedback](#feedback).
 
-This wiki holds 305 pages in total: 303 content pages and 2 navigation pages. 250 of the content pages are source pages, each summarising one source such as a paper, a book chapter, openly available online course material or a group of entries of an online catalogue; the other 53 are pages of other types (12 concept, 12 method, 7 comparison, 7 pitfall, 7 synthesis, 4 estimand, 3 assumption, 1 entity) that draw on those sources. This edition was built from the wiki snapshot of 2026-12-27 (commit `60e9d4ee` of the maintainer's private working repository).
+This wiki holds 305 pages in total: 303 content pages and 2 navigation pages. 250 of the content pages are source pages, each summarising one source such as a paper, a book chapter, openly available online course material or a group of entries of an online catalogue; the other 53 are pages of other types (12 concept, 12 method, 7 comparison, 7 pitfall, 7 synthesis, 4 estimand, 3 assumption, 1 entity) that draw on those sources. This edition was built from the wiki snapshot of 2026-12-29 (commit `76f93c2b` of the maintainer's private working repository).
 
 ## Start here
 
 - [wiki/overview.md](wiki/overview.md) is a map of the wiki: the 53 pages that are not source pages, grouped by type; the source pages, grouped by topic; and a suggested reading order for target trial emulation.
 - Go to [wiki/index.md](wiki/index.md), grouped by page type, for a list of every content page with its type and status.
-- The workbook [docs/source-literature-catalog-2026-12-26.xlsx](docs/source-literature-catalog-2026-12-26.xlsx) catalogues the source literature, with authors, journals and links.
+- The workbook [docs/source-literature-catalog-2026-12-28.xlsx](docs/source-literature-catalog-2026-12-28.xlsx) catalogues the source literature, with authors, journals and links.
 - To read the wiki on your own computer, or to ask it questions, see [Read the wiki in Obsidian](#read-the-wiki-in-obsidian) and [Tools for everyday use](#tools-for-everyday-use).
 
 ## How to read a page
@@ -64,7 +64,7 @@ Pages are then checked in two AI stages:
 1. **AI subagent audit.** A Claude model audits the page's facts, citations, attributions, classifications and terminology against its sources, through several rounds of review by separate AI subagents. The audit covers this factual layer only.
 2. **Cross-model verification.** A further AI check tests the page against the source evidence, Claude triages each finding, and confirmed errors are fixed. For a source page that evidence is the source itself; for any other page it is chiefly the wiki's own cross-verified source pages that the page cites, so an error in one of those source pages can carry over. The check is run again in full after each round of fixes, and a page passes only when one full pass has no confirmed findings, normally within three rounds; a few pages needed more. Claims that the check could neither confirm nor refute may stay on the page, worded with a hedge.
 
-All 230 `cross-verified` pages passed the Claude audit and then the check by a GPT model run through Codex. Of the 230 pages checked by GPT, 1 records Codex as its drafting tool, 36 record Claude and 193 record neither. Codex normally runs an OpenAI model, so for the page drafted with Codex the check by a different model family was the Claude audit. Both models can work from the same source text, so both can miss the same error. The GPT check reads text only; checking tables and figures is left to the AI audit.
+Of the 231 pages that passed the cross-model verification, 230 were checked by a GPT model run through Codex and 1 by Fable, a Claude-family model, used as a fallback when the GPT check was unavailable; that check is not a check by a different model family. Of the 230 pages checked by GPT, 1 records Codex as its drafting tool, 37 record Claude and 192 record neither. Codex normally runs an OpenAI model, so for the page drafted with Codex the check by a different model family was the Claude audit. Both models can work from the same source text, so both can miss the same error. The GPT check reads text only; checking tables and figures is left to the AI audit.
 
 The `draft`, `audit-passed` and `cross-verified` statuses show progress through these formal AI checks.
 
@@ -72,9 +72,9 @@ The `draft`, `audit-passed` and `cross-verified` statuses show progress through 
 
 | Status | Meaning | Pages |
 | --- | --- | --- |
-| draft | Drafted by an AI model; has not yet passed the AI audit or the cross-model verification. | 67 |
+| draft | Drafted by an AI model; has not yet passed the AI audit or the cross-model verification. | 66 |
 | audit-passed | Passed the AI audit; not yet through the cross-model verification. | 5 |
-| cross-verified | Passed the AI audit and the cross-model verification. This is a usable floor, not the final level of checking: errors remain possible, so check a claim against the original source before you cite it. | 230 |
+| cross-verified | Passed the AI audit and the cross-model verification. This is a usable floor, not the final level of checking: errors remain possible, so check a claim against the original source before you cite it. | 231 |
 | reviewed | Checked and confirmed by a human expert that it gives a correct account of its topic, on top of the AI checks. | 0 |
 | canonical | Critically reviewed by a human expert, then passed a further, more detailed AI review, with its findings fixed or accepted with reasons; ready to cite. | 0 |
 | archived | Superseded by another page and kept for reference only. | 1 |
@@ -83,9 +83,10 @@ At the moment, no page is `reviewed` or `canonical`; `cross-verified` is the hig
 
 ## Known limitations
 
-- **The figures of two books are not shown.** Of the 834 pictures in the working snapshot, the 171 from Hernán and Robins, *Causal Inference: What If* and the 154 from Pearl, *Causality* (2009) are left out, out of respect for the copyright of their authors and publishers. The captions are kept, and the figures can be seen in the books themselves. The other 470 pictures are shown on 131 pages, each with its source; 39 logos, banners and icons that came out of the papers with the figures are left out as well.
+- **The figures of two books and of a lecture course are not shown.** Of the 932 pictures in the working snapshot, the 171 from Hernán and Robins, *Causal Inference: What If* and the 154 from Pearl, *Causality* (2009) are left out, out of respect for the copyright of their authors and publishers. The 102 from the slides and labs of Fan Li's lecture course *STA 640: Causal Inference* are left out as well, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the figures can be seen in the books themselves, those of the course through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html). The other 466 pictures are shown on 131 pages, each with its source; 39 logos, banners and icons that came out of the papers with the figures are left out as well.
 - **Links into the private working repository** are shown as plain text when their target is not part of this edition; links to websites, such as a paper's DOI page, are kept. Some pages also mention files or tools of the private working repository that are not included here.
-- **Personal Notes sections are copied unchanged.** 300 of the 305 pages keep a Personal Notes heading; the maintainer has written no personal notes. On 26 of these pages, everything from that heading to the end of the page is copied unchanged, so the wiki's own link syntax is not converted there and mathematical expressions keep their original delimiters, which GitHub may not display correctly. On 12 of these 26 pages, the Open Questions therefore stand below that heading, where the tools in this repository do not read them.
+- **Personal Notes sections are copied unchanged.** 300 of the 305 pages keep a Personal Notes heading; the maintainer has written no personal notes. On 21 of these pages, everything from that heading to the end of the page is copied unchanged, so the wiki's own link syntax is not converted there and mathematical expressions keep their original delimiters, which GitHub may not display correctly. On 9 of these 21 pages, the Open Questions therefore stand below that heading, where the tools in this repository do not read them.
+- **Many `cross-verified` pages have been corrected since their last check.** 152 of the 231 `cross-verified` pages have changed since their last cross-model verification and wait for a new one. In December 2026, further AI readers compared 63 source pages with their sources once more, and on 45 of them they found at least one error that the AI rated major or critical. The errors found have been corrected. Similar errors may remain on other pages.
 - **Some cross-references are out of date.** A page may still say that a related page has not been written yet, although it now exists. Use the map or the index to find it.
 - **Statements that a source is wrong are unconfirmed.** Where a page says that a source contains an error or an inconsistency, that is an AI finding that the maintainer has not confirmed.
 - **Lastly, and perhaps most importantly, the choice of sources is biased.** Every source was screened by hand before it joined the ingest queue, but which sources this wiki includes still depends on the maintainer's own judgement and taste, the maintainer's current work focus and learning and research interests, the maintainer's experience and the circles the maintainer moves in, how visible a source has been on social media, and even chance. The wiki is therefore not comprehensive, and some readers may consider some of the sources it includes to be of low quality in themselves. These biases are real, so please keep them in mind whenever you use this wiki. Any feedback is welcome as an issue (see Feedback below). The tools in this repository let readers freely change their own clone of the wiki to suit their own needs, up to erasing a source from it completely.
@@ -94,13 +95,13 @@ At the moment, no page is `reviewed` or `canonical`; `cross-verified` is the hig
 
 The wiki is a work in progress. These are the planned next steps, in no fixed order:
 
-- **Check the remaining drafts.** Take the 67 draft pages through the AI audit and the cross-model verification described above, and the 5 `audit-passed` pages through the cross-model verification.
+- **Check the remaining drafts.** Take the 66 draft pages through the AI audit and the cross-model verification described above, and the 5 `audit-passed` pages through the cross-model verification.
 - **Build up the pages that draw sources together.** The current focus of this wiki is target trial emulation, including fixing the out-of-date cross-references noted above. The focus aligns with the maintainer's current work tasks or plans for upcoming work, and may change over time.
 - **Keep adding sources.** Good new papers and chapters will be added as the maintainer finds them, each first as a draft page. Suggestions are warmly welcome!
 
 ## Feedback
 
-Corrections, comments and suggestions of papers are welcome. Open an issue in this repository's GitHub Issues and choose a form: "Problem with a page" or "Suggest a source". Issues are public. If you do not have a GitHub account, or prefer not to write in public, email peiyuan.huang@bristol.ac.uk. Please keep patient data and other confidential information out of both.
+Corrections, comments and suggestions of papers are welcome. Open an issue in this repository's GitHub Issues and choose a form: "Problem with a page" or "Suggest a source". Pull requests are not merged here, because each edition is generated from a private working repository; please open an issue instead. Issues are public. If you do not have a GitHub account, or prefer not to write in public, email peiyuan.huang@bristol.ac.uk. Please keep patient data and other confidential information out of both.
 
 ## Licence, sources and takedown
 

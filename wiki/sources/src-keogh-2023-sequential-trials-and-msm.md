@@ -17,8 +17,8 @@ status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-21
 audited_by: opus-confirming-audit-v1
-cross_model_verified_by: codex(gpt-6.1-sol)
-cross_model_verified_on: 2026-11-14
+cross_model_verified_by: codex(GPT-6)
+cross_model_verified_on: 2026-12-27
 sources:
   - keogh2023causalinferencesurvival
 citation_key: keogh2023causalinferencesurvival
@@ -27,7 +27,7 @@ paradigm: Robins
 estimand: per-protocol
 doi: 10.1002/sim.9718
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-14 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-27 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1002/sim.9718](https://doi.org/10.1002/sim.9718)
 
@@ -39,7 +39,7 @@ Keogh, Gran, Seaman, Davies & Vansteelandt (Statistics in Medicine 2023) establi
 ## Background
 With longitudinal observational data, estimating the effect of *sustained* treatment strategies is complicated by **time-dependent confounding**: time-varying covariates that predict later treatment, are affected by earlier treatment, and affect the outcome through pathways that are not just through subsequent treatment (p. 2196). Standard survival methods (e.g., Cox regression adjusting for time-updated covariates) do not generally allow such causal effects to be estimated directly. Two literatures address this:
 - **MSM-IPTW** — marginal structural models (Robins et al.) extended to survival by Hernán et al. via marginal structural Cox models; a 2019 review (Clare et al.) found this the most commonly used approach in practice.
-- **Sequential trials** — described by Hernán et al. (2008) and Gran et al. (2010): construct a sequence of "trials" from successive new time origins (e.g., visits), comparing initiators vs non-initiators, censoring individuals when they deviate from their start-of-trial treatment status, and weighting to account for that censoring. Closely related to other methods for longitudinal data (Thomas et al. review them, the sequential trials approach among them, as "longitudinal matching methods"): sequential stratification (Schaubel et al. — which matches treated to untreated individuals sequentially and targets the effect *on the treated*, a different estimand from the marginal risk difference centred here), and history-adjusted MSMs (van der Laan et al.; Petersen & van der Laan).
+- **Sequential trials** — described by Hernán et al. (2008) and Gran et al. (2010): construct a sequence of "trials" from successive new time origins (e.g., visits), comparing initiators vs non-initiators, censoring individuals when they deviate from their start-of-trial treatment status, and weighting to account for that censoring. Closely related to sequential stratification (Schaubel et al. — which matches treated to untreated individuals sequentially and targets the effect *on the treated*, a different estimand from the marginal risk difference centred here); Thomas et al. review both among the "longitudinal matching methods" (p. 2192). History-adjusted MSMs (van der Laan et al.; Petersen & van der Laan) also have a clear connection to the sequential trials approach (p. 2220).
 
 Most prior applications of the sequential trials approach stated target parameters informally and a formal counterfactual description was lacking; Gran & Aalen called for the causal estimands of the sequential trials approach to be established, and an earlier simulation comparison of the two approaches (Karim et al.) had used them to estimate *different* quantities, marginal vs conditional hazard ratios (p. 2221), which were therefore not directly comparable. This paper's aim is to (a) define, in counterfactual terms, what each approach estimates; (b) show when they identify the same estimand; (c) compare how each uses the data and what assumptions each needs; and (d) compare their efficiency in simulation.
 

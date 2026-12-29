@@ -12,7 +12,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - flanders2023negativecontrolexposuresadjusting
@@ -28,9 +28,11 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001650](https://doi.org/10.1097/EDE.0000000000001650)
+
+# Negative-control exposures: adjusting for unmeasured and measured confounders with bounds for remaining bias
 
 ## TL;DR
 
@@ -67,7 +69,7 @@ B = \frac{R_{1n_x x}/R_{0n_x' x}}{CE_{1n_x x}} = 1 + \frac{\varepsilon_x}{R_{0n_
 ```
 So $`|\varepsilon_x|`$ bounds the stratum-specific residual confounding bias.
 
-**Standardized effect + cancellation across strata.** A summary **standardized causal effect** $`sCE_{1n\cdot}`$ (a weighted ratio of exposed-vs-unexposed risks across strata x, with weights $`w_x`$) is the **standardized causal effect among the exposed subjects in the analytic subcohort** (hence the `estimand: ATT` tag — an effect on the treated, here restricted to the analytic subcohort). Its estimator is approximately unbiased if a *weighted average* of the εₓ is small: $`|\sum_x w_x \varepsilon_x| / \sum_x w_x R_{0n_x' x}`$ small. Crucially, stratum-specific distributional differences can **cancel** across strata, so approximate consistency requires only the weighted average — not every individual εₓ — to be small.
+**Standardized effect + cancellation across strata.** A summary **standardized causal effect** $`sCE_{1n\cdot}`$ (the ratio of the weighted risks under exposure and under no exposure across strata x, with $`w_x`$ the proportion with X = x among the exposed in the analytic subcohort) is the **standardized causal effect among the exposed subjects in the analytic subcohort** (hence the `estimand: ATT` tag — an effect on the treated, here restricted to the analytic subcohort). Its estimator has little bias, in large samples, if a *weighted average* of the εₓ is small: $`|\sum_x w_x \varepsilon_x| / \sum_x w_x R_{0n_x' x}`$ small. Crucially, stratum-specific distributional differences can **cancel** across strata, so approximate consistency requires only the weighted average — not every individual εₓ — to be small.
 
 **Variational-distance bound.** The summary weighted **variational distance** $`\Delta = \sum_x w_x \sum_u |P(U=u\mid E=1, N=n_x, X=x) - P(U=u\mid E=0, N=n_x', X=x)|`$ satisfies $`\Delta \ge |\sum_x w_x \varepsilon_x|`$, so the bias obeys $`1 - \Delta/\sum_x w_x \hat{R}_{0n_x' x} \le B \le 1 + \Delta/\sum_x w_x \hat{R}_{0n_x' x}`$ (the hat marks the model-fitted risk — this summary bound is stated for the GLM-standardized estimator). Δ can be estimated from a validation study measuring X, U, N₁, N₂.
 
@@ -75,7 +77,7 @@ So $`|\varepsilon_x|`$ bounds the stratum-specific residual confounding bias.
 
 ## Results
 
-- **Simulations** (12 scenarios; R code in eAppendix 4): the standardized estimator $`\widetilde{sCE}_{1n\cdot}`$ was, under the circumstances considered, **less biased** than the naïve estimator controlling only for measured confounders — though "this advantage need not always hold." Root mean square error was also smaller, "though not universally."
+- **Simulations** (12 scenarios; R code in eAppendix 4): the standardized estimator $`\widetilde{sCE}_{1n\cdot}`$ was in general, under the circumstances considered, **less biased** than the naïve estimator controlling only for measured confounders — though "this advantage need not always hold." Root mean square error was also smaller, "though not universally."
 - **Comparison to proximal / double-negative-control methods** (Miao et al.; Cui et al.): those require **both** negative-control exposures **and** outcomes (proxies), with as many categories as U, solving matrix equations contingent on invertibility. The method here requires only **one** negative control (possibly with fewer categories than U), used to select a subcohort in which exposure and U are weakly or un-associated.
 
 ## Figures
@@ -94,23 +96,23 @@ Notation glossary: *Key Variables, Parameters, Symbols, and Meanings* — define
 
 ## Limitations
 
-- A short methods **Brief Report**. The residual-bias bound is informative only to the extent Δ (or $`|\sum_x w_x \varepsilon_x|`$) can be estimated — which "absent a validation study or similar information from the literature" rests on "subject matter expertise, a priori information, and judgment."
+- A short methods **Brief Report**. In applications the residual-bias bound needs an estimate of Δ from a validation study (or, if Y is also measured there, a direct estimate of $`|\sum_x w_x \varepsilon_x|`$). "Absent a validation study or similar information from the literature, the accuracy of the approximation must be based on subject matter expertise, a priori information, and judgment."
 - Standardized estimators "can be unstable or nonestimable" if the subcohort is not reasonably large relative to the number of strata.
-- The balancing method's validity rests on assumptions A1–A4 (notably A2 conditional exchangeability given U, and A3 that N be associated with U).
+- The balancing method's validity rests on assumptions A1–A4 (notably A2 conditional exchangeability given U and X, and A3 that N should be associated with U conditional on E).
 - Disclosure: W.D.F. owns Epidemiologic Research & Methods, LLC (consulting); the paper states none of the present work was related to that consulting.
 
 ## Connections
 
 - [src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md) — the foundational negative-controls paper (its ref 1); the negative-control-exposure concept this method builds on.
-- Referenced in prose (no page yet): **Flanders, Waller, Zhang et al. 2022** (*Epidemiology* 33:832–839, the paper's ref 7 — the "balancing" method this Brief Report extends; also a Batch-2 ingest); **Flanders, Klein & Strickland 2011** (*Epidemiology* 22:59–67) and **Flanders, Strickland & Klein 2017** (*Am J Epidemiol* 185:941–949) (refs 2–3, earlier residual-confounding-detection methods; the 2011 paper is also cited by [src-weisskopf-2016-imperfect-negative-control-exposures](src-weisskopf-2016-imperfect-negative-control-exposures.md), which lists its author line ending "Klein, Darrow"); the proximal / double-negative-control inference line — **Miao et al.** (refs 4, 11), **Shi et al.** (refs 5–6), **Cui et al. 2023** (ref 12); **Richardson & Robins 2013** SWIGs (ref 8).
+- [src-flanders-2022-negative-control-identifiability](src-flanders-2022-negative-control-identifiability.md) (*Epidemiology* 33:832–839, the paper's ref 7) — the "balancing" method this Brief Report extends. Referenced in prose (no page yet): **Flanders, Klein, Strickland et al. 2011** (*Epidemiology* 22:59–67) and **Flanders, Strickland & Klein 2017** (*Am J Epidemiol* 185:941–949) (refs 2–3, earlier methods for the detection and the partial correction of residual confounding; the 2011 paper is also cited by [src-weisskopf-2016-imperfect-negative-control-exposures](src-weisskopf-2016-imperfect-negative-control-exposures.md), which lists its author line ending "Klein, Darrow"); the proximal / double-negative-control inference line — **Miao et al.** (refs 4, 11), **Shi et al.** (refs 5–6), **Cui et al. 2023** (ref 12); **Richardson & Robins 2013** SWIGs (ref 8).
 - Sibling negative-control method papers in this vault: [src-weisskopf-2016-imperfect-negative-control-exposures](src-weisskopf-2016-imperfect-negative-control-exposures.md) (imperfect negative controls), [src-smith-2012-negative-control-exposures](src-smith-2012-negative-control-exposures.md) / [src-lipsitch-2012-negative-control-exposures](src-lipsitch-2012-negative-control-exposures.md) (paternal-exposure example).
 
 ## Common confusions
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
-- **Negative control to *detect* confounding vs to *adjust/reduce* confounding** — much negative-control work (e.g., [src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md)) uses N to *detect* residual confounding (a non-null negative-control association flags bias). This paper (and the Flanders 2022 method it extends) goes further: it uses N to *reduce/adjust for* unmeasured confounding by selecting a balanced analytic subcohort, then **bounds** the bias that still remains. The deliverable is a bias bound, not a hypothesis test.
-- **Conditional exchangeability vs no unmeasured confounding** (cf. Disambiguation "Conditional exchangeability vs No unmeasured confounding") — the method does **not** assume the A–Y relationship is unconfounded by U. Assumption A2 is conditional exchangeability *given U and X*; the whole point of the negative control N is to construct a subcohort in which the unmeasured-confounder distributions are *balanced* across exposure (so residual confounding is small and bounded), precisely because plain conditional exchangeability given measured X alone does not hold.
+- **Negative control to *detect* confounding vs to *adjust/reduce* confounding** — much negative-control work (e.g., [src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md)) uses N to *detect* residual confounding (a non-null negative-control association flags bias). This paper and the Flanders 2022 method it extends go further: they use N to *reduce/adjust for* unmeasured confounding by selecting an analytic subcohort that is meant to be balanced; this paper then **bounds** the bias that still remains. The deliverable is a bias bound, not a hypothesis test.
+- **Conditional exchangeability vs no unmeasured confounding** (cf. Disambiguation "Conditional exchangeability vs No unmeasured confounding") — the method does **not** assume the E–Y relationship is unconfounded by U. Assumption A2 is conditional exchangeability *given U and X*; the whole point of the negative control N is to construct a subcohort in which the unmeasured-confounder distributions are approximately *balanced* across exposure (so that the remaining confounding can be small, and is bounded), because conditional exchangeability given measured X alone may not hold.
 
 ## Quotes
 

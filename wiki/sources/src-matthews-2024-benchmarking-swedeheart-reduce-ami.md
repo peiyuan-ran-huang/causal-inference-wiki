@@ -26,10 +26,10 @@ estimand: [ITT, per-protocol]
 audit_scope: facts-only
 audited_on: 2026-07-01
 audited_by: confirming-CI-audit-opus
-cross_model_verified_by: codex(gpt-6)
-cross_model_verified_on: 2026-11-18
+cross_model_verified_by: codex(GPT-6)
+cross_model_verified_on: 2026-12-27
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-27 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1007/s10654-024-01119-3](https://doi.org/10.1007/s10654-024-01119-3)
 

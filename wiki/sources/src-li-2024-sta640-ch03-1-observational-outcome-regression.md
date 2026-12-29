@@ -3,25 +3,25 @@ title: "STA 640 — Chapter 3.1: Observational studies — outcome regression"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, outcome-regression, unconfoundedness, overlap, positivity, propensity-score, strong-ignorability, ATE, ATT, doubly-robust]
 created: 2026-06-25
-last_updated: 2026-07-24
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
 audited_by: opus-confirming-audit-v1
-cross_model_verified_by: codex(gpt-5.5)
-cross_model_verified_on: 2026-06-25
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-28
 sources: [li2024sta640causalinference]
 citation_key: li2024sta640causalinference
 study_design: textbook-chapter
 paradigm: Rubin
 estimand: ATE
-url: https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html
+url: https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html # not printed in the deck; not re-checked by cross-verify (no web access)
 deck_chapter: "3.1"
 deck_title: "Observational Studies - Outcome Regression"
 deck_pages: 21
-deck_authored: 2026-01-26
+deck_authored: 2026-01-26 # not printed in the deck; creation date in the PDF metadata, not verified by cross-verify
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-24, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -29,7 +29,7 @@ deck_authored: 2026-01-26
 
 ## TL;DR
 
-The first observational-studies deck makes the course's central pivot: in observational data the **assignment mechanism is neither known nor controlled**, so **confounding** is the obstacle between association and causation and identification must be *assumed*, not designed in. It states the two pillars of **strong ignorability** (Rosenbaum and Rubin, 1983): **unconfoundedness** $`\{Y(0), Y(1)\} \perp\!\!\!\perp Z \mid X`$ (no unmeasured confounders — untestable) and **overlap / positivity** $`0 < \Pr(Z = 1 \mid X) < 1`$ (every covariate value has both treated and control units — directly checkable, and "as important as unconfoundedness"). Under strong ignorability the counterfactual distribution is nonparametrically identified, $`\Pr(Y(z) \mid X) = \Pr(Y \mid X, Z = z)`$, giving two equivalent ATE formulae — an **outcome-model** form $`\mathbb{E}\{\mu_1(X) - \mu_0(X)\}`$ and an **inverse-probability-weighting** form $`\mathbb{E}\{ZY/e(X) - (1-Z)Y/(1-e(X))\}`$, with $`e(X)`$ the **propensity score**. These motivate three estimators: **outcome modeling / regression** (Rubin, 1979), **IPW** (Rosenbaum, 1987), and their combination, the **doubly-robust** estimator (Chapter 3.5). The deck develops the outcome-modeling route — fit $`\mu_z(X)`$, impute the missing potential outcomes, average — noting that with a linear model it reproduces the ANCOVA estimator of Chapter 2.2 but, **unlike in an RCT, is no longer consistent if the model is misspecified**. A toy heart-attack example with *complete lack of overlap* drives home the deck's thesis: regression "comes with a package" of assumptions and will silently extrapolate where the data carry no information, so **ensuring covariate overlap and balance — not fancier models — is the real distinction between a prediction task and a causal task**.
+The first observational-studies deck makes the course's central pivot: in observational data the **assignment mechanism is neither known nor controlled**, so **confounding** is the obstacle between association and causation and identification must be *assumed*, not designed in. It states the two pillars of **strong ignorability** (Rosenbaum and Rubin, 1983): **unconfoundedness** $`\{Y(0), Y(1)\} \perp\!\!\!\perp Z \mid X`$ (no unmeasured confounders — untestable in most observational studies) and **overlap / positivity** $`0 < \Pr(Z = 1 \mid X) < 1`$ (every covariate value has both treated and control units — directly checkable, and "as important as unconfoundedness"). Under strong ignorability the counterfactual distribution is nonparametrically identified, $`\Pr(Y(z) \mid X) = \Pr(Y \mid X, Z = z)`$, giving two equivalent ATE formulae — an **outcome-model** form $`\mathbb{E}\{\mu_1(X) - \mu_0(X)\}`$ and an **inverse-probability-weighting** form $`\mathbb{E}\{ZY/e(X) - (1-Z)Y/(1-e(X))\}`$, with $`e(X)`$ the **propensity score**. These motivate three estimators: **outcome modeling / regression** (Rubin, 1979), **IPW** (Rosenbaum, 1987), and their combination, the **doubly-robust** estimator (Chapter 3.5). The deck develops the outcome-modeling route — fit $`\mu_z(X)`$, impute the missing potential outcomes, average — noting that with a linear model it reproduces the ANCOVA estimator of Chapter 2.2 but, **unlike in an RCT, is no longer consistent if the model is misspecified**. A toy heart-attack example with *complete lack of overlap* drives home the deck's thesis: regression "comes with a package" of assumptions and will silently extrapolate where the data carry no information, so **ensuring covariate overlap and balance — not fancier models — is the key distinction between a prediction task and a causal task**.
 
 ## Background
 
@@ -53,10 +53,10 @@ For a teaching deck, this section captures the estimands and the outcome-modelin
 The difference estimands are linked by $`\tau^{\text{ATE}} = \Pr(Z = 1)\,\tau^{\text{ATT}} + \Pr(Z = 0)\,\tau^{\text{ATC}}`$. In randomized experiments ATE $`=`$ ATT $`=`$ ATC (the groups are comparable in expectation); **in observational studies the ATE usually differs from the ATT and ATC**, and the linear relation above does **not** hold for ratio estimands. Identifying any of them requires additional assumptions.
 
 **Outcome-modeling estimation (slides 11–14).** Once strong ignorability gives the two identification formulae (see §Identification), the deck develops the **outcome-modeling (regression)** route: specify a regression model $`\mu_z(X)`$ for the (potential) outcome on treatment and covariates, fit it to the observed data, obtain fitted potential outcomes $`\hat{\mu}_z(X)`$ — i.e., **impute the missing potential outcomes** — and form any estimand from them. For the ATE, $`\hat{\tau}^{\text{reg}} = N^{-1}\sum_{i=1}^N \{\hat{\mu}_1(X_i) - \hat{\mu}_0(X_i)\}`$ (Rubin, 1979); the deck also gives the ATT estimator $`\hat{\tau}^{\text{ATT}} = \frac{1}{N_1}\sum_{i: Z_i = 1}\{Y_i - \hat{\mu}_0(X_i)\}`$ and the CATE estimator $`\hat{\tau}(x) = \hat{\mu}_1(x) - \hat{\mu}_0(x)`$.
-- **Linear models (slide 14).** A common choice is the linear regression $`\mu_z(x) = \alpha_z + \beta_z X_i + \epsilon_{z,i}`$; fitting one model per arm is equivalent to adding an $`X{\cdot}Z`$ interaction (true only for *linear* models). The resulting outcome-modeling ATE estimator then has the **exact ANCOVA form** of Chapter 2.2, $`\hat{\tau}^{\text{ATE}} = \{\bar{Y}_1 - \hat{\beta}_1(\bar{X}_1 - \bar{X})\} - \{\bar{Y}_0 - \hat{\beta}_0(\bar{X}_0 - \bar{X})\}`$ (with $`\hat{\beta}_z`$ the OLS slope on the covariate $`X`$ in the arm-$`z`$ regression $`\mu_z(x)`$). The decisive contrast with an RCT: **here the estimator is *not* consistent if the linear model is misspecified** (randomization's "model-free validity" is gone). Variance comes from the delta method or bootstrap; Bayesian posterior inference is automatic (later chapter).
-- Beyond linear models, any frequentist, Bayesian, or machine-learning model can serve for $`\mu_z(X)`$; a key specification choice is **two separate arm-specific models vs. one unified model with a treatment indicator** — equivalent for linear models, but **not** for nonlinear ones, where including treatment–covariate interactions is crucial (slide 18).
+- **Linear models (slide 14).** A common choice is the linear regression $`\mu_z(x) = \alpha_z + \beta_z X_i + \epsilon_{z,i}`$; fitting one model per arm is equivalent to adding an $`X{\cdot}Z`$ interaction (true only for *linear* models). The resulting outcome-modeling ATE estimator then has the **exact ANCOVA form** of Chapter 2.2, $`\hat{\tau}^{\text{ATE}} = \{\bar{Y}_1 - \hat{\beta}_1(\bar{X}_1 - \bar{X})\} - \{\bar{Y}_0 - \hat{\beta}_0(\bar{X}_0 - \bar{X})\}`$ (with $`\hat{\beta}_z`$ the OLS slope on the covariate $`X`$ in the arm-$`z`$ regression $`\mu_z(x)`$; slide 14 prints "coefficient of Z", but its model puts $`\beta_z`$ on $`X_i`$). The decisive contrast with an RCT: **here the estimator is *not* consistent if the linear model is misspecified** (the "model-free validity" that randomization ensures, Chapter 2.2, slide 36, is gone). Variance comes from the delta method or bootstrap; Bayesian posterior inference is automatic (later chapter).
+- Beyond linear models, a wide range of frequentist, Bayesian, or machine-learning models can serve for $`\mu_z(X)`$; a key specification choice is **two separate arm-specific models vs. one unified model with a treatment indicator** — equivalent for linear models, but **not** for nonlinear ones; the choice is case dependent, and in a unified nonlinear model including treatment–covariate interactions is crucial (slide 18).
 
-**Strategies to reduce model sensitivity (slide 19).** Two levers: **(1) design** — balance covariates (matching, weighting, usually via propensity scores); **(2) analysis** — flexible models (semiparametric / power series; ML such as CART, random forests, boosting; Bayesian non-/semi-parametrics such as Gaussian processes, BART, Dirichlet-process mixtures). The best strategy uses **both jointly** (double-robust / "double learning"): balance covariates in the design stage, then fit flexible models in the analysis stage.
+**Strategies to reduce model sensitivity (slide 19).** Two levers: **(1) design** — balance covariates (matching, weighting, often via propensity scores); **(2) analysis** — flexible models (semiparametric / power series; ML such as CART, random forests, boosting; Bayesian non-/semi-parametrics such as Gaussian processes, BART, Dirichlet-process mixtures). The best strategy uses **both jointly** (double-robust / "double learning"): balance covariates in the design stage, then fit flexible models in the analysis stage.
 
 ## Identification
 
@@ -66,14 +66,14 @@ This deck is where identification stops being free. With an unknown assignment m
 
 **Assumption 2 — Overlap / positivity (slide 9).** *2a (overlap / positivity):* $`0 < \Pr(Z_i = 1 \mid X_i) < 1`$ for all $`X`$. *2b (strict overlap):* for some constant $`\eta \in (0, 0.5)`$, $`\eta < \Pr(Z_i = 1 \mid X_i) < 1 - \eta`$ for all $`X`$. The function $`e(x) = \Pr(Z_i = 1 \mid X_i = x)`$ is the **propensity score** (Rosenbaum and Rubin, 1983). Overlap means that at every covariate value there are both treated and control units; it matters **conceptually and operationally** (poor overlap inflates variance), and — unlike unconfoundedness — it can be **checked directly from the data**. Unconfoundedness and overlap together define **strong ignorability**.
 
-**Overlap is underrated (slide 10).** Overlap is "as important as unconfoundedness" — both are needed for identification and estimation — yet practice usually emphasizes unconfoundedness and takes overlap for granted. A cautionary case is the "multiple causes" literature (Wang and Blei, 2019), which claims to bypass unconfoundedness with multiple treatments but implicitly (and unknowingly) violates overlap. With little overlap, reliable causal inference is practically impossible (extrapolation, large bias and variance). In high dimensions there is a curse of dimensionality (D'Amour et al., 2021, *J. Econometrics*): more covariates make unconfoundedness more plausible but overlap harder to satisfy.
+**Overlap is underrated (slide 10).** Overlap is "as important as unconfoundedness" — both are needed for identification and estimation — yet practice usually emphasizes unconfoundedness and often takes overlap for granted or ignores it. A cautionary case is the "multiple causes" literature (Wang and Blei, 2019), which claims to bypass unconfoundedness with multiple treatments but implicitly (and unknowingly) violates overlap. With little overlap, reliable causal inference is practically impossible (extrapolation, large bias and variance). In high dimensions there is a curse of dimensionality (D'Amour et al., 2021, *J. Econometrics*): more covariates make unconfoundedness more plausible but overlap harder to satisfy.
 
-**Nonparametric identification (slide 11).** Under strong ignorability, $`\Pr(Y_i(z) \mid X) = \Pr(Y_i \mid X, Z_i = z)`$ — the observed outcome distribution in arm $`Z = z`$ equals the potential-outcome distribution conditional on $`X`$ ("if treatment and control groups have the same $`X`$: as if randomized"). This yields **two identification formulae for the ATE**:
+**Nonparametric identification (slide 11).** Under strong ignorability, $`\Pr(Y_i(z) \mid X) = \Pr(Y_i \mid X, Z_i = z)`$ — the observed outcome distribution in arm $`Z = z`$ equals the potential-outcome distribution conditional on $`X`$ ("[i]f treatment and control groups have the same $`X`$: as if randomized"). This yields **two identification formulae for the ATE**:
 ```math
 \tau^{\text{ATE}} = \mathbb{E}\{\mu_1(X) - \mu_0(X)\} = \mathbb{E}\left\{\frac{ZY}{e(X)} - \frac{(1 - Z)Y}{1 - e(X)}\right\}, \qquad \mu_z(X) = \mathbb{E}(Y_i(z) \mid X) = \mathbb{E}(Y_i \mid Z_i = z, X).
 ```
 
-**Three estimation strategies (slide 12).** The two formulae motivate three estimators: (1) **outcome modeling / regression** (Rubin, 1979) $`\hat{\tau}^{\text{reg}} = N^{-1}\sum_i \{\hat{\mu}_1(X_i) - \hat{\mu}_0(X_i)\}`$; (2) **inverse probability weighting (IPW)** (Rosenbaum, 1987), in normalized (Hájek) form $`\hat{\tau}^{\text{ipw}} = \dfrac{\sum_i Z_i Y_i / \hat{e}(X_i)}{\sum_i Z_i / \hat{e}(X_i)} - \dfrac{\sum_i (1 - Z_i) Y_i / \{1 - \hat{e}(X_i)\}}{\sum_i (1 - Z_i) / \{1 - \hat{e}(X_i)\}}`$; and (3) the **doubly-robust (DR)** estimator (Chapter 3.5) that augments one by the other, $`\hat{\tau}^{\text{dr}} = \hat{\tau}^{\text{reg}} + N^{-1}\sum_i \{Z_i R_i / \hat{e}(X_i) - (1 - Z_i) R_i / (1 - \hat{e}(X_i))\}`$, where $`R_i = Y_i - \hat{\mu}_{Z_i}(X_i)`$ is the outcome-model residual.
+**Three estimation strategies (slide 12).** The two formulae motivate three estimators: (1) **outcome modeling / regression** (Rubin, 1979) $`\hat{\tau}^{\text{reg}} = N^{-1}\sum_i \{\hat{\mu}_1(X_i) - \hat{\mu}_0(X_i)\}`$; (2) **inverse probability weighting (IPW)** (Rosenbaum, 1987), in normalized (Hájek) form $`\hat{\tau}^{\text{ipw}} = \dfrac{\sum_i Z_i Y_i / \hat{e}(X_i)}{\sum_i Z_i / \hat{e}(X_i)} - \dfrac{\sum_i (1 - Z_i) Y_i / \{1 - \hat{e}(X_i)\}}{\sum_i (1 - Z_i) / \{1 - \hat{e}(X_i)\}}`$; and (3) the **doubly-robust (DR)** estimator (Chapter 3.5) that augments one by the other, $`\hat{\tau}^{\text{dr}} = \hat{\tau}^{\text{reg}} + N^{-1}\sum_i \{Z_i R_i / \hat{e}(X_i) - (1 - Z_i) R_i / (1 - \hat{e}(X_i))\}`$, where $`R_i = Y_i - \hat{\mu}_{Z_i}(X_i)`$ is the outcome-model residual (the slide prints $`\tau^{\text{reg}}`$ and $`\mu_{Z_i}`$ in these two expressions without hats).
 
 ## Results
 
@@ -83,15 +83,23 @@ The deck has no original empirical results; the Framingham example is descriptiv
 
 ## Figures
 
-This deck's only data figure is the Framingham covariate-balance visualization (slide 5), pedagogically illustrating the imbalance of observational data; the conceptual content (which confounders, that imbalance is expected) is captured under §Background. Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmap figures are curated. The toy example (slides 15–17) is purely verbal and is rendered in prose under §Results.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+This deck's only data figure is the Framingham covariate-balance visualization (slide 5), pedagogically illustrating the imbalance of observational data; the conceptual content (which confounders, that imbalance is expected) is captured under §Background. The toy example (slides 15–17) has no figure (text and one displayed regression equation, slide 16) and is rendered in prose under §Results.
+
+### Slide 2
+*STA 640, Chapter 3.1, slide 2. Slide title: "Observational Studies".* (figure not shown)
+
+### Slide 5
+*STA 640, Chapter 3.1, slide 5. Slide title: "Visualize Covariate Balance in Framingham Study".* (figure not shown)
 
 ## Limitations
 
 The deck is built around the limitations of the regression route.
 
-- **No consistency under misspecification.** Unlike the randomized case, the outcome-modeling estimator is **not consistent if the (linear) model is wrong** (slide 14) — the loss of "model-free validity" is the price of an unknown assignment mechanism.
+- **No consistency under misspecification.** Unlike the randomized case, the outcome-modeling estimator is **not consistent if the (linear) model is wrong** (slide 14) — the loss of "model-free validity" (the phrase of Chapter 2.2, slide 36) is the price of an unknown assignment mechanism.
 - **Models cannot manufacture overlap (slides 17–18, 20).** No model solves the **fundamental problem of causal inference** — the structural missing data of "at least half" of the potential outcomes; where covariate overlap is poor, model-based results lean on **extrapolation** and become highly sensitive to specification. Over-reliance on the outcome model can **obscure the crucial role of overlap and balance**.
-- **Untestable assignment.** Because the true dependence of assignment on covariates is unknown, results are sensitive to model and a priori assumptions (slide 18); unconfoundedness itself cannot be verified.
+- **Untestable assignment.** Because the true dependence of assignment on covariates is unknown, results are sensitive to model and a priori assumptions (slide 18); unconfoundedness itself is untestable in most observational studies (slide 8).
 - **Prediction vs. causal task.** The deck's framing: ensuring covariate overlap and balance is "the key distinction between prediction and causal tasks" (slide 20) — a well-fitting predictive model is not the same as a credible causal estimate.
 
 ## Connections
@@ -101,11 +109,11 @@ Companion vault pages already present:
 - [src-li-2024-sta640-ch02-2-rct-covariate-adjustment](src-li-2024-sta640-ch02-2-rct-covariate-adjustment.md) — the immediately preceding deck: the ANCOVA estimator reappears here as the linear outcome-model estimator, but now *without* the randomization guarantee of consistency under misspecification.
 - [src-li-2024-sta640-ch02-1-rct-fisher-neyman](src-li-2024-sta640-ch02-1-rct-fisher-neyman.md) — the design-based benchmark this deck departs from (known mechanism → identification by design).
 - [src-li-2024-sta640-ch01-introduction](src-li-2024-sta640-ch01-introduction.md) — Chapter 1 introduced unconfoundedness / ignorability and the propensity score; this deck formalizes them as the observational identification assumptions.
-- [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) — the direct *What If* counterpart: STA 640's strong ignorability (unconfoundedness + overlap) is the Rubin-paradigm statement of *What If*'s conditional exchangeability + positivity.
+- [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) — the direct *What If* counterpart: STA 640's strong ignorability (joint unconfoundedness + overlap) corresponds to *full* conditional exchangeability + positivity; *What If* (Ch 3, p. 28 sidebar) reports exchangeability + positivity as weak ignorability.
 - [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) — confounding as the central obstacle the deck opens with.
-- [src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores](src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores.md) — the methods counterpart: outcome regression (standardization) and the propensity score, the two estimators this deck derives.
+- [src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores](src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores.md) — the methods counterpart: outcome regression and the propensity score, the bases of the two estimation strategies of this deck.
 - [src-petersen-2010-positivity-assumption-violations](src-petersen-2010-positivity-assumption-violations.md) — a dedicated treatment of the overlap / positivity assumption (Assumption 2) that the deck stresses is underrated.
-- [ip-weighting](../methods/ip-weighting.md) — the IPW estimator $`\hat{\tau}^{\text{ipw}}`$ (Rosenbaum, 1987) introduced here as the second identification formula.
+- [ip-weighting](../methods/ip-weighting.md) — the IPW estimator $`\hat{\tau}^{\text{ipw}}`$ (Rosenbaum, 1987) introduced here as the counterpart of the second identification formula.
 - [conditional-exchangeability](../assumptions/conditional-exchangeability.md) — the conditional-exchangeability assumption of which this deck's unconfoundedness is the Rubin-side formulation.
 
 Forward-references in prose:
@@ -123,9 +131,9 @@ Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
 Deck-internal confusions worth flagging:
 
-- **Unconfoundedness vs overlap** — two *separate* components of strong ignorability: unconfoundedness is about *which* covariates are sufficient (untestable), overlap is about whether both arms are *populated* at each covariate value (checkable). The deck's recurring warning is that overlap is wrongly taken for granted.
-- **Prediction model vs causal estimate** — a model can predict $`Y`$ well yet give a badly biased causal effect where overlap is poor; covariate overlap/balance, not model fit, is what separates the two tasks (slide 20).
-- **Separate arm models vs one model with a treatment indicator** — equivalent under a linear model (becomes an $`XZ`$ interaction), but *not* equivalent for nonlinear models, where omitting treatment–covariate interactions can bias the estimate (slide 18).
+- **Unconfoundedness vs overlap** — two *separate* components of strong ignorability: unconfoundedness is about *which* covariates are sufficient (untestable in most observational studies), overlap is about whether both arms are *populated* at each covariate value (checkable). The deck warns that overlap is often taken for granted or ignored (slide 10).
+- **Prediction model vs causal estimate** — with little overlap between the groups, reliable causal inference is practically impossible (slide 10); covariate overlap/balance, not model fit, is what separates the two tasks (slide 20).
+- **Separate arm models vs one model with a treatment indicator** — equivalent under a linear model (becomes an $`XZ`$ interaction), but *not* equivalent for nonlinear models; in a unified nonlinear model including treatment–covariate interactions is crucial (slide 18).
 
 ## Quotes
 

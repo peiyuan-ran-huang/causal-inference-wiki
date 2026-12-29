@@ -12,6 +12,10 @@ Commons licence) or, if you give an e-mail address for it, Unpaywall names one a
 address once, in the plain way; if the site does not hand over a PDF, the script says so and you
 download the file yourself. `attach` copies a file that you have into raw/.
 
+The exit code is 0, 1 if `add` finds the source here already, and 2 after an error. `lookup` goes
+on with the other items after an error and ends with 2; that nothing is found is no error. `open`
+also ends with 2 if it saved nothing and Unpaywall could not be asked.
+
 This is the only script here that uses the network. It sends the identifiers or the title that you
 give it, nothing about you or your wiki, and it never stores an e-mail address.
 Python 3.9 or later, standard library only.
@@ -43,6 +47,10 @@ DOI = re.compile(r"\b10\.\d{4,9}/[^\s\"<>]+", re.I)
 ARXIV = re.compile(r"(?:arxiv\.org/(?:abs|pdf)/|arxiv:|^)(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$", re.I)
 
 
+class NotThere(w.WikiError):
+    """The service answered that it has no such record."""
+
+
 class OnlyHttps(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not newurl.startswith("https://"):
@@ -62,8 +70,9 @@ def get(url: str, limit: int = 20 * 1024 * 1024) -> bytes:
         with OPENER.open(req, timeout=60) as r:
             data = r.read(limit + 1)
     except urllib.error.HTTPError as err:
-        raise w.WikiError(f"{urllib.parse.urlsplit(url).netloc} answered {err.code}"
-                          + (" (too many requests; wait a minute)" if err.code == 429 else ""))
+        raise (NotThere if err.code == 404 else w.WikiError)(
+            f"{urllib.parse.urlsplit(url).netloc} answered {err.code}"
+            + (" (too many requests; wait a minute)" if err.code == 429 else ""))
     except (urllib.error.URLError, OSError) as err:
         raise w.WikiError(f"{urllib.parse.urlsplit(url).netloc} could not be reached ({err})")
     if len(data) > limit:
@@ -203,14 +212,19 @@ def details(kind: str, value: str) -> dict:
     if kind == "arxiv":
         return arxiv(value)
     if kind == "doi":
+        failed = None
         try:
             e = crossref(value)
-        except w.WikiError:
+        except NotThere:
             e = {}
+        except w.WikiError as err:
+            e, failed = {}, err
         more = europepmc(f'DOI:"{value}"')
         if more.get("doi") != value:
             more = {}
         if not e:
+            if failed and not more:     # then nobody can say that there is nothing
+                raise failed
             return more
         e["pmid"] = more.get("pmid", "")
         e["_open"] = more.get("_open", []) + e["_open"]
@@ -297,13 +311,14 @@ def store(root: Path, n: int, data_from, keywords: str, suffix: str) -> str:
     return rel
 
 
-def cmd_open(root: Path, a) -> None:
+def cmd_open(root: Path, a) -> int:
     _, _, e = entry_at(root, a.number)
     kind = next(((k, e[f]) for k, f in (("arxiv", "arxiv_id"), ("doi", "doi"), ("pmid", "pmid"))
                  if e.get(f)), None)
     if not kind:
         raise w.WikiError("this entry has no DOI, PMID or arXiv number to ask about")
     urls = details(*kind).get("_open", [])
+    code = 0
     if a.email and e.get("doi"):
         try:
             r = get_json(f"https://api.unpaywall.org/v2/{urllib.parse.quote(e['doi'], safe='')}?"
@@ -311,6 +326,7 @@ def cmd_open(root: Path, a) -> None:
         except w.WikiError as err:
             print(f"  {err}")
             r = {}
+            code = 0 if isinstance(err, NotThere) else 2
         best = r.get("best_oa_location") or {}
         urls += [best["url_for_pdf"]] if best.get("url_for_pdf") else []
     for url in dict.fromkeys(u.replace("http://", "https://", 1) for u in urls):
@@ -322,12 +338,13 @@ def cmd_open(root: Path, a) -> None:
         if data[:1024].lstrip().startswith(b"%PDF-") and b"%%EOF" in data[-2048:]:
             rel = store(root, a.number, lambda p: w.write_bytes(p, data), "", ".pdf")
             print(f"{rel} saved from {url}\nCheck on its first page that it is the right paper.")
-            return
+            return 0
         print(f"  {url}: did not hand over a PDF")
     page = f"https://doi.org/{e['doi']}" if e.get("doi") else e.get("url", "")
     print(("No open copy is named by these services." if not urls else "No copy could be saved.")
           + f" Please download it yourself ({page or 'see the entry'}), then run: "
           f"intake.py attach {a.number} <file>")
+    return code
 
 
 def main(argv: list) -> int:
@@ -355,6 +372,7 @@ def main(argv: list) -> int:
                   + (f" | {e['file']}" if e.get("file") else ""))
         return 0
     if a.cmd == "lookup":
+        code = 0
         for what in a.what:
             print(f"\n{what}")
             try:
@@ -362,6 +380,7 @@ def main(argv: list) -> int:
                 found = crossref_title(value) if kind == "title" else [details(kind, value)]
             except w.WikiError as err:
                 print(f"  {err}")
+                code = 2
                 continue
             for e in [x for x in found if x.get("title")]:
                 print(f"  {show(e)}")
@@ -372,7 +391,7 @@ def main(argv: list) -> int:
                 print("  nothing found" + ("; give the DOI, PMID or arXiv number" if kind == "url" else ""))
             elif kind == "title":
                 print("  These are candidates. Compare title, authors and year before you add one.")
-        return 0
+        return code
     if a.cmd == "add":
         kind, value = kind_of(a.what)
         if kind in ("title", "url"):
@@ -400,8 +419,7 @@ def main(argv: list) -> int:
         print(f"Entry {len(entries)} added: {show(e)}")
         return 0
     if a.cmd == "open":
-        cmd_open(root, a)
-        return 0
+        return cmd_open(root, a)
     src = Path(a.file).expanduser()
     if not src.is_file():
         raise w.WikiError(f"{a.file}: no such file")

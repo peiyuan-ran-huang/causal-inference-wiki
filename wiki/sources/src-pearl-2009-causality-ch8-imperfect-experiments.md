@@ -3,7 +3,7 @@ title: "Causality — Chapter 8: Imperfect experiments, bounding effects and cou
 type: source
 tags: [IV, noncompliance, partial-identification, counterfactual, bayesian-inference]
 created: 2026-11-25
-last_updated: 2026-11-25
+last_updated: 2026-12-29
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -18,6 +18,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1017/CBO9780511803161.010](https://doi.org/10.1017/CBO9780511803161.010)
+
+# Causality — Chapter 8: Imperfect experiments, bounding effects and counterfactuals
 
 Judea Pearl, *Causality: Models, Reasoning, and Inference*, 2nd ed. (2009), Chapter 8. [Cambridge Core chapter](https://doi.org/10.1017/CBO9780511803161.010) lists pp. 259–282 and the online publication date of 5 March 2013. The local 24-page PDF has chapter content through printed p. 281, followed by a DOI-footer-only page. The [author's July 2020 errata](https://bayes.cs.ucla.edu/BOOK-09/causality2-errata-updated-july2020.pdf), PDF pp. 25–30, were compared against the local chapter.
 

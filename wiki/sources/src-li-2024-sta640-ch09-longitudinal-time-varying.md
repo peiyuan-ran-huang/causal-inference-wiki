@@ -3,13 +3,13 @@ title: "STA 640 — Chapter 9: Sequential / longitudinal treatments"
 type: source
 tags: [slides, STA640, fan-li, duke, longitudinal, time-varying-treatment, g-formula, g-computation, MSM, IPTW, sequential-ignorability, treatment-confounder-feedback, time-varying-confounding]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
 audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-6)
-cross_model_verified_on: 2026-12-26
+cross_model_verified_on: 2026-12-28
 sources: [li2024sta640causalinference]
 citation_key: li2024sta640causalinference
 study_design: textbook-chapter
@@ -21,7 +21,7 @@ deck_title: "Sequential/Longitudinal Treatments"
 deck_pages: 73
 deck_authored: 2022-04-07
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -75,7 +75,24 @@ A teaching deck; the quantitative content is the toy example and described case 
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted: the time-varying-confounding **feedback DAGs** ($`A_1 \to L \to A_2 \to Y`$, with further arrows $`A_1 \to A_2`$, $`A_1 \to Y`$ and $`L \to Y`$; slides 5, 13, 15, 19), the toy **two-time-point assignment probability tree** (slide 9; $`Z`$ assignment, $`X^{obs}`$ intermediate), and the Daniel et al. (2013) **result tables** (slide 40, Table I, the naive analyses with and without adjusting for $`L_1`$; slide 41, Table III g-computation and Table V IPW estimates; *not* a plot; this deck's illustration is entirely tabular). The DAGs and the tree encode the treatment–confounder-feedback structure described in §Methods.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted: the time-varying-confounding **feedback DAGs** ($`A_1 \to L \to A_2 \to Y`$, with further arrows $`A_1 \to A_2`$, $`A_1 \to Y`$ and $`L \to Y`$; slides 5, 13, 15, 19), the toy **two-time-point assignment probability tree** (slide 9; $`Z`$ assignment, $`X^{obs}`$ intermediate), and the Daniel et al. (2013) **result tables** (slide 40, Table I, the naive analyses with and without adjusting for $`L_1`$; slide 41, Table III g-computation and Table V IPW estimates; *not* a plot; this deck's illustration is entirely tabular). The DAGs and the tree encode the treatment–confounder-feedback structure described in §Methods.
+
+### Slide 5
+*STA 640, Chapter 9, slide 5. Slide title: "Time-varying treatments: The challenge". Named below the title: Daniel et al. 2013, SIM.* (figure not shown)
+
+### Slide 9
+*STA 640, Chapter 9, slide 9. Caption on the slide, which has no title: "Example with treatment at two time points and sequentially ignorable assignment (Here $`Z`$ is the assignment, and $`X^{obs}`$ is the intermediate variable)". The slide gives no source.* (figure not shown)
+
+### Slide 13
+*STA 640, Chapter 9, slide 13. Slide title: "Assumption 1: Positivity/Overlap".* (figure not shown)
+
+### Slide 15
+*STA 640, Chapter 9, slide 15. Slide title: "Assumption 2: Sequential Ignorability (Robins, 1986)".* (figure not shown)
+
+### Slide 19
+*STA 640, Chapter 9, slide 19. Slide title: "g-computation".* (figure not shown)
 
 ## Limitations
 

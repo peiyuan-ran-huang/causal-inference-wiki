@@ -10,7 +10,7 @@ tags:
   - bias-analysis
   - methods-paper
 created: 2026-06-07
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -23,7 +23,7 @@ citation_key: haneuse2019usingevalueassess
 study_design: methods-paper
 doi: 10.1001/jama.2018.21554
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jama.2018.21554](https://doi.org/10.1001/jama.2018.21554)
 
@@ -35,7 +35,7 @@ Haneuse, VanderWeele & Arterburn (JAMA, 2019) present the E-value as a sensitivi
 ## Background
 Randomized trials serve as the standard for comparative studies of treatment effects, but in many settings it may not be feasible or ethical to conduct a randomized study. Observational studies are pursued as an alternative, but a central limitation is the potential for confounding bias because treatment assignment is not random. Even after adjusting for measured confounders (via matching, regression, etc.), the potential for unmeasured confounding remains.
 
-Common sensitivity analysis methods for unmeasured confounding require two inputs: (1) the strength and direction of association between the unmeasured confounder and treatment choice, and (2) the strength and direction of association between the unmeasured confounder and outcome. Additional inputs or information may also be needed, such as the prevalence of the unmeasured confounder and how it is associated with measured confounders. These approaches have limitations: the approach has been criticized as being susceptible to misuse (investigators may focus on assumptions that make the original result seem robust), and if many scenarios are considered, conflicting results may make it difficult to draw firm conclusions.
+Most sensitivity analysis methods for unmeasured confounding require two inputs: (1) the strength and direction of association between the unmeasured confounder and treatment choice, and (2) the strength and direction of association between the unmeasured confounder and outcome. Additional inputs or information may also be needed, such as the prevalence of the unmeasured confounder and how it is associated with measured confounders. These approaches have limitations: the approach has been criticized as being susceptible to misuse (investigators may focus on assumptions that make the original result seem robust), and if many scenarios are considered, conflicting results may make it difficult to draw firm conclusions.
 
 The paper cites Ding & VanderWeele (2016) for sensitivity analysis formulas, VanderWeele & Ding (2017) for the introduction of the E-value, and Mathur et al (2018) for software implementation.
 
@@ -62,10 +62,10 @@ The paper's key findings are normative claims about the E-value's properties and
 
 **Worked example (Fisher et al, 2018):**
 - Bariatric surgery was associated with a lower composite incidence of macrovascular events at 5 years: 2.1% in the surgical group vs 4.3% in the nonsurgical group; HR 0.60 (95% CI, 0.42-0.86).
-- Data from 5301 patients aged 19 to 79 years who underwent bariatric surgery at 1 of 4 integrated health systems in the United States between 2005 and 2011, and 14 934 matched nonsurgical patients.
+- Data from 5301 patients with severe obesity and type 2 diabetes, aged 19 to 79 years, who underwent bariatric surgery at 1 of 4 integrated health systems in the United States between 2005 and 2011, and 14 934 matched nonsurgical patients.
 - The E-value for the point estimate (HR 0.60) was **2.72**, meaning residual confounding could explain the observed association if there exists an unmeasured covariate having a relative risk association at least as large as 2.72 with both macrovascular events and with bariatric surgery.
 - The E-value for the upper limit of the confidence interval was **1.60**.
-- For context, HRs for known powerful macrovascular disease risk factors in the Fisher et al study were: 1.09 (95% CI, 0.85-1.41) for hypertension, 1.88 (95% CI, 1.34-2.63) for dyslipidemia, and 1.48 (95% CI, 1.17-1.87) for being a current smoker.
+- For context, HRs for some of the known, powerful macrovascular disease risk factors in the Fisher et al study were: 1.09 (95% CI, 0.85-1.41) for hypertension, 1.88 (95% CI, 1.34-2.63) for dyslipidemia, and 1.48 (95% CI, 1.17-1.87) for being a current smoker.
 - The authors conclude it is not likely that an unmeasured or unknown confounder would have a substantially greater effect on macrovascular disease development than these known risk factors by having a relative risk exceeding 2.72.
 
 **Interpretation caveats:**
@@ -82,14 +82,14 @@ The paper states that the E-value is a general tool that does not require assump
 ## Connections
 - [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) — the E-value directly addresses robustness of observational findings to unmeasured confounding, the central concern of Ch 7.
 - [src-hernan-2020-what-if-ch3-observational-studies](src-hernan-2020-what-if-ch3-observational-studies.md) — the E-value is motivated by the fundamental limitation of observational studies: non-random treatment assignment and the resulting potential for confounding bias.
-- [src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores](src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores.md) — the motivating example uses matched cohort design and multivariable Cox regression, both propensity-score-adjacent adjustment strategies.
+- [src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores](src-hernan-2020-what-if-ch15-outcome-regression-and-propensity-scores.md) — the motivating example uses matched cohort design and multivariable Cox regression.
 - [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) — Dahabreh (2024) Q6 names quantitative bias/sensitivity analyses (of which the E-value is an instance) as part of evaluating whether a causal interpretation is tenable.
-- [conditional-exchangeability](../assumptions/conditional-exchangeability.md) (assumes) — the E-value quantifies robustness to unmeasured confounding, which per the Disambiguation Dictionary is operationally the conditional-exchangeability assumption.
+- [conditional-exchangeability](../assumptions/conditional-exchangeability.md) — the E-value quantifies robustness to unmeasured confounding, which per the Disambiguation Dictionary is operationally the conditional-exchangeability assumption.
 - unmeasured-confounding · quantitative-bias-analysis · sensitivity-analysis — forward-refs to concepts and methods central to this paper.
 
 ## Common confusions
 - **Confounding vs Selection bias** (Disambiguation Dictionary) — the E-value addresses unmeasured confounding (a shared cause of treatment and outcome creating an open backdoor path), not selection bias (conditioning on a collider). The two produce non-causal associations via different mechanisms and require different remediation. This paper is exclusively concerned with confounding bias arising from unmeasured common causes; it does not address selection bias.
-- **Conditional exchangeability vs No unmeasured confounding** (Disambiguation Dictionary) — this paper uses "unmeasured confounding" and "residual confounding" throughout; it never invokes the term "conditional exchangeability." Per the Disambiguation Dictionary, "no unmeasured confounding" is operationally the conditional-exchangeability assumption — the E-value thus assesses robustness to violations of that assumption, though the paper frames it entirely in confounding language rather than exchangeability language.
+- **Conditional exchangeability vs No unmeasured confounding** (Disambiguation Dictionary) — this paper uses "unmeasured confounding" throughout; it never invokes the term "conditional exchangeability." Per the Disambiguation Dictionary, "no unmeasured confounding" is operationally the conditional-exchangeability assumption — the E-value thus assesses robustness to violations of that assumption, though the paper frames it entirely in confounding language rather than exchangeability language.
 
 ## Quotes
 > "The E-value provides a measure related to the *evidence* for causality, hence the name \"E-value.\"" (p. 602)

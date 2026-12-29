@@ -18,7 +18,7 @@ tags:
   - Botswana
   - Sub-Saharan-Africa
 created: 2026-06-20
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - ditosto2026safetyantihypertensivemedication
@@ -31,10 +31,10 @@ estimand: ITT
 audit_scope: facts-only
 audited_on: 2026-06-20
 audited_by: opus-confirming-ci-audit-v1
-cross_model_verified_by: codex(gpt-6.1-sol)
-cross_model_verified_on: 2026-11-10
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-29
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-10 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-29 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1111/ppe.70079](https://doi.org/10.1111/ppe.70079) · [PubMed 41121542](https://pubmed.ncbi.nlm.nih.gov/41121542/)
 
@@ -209,7 +209,7 @@ Author-stated limitations (Comment section, §§4.3 Limitations of the Data and 
 5. **Generalisability may be limited**: distinctive Botswana cohort characteristics including higher incidence rates of study outcomes, elevated baseline HIV prevalence, and predominant use of methyldopa rather than other agents more commonly prescribed elsewhere.
 6. **Iatrogenic vs spontaneous preterm birth not distinguishable**: the study included very preterm birth (<32 weeks) as a secondary outcome since most births before 32 weeks are spontaneous.
 7. **Differential effects by antihypertensive type**: methyldopa (94.6% of initiators) "may be less effective at preventing severe hypertension than other agents" (p. 259).
-8. **Modest reduction in severe hypertension**: only a 12% reduced risk (aRR 0.88 [95% CI 0.74, 1.07]) of developing severe gestational hypertension, compared to the 30-70% reduction reported in a meta-analysis of randomised trials (ref 26), which, the authors note, included any type of pregnancy hypertension and did not exclude participants with prior antihypertensive use, "potentially introducing bias". From a Cochrane review and a meta-analysis on mild to moderate hypertensive disorders of pregnancy (cited as refs 27 and 28, although the reference list has other works under these numbers: a secondary analysis of a WHO survey and an argument against use), which they find in line with their own result, the authors suggest "the primary benefit may be limited to blood pressure control"; they add that the modest reduction may explain why associations with other outcomes were also modest.
+8. **Modest reduction in severe hypertension**: only a 12% reduced risk (aRR 0.88 [95% CI 0.74, 1.07]) of developing severe gestational hypertension, compared to the 30-70% reduction reported in a meta-analysis of randomised trials on non-severe pregnancy hypertension (ref 26), which, the authors note, included any type of pregnancy hypertension and did not exclude participants with prior antihypertensive use, "potentially introducing bias". From a Cochrane review and a meta-analysis on mild to moderate hypertensive disorders of pregnancy (cited as refs 27 and 28, although the reference list has other works under these numbers: a secondary analysis of a WHO survey and an argument against use), which they find in line with their own result, the authors suggest "the primary benefit may be limited to blood pressure control"; they add that the modest reduction may explain why associations with other outcomes were also modest.
 
 ## Connections
 
@@ -229,7 +229,7 @@ Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **ITT vs Per-protocol** — This study estimates only the observational analogue to the **intention-to-treat effect** (initiation vs no initiation at baseline, regardless of subsequent adherence). It does not estimate a per-protocol effect. The paper explicitly states "the observational analogue to the intention-to-treat effect" (p. 249) and "[i]ntention-to-treat analysis" (Table 1). The contrast is Hernández-Díaz et al. (2022), whose target trial names both the intention-to-treat and the per-protocol effect as causal contrasts, neither of them as primary (per that paper's own source page; not stated in DiTosto et al.). Editorial note, not from the paper: in this applied study, the per-protocol effect would require censoring at treatment deviation and adjusting for adherence predictors, which was not performed.
 
-- **Confounding vs Selection bias** — The study's central methodological motivation is preventing **immortal time bias** and **selection bias** through sequential target trial emulation. The prior case-control study of antihypertensive use in Botswana (Johnson et al. 2022, ref 13) was potentially subject to both: immortal time bias from defining use as use at any time after the diagnosis of gestational hypertension ("typically causes bias away from the null," making the exposure appear harmful), and selection bias from excluding individuals who later developed severe gestational hypertension (editorially, conditioning on a post-treatment variable). Residual **confounding** by indication (more severe unmeasured clinical presentations among initiators) remains a limitation despite IPTW adjustment.
+- **Confounding vs Selection bias** — The study's central methodological motivation is preventing **immortal time bias** and **selection bias** through sequential target trial emulation. The prior case-control study of antihypertensive use in Botswana (Johnson et al. 2022, ref 13) was potentially subject to both: immortal time bias from defining use as use at any time after the diagnosis of gestational hypertension ("typically causes bias away from the null," making the exposure appear harmful), and selection bias from excluding individuals who later developed severe gestational hypertension (editorially, conditioning on a post-treatment variable). Residual **confounding** by indication (more severe clinical presentations among initiators may have gone unmeasured) remains a limitation despite IPTW adjustment.
 
 ## Quotes
 

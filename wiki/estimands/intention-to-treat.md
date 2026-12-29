@@ -3,7 +3,7 @@ title: "Intention-to-treat effect (ITT)"
 type: estimand
 tags: [ITT, per-protocol, TTE, RCT, intention-to-treat, estimand, assignment, target-trial-emulation, observational]
 created: 2026-09-28
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 status: cross-verified
 sources: [hernan2020causalinferencewhat, hernan2025targettrialframework, mansournia2017biasesrandomizedtrials, hernan2016usingbigdata, caniglia2023emulatingtargettrials, fu2026startingrightaligning, wood2023treatmentspregestationalchronic, hernan2022targettrialemulation, walker2026targettrialemulation, matthews2024prospectivebenchmarkingobservational, hernan2025structuraldescriptionbiases]
 paradigm: hybrid
@@ -14,7 +14,7 @@ audited_by: CI-wiki-audit-v0.24
 cross_model_verified_by: codex(gpt-6.1-sol)
 cross_model_verified_on: 2026-11-03
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-03 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-03 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # Intention-to-treat effect (ITT)
 
@@ -114,7 +114,7 @@ Related pages: [clone-censor-weight](../methods/clone-censor-weight.md), [time-z
 
 Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-reference):
 
-- **ITT (TTE) vs Per-protocol (TTE) (row 4).** The ITT effect is the effect of assignment, with everyone analysed as assigned whatever their adherence; the per-protocol effect is the effect of sustained adherence and generally needs control of time-varying confounding by adherence. The full comparison is hosted on [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md).
+- **ITT (TTE) vs Per-protocol (TTE) (row 4).** The ITT effect is the effect of assignment, with everyone analysed as assigned whatever their adherence; the per-protocol effect is the effect of sustained adherence and generally needs adjustment for prognostic factors that also bear on adherence, at baseline and during follow-up. The full comparison is hosted on [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md).
 - **ITT effect vs Observational analogue of the ITT effect (row 44).** This page hosts the row (§ The observational ITT: how the sources label it). The first is the effect of assignment; the second contrasts what the data record at baseline, initiation or prescription. The page keeps each source's own label.
 - **Estimand vs Estimator vs Estimate (row 12).** "ITT" names both an estimand (the effect of assignment) and an analysis (comparing groups as assigned). The analysis estimates the estimand validly only while its identifying conditions hold; under informative loss to follow-up an unadjusted ITT analysis may no longer do so (§ Identification).
 - **Informative vs Non-informative censoring (row 16).** In the row's special case of a common administrative censoring time, censoring is unconditionally non-informative and needs no adjustment. Beyond that case, whether the ITT effect needs more than baseline adjustment turns on the criterion *What If* Ch 22 states, whether dropout depends on post-randomisation prognostic factors: an ITT effect estimate among those not lost to follow-up may be affected by post-randomisation selection bias if prognostic factors influence, or are associated with, differential loss to follow-up; if so, an ITT analysis may require adjustment for selection bias, with g-methods (*What If* Ch 22, p. 319).

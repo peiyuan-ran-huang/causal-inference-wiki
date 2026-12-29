@@ -16,7 +16,7 @@ tags:
   - causal-inference
   - observational
 created: 2026-06-16
-last_updated: 2026-07-02
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -29,9 +29,9 @@ citation_key: chiu2021estimatingeffectnutritional
 study_design: TTE
 doi: 10.1093/ajcn/nqab100
 paradigm: Robins
-estimand: [ITT, per-protocol]
+estimand: per-protocol
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-02, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ajcn/nqab100](https://doi.org/10.1093/ajcn/nqab100)
 
@@ -41,11 +41,11 @@ estimand: [ITT, per-protocol]
 
 ## TL;DR
 
-A worked **target-trial-emulation** of *sustained* dietary interventions, demonstrating how nutritional epidemiology can estimate long-term causal effects from observational cohorts when randomized trials of decades-long dietary change are impractical. The 2-step approach (specify a hypothetical target trial, then emulate it) is applied to the **food-based American Heart Association (AHA) 2020 Dietary Goals** and **20-year all-cause mortality**, using the **parametric g-formula** in three cohorts (HPFS, NHS, NHS II; **n = 165,411**). Diet is intervened on as **threshold interventions** (maintain each food within a pre-specified range), and the estimated contrast is the **per-protocol effect** (sustained adherence vs no intervention). Adherence was estimated to lower 20-y mortality risk: risk differences **−3.9%** (HPFS), **−2.6%** (NHS), **−0.35%** (NHS II); risk ratios 0.85 / 0.79 / 0.86. Effects were larger in older cohorts and partly driven by whole grains.
+A worked **target-trial-emulation** of *sustained* dietary interventions, demonstrating how nutritional epidemiology can estimate long-term causal effects from observational cohorts when randomized trials of decades-long dietary change are impractical. The 2-step approach (specify a hypothetical target trial, then emulate it) is applied to the **food-based American Heart Association (AHA) 2020 Dietary Goals** and **20-year all-cause mortality**, using the **parametric g-formula** in three cohorts (HPFS, NHS, NHS II; **n = 165,411**). Diet is intervened on as **threshold interventions** (maintain each food within a pre-specified range), and the estimated contrast is the **per-protocol effect** (sustained adherence vs no intervention). Adherence was estimated to lower 20-y mortality risk: risk differences **−3.9%** (HPFS), **−2.6%** (NHS), **−0.35%** (NHS II); risk ratios 0.85 / 0.79 / 0.86. Risk differences were larger in the two older cohorts, where they were partly driven by whole grains.
 
 ## Background
 
-Estimating long-term effects of diet relies mostly on observational studies, which may be **confounded** (people who eat differently differ in lifestyle/health) and subject to **measurement error** (self-reported long-term diet) — leading some to criticize nutritional epidemiology (notably an assessment applying RCT-quality standards to observational dietary studies, which they "predictably, failed"). But long, massive RCTs of *sustained* dietary change are often impractical. The paper's answer: estimating diet's effects with currently-available data "remains a legitimate scientific goal," operationalized via the **2-step target-trial approach** (specify the protocol of a hypothetical target trial; emulate it with observational data). It is explicit that this approach has been applied before, including to dietary interventions.
+Estimating long-term effects of diet relies mostly on observational studies, which may be **confounded** (people who eat differently differ in lifestyle/health) and subject to **measurement error** (self-reported long-term diet) — leading some to criticize nutritional epidemiology (notably an assessment applying RCT-quality standards to observational dietary studies, which they "predictably, failed"). But long, massive RCTs of *sustained* dietary change may be impractical. The paper's answer: estimating diet's effects with currently-available data "remains a legitimate scientific goal," operationalized via the **2-step target-trial approach** (specify the protocol of a hypothetical target trial; emulate it with observational data). It is explicit that this approach has been applied before, including to dietary interventions.
 
 ## Methods
 
@@ -67,7 +67,7 @@ The per-protocol/g-formula estimates require (stated p. 692, Methods — "Causal
 - **No measurement error** (in diet).
 - **No model misspecification**.
 
-The paper's central methodological argument for the g-formula over conventional regression: it "appropriately adjusts for time-varying confounders affected by past exposure" — e.g., a newly diagnosed disease both predicts mortality and influences future diet, and is itself affected by past diet (treatment-confounder feedback). The authors explicitly do **not** claim these assumptions hold exactly ("we do not expect that these assumptions of accurate measurements and complete confounding adjustments will hold exactly") and use the **negative outcome control** (external-cause mortality, expected null) plus the close tracking of estimated-vs-observed no-intervention risk as partial, non-definitive reassurance.
+The paper's central methodological argument for the g-formula over conventional regression: it "appropriately adjusts for time-varying confounders affected by past exposure" — e.g., a newly diagnosed disease both predicts mortality and influences future diet, and is itself affected by past diet (treatment-confounder feedback). The authors explicitly do **not** claim these assumptions hold exactly ("[w]e do not expect that these assumptions of accurate measurements and complete confounding adjustments will hold exactly") and use the **negative outcome control** (external-cause mortality, expected null) plus the close tracking of estimated-vs-observed no-intervention risk as partial, non-definitive reassurance.
 
 ## Results
 
@@ -75,7 +75,7 @@ The paper's central methodological argument for the g-formula over conventional 
 
 **All-cause mortality — joint intervention vs no intervention (Table 4)**:
 
-| Cohort | 20-y risk, intervention | 20-y risk, no intervention | Risk difference | Risk ratio | % needing to change diet |
+| Cohort | 20-y risk, intervention | 20-y risk, no intervention | Risk difference | Risk ratio | % needing to change diet (average per follow-up period) |
 |---|---|---|---|---|---|
 | HPFS | 21.9% (21.1-23.3) | 25.8% (25.5-27.1) | −3.9% (−4.9 to −3.2) | 0.85 (0.81-0.88) | 46.9% |
 | NHS | 10.0% (9.2-10.5) | 12.6% (11.9-12.8) | −2.6% (−3.1 to −1.8) | 0.79 (0.75-0.85) | 47.7% |
@@ -83,13 +83,13 @@ The paper's central methodological argument for the g-formula over conventional 
 
 *(The NHS no-intervention risk is **12.6%** per Table 4 and the Abstract, consistent with the 95% CI 11.9-12.8; the Results-section restatement "12.9%" (p. 696, all-cause mortality) is an apparent typo — 12.9 exceeds its own CI upper bound 12.8 — so the Table-4/abstract value is used here per the higher-tier-source rule.)*
 
-Single-food interventions yielded smaller risk differences than the joint intervention in all 3 cohorts; whole grains contributed most in the HPFS and NHS, and single-food effects were close to null in the NHS II. The joint-intervention benefit increased with intervention duration. **Subgroups**: the risk difference was larger for ≥50 y than <50 y (e.g., HPFS −5.9% [−7.2 to −4.7] vs −1.6% [−2.4 to −0.6]); similar across baseline BMI/physical-activity strata. **Cause-specific** (Table 5): CVD- and cancer-mortality risks were lower under intervention in HPFS and NHS but similar in NHS II (e.g., HPFS CVD 8.0% [7.4-8.9] vs 9.1% [8.8-9.7]; HPFS cancer 7.8% [7.1-8.7] vs 8.8% [8.6-9.4]). **Conventional analysis** (2-y mortality HR for adherence vs non-adherence) gave 0.73 (0.58-0.91) HPFS, 0.97 (0.76-1.25) NHS, 1.20 (0.67-2.14) NHS II — illustrating how an average time-varying HR over an unspecified period differs from the well-defined sustained-intervention contrast. Sensitivity analyses (incl. the negative outcome control, ≈ null) did not materially change estimates.
+Single-food interventions yielded smaller risk differences than the joint intervention in all 3 cohorts; whole grains contributed most in the HPFS and NHS, and single-food effects were close to null in the NHS II. The joint-intervention benefit increased with intervention duration. **Subgroups**: the risk difference was larger for ≥50 y than <50 y (e.g., HPFS −5.9% [−7.2 to −4.7] vs −1.6% [−2.4 to −0.6]); similar across baseline BMI/physical-activity strata. **Cause-specific** (Table 5): CVD- and cancer-mortality risks were lower under intervention in HPFS and NHS but similar in NHS II (e.g., HPFS CVD 8.0% [7.4-8.9] vs 9.1% [8.8-9.7]; HPFS cancer 7.8% [7.1-8.7] vs 8.8% [8.6-9.4]). **Conventional analysis** (2-y mortality HR for adherence vs non-adherence) gave 0.73 (0.58-0.91) HPFS, 0.97 (0.76-1.25) NHS, 1.20 (0.67-2.14) NHS II; the authors write that these cannot be compared directly with the estimates of the explicit emulation (Supplementary Methods). Sensitivity analyses (incl. the negative outcome control, ≈ null) did not materially change estimates.
 
-**PREDIMED comparison**: the AHA goals are broadly consistent with the Mediterranean diet; PREDIMED (Mediterranean + EVOO / + nuts vs reduced-fat, age 55-80, high CV risk, 4.8-y follow-up) found no all-cause-mortality difference (absolute risks 4.4% / 5.4% / 5.4%); the authors note that truncating their emulation at 4 y would likewise give a near-null difference, and that their younger/healthier/better-diet cohorts should show smaller reductions.
+**PREDIMED comparison**: no randomized trial has assessed the AHA goals' effect on mortality; the AHA goals are broadly consistent with the Mediterranean diet; PREDIMED (Mediterranean + EVOO / + nuts vs reduced-fat, age 55-80, high CV risk, 4.8-y follow-up) found no all-cause-mortality difference (absolute risks 4.4% / 5.4% / 5.4%); the authors note that truncating their emulation at 4 y would likewise give a near-null difference, and that their younger/healthier/better-diet cohorts should show smaller reductions.
 
 ## Figures
 
-The text layer labels four figures (Figure 1-4, pages 6/8/10/11); all four were extracted by Docling with tier-1 captions (1 page-1 supplemental-notice fragment in `raw/` omitted here). Tables 1-5 are transcribed inline above; supplementary (Fig S1, Tables S1-7) hold the model details.
+The text layer labels four figures (Figure 1-4, pages 6/8/10/11); all four were extracted by Docling with tier-1 captions (1 page-1 supplemental-notice fragment in `raw/` omitted here). Tables 1-5 are summarized above; the supplement (Fig S1, Tables S1-7) holds model details and further results.
 
 ### Figure 1 (page 6) — eligibility flowchart (3 cohorts)
 ![Figure 1](../source-figures/chiu-2021-estimating-effect-nutritional-interventions/raw/fig-02-page-6.png)
@@ -119,7 +119,7 @@ The text layer labels four figures (Figure 1-4, pages 6/8/10/11); all four were 
 
 *Figure from Chiu et al. (2021), [original source](https://doi.org/10.1093/ajcn/nqab100). © its authors or publisher; not covered by this repository's licence.*
 
-### Tables 1-5 (transcribed inline above)
+### Tables 1-5 (summarized above)
 *Table 1 = food-based AHA goals; Table 2 = target-trial specification + emulation; Table 3 = baseline characteristics; Table 4 = all-cause-mortality risks; Table 5 = cause-specific mortality.*
 
 ## Limitations
@@ -128,9 +128,9 @@ Author-stated (Discussion):
 
 1. **Unmeasured confounding** cannot be ruled out despite many adjustments; the negative-outcome-control null is "reassuring, but not a proof of lack of confounding."
 2. **Measurement error** in self-reported FFQ diet is expected (though FFQs are biomarker-validated and detect change); per-protocol estimation is similarly measurement-error-susceptible even in RCTs (adherence is questionnaire-measured).
-3. **Model misspecification** cannot be excluded, though estimated no-intervention risks closely tracked observed ones (no gross misspecification under the null).
-4. **Generalizability** — results may not transfer to populations with different dietary practices (effects are vs *usual* diet) or age distributions (effects differed by cohort age).
-5. **Emulation assumptions** — diet is unlikely to remain constant over 4-y intervals; the FFQ-reflects-intended-diet assumption is strong.
+3. **Model misspecification** cannot be excluded, though estimated no-intervention risks closely tracked observed ones (which suggested no gross misspecification under the no-intervention condition).
+4. **Generalizability** — results may not transfer to populations with different dietary practices (effects are vs *usual* diet) or age distributions (differences among cohorts might be explained by the age at which the intervention started).
+5. **Emulation assumptions** (Methods, p. 694) — diet will typically not remain constant over 4-y intervals; the available data "impose significant assumptions".
 
 ## Connections
 
@@ -144,7 +144,7 @@ Author-stated (Discussion):
 - [ip-weighting](../methods/ip-weighting.md) — IP weighting (the g-formula's sibling g-method; both target the per-protocol/sustained-adherence effect)
 - [consistency](../assumptions/consistency.md) (assumes) — consistency under the threshold dietary strategies
 - Method: [g-formula](../methods/g-formula.md) (uses) — the parametric g-formula
-- Estimand: [per-protocol](../estimands/per-protocol.md) (assumes), [intention-to-treat](../estimands/intention-to-treat.md) (assumes) — the two causal contrasts
+- Estimand: [per-protocol](../estimands/per-protocol.md) (assumes), [intention-to-treat](../estimands/intention-to-treat.md) (assumes) — the two causal contrasts of the target trial; the emulation estimates the observational analog of the per-protocol effect only
 - Pitfall: [vague-intervention](../pitfalls/vague-intervention.md) (contradicts) — threshold interventions make sustained dietary strategies well-defined (vs nutrient goals, "less well-defined targets")
 - Related source (not yet ingested): Young, Logan, Robins, Hernán (2019) representative interventions (the intervention-specification lineage)
 
@@ -152,9 +152,9 @@ Author-stated (Discussion):
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **ITT vs Per-protocol** — The target-trial protocol co-primaries both, but the paper argues the **per-protocol effect** (mortality risk had everyone *adhered* to the sustained dietary strategy) is "more relevant for setting dietary goals" because, over 20 y, "many individuals deviated" — making the ITT effect (as-assigned) of limited value. The g-formula estimates the (observational analog of the) per-protocol effect; the reported 2-y HR from "conventional analysis" is neither, illustrating the contrast with an ill-defined average time-varying HR.
+- **ITT vs Per-protocol** — The target-trial protocol lists both, but the paper argues that the **per-protocol effect** (mortality risk had everyone *adhered* to the sustained dietary strategy) "may be more relevant for setting dietary goals" if, "as expected, many individuals deviated from their dietary assignments" over the 20 y. The g-formula estimates the (observational analog of the) per-protocol effect; the reported 2-y HR from "conventional analysis" is neither.
 - **Confounding vs Selection bias** — distinguished: *confounding* (diet correlated with lifestyle/health, addressed by baseline + time-varying covariate adjustment) vs *selection bias* from incomplete follow-up (questionnaire nonresponse / incomplete dietary responses, addressed within the g-formula's censoring handling).
-- **Identification vs Estimation** — the target-trial *specification* (defining the estimand: which foods, ranges, durations, contrasts) is the identification step; the *parametric g-formula* (with its parametric models + Monte Carlo standardization) is the estimation step. The paper's contribution is largely that specifying the target trial clarifies the identification question that conventional dietary-index regressions leave implicit.
+- **Identification vs Estimation** — the target-trial *specification* (defining the estimand: which foods, ranges, durations, contrasts) is the step that defines the estimand; identification rests on the assumptions listed under §Identification; the *parametric g-formula* (with its parametric models + Monte Carlo standardization) is the estimation step. In the paper's words, specifying the target trial "clarifies the question of interest as a trial would do" (p. 698).
 
 ## Quotes
 

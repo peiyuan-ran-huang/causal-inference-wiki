@@ -14,7 +14,7 @@ tags:
   - missing-data
   - methods-paper
 created: 2026-06-06
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -29,7 +29,7 @@ paradigm: hybrid
 estimand: ATE
 doi: 10.1093/biomet/asz050
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/biomet/asz050](https://doi.org/10.1093/biomet/asz050)
 
@@ -90,7 +90,7 @@ The dual variables $`\lambda`$ can be interpreted as shadow prices of the covari
 
 ### Asymptotic properties (Section 3, Theorems 2 and 3)
 
-Under Assumptions 1.1-1.7 (standard regularity, compactness, smoothness, basis function growth rate, uniform approximation of the inverse propensity score function; pp. 7-8):
+Under Assumptions 1.1-1.7 (standard regularity, compactness, smoothness, basis function growth rate, uniform approximation of the inverse propensity score function, and a bound on the size of $`\delta`$ (1.7); pp. 7-8):
 
 **Theorem 2** (p. 8): Minimal weights are consistent estimates of the true inverse probability weights in both the $`\ell_2`$ and $`\ell_\infty`$ norms:
 - $`\sup_{x \in \mathcal{X}} |nw^*(x) - 1/\pi(x)| = O_p\{K(\log K)/n + K^{1-r_\pi}\} = o_p(1)`$
@@ -103,17 +103,17 @@ The smoothness assumptions required are among the weakest in the literature: $`s
 - Asymptotically normal: $`n^{1/2}(\hat{Y}_{w^*} - \bar{Y}) \xrightarrow{d} \mathcal{N}(0, V_{opt})`$
 - Semiparametrically efficient, where $`V_{opt} = \text{var}\{Y(X_i)\} + E\{\text{var}(Y_i | X_i) / \pi(X_i)\}`$ equals the semiparametric efficiency bound (Hahn 1998)
 
-A consistent variance estimator $`\hat{V}_K`$ is also provided (p. 9).
+Under the additional condition $`r_y > 1`$, a consistent variance estimator $`\hat{V}_K`$ is also provided (p. 9).
 
 ### Oracle inequality (Section 4.1, Theorems 4 and 5)
 
-**Theorem 4** (p. 10): An oracle inequality bounds the excess risk of approximate balancing relative to exact balancing:
+**Theorem 4** (p. 10): An oracle inequality bounds the excess risk of approximate balancing (relative to the oracle) by that of exact balancing:
 
 ```math
 E\{L(\lambda^\dagger) - L(\lambda_1^*)\} \leq 3E\{L(\lambda^\ddagger) - L(\lambda_1^*)\} + c_0 ||\lambda^\ddagger||_0
 ```
 
-where $`\lambda^\dagger`$ is the minimal weights dual solution, $`\lambda^\ddagger`$ is the exact balancing dual solution with a cap on active constraints, and $`\lambda_1^*`$ is the oracle solution. This shows that the excess risk of approximate balancing is of the same order as exact balancing with a capped number of active constraints. Approximate balance can thus be seen as implicitly capping the number of active balancing constraints (p. 10).
+where $`\lambda^\dagger`$ is the minimal weights dual solution, $`\lambda^\ddagger`$ is the exact balancing dual solution with a cap on active constraints, $`\lambda_1^*`$ is the oracle solution, and $`c_0`$ is a constant depending on $`K`$. When few balancing constraints are active, the excess risk of approximate balancing is of the same order as exact balancing with a capped number of active constraints. Approximate balance can thus be seen as implicitly capping the number of active balancing constraints (p. 10).
 
 **Theorem 5** (p. 34, Appendix C): The formal oracle inequality under Assumptions 3 and 4, established via Theorem 2.2 of Van de Geer (2008) for lasso estimators under general convex loss. With probability at least $`1 - \alpha`$:
 
@@ -137,7 +137,6 @@ The paper's framework relies on the following identifying assumptions (stated on
 
 - **Overlap / positivity**: the propensity score $`\pi(x) = \Pr(Z = 1 | X = x)`$ satisfies $`0 < \pi(x) < 1`$ for all $`x`$ in the support (p. 4, stated as "assume there is overlap"). This is the standard positivity assumption.
 - **Missing at random / strong ignorability**: the responses (outcomes) are missing at random, i.e., missingness can be fully explained by the observed covariates: $`Y_i \perp\!\!\!\perp Z_i | X_i`$ (p. 4, citing Robins and Gill 1997). The paper explicitly states this is closely related to the strong ignorability assumption (Rosenbaum and Rubin 1983), making it analogous to estimating an average treatment effect in an observational study (p. 4). In the causal inference context, this is **conditional exchangeability** (no unmeasured confounding given measured covariates).
-- **Consistency**: implied by the potential outcomes framework used (the observed outcome $`Y_i`$ corresponds to the potential outcome under the observed treatment/response).
 
 The paper additionally requires standard technical conditions (Assumptions 1 and 2, pp. 7-8) on the smoothness of the propensity score and outcome functions, the growth rate of the number of basis functions, and the boundedness of basis function moments.
 
@@ -163,11 +162,11 @@ The symbol "-" indicates exact balancing does not admit a solution under bad ove
 
 | Dispersion | Good Overlap (Exact) | Good Overlap (Approx.) | Bad Overlap (Exact) | Bad Overlap (Approx.) |
 |---|---|---|---|---|
-| Abs. Dev. | 0.10 | **0.10** | 0.24 | **0.08** |
+| Abs. Dev. | **0.10** | **0.10** | 0.24 | **0.08** |
 | Variance | **0.09** | **0.09** | 0.18 | **0.07** |
 | Neg. Ent. | 0.10 | **0.09** | 0.20 | **0.10** |
 
-Under bad overlap, approximate balance reduces the error of the ATT estimator by a half compared to exact balance (p. 13).
+Under bad overlap, approximate balance reduces the error of the ATT estimator by a half compared to exact balance (p. 13). The ATT estimand differs between the two overlap scenarios (p. 36).
 
 ### Kang and Schafer example (Appendix D.2, Table 2, p. 37)
 
@@ -201,11 +200,11 @@ Experimental benchmark for ATT: $1794 with 95% CI [551, 3038]. Treatment group: 
 | Variance | 1668 (1076) | **1387 (886)** |
 | Neg. Ent. | 1706 (958) | **1382 (1078)** |
 
-All 95% confidence intervals contain the experimental 95% confidence interval. Approximate balance produces more efficient estimates while remaining close to the target (p. 38-39).
+All 95% confidence intervals contain the experimental 95% confidence interval. The authors conclude that approximate balance produces more efficient estimates while remaining close to the target (p. 38-39).
 
 ### Wong and Chan simulation (Appendix D.4, Table 4, p. 40)
 
-$`N = 5000`$, 10 covariates, two outcome models (A = linear, B = nonlinear).
+$`N = 5000`$, 10 covariates, two outcome models (A and B).
 
 **Table 4(a): RMSE for ATT**
 
@@ -263,7 +262,7 @@ The paper's stated or implied limitations:
 
 2. **Basis function selection and delta tuning**: the paper identifies two practical problems in minimal weights -- choosing the number of basis functions and selecting the degree of approximate balance (p. 3-4) -- and addresses both: the oracle inequality (Theorem 4) bounds the loss from balancing too many basis functions, and Algorithm 1 provides a bootstrap-based procedure for selecting $`\delta`$. However, the oracle inequality is an existence/bound result rather than a constructive selection rule, and Algorithm 1's bootstrap tuning does not extend to basis function selection.
 
-3. **Bootstrap tuning limitations under treatment-covariate interactions** (p. 40): in the Wong and Chan simulation, "when the treatment indicator interacts with potential confounders $`Z`$'s, classical bootstrap agnostic to the treatment indicator does not serve as a good indicator of downstream estimation performance." The performance with outcome model A is "less stable" (p. 40).
+3. **Bootstrap tuning limitations under treatment-covariate interactions** (p. 40): in the Wong and Chan simulation, "[w]hen the treatment indicator interacts with potential confounders $`Z`$'s, classical bootstrap agnostic to the treatment indicator does not serve as a good indicator of downstream estimation performance." The performance with outcome model A is "less stable" (p. 40).
 
 4. **Point-treatment setting**: the paper addresses point-treatment (single time-point) weighting. The conclusion notes extensions to matching, doubly robust estimation, and instrumental variables / regression discontinuity settings (p. 15), but these are stated as future work directions rather than developed results.
 
@@ -285,11 +284,11 @@ The paper's stated or implied limitations:
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **Estimand vs Estimator vs Estimate** -- this paper carefully distinguishes the estimand (the population mean $`\bar{Y} = E(Y_i)`$, or equivalently the ATE/ATT), the estimator (the linear weighting estimator $`\hat{Y}_w = \sum w_i Z_i Y_i`$), and the estimate (the specific numerical values from the empirical studies). The dual formulation (Theorem 1) and the oracle inequality (Theorem 4) both operate at the estimator level while their targets are properties of the estimand.
+- **Estimand vs Estimator vs Estimate** -- in this paper's exposition the estimand is the population mean $`\bar{Y} = E(Y_i)`$ and the estimator is the linear weighting estimator $`\hat{Y}_w = \sum w_i Z_i Y_i`$.
 
-- **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** -- the paper's "missing at random" assumption (citing Robins and Gill 1997) and explicit connection to "strong ignorability" (Rosenbaum and Rubin 1983) instantiate the same identifying condition under different terminology. The paper uses both framings interchangeably (p. 4).
+- **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** -- the paper's "missing at random" assumption (citing Robins and Gill 1997) and explicit connection to "strong ignorability" (Rosenbaum and Rubin 1983) instantiate the same identifying condition under different terminology. The paper calls the two assumptions closely related (p. 4).
 
-- **PSM vs IPW** -- this paper is firmly in the IPW tradition (weighting, not matching), but the conclusion (p. 15) notes that "the theoretical results developed in this work can be extended to matching, where covariates are balanced approximately but with weights that encode an assignment between matched units." Approximate balance provides a unifying lens across both approaches.
+- **PSM vs IPW** -- this paper is firmly in the IPW tradition (weighting, not matching), but the conclusion (p. 15) notes that "[t]he theoretical results developed in this work can be extended to matching, where covariates are balanced approximately but with weights that encode an assignment between matched units [...]."
 
 ## Quotes
 
@@ -301,9 +300,9 @@ Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 > "Equation (2) comes down to $`\ell_1`$ shrinkage estimation. The inverse propensity score function is estimated as a generalized linear model on the basis functions $`B`$ with link function $`\rho'`$." (p. 6)
 
-> "In these studies, we show that the root mean squared error of the weighting estimator can be reduced by as much as a half with approximate balance." (p. 1-2, Abstract)
+> "In these studies, we show that the root mean squared error of the weighting estimator can be reduced by as much as a half with approximate balance." (p. 2, Abstract)
 
-> "The theoretical results developed in this work can be extended to matching, where covariates are balanced approximately but with weights that encode an assignment between matched units." (p. 15)
+> "The theoretical results developed in this work can be extended to matching, where covariates are balanced approximately but with weights that encode an assignment between matched units [...]." (p. 15)
 
 ## Open Questions
 

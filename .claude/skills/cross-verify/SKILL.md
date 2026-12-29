@@ -37,7 +37,7 @@ In `_work/cross-verify/<page name>/round-<n>/`:
 >
 > For every claim write one line that begins with its number, a full stop, and one of these words: VERIFIED (the source says exactly this, with all numbers and conditions), MISMATCH (the source says something else), NOT-IN-SOURCE (the source does not say it), EXTRACTION-SUSPECT (the difference looks like lost mathematics or a shifted table cell). Then the words of the source that decide it, with their place. Judge every word of the claim, adjectives and conditions too.
 >
-> Straight quotation marks instead of curly ones, and a first letter changed in square brackets, are not mismatches. Do not leave a claim out and do not combine claims. At the end write one line `COUNTS:` with the number of each word, and one line `MODEL:` with your name.
+> Straight quotation marks instead of curly ones, and a first letter changed in square brackets, are not mismatches. Other words, letters or word endings in square brackets inside a quotation are no mismatch either if the change is a short adjustment and no paraphrase, everything outside the brackets is the source's, in its order and with left-out words marked, the meaning is unchanged (what it is about, negation, strength, quantity), and the brackets do not join two passages; write VERIFIED and name the source's own words. Left-out words marked `[…]` are an omission, not such a change. Do not leave a claim out and do not combine claims. At the end write one line `COUNTS:` with the number of each word, and one line `MODEL:` with your name.
 
 More than about 80 claims: several inputs, each with the whole source, its own part of the claims and its own two controls.
 

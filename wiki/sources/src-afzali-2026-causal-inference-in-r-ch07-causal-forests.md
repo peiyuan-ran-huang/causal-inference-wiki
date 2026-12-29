@@ -189,16 +189,16 @@ Code excerpts (short, verbatim; chunk locators as above):
 
 > `selective_outcome <- control_outcome + mean(tau_hat[high_benefit_patients]) * mean(high_benefit_patients)` (§Precision Medicine Case Study: Personalized Diabetes Treatment > Personalized Treatment Strategy Development > chunk 6 (L269))
 
-## Personal Notes
-
 ## Open Questions
 
 - Is the estimator printed at L33, with weights that sum to one over all patients rather than within each arm, the chapter's intended form? The chapter calls it "a locally-weighted difference in means" and does not discuss normalisation.
 - Was chunk 4 (L167–189) meant to execute? As a plain `r` fence it produces no average-effect or calibration output; the prose at L191 describes what the test evaluates and reports no result.
-- What is $V(x)$ (L35) beyond the chapter's phrase "effective sample size"? The chapter gives no formula.
+- What is $`V(x)`$ (L35) beyond the chapter's phrase "effective sample size"? The chapter gives no formula.
 - What would the code print under seed 789 (correlation, importance ranking, test p-value, strategy values)? Answering needs a run of the code, which is outside the source.
 - The chapter's reference list (L376–380) is unverified; the route to primary citations for causal forests and honesty runs through it.
 - Licence of the author's text and code is unverified (ADR 0020, decision g).
+
+## Personal Notes
 
 <!--
 ## __ingest_review

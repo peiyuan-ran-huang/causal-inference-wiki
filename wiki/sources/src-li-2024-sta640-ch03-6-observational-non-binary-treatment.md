@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 3.6: Non-binary treatments"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, multiple-treatments, generalized-propensity-score, GPS, dose-response, overlap-weights, continuous-treatment, ordinal-treatment, ATE]
 created: 2026-06-25
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Non-binary Treatments"
 deck_pages: 63
 deck_authored: 2024-02-20
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -104,12 +104,26 @@ A teaching deck; the two tables below come from one simulated example and one ca
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip), no bitmaps are curated; the figure slides are noted:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted:
 
 - **Optimal-tilting ternary plot (slide 23).** For $`J = 3`$, $`\tilde h(X)`$ plotted over the 2-D probability simplex — peaking at the centroid $`e = (1/3, 1/3, 1/3)`$ (most overlap) and vanishing over the *entire* simplex boundary (not only at the corners but along every edge), since the harmonic mean $`\tilde h(X) \propto 1/\sum_l 1/e_l(X)`$ tends to zero when any component does (the wiki's reading of the formula) — so an edge midpoint such as $`(0, 1/2, 1/2)`$ (with $`e_1 = 0`$) is also zero, not intermediate; $`\tilde h`$ is positive only in the interior.
 - **GPS density plots (slides 27, 30).** Simulated GPS densities by treatment group, and the four racial-group estimated-GPS densities (White/Asian/Black/Hispanic) for the case study.
 - **Balance plots (slide 31).** Max PSD and max ASD across Unweighted / IPW / IPW-TM / G-MW / G-OW, showing generalized overlap weights do *not* attain exact balance when $`J \ge 3`$ under a multinomial-logistic GPS.
 - The two numeric tables (slides 28, 32) are reproduced in full under §Results.
+
+### Slide 23
+*STA 640, Chapter 3.6, slide 23. Slide title: "Optimal Tilting Function: Ternary Plot".* (figure not shown)
+
+### Slide 27
+*STA 640, Chapter 3.6, slide 27. Slide title: "Simulated Example".* (figure not shown)
+
+### Slide 30
+*STA 640, Chapter 3.6, slide 30. Slide title: "Racial Disparity in Medical Expenditure".* (figure not shown)
+
+### Slide 31
+*STA 640, Chapter 3.6, slide 31. Slide title: "Racial Disparity in Medical Expenditure".* (figure not shown)
 
 ## Limitations
 

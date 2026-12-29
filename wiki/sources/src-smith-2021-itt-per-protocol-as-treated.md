@@ -14,7 +14,7 @@ tags:
   - CABANA
   - randomization
 created: 2026-07-19
-last_updated: 2026-07-19
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - smith2021interpretingresultsintentiontotreat
@@ -29,7 +29,7 @@ audited_by: CI-wiki-audit-v0.1
 cross_model_verified_by: codex(gpt-5.3-codex)
 cross_model_verified_on: 2026-07-19
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-19 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-19 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jama.2021.2825](https://doi.org/10.1001/jama.2021.2825) · [PubMed 34342631](https://pubmed.ncbi.nlm.nih.gov/34342631/)
 
@@ -64,7 +64,7 @@ Because AT and PP analyses give up the elimination of systematic bias in treatme
 The approaches differ in the identifying assumptions they rely on:
 
 - **ITT** leans on randomization: on average it balances baseline characteristics across groups, so the effect of *assignment* is identified without needing to model adherence.
-- **PP and AT** lose that balance, because patients who are and are not adherent with the randomized treatment may differ in important characteristics that also influence their outcomes. In principle, the patient characteristics associated with the decision to adhere (or to pursue alternative treatments) *and* with the outcome must be measured and accounted for in AT or PP analyses. However, the paper stresses that **the assumption that these characteristics can be quantified is untestable**, which limits the ability to draw firm conclusions about treatment effects from PP or AT analyses. Selection bias and confounding arise if more-adherent patients differ in outcome-relevant ways from less-adherent patients; when comparing medical and procedure-based treatments (as in CABANA), patients who can undergo a procedure may have different prognoses from those who cannot.
+- **PP and AT** lose that balance, because patients who are and are not adherent with the randomized treatment may differ in important characteristics that also influence their outcomes. In principle, the patient characteristics associated with the decision to adhere (or to pursue alternative treatments) *and* with the outcome must be measured and accounted for in AT or PP analyses. However, the paper stresses that **the assumption that these characteristics can be quantified is untestable**, which results in an inability to draw firm conclusions about treatment effects from PP or AT analyses. Selection bias and confounding arise if more-adherent patients differ in outcome-relevant ways from less-adherent patients; when comparing medical and procedure-based treatments (as in CABANA), patients who can undergo a procedure may have different prognoses from those who cannot.
 
 ## Results
 
@@ -100,9 +100,9 @@ The piece sets out the limitations of each approach (preserved with explicit par
 
 ## Common confusions
 
-- **[itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md)** (Disambiguation: *ITT vs Per-protocol*) — this piece is the canonical RCT-side statement of the distinction: **ITT** estimates the effect of *being assigned* to treatment (includes real-world nonadherence, preserves randomization), whereas **per-protocol** estimates the effect of *receiving/adhering to* treatment (targets the "undiluted" effect but must adjust for post-randomization confounding). The PP/AT effect is frequently *larger* than the ITT effect when adherence is associated with larger treatment effects.
-- **Per-protocol (PP) vs as-treated (AT)** — both aim at the effect of *receiving* treatment but define it differently: PP restricts to protocol-adherent follow-up (excluding a participant's data after nonadherence), while AT classifies participants by the treatment *actually received* regardless of randomized assignment. AT is an analysis *approach* (here, a Cox model with treatment as a time-dependent covariate), not a distinct estimand enum value; both PP and AT require modelling post-randomization confounding.
-- **Confounding vs selection bias** (Disambiguation: *Confounding vs Selection bias*) — the paper attributes the bias in PP/AT to *both* confounding (adherent vs non-adherent patients differ on prognostic characteristics) and selection (restricting/reclassifying by post-randomization behavior), distinct from the clean randomized comparison ITT preserves.
+- **[itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md)** (Disambiguation: *ITT vs Per-protocol*) — this piece states the distinction for RCTs: **ITT** estimates the effect of *being assigned* to treatment (includes nonadherence, preserves randomization), whereas **per-protocol** estimates the effect of *receiving/adhering to* treatment (targets the "undiluted" effect but must adjust for confounding). The PP/AT effect is frequently *larger* than the ITT effect, particularly when adherence is associated with larger treatment effects.
+- **Per-protocol (PP) vs as-treated (AT)** — both aim at the effect of *receiving* treatment but define it differently: PP restricts to protocol-adherent follow-up (excluding a participant's data after nonadherence), while AT classifies participants by the treatment *actually received* regardless of randomized assignment. AT is an analysis *approach* (here, a Cox model with treatment as a time-dependent covariate), not a distinct estimand enum value; both PP and AT require adjustment for confounding.
+- **Confounding vs selection bias** (Disambiguation: *Confounding vs Selection bias*) — the paper attributes the bias in PP/AT to *both* confounding and selection bias, distinct from the clean randomized comparison ITT preserves.
 
 ## Quotes
 

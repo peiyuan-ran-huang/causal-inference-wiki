@@ -3,7 +3,7 @@ title: "Per-protocol effect"
 type: estimand
 tags: [per-protocol, ITT, TTE, RCT, estimand, adherence, target-trial-emulation, observational, g-methods, cloning, exclusion-restriction]
 created: 2026-09-28
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-11-01
@@ -15,7 +15,7 @@ paradigm: Robins
 estimand: per-protocol
 drafted_by: claude(unreported)
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-19 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-19 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # Per-protocol effect
 
@@ -132,7 +132,7 @@ Related pages: [clone-censor-weight](../methods/clone-censor-weight.md) (cloning
 
 Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-reference):
 
-- **ITT (TTE) vs Per-protocol (TTE) (row 4).** The per-protocol effect is the effect under sustained adherence to the assigned strategy and generally needs control of time-varying confounding by adherence; the ITT effect is the effect of assignment. The full comparison is hosted on [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md).
+- **ITT (TTE) vs Per-protocol (TTE) (row 4).** The per-protocol effect is the effect under sustained adherence to the assigned strategy and generally needs adjustment for prognostic factors that also bear on adherence, at baseline and during follow-up; the ITT effect is the effect of assignment. The full comparison is hosted on [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md).
 - **Per-protocol effect vs Effect of the treatment strategy itself (row 45).** This page hosts the row (§ Does the per-protocol effect include effects of assignment?). Dahabreh et al. 2026 define the per-protocol effect by a joint intervention on assignment and treatment (p. 3), and it is guaranteed to equal the effect of treatment when assignment affects the outcome only through treatment (Dahabreh et al. 2026 source page, § Quotes; p. 8).
 - **Artificial censoring vs Censoring by loss to follow-up or administrative end (row 43).** The censoring at deviation from protocol on this page is artificial: the analysis imposes it on a participant or a clone, whereas loss to follow-up and the administrative end stop the observation itself (row 43). The quotation from Maringe et al. 2020 in the row 16 bullet below draws the same line.
 - **Estimand vs Estimator vs Estimate (row 12).** "Per-protocol" names an estimand and, separately, analyses (restriction to adherers, or censoring at deviation) that do not, in general, estimate it validly without adjustment (§ Definition; § Identification). Lin et al. 2026 (preprint) likewise keep the reported hazard ratio, a model-based per-protocol contrast, apart from a causal effect (§ Which contrast an emulation targets).

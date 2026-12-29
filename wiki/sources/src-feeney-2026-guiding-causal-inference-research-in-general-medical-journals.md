@@ -9,7 +9,7 @@ tags:
   - TTE
   - reporting
 created: 2026-06-02
-last_updated: 2026-06-22
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -23,7 +23,7 @@ study_design: commentary
 doi: 10.1136/bmj.s282
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bmj.s282](https://doi.org/10.1136/bmj.s282)
 
@@ -44,8 +44,8 @@ A short editorial (not an empirical study). It surveys and endorses three recent
 ## Identification
 Not an identification-analysis paper. The editorial endorses Labrecque & Kezios's identification-relevant guidance:
 
-- Be explicit about the research question — is it a causal question, or, for example, a predictive or descriptive one — which "facilitates better reporting and communicates a clearer rationale for the methods used downstream." The same topic yields different designs: if researchers "want to know about vitamin B supplements and their association with dementia risk," they can simply describe how risk varies across intakes; a causal question about the *effect* of supplements instead requires adjusting for confounders and stating causal assumptions. Matching analysis to question type is a coherence requirement — "adjusting for confounders in a descriptive study does not make sense, while failing to fully address the necessary causal assumptions does not make sense if evaluating the effect of an intervention."
-- For observational studies explicitly interested in causal questions, report findings as causal "with the caveat that multiple assumptions are necessary", a more transparent approach that helps readers determine whether the inferences are reasonable. When the primary question is causal, the editorial argues against foregrounding associations, because they "are not related to the question at hand, contradict the true implications of the research findings, and are disconnected from the methods needed to make valid causal inferences."
+- Be explicit about the research question — is it a causal question, or, for example, a predictive or descriptive one — which "facilitates better reporting and communicates a clearer rationale for the methods used downstream." The same topic yields different designs: if researchers "want to know about vitamin B supplements and their association with dementia risk," they can simply describe how risk varies across intakes; a causal question about the *effect* of supplements instead requires adjusting for confounders and stating causal assumptions. Matching analysis to question type is a coherence requirement — "[a]djusting for confounders in a descriptive study does not make sense, while failing to fully address the necessary causal assumptions does not make sense if evaluating the effect of an intervention."
+- For observational studies explicitly interested in causal questions, report findings as causal "with the caveat that multiple assumptions are necessary", a more transparent approach that helps readers determine whether the inferences are reasonable. When the primary question is causal, Labrecque & Kezios, as the editorial reports, "suggest not focusing on reporting associations", because they "are not related to the question at hand, contradict the true implications of the research findings, and are disconnected from the methods needed to make valid causal inferences."
 - Separate the idea of the **causal effect** (the true but unobservable effect of treatment) from the **estimated causal effect** (the effect that we estimate using statistical analysis combined with the necessary causal assumptions, which may or may not represent the causal effect); certain assumptions are required to map from the estimation to the true effect. Using the vitamin-B-supplementation / dementia example: if researchers did not have all the covariates needed to adjust for confounding, they "should just be transparent about that limitation," and readers could then decide whether their estimated causal effect is likely to be a good representation of the true causal effect.
 
 ## Results
@@ -68,7 +68,7 @@ As a commissioned editorial it does not undertake an empirical study or develop 
 
 ## Common confusions
 - **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary) — the editorial's "causal effect" (true, unobservable) vs "estimated causal effect" (estimate + causal assumptions) distinction is this row applied to reporting language.
-- **Identification vs Estimation** (Disambiguation Dictionary) — the editorial's point that "certain assumptions are required to map from the estimation to the true effect" is precisely the identification step that sits between a finite-sample estimate and the causal estimand.
+- **Identification vs Estimation** (Disambiguation Dictionary) — the editorial's point that "certain assumptions are required to map from the estimation to the true effect" covers the identification step.
 
 ## Quotes
 > "researchers frequently temper their language, framing causal questions in terms of associations to avoid overinterpretation, but at the cost of obscuring their true scientific intent." (p. 2)

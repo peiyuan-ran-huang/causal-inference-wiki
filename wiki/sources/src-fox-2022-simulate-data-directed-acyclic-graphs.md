@@ -14,7 +14,7 @@ tags:
   - epidemiologic-methods
   - risk-difference
 created: 2026-06-21
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 sources:
   - fox2022illustratinghowsimulate
@@ -28,7 +28,7 @@ audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-23
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/aje/kwac041](https://doi.org/10.1093/aje/kwac041)
 
@@ -36,11 +36,11 @@ cross_model_verified_on: 2026-06-23
 
 ## TL;DR
 
-Fox et al. present a 7-step procedure for building Monte Carlo simulations directly from causal DAGs (draw the DAG, specify node distributions, define arrow strengths as risk differences, write structural equations, code the simulation, verify against inputs, interpret) and work through three pedagogical examples: (1) a simple mediation chain X->M->Y, (2) M-bias (collider stratification bias from adjusting for a collider M), and (3) conditioning on a child or parent of a collider. Code is provided in R, SAS, and Stata.
+Fox et al. present a 7-step procedure for building Monte Carlo simulations directly from causal DAGs (draw the DAG, specify node distributions, define arrow strengths (here as risk differences), write structural equations, code the simulation, verify against inputs, interpret) and work through three pedagogical examples: (1) a simple mediation chain X->M->Y, (2) M-bias (collider stratification bias from adjusting for a collider M), and (3) conditioning on a child or parent of a collider. Code is provided in R, SAS, and Stata.
 
 ## Background
 
-Simulation methods enable researchers to explore data-generating mechanisms beyond what theory or data analysis alone can reveal, yet simulation is not always taught in epidemiology methods courses. Causal directed acyclic graphs (DAGs), by contrast, are widely taught (Greenland, Pearl, and Robins 1999 (ref 2); Hernan, Hernandez-Diaz, Werler, et al. 2002 (ref 3); Hernan and Robins 2020 (ref 6)). The paper bridges this gap by showing how to translate a DAG into a fully specified simulation, using binary variables and Bernoulli distributions on the additive (risk difference) scale. The approach complements earlier work by Rudolph, Fox, and Naimi (2021, ref 1) on simulation as a teaching tool, Cole and Hernan (2002, ref 4) on mediation, Hernan, Hernandez-Diaz, and Robins (2004, ref 5) on selection bias, Cole et al. (2010, ref 7) and Liu et al. (2012, ref 8) on collider conditioning and M-bias, and Duan et al. (2021, ref 9) on DAG-based simulation packages in R.
+Simulations can enable researchers to better understand epidemiologic concepts beyond what they could learn solely from theory or data analysis, yet simulation is not always taught in epidemiology methods courses. Causal directed acyclic graphs (DAGs) (Greenland, Pearl, and Robins 1999 (ref 2); Hernan, Hernandez-Diaz, Werler, et al. 2002 (ref 3); Hernan and Robins 2020 (ref 6)), by contrast, often are. The paper bridges this gap by showing how to translate a DAG into a fully specified simulation, using binary variables and Bernoulli distributions on the additive (risk difference) scale. The approach complements earlier work by Rudolph, Fox, and Naimi (2021, ref 1) on simulation as a teaching tool, Cole and Hernan (2002, ref 4) on mediation, Hernan, Hernandez-Diaz, and Robins (2004, ref 5) on selection bias, Cole et al. (2010, ref 7) and Liu et al. (2012, ref 8) on collider conditioning and M-bias, and Duan et al. (2021, ref 9) on DAG-based simulation packages in R.
 
 ## Methods
 
@@ -48,10 +48,10 @@ The paper proposes a general 7-step procedure for DAG-to-simulation translation:
 
 1. **Draw the DAG** based on the research question. DAGs are nonparametric, so additional distributional and effect-size assumptions are needed.
 2. **Specify a probability distribution for each node** (variable). For binary variables, this means specifying the "reference" probability: the probability of the variable equaling 1 when all parent nodes take the reference value of zero.
-3. **Define the strength of each arrow** on the scale of interest. The paper uses risk differences on the additive scale throughout, assuming no effect modification on the additive scale (i.e., the risk difference for each arrow does not depend on the level of other variables).
+3. **Define the strength of each arrow** on the scale of interest. The paper focuses on the additive scale and uses risk differences, assuming no effect modification on the additive scale (i.e., the risk difference for each arrow does not depend on the level of other variables).
 4. **Write structural equations** for each node combining the reference probability and the risk differences from each parent arrow.
 5. **Code the simulation**: take n random draws from the relevant distribution for each variable using the structural equations. Start with exogenous variables (no parents) and proceed to endogenous variables in topological order. Repeat j times and summarize.
-6. **Verify** (model verification, ref 14): compare simulated regression coefficients against the input parameters to confirm the code faithfully represents the DAG.
+6. **Verify** (model verification, ref 14): compare the generated data with the DAG to ensure that no coding errors have occurred, for example by checking simulated regression coefficients against the input parameters.
 7. **Interpret the results**.
 
 All three worked examples use binary (0/1) variables drawn from Bernoulli distributions, samples of 10,000 observations, and 1,000 replications. Verification is performed by fitting linear regression models to recover the input risk differences and intercepts. Code is provided in SAS (Web Appendix 1), R (Web Appendix 2), and Stata (Web Appendix 3). The paper notes that different software packages use different pseudo-random number generators and results may differ slightly across packages; presented results were produced in SAS.
@@ -67,14 +67,14 @@ All three worked examples use binary (0/1) variables drawn from Bernoulli distri
 This is a methods/teaching paper that uses DAGs and simulation to illustrate identification concepts rather than presenting a novel identification strategy. The paper implicitly demonstrates that:
 
 - **Confounding adjustment via the backdoor criterion**: In Example 2, the crude association between X and Y is unbiased because all noncausal paths are blocked by the collider M. Adjusting for M violates this by opening the collider path.
-- **Collider stratification bias (M-bias)**: Conditioning on a collider (or a descendant of a collider) can introduce bias where none existed. The magnitude of bias depends on the strength of the arrows into and out of the collider.
+- **Collider stratification bias (M-bias)**: Conditioning on a collider (or a descendant of a collider) can introduce bias where none existed. The magnitude of bias depends on the effect sizes: it is larger with more extreme risk differences for B->X and C->Y (Figure 2C).
 - **Mediation and total effect decomposition**: Example 1 illustrates the total effect through a mediator, showing the additive-scale product rule for risk differences does not extend to the multiplicative scale.
 
 The paper does not formally state identifying assumptions (exchangeability, positivity, consistency) but operates within a framework where these are satisfied by construction in the simulation (the data-generating mechanism is fully known and controlled).
 
 ## Results
 
-Key quantitative results from the simulations (all based on 1,000 replications of 10,000 observations each; results produced in SAS):
+Key quantitative results from the simulations (based on 1,000 replications of 10,000 observations each unless marked as first run; results produced in SAS):
 
 **Example 1 (Figure 1, mediation)**:
 - Mean beta for X->M: 0.3996 (specified: 0.4); mean intercept: 0.20001 (specified: 0.2)
@@ -85,7 +85,7 @@ Key quantitative results from the simulations (all based on 1,000 replications o
 **Example 2 (Figure 2, M-bias)**:
 - Figure 2B (moderate): crude mean RD(X->Y) = 0.1002 (SD 0.0103); M-adjusted mean RD = 0.0974 (SD 0.0103)
 - Figure 2C (extreme): M-adjusted mean RD(X->Y) = 0.0490 (SD 0.0096)
-- Verification: linear regression of C on M gives mean beta = 0.2000 (specified: 0.2)
+- Verification: linear regression relating C to M gives a mean beta for C of 0.2000 (specified: 0.2)
 
 **Example 3 (Figure 3, child/parent of collider)**:
 - Figure 3A (Z child of M): crude mean RD(X->Y) = 0.1001; M-adjusted = 0.0494 (SD 0.0099); Z-adjusted = 0.0879 (SD 0.00988)
@@ -105,7 +105,7 @@ Causal directed acyclic graph illustrating the effect of X on Y mediated through
 ### Figure 2 (p. 1304)
 ![Figure 2](../source-figures/fox-2022-simulate-data-directed-acyclic-graphs/curated/fig-02-page-5.png)
 
-Causal directed acyclic graphs illustrating a structure in which adjusting for variable M would lead to collider stratification bias (or M bias) for the effect of X on Y in general (A) and with different effect sizes (B and C). Panel A shows the abstract M-bias structure (B->X, B->M, C->M, C->Y, X->Y). Panels B and C annotate with specific probabilities and risk differences.
+Causal directed acyclic graphs illustrating a structure in which adjusting for variable M would lead to collider stratification bias (or M bias) for the effect of X on Y in general (A) and with different effect sizes (B and C). Panel A shows the abstract M-bias structure (B->X, B->M, C->M, C->Y); panels B and C add X->Y. Panels B and C annotate with specific probabilities and risk differences.
 
 *Figure from Fox et al. (2022), [original source](https://doi.org/10.1093/aje/kwac041). © its authors or publisher; not covered by this repository's licence.*
 
@@ -127,12 +127,12 @@ General steps for simulating data from a DAG, illustrated using the data-generat
 
 ## Limitations
 
-The paper explicitly acknowledges the following:
+Limits stated by the paper or visible from its scope:
 
 - All examples use binary variables with Bernoulli distributions and effects on the additive (risk difference) scale with no effect modification. Extensions to continuous variables, other distributions, and other effect scales (e.g., log-linear models for risk ratios) are mentioned but not fully developed.
 - The effect sizes and probabilities are pedagogical -- not meant to replicate any specific data set.
 - Different software packages use different pseudo-random number generators, so exact replication across R, SAS, and Stata is not guaranteed even with the same seed values.
-- The paper notes that linear probability models for binary outcomes "may be subject to other challenges that may be avoided with the use of other approaches (16) (e.g., marginal standardization)" (pp. 1302-1303) and require robust variance estimation for valid standard errors.
+- The paper notes that linear probability models for binary outcomes "may be subject to other challenges that may be avoided with the use of other approaches (16) (e.g., marginal standardization)" (pp. 1302-1303) and require the robust variance estimator or another variance estimation approach for valid standard errors.
 - The constraint that Bernoulli trial probabilities must fall in [0, 1] means some parameter combinations require adjusting reference probabilities (explicitly done for Figures 2C and 3).
 - The paper does not address time-varying treatments, continuous exposures, survival outcomes, or high-dimensional DAGs.
 
@@ -150,9 +150,9 @@ The paper explicitly acknowledges the following:
 
 This paper's content touches on several concepts frequently confused in the epidemiologic literature:
 
-- **d-separation vs statistical independence** (Disambiguation Dictionary): the paper's entire approach rests on using DAGs to determine which paths are blocked (d-separated) and translating this into expected statistical (in)dependencies in the simulated data. d-separation is the graphical criterion; the simulation demonstrates the corresponding statistical independence (or lack thereof) in the generated data. The causal Markov assumption links the two.
+- **d-separation vs statistical independence** (Disambiguation Dictionary): Example 2 uses the DAG to determine which paths are blocked (d-separated), and the simulation shows the bias of the effect estimate when adjustment for M opens one. d-separation is the graphical criterion; statistical independence is a property of the generated data. The causal Markov assumption links the two.
 
-- **Confounding vs selection bias** (Disambiguation Dictionary): Example 2 directly illustrates this distinction. The M variable in the M-bias DAG meets a traditional non-graphical "confounder" definition (associated with both exposure and outcome, not on the causal pathway) yet adjusting for it introduces *selection bias* (collider stratification), not confounding removal. This is precisely the scenario where the structural (DAG-based) approach to confounding identification diverges from the traditional associational approach.
+- **Confounding vs selection bias** (Disambiguation Dictionary): Example 2 directly illustrates this distinction. The M variable in the M-bias DAG meets a traditional non-graphical "confounder" definition (associated with both exposure and outcome, not on the causal pathway) yet adjusting for it introduces *selection bias* (collider stratification), not confounding removal. This is a scenario where the structural (DAG-based) approach to confounding diverges from one traditional definition of a confounder.
 
 - **Estimand vs estimator vs estimate** (editorial mapping, not the paper's own framing): the paper's simulation framework implicitly operates at the estimand level (the true risk difference is known by construction) and the estimation level (the regression coefficients are estimates of these known parameters), making the three-way distinction concrete. The verification step (Step 6) is essentially checking that the estimator (linear regression) recovers the estimand (the structural parameter) in expectation.
 

@@ -3,7 +3,7 @@ title: "TrialEmulation (R package)"
 type: entity
 tags: [TTE, target-trial-emulation, sequential-trial-emulation, ITT, per-protocol, MSM, IPTW, IPCW, software, R, survival-analysis, observational]
 created: 2026-07-25
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 sources: [gravestock2023trialemulationcausalanalysis, keogh2023causalinferencesurvival, limozin2025inferenceproceduressequential, fourati2026practicalguidetarget, danaei2013observationaldatacomparative, danaei2013hypotheticalmidlifeinterventions]
 audit_scope: facts-only
@@ -16,7 +16,7 @@ version_date: 2026-04-10
 doi: 10.32614/CRAN.package.TrialEmulation
 url: https://CRAN.R-project.org/package=TrialEmulation
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-18 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # TrialEmulation (R package)
 
@@ -189,7 +189,7 @@ what the package actually does rather than merely what it is called:
   where individuals' follow-ups are not artificially censored but treatment switching after trial
   baselines are accounted for by applying inverse probability of treatment weighting".
 
-So the three differ in **whether follow-up is artificially censored** and **whether switching is
+So the three differ in **whether follow-up is artificially censored**, in the **treatment term** of the outcome model (typically `assigned_treatment` for ITT and PP, and `dose`, "the cumulative number of treatments received since the trial baseline", for as-treated; p. 13 of the manual) and in **whether switching is
 weighted**, not merely in labelling. Those are the *machinery* differences that follow from the choice
 of estimand; the underlying choice itself is what [itt-vs-per-protocol](../comparisons/itt-vs-per-protocol.md) records, and
 that page is emphatic that ITT and per-protocol are two different quantities rather than two estimators
@@ -361,6 +361,8 @@ source-internal and would need the package itself to settle.
   concludes *"we only recommend using `stats_glm_logit()`"* (§ Quotes). This is a methodological
   caution about valid inference for MSM parameters, not a performance note.
 - **No as-treated prediction at this version** (§ What it computes → Inference).
+- **As-treated estimates depend on the dose–response function.** They are "generally sensitive to the dose–response function" ([src-danaei-2013-observational-emulation-statin-trials-chd](../sources/src-danaei-2013-observational-emulation-statin-trials-chd.md), p. 81).
+- **Sandwich-based intervals can be poor in small, sparse data.** In the simulations of [src-limozin-2025-inference-procedures-sequential-trial-emulation](../sources/src-limozin-2025-inference-procedures-sequential-trial-emulation.md) (p. 2029), linearised estimating function (LEF) bootstrap intervals had better coverage than sandwich intervals with small/medium samples, low/medium event rates and low/medium treatment prevalence; with large samples and medium/high event rates the paper recommends sandwich intervals.
 - **Identification is entirely the user's problem.** The treatment-switching and
   censoring weights are built from modelled probabilities given measured covariates, and the manual documents no test of any identification
   condition. Whole-file search for `exchangeab`, `positivit`, `propensity`, `confound`, `ignorab`,

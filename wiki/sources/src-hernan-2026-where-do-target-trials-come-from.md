@@ -15,7 +15,7 @@ tags:
   - transparency
   - reproducibility
 created: 2026-07-20
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 sources:
   - hernan2026wheretargettrials
@@ -26,10 +26,10 @@ pmid: 41921517
 audit_scope: facts-only
 audited_on: 2026-07-20
 audited_by: CI-wiki-audit-v0.1
-cross_model_verified_by: codex(gpt-5.6-sol)
-cross_model_verified_on: 2026-07-20
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-27
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-20 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-27 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001951](https://doi.org/10.1097/EDE.0000000000001951) · [PubMed 41921517](https://pubmed.ncbi.nlm.nih.gov/41921517/)
 

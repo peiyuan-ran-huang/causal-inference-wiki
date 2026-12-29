@@ -3,7 +3,7 @@ title: "Causality — Chapter 9: Probability of causation, interpretation and id
 type: source
 tags: [counterfactuals, attribution, identification, monotonicity, confounding]
 created: 2026-11-25
-last_updated: 2026-11-25
+last_updated: 2026-12-29
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -20,6 +20,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1017/CBO9780511803161.011](https://doi.org/10.1017/CBO9780511803161.011)
+
+# Causality — Chapter 9: Probability of causation, interpretation and identification
 
 ## TL;DR
 

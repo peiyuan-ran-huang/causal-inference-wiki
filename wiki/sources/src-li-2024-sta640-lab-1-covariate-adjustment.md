@@ -3,7 +3,7 @@ title: "STA 640 — Lab 1: Analyzing randomized trials — balance check and cov
 type: source
 tags: [slides, STA640, fan-li, duke, lab, R, RCT, covariate-adjustment, balance-check, standardized-difference, propensity-score, ATE]
 created: 2026-06-25
-last_updated: 2026-07-24
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -19,7 +19,7 @@ url: https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html
 deck_chapter: "lab-1"
 deck_title: "Lab on Analyze Randomized Trials: Balance Check and Covariate Adjustment"
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-24, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -41,16 +41,16 @@ The R workflow (using base R plus `car` and `foreign`):
 - **Balance check — absolute standardized difference (ASD).** A from-scratch function: $`\text{ASD} = \dfrac{\bar X_1 - \bar X_0}{\sqrt{\widehat{\operatorname{Var}}(X_1) + \widehat{\operatorname{Var}}(X_0)}}`$ for each covariate, with the lab's stated **threshold of 0.1** (no citation given in the lab for the threshold).
 - **Balance check — two-sample $`t`$-statistic.** $`t = \dfrac{\bar X_1 - \bar X_0}{\sqrt{\widehat{\operatorname{Var}}(X_1)/n_1 + \widehat{\operatorname{Var}}(X_0)/n_0}}`$ per covariate, with the lab's stated **threshold of 1.96**.
 - **Causal estimate.** The unadjusted difference in means (`lm(y ~ z)`) and the **interacted regression of Lin (2013)** (the fully-interacted, centred-covariate OLS estimator), with HC2 robust SEs.
-- **Propensity-score weighting.** Estimate a working PS by logistic regression and compute the weighted estimate under **two weighting schemes the lab runs side by side — overlap weights (OW) and inverse-probability weights (IPW)** (the lab notes only that "the technical details of PSW" are deferred to a later session; the Chapter-3.4 PS-weighting page is the course-sequence companion, linked under §Connections — not named in this lab).
+- **Propensity-score weighting.** Estimate a working PS by logistic regression and compute the weighted estimate under **two weighting schemes the lab runs side by side — overlap weights (OW) and inverse-probability weights (IPW)** (the lab calls PSW "asymptotically equivalent to OLS adjustment" and defers "the technical details of PSW" to the next session; the Chapter-3.4 PS-weighting page is the course-sequence companion, linked under §Connections — not named in this lab).
 
 ## Identification
 
-This lab analyses a **randomized** experiment, so identification is **by design**: randomization guarantees $`\{Y(1), Y(0)\} \perp\!\!\!\perp Z`$, making the simple difference in means unbiased for the ATE. Covariate adjustment (regression, PS weighting) is therefore for **variance reduction / precision**, not for removing confounding — and, as the balance diagnostics confirm, the covariates are already balanced. The lab's pedagogical point is that the *same* balance-check and weighting tools used to *de-confound* observational data are used here only to *verify* randomization and *sharpen* the estimate.
+This lab analyses a **randomized** experiment, so identification is **by design**: randomization guarantees $`\{Y(1), Y(0)\} \perp\!\!\!\perp Z`$, making the simple difference in means unbiased for the ATE. Covariate adjustment (regression, PS weighting) is therefore for **variance reduction / precision**, not for removing confounding — and, as the balance diagnostics confirm, the covariates are already balanced.
 
 ## Results
 
-- **Balance (the lab's own framing: "some but not statistically significant imbalance").** Absolute standardized differences: `female` $`= -0.034`$, `gpa0` $`= -0.033`$ (both well below the 0.1 threshold). Two-sample $`t`$-statistics: `female` $`= -0.55`$, `gpa0` $`= -0.54`$ (well below 1.96). The lab's Conclusions states "there is some but not statistically significant imbalance in two covariates" — consistent with a successful randomization on $`n = 1156`$.
-- **Treatment-effect estimates (all non-significant; estimate, s.e., $`t`$, $`p`$).** Unadjusted ATE $`0.052`$ ($`0.078`$, $`0.67`$, $`0.50`$); **interacted OLS** (Lin, 2013) $`0.068`$ ($`0.074`$, $`0.92`$, $`0.35`$); **OW** $`0.067`$ ($`0.078`$, $`0.87`$, $`0.39`$); **IPW** $`0.067`$ ($`0.078`$, $`0.85`$, $`0.39`$). The OW and IPW difference-in-means both give $`0.067`$. With balance already achieved, covariate adjustment "changed the point estimate slightly" (lab Conclusions) — a small precision adjustment, not a de-confounding correction; the program's effect on first-year GPA is a ≈ 0.05–0.07 grade-point increase that is not statistically distinguishable from zero.
+- **Balance (the lab's own framing: "some but not statistically significant imbalance").** Standardized differences (printed with their sign, although the lab calls them absolute): `female` $`= -0.034`$, `gpa0` $`= -0.033`$ (both well below the 0.1 threshold). Two-sample $`t`$-statistics: `female` $`= -0.55`$, `gpa0` $`= -0.54`$ (well below 1.96). The lab's Conclusions states "[t]here is some but not statistically significant imbalance in two covariates" — consistent with a successful randomization on $`n = 1156`$.
+- **Treatment-effect estimates (all non-significant; estimate, s.e., $`t`$, $`p`$).** Unadjusted ATE $`0.052`$ ($`0.078`$, $`0.67`$, $`0.50`$); **interacted OLS** (Lin, 2013) $`0.068`$ ($`0.074`$, $`0.92`$, $`0.35`$); **OW** $`0.067`$ ($`0.078`$, $`0.87`$, $`0.39`$); **IPW** $`0.067`$ ($`0.078`$, $`0.85`$, $`0.39`$). The OW and IPW difference-in-means both give $`0.067`$. With balance already achieved, covariate adjustment "changed the point estimate slightly" (lab Conclusions), and interacted OLS "slightly reduces the standard error of ATE" ($`0.078`$ to $`0.074`$), while the OW and IPW standard errors stay at $`0.078`$; the program's effect on first-year GPA is a ≈ 0.05–0.07 grade-point increase that is not statistically distinguishable from zero.
 
 ## Figures
 
@@ -58,7 +58,7 @@ Per the per-deck figure policy (Convention 11; default skip for slide/lab decks)
 
 ## Limitations
 
-- **Two-covariate focus.** The worksheet adjusts for only `{female, gpa0}` for illustration; a full analysis would check balance on all 48 variables.
+- **Two-covariate focus.** The worksheet adjusts for only `{female, gpa0}`.
 - **Mean imputation of the outcome.** Missing GPAs are mean-imputed for simplicity — a pedagogical shortcut, not a principled missing-data handling.
 - **Precision, not de-confounding.** The methods *look* like observational adjustment but, in a successful RCT, do not remove bias (there is none to remove); transferring the same code to observational data would rely on unconfoundedness.
 
@@ -74,12 +74,12 @@ Companion vault pages already present:
 
 Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
-- **Effect modification vs interaction** — covariate adjustment in an RCT (regression with covariates) targets *precision* of the ATE, not heterogeneity; the lab does not estimate effect modification, only the marginal effect.
+- **Effect modification vs interaction** — covariate adjustment in an RCT (regression with covariates) targets *precision* of the ATE, not heterogeneity; the lab does not report effect modification, only the marginal effect.
 
 Deck-internal distinctions worth flagging:
 
 - **Balance-check-as-verification (RCT) vs balance-as-goal (observational)** — here ASD/$`t`$-stats *verify* that randomization balanced the covariates (and they did: ASD ≈ $`-0.03`$); in observational studies the same diagnostics drive the *design* (matching/weighting until balance is achieved).
-- **Adjustment for precision vs for confounding** — covariate adjustment and PS weighting reduce variance in an RCT but remove bias only in observational data; the lab uses the same code for the former.
+- **Adjustment for precision vs for confounding** — covariate adjustment can reduce variance in an RCT, while in observational data it serves to remove confounding bias.
 
 ## Quotes
 

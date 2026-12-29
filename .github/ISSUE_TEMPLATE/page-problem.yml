@@ -1,18 +1,25 @@
 name: Problem with a page
-description: Report a factual error, a wrong citation or another problem on a page of this wiki.
+description: Report an error, a display fault or another problem on a page of this wiki, or a fault of one of its tools.
 body:
   - type: input
     id: page
     attributes:
       label: Page path
-      description: The path of the page, for example wiki/methods/target-trial-emulation.md.
+      description: The path of the page, for example wiki/methods/target-trial-emulation.md. For a fault of a tool, the name of the tool.
     validations:
       required: true
   - type: textarea
-    id: claim
+    id: location
     attributes:
-      label: Sentence or claim
-      description: Quote the sentence or claim exactly as it appears on the page.
+      label: Place on the page
+      description: Quote the sentence, or give the number of the figure or table, or a link to the place. For a tool, the command that you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: fault
+    attributes:
+      label: What is wrong
+      description: What do you see there, and what did you expect?
     validations:
       required: true
   - type: dropdown
@@ -24,6 +31,8 @@ body:
         - wrong citation or attribution
         - unclear
         - missing an important point
+        - picture, link, formula or display fault
+        - fault of a tool
         - other
   - type: textarea
     id: evidence

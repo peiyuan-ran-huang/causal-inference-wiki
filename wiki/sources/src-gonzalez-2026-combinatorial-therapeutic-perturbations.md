@@ -3,7 +3,7 @@ title: "Combinatorial prediction of therapeutic perturbations using causally ins
 type: source
 tags: [causal-machine-learning, perturbation-prediction, drug-discovery, graph-neural-network]
 created: 2026-11-23
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [gonzalez2025combinatorialpredictiontherapeutic]
 citation_key: gonzalez2025combinatorialpredictiontherapeutic
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s41551-025-01481-x](https://doi.org/10.1038/s41551-025-01481-x) · [PubMed 40925962](https://pubmed.ncbi.nlm.nih.gov/40925962/)
+
+# Combinatorial prediction of therapeutic perturbations using causally inspired neural networks
 
 ## TL;DR
 

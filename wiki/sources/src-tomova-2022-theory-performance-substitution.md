@@ -16,7 +16,7 @@ tags:
   - simulation
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-07-02
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -30,7 +30,7 @@ study_design: methods-paper
 doi: 10.1093/ajcn/nqac188
 paradigm: Pearl
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-02, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ajcn/nqac188](https://doi.org/10.1093/ajcn/nqac188)
 
@@ -40,7 +40,7 @@ paradigm: Pearl
 
 ## TL;DR
 
-The companion to Tomova et al. 2022a, focused on **substitution ("relative causal") effects** — the staple of dietary-guideline advice ("replace saturated with unsaturated fat", "refined with whole grains"). Using **Monte Carlo simulations** (parametric DAGs), it dissects the two common substitution models — the **leave-one-out model** (adjust for total energy + all components except those being substituted with the exposure) and the **energy partition model** (include all energy components as covariates and subtract β-coefficients) — across **9 estimands and 24 models** spanning macronutrients (kcal), foods (kcal), and foods (g). Findings: the two models perform **equally well for a single-exposure-for-single-component substitution** (provided same units); both become **biased once the substitution involves ≥2 components** (composite variable bias); and **"mixed-unit" leave-one-out models** (foods measured in grams while adjusting for total energy in kcal) evaluate **obscure estimands that can be sign-discordant** from the proper isocaloric and equal-mass effects. The recommendation: substitution models must be built from an explicitly stated estimand, ideally via DAGs.
+The companion to Tomova et al. 2022a, focused on **substitution ("relative causal") effects** — the staple of dietary-guideline advice ("replace saturated with unsaturated fat", "refined with whole grains"). Using **Monte Carlo simulations** (parametric DAGs), it dissects the two common substitution models — the **leave-one-out model** (adjust for total energy + all components except those being substituted with the exposure) and the **energy partition model** (include all energy components as covariates and subtract β-coefficients) — across **9 estimands and 24 models** spanning macronutrients (kcal), foods (kcal), and foods (g). Findings: the two models perform **equally well for a single-exposure-for-single-component substitution** (provided same units); both **can produce biased estimates once the substitution involves ≥2 components** (composite variable bias), a problem that is mitigated where the model includes all components; and **"mixed-unit" leave-one-out models** (foods measured in grams while adjusting for total energy in kcal) evaluate **obscure estimands that can be sign-discordant** from the proper isocaloric and equal-mass effects. The recommendation: substitution models must be built from an explicitly stated estimand, ideally via DAGs.
 
 ## Background
 
@@ -51,17 +51,17 @@ Dietary guidelines routinely recommend substitutions (e.g., the UK SACN's satura
 ### The two models (+ all-components)
 - **Leave-one-out model**: adjusts for total energy intake — and because total energy is a **collider** for all energy sources, conditioning on it "introduces a dependency (i.e., substituting effect) between all sources of energy intake that are not controlled in addition." Adjusting only for exposure + total energy estimates the **average relative causal effect** (substitution vs all other components); adjusting additionally for specific components removes them from the substitution set; leaving a single component unadjusted estimates the relative effect of $`X_1`$ instead of $`X_2`$ (hence "leave-one-out").
 - **Energy partition model**: includes all energy components as covariates; the relative effect of $`X_1`$ instead of $`X_2`$ is the **difference of their β-coefficients**. Including a summary "remaining energy intake" term gives the average relative causal effect. Retaining all components and explicitly comparing weighted coefficients is the **all-components model** (a form of energy partition, named in Tomova 2022a).
-- **Units**: leave-one-out and energy partition both estimate isocaloric substitutions when all components are in **calories** and sum to total energy; **equal-mass** substitutions require adjusting for total food intake in **grams/portions**. **"Mixed-unit"** models (foods in grams while adjusting for total *energy*) break compositionality and yield obscure estimands.
+- **Units**: leave-one-out and energy partition both estimate isocaloric substitutions when all components are in **calories** and sum to total energy; **equal-mass** substitutions need mass variables in **grams/portions** and, for the leave-one-out model, adjustment for total food intake in the same unit. **"Mixed-unit"** models (foods in grams while adjusting for total *energy*) break compositionality and yield obscure estimands.
 
 ### Simulation
-Parametric DAG data-generating process simulated with `dagitty` (0.3-1): total energy intake fully determined by 7 macronutrient energies; total food intake fully determined by 9 food groups (themselves built from 45 component variables); each macronutrient given a unique effect on fasting plasma glucose (FPG); means/SDs informed by the UK National Diet and Nutrition Survey. **100,000 simulated datasets × 1000 observations each**; median + 2.5th/97.5th centiles (95% **simulation interval, SI**). Effects in mg/dL per 100 kcal and per 100 g. Running exposures: nonmilk extrinsic sugars (macronutrient, kcal) and meat (food, kcal and g); outcome FPG.
+Parametric DAG data-generating process simulated with `dagitty` (0.3-1): total energy intake fully determined by 7 macronutrient energies; total food intake fully determined by 9 food groups; each macronutrient given a unique effect on fasting plasma glucose (FPG); means/SDs informed by the UK National Diet and Nutrition Survey. **100,000 simulated datasets × 1000 observations each**; median + 2.5th/97.5th centiles (95% **simulation interval, SI**). Effects in mg/dL per 100 kcal and per 100 g. Running exposures: nonmilk extrinsic sugars (macronutrient, kcal) and meat (food, kcal and g); outcome FPG.
 
 ### Nine estimands × three unit scenarios
 Three estimand *types*, each in macronutrient (kcal), food (kcal), and food (g) scenarios: (1) **direct** substitution of exposure for a single component; (2) **"inadvertent"** substitution for several components (as from adjusting for total energy + a few "important confounders" without a target estimand); (3) **average** relative causal effect (exposure vs all other components). Each evaluated with a "same-unit" leave-one-out model, a comprehensive energy-partition (all-components) model, and where relevant a simple energy-partition and a "mixed-unit" leave-one-out model.
 
 ## Identification
 
-A graphical-identification (Pearl-paradigm) analysis. The substitution estimand is **jointly determined by the exposure AND the components chosen for (non-)substitution**: "there is hence no single 'relative causal effect' but an array of potential estimands." Conditioning on the **total** (a collider) establishes a relative effect against *all components absent from the model* — so which components are omitted (purposefully or inadvertently) defines the estimand. Compositionality (parts measured in the same unit summing to the conditioned-on total) is the identification requirement for a *meaningful* isocaloric or equal-mass substitution; "mixed-unit" models violate it. Confounding is explicitly **out of scope** here (treated in Tomova 2022a); both models are equally robust to confounding for a single-component substitution, with residual confounding possible when ≥2 components are unadjusted.
+A graphical-identification (Pearl-paradigm) analysis. The substitution estimand is **jointly determined by the exposure AND the components chosen for (non-)substitution**: "[t]here is hence no single 'relative causal effect' but an array of potential estimands [...]". Conditioning on the **total** (a collider) establishes a relative effect against *all components absent from the model* — so which components are omitted (purposefully or inadvertently) defines the estimand. Compositionality (parts measured in the same unit summing to the conditioned-on total) is the identification requirement for a *meaningful* isocaloric or equal-mass substitution; "mixed-unit" models violate it. Confounding is explicitly **out of scope** here (treated in Tomova 2022a); both models are equally robust to confounding for a single-component substitution, with residual confounding possible when ≥2 components are unadjusted.
 
 *(Paradigm `Pearl`, five-question mantra: the apparatus is graphical — parametric DAGs (Arnold et al. 2020, ref 13), collider reasoning, compositional-data DAGs, `dagitty` (ref 22), Tennant DAG group — with no g-formula/IPW/potential-outcomes machinery → high confidence, Pearl. Consistent with the companion paper Tomova 2022a.)*
 
@@ -79,11 +79,11 @@ Selected estimands (true/derived value vs estimate [95% SI], mg/dL per 100 kcal 
 | R7 | meat vs fish (g) | 5.15 | 4.81 (3.23, 6.32) [adj total food] | 4.81 (3.23, 6.32) | **−0.94** (−1.58, −0.31) — **opposite sign** |
 | R9 | average relative, meat (g) | 6.48 | 8.14 (6.55, 9.80) [adj total food] | 6.06 (5.12, 7.05) | **−1.17** (−1.70, −0.66) — **opposite sign** |
 
-Patterns (Discussion): (1) leave-one-out ≈ energy-partition for **single-component, same-unit** substitutions, both ≈ true (R1, R4, R7); (2) **≥2-component** substitutions bias both leave-one-out and simple energy-partition (composite variable bias) — the all-components model is closer to truth (R2, R3, R6) but still imperfect for *foods* because each food is itself a composite of macronutrients with distinct effects (R9: 6.06 vs true 6.48); (3) **"mixed-unit"** leave-one-out models (foods in grams + adjust total *energy*) returned values of **opposite sign** to the proper equal-mass (and, on one occasion, isocaloric) estimands (R7.2 = −0.94 vs +4.81; R9.2 = −1.17 vs +6.06/+8.14) — "obscure estimands ... extremely misleading."
+Patterns (Discussion): (1) leave-one-out ≈ energy-partition for **single-component, same-unit** substitutions, both ≈ true (R1, R4, R7); (2) **≥2-component** substitutions bias both leave-one-out and simple energy-partition (composite variable bias) — the all-components model is closer to truth (R2, R3, R6, but not R5 or R8, where it was further from the derived value than leave-one-out) but still imperfect for *foods* because each food is itself a composite of macronutrients with distinct effects (R9: 6.06 vs true 6.48); (3) **"mixed-unit"** leave-one-out models (foods in grams + adjust total *energy*) returned values of **opposite sign** to the proper equal-mass (and, on one occasion, isocaloric) estimands (R7.2 = −0.94 vs +4.81; R9.2 = −1.17 vs +6.06/+8.14) — "an obscure estimand that may be extremely misleading."
 
 ## Figures
 
-The text layer labels one figure (Figure 1, page 3); Docling extracted it with a tier-1 caption (3 page-1 journal-mark fragments in `raw/` omitted here). Table 1 (9 estimands × 24 models) is transcribed selectively above; Supplemental Tables 1-2 + Supplemental Methods hold the simulation parameters.
+The text layer labels one figure (Figure 1, page 3); Docling extracted it with a tier-1 caption (3 page-1 journal-mark fragments in `raw/` omitted here). Table 1 (9 estimands × 24 models) is transcribed selectively above; Supplemental Tables 1-2 hold the simulation parameters; the Supplemental Methods give further details of the estimands and models.
 
 ### Figure 1 (page 3) — parametric DAG of the simulated data-generating process
 ![Figure 1](../source-figures/tomova-2022-theory-performance-substitution/raw/fig-04-page-3.png)
@@ -96,10 +96,10 @@ The text layer labels one figure (Figure 1, page 3); Docling extracted it with a
 
 Author-stated (Limitations and caveats), plus disclosure:
 
-1. **Simulation oversimplifies** — multivariate-normal variables, no measurement error, no interactions; SDs reduced to aid convergence, so some negative/biologically-implausible values occurred. Effects are illustrative, not real.
+1. **Simulation oversimplifies** — multivariate-normal variables, no measurement error, no interactions; SDs reduced to aid convergence, and some negative/biologically-implausible values occurred. Effects are illustrative, not real.
 2. **Measurement error not examined** — acknowledged important but distinct.
 3. **Confounding not simulated** — relevance to substitution modeling is no different from Tomova 2022a; both models equally robust for single-component substitutions, residual confounding possible with ≥2 unadjusted components.
-4. **All-components imperfection for foods** — even the all-components model does not return the exact derived weighted-average for foods, because every food is itself a composite of macronutrients with distinct effects.
+4. **All-components imperfection for foods** (Analysis and explanation, p. 1386) — even the all-components model does not return the exact derived weighted-average for foods, because every food is itself a composite of macronutrients with distinct effects.
 5. **Disclosed conflict of interest**: authors PWGT and MSG are directors of Causal Insights Ltd (sells causal-inference research/training), and "may therefore benefit from any study that demonstrates the value of causal inference methods" — recorded here for fidelity; the simulation code is openly available (github.com/georgiatomova/nutrition-substitution).
 
 ## Connections
@@ -117,9 +117,9 @@ Author-stated (Limitations and caveats), plus disclosure:
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
-- **Estimand vs Estimator vs Estimate** — the paper's core point for substitution: the *same* estimator (leave-one-out or energy partition) targets *different* substitution *estimands* depending on which components are (left) adjusted and on the unit (kcal vs g); "there is hence no single 'relative causal effect' but an array of potential estimands." An estimate is interpretable only against its (often implicit) estimand.
+- **Estimand vs Estimator vs Estimate** — the paper's core point for substitution: the *same* estimator (leave-one-out or energy partition) targets *different* substitution *estimands* depending on which components are (left) adjusted and on the unit (kcal vs g); "[t]here is hence no single 'relative causal effect' but an array of potential estimands [...]". An estimate is interpretable only against its (often implicit) estimand.
 - **d-separation vs Statistical independence** — total energy (and total food) is a **collider** for its components; conditioning on it (the leave-one-out adjustment) *opens* a path and induces the substitution dependency among unconditioned components — the collider d-separation rule, not a marginal independence.
-- **Confounding vs Selection bias** — the bias when ≥2 components are substituted is **composite variable bias** (a collider/information-loss structural bias, present even absent confounding), explicitly distinguished from residual confounding (which this paper leaves out of scope); both differ from the *unit-mismatch* "obscure estimand" pathology of mixed-unit models.
+- **Confounding vs Selection bias** — the bias when ≥2 components are substituted is **composite variable bias** (an information-loss structural bias, present even absent confounding), distinct from residual confounding (which this paper leaves out of scope); both differ from the *unit-mismatch* "obscure estimand" pathology of mixed-unit models.
 
 ## Quotes
 
@@ -131,7 +131,7 @@ Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 > "Regardless of the approach, substitution models need to be constructed from clearly defined causal effect estimands." (p. 1379, Abstract / Conclusion)
 
-> "Where estimates from different estimands have been combined, the results may be misleading or meaningless." (p. 1387)
+> "Where estimates from different estimands have been combined, the results may be misleading or meaningless." (pp. 1386-1387)
 
 ## Open Questions
 

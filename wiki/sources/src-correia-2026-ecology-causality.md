@@ -3,7 +3,7 @@ title: Best practices for moving from correlation to causation in ecological res
 type: source
 tags: [causal-discovery, causal-inference, research-design, ecology]
 created: 2026-11-22
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [correia2026bestpracticesmoving]
 citation_key: correia2026bestpracticesmoving
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s41467-026-69878-z](https://doi.org/10.1038/s41467-026-69878-z) · [PubMed 41730909](https://pubmed.ncbi.nlm.nih.gov/41730909/)
+
+# Best practices for moving from correlation to causation in ecological research
 
 ## TL;DR
 

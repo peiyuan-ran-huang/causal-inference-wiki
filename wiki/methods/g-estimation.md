@@ -3,7 +3,7 @@ title: "g-estimation of structural nested models"
 type: method
 tags: [g-estimation, g-methods, structural-nested-models, SNMM, structural-mean-models, SNCFTM, AFT, semiparametric, doubly-robust, sensitivity-analysis, IV, MR, time-varying-treatment, observational]
 created: 2026-12-22
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 status: draft
 sources: [hernan2020causalinferencewhat, shi2021instrumentalvariableestimation, shi2021mendelianrandomizationrepeated]
 paradigm: Robins
@@ -178,7 +178,7 @@ With an instrument, the assumptions that take the place of the first condition a
 
 Per vault `CLAUDE.md` § Disambiguation Dictionary:
 
-- **g-estimation vs g-formula vs g-computation** (no Dictionary row). g-computation is another name for the g-formula, whose plug-in estimator models the outcome and standardizes; g-estimation models a contrast and uses a treatment model (Ch 13, p. 181, side margin; Ch 14, § Common confusions of the chapter page; [g-formula](g-formula.md)).
+- **g-estimation vs g-formula (g-computation)** (row 53). g-computation is another name for the g-formula, whose plug-in estimator models the outcome and standardizes; g-estimation models a contrast and uses a treatment model (Ch 13, p. 181, side margin; Ch 14, § Common confusions of the chapter page; [g-formula](g-formula.md)).
 - **Conditional vs Marginal effect measure (row 11).** The parameters of a structural nested mean model describe effects within levels of $`L`$; a marginal structural model that does not condition on covariates describes the population. In a model with one product term $`\beta_{2j}aL_j`$ for each covariate, the average effect is obtained by averaging over the $`n`$ individuals, $`\beta_1 + \frac{1}{n}\sum_i\sum_j \beta_{2j}L_{ij}`$ (Ch 14, §14.6, p. 197).
 - **ATE vs ATT (row 2).** With an instrument that does not modify the effect on the additive scale, the parameter of the additive structural mean model is the effect in the treated; it equals the average effect in the population only if the effect is the same in the treated and the untreated (Ch 16, Technical Point 16.3 and § Common confusions of the chapter page, p. 215).
 - **Confounding vs Selection bias (row 7).** g-estimation adjusts for the first; selection bias due to censoring needs weights as well, apart from the exception named in § Censoring (Ch 14, pp. 190-191).

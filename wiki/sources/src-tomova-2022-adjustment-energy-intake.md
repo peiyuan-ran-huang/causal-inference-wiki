@@ -15,7 +15,7 @@ tags:
   - simulation
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-07-02
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
@@ -29,7 +29,7 @@ study_design: methods-paper
 doi: 10.1093/ajcn/nqab266
 paradigm: Pearl
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-07-02, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ajcn/nqab266](https://doi.org/10.1093/ajcn/nqab266)
 
@@ -43,7 +43,7 @@ Uses **semiparametric directed acyclic graphs (DAGs)** and **Monte Carlo simulat
 
 ## Background
 
-Estimating the causal effect of an individual dietary component is central to nutrition research but is dominated by observational data, where the core challenge is **separating one nutrient's effect from the effect of the overall diet** — people who eat more of any component eat more overall and differ systematically (body size/composition). **Total energy intake** is routinely used as the best available **proxy** for unobserved determinants of dietary intake/composition. Four adjustment strategies are common (standard, energy partition, nutrient density, residual), with long debate about which is most appropriate. The paper's premise: each was developed *outside* a formal causal framework, so their **target estimand** and **estimating performance** must be inferred from theory — which the paper does using DAGs + simulation, with the running example of **nonmilk extrinsic sugars → fasting plasma glucose**.
+Estimating the causal effect of an individual dietary component is central to nutrition research but is dominated by observational data, where the core challenge is **separating one nutrient's effect from the effect of the overall diet** — people who eat more of any component eat more overall and differ systematically (body size/composition). **Total energy intake** is routinely used and is often the best available **proxy** for unobserved determinants of dietary intake/composition. Four adjustment strategies are common (standard, energy partition, nutrient density, residual), with long debate about which is most appropriate. The paper's premise: each was developed *outside* a formal causal framework, so their **target estimand** and **estimating performance** must be inferred from theory — which the paper does using DAGs + simulation, with the running example of **nonmilk extrinsic sugars → fasting plasma glucose**.
 
 ## Methods
 
@@ -54,10 +54,10 @@ Total energy and its constituent nutrient energies are **compositional data**: a
 - **Total causal effect** (the "additive" effect): increasing energy from the exposure *while keeping all other sources constant*. Because total energy is a collider between exposure and outcome, this **cannot** be obtained by adjusting for total energy; only the energy partition model targets it.
 - **Average relative causal effect** (a.k.a. weighted-average compositional effect; the "substitution" effect): increasing exposure energy *while decreasing other sources to keep total energy constant* — the exposure's effect relative to the weighted-average effect of all other energy sources, commonly estimated by adjusting for total energy.
 
-The paper also introduces **composite variable bias**: even absent confounding, models adjusting for a *summary/composite* variable (total energy, remaining energy) are biased because the effect of the composite rarely equals the weighted-average effect of its components — distinct from residual confounding, stemming from information loss when ≥2 distinct-effect variables are combined.
+The paper also introduces **composite variable bias**: even absent confounding, models adjusting for a *summary/composite* variable (such as total energy) will likely be biased because the effect of the composite rarely equals the weighted-average effect of its components — distinct from residual confounding, stemming from information loss when ≥2 distinct-effect variables are combined.
 
 ### Simulation
-Standardized data simulated via the **`dagitty` (0.2-3)** R package: total energy fully determined by 7 macronutrient energies (sugars, carbohydrates, fiber, saturated fat, unsaturated fat, protein, alcohol); each macronutrient given a unique effect on fasting plasma glucose; path coefficients/means±SD informed by the National Diet and Nutrition Survey. Runs both without and with a single common cause **U** of all macronutrient intakes (dietary confounding). **1000 observations × 100,000 iterations**; reported as median + 2.5th/97.5th centiles (95% **simulation interval, SI**). Effects in mg/dL per 100 kcal. Simulated **true total causal effect = 5.0 mg/dL/100 kcal**; **true average relative causal effect = 2.0 mg/dL/100 kcal** (= 0.4 mg/dL per 1% of total energy). Assumes each macronutrient has a linear, additive, mutually-independent effect.
+Standardized data simulated via the **`dagitty` (0.2-3)** R package: total energy fully determined by 7 macronutrient energies (sugars, carbohydrates, fiber, saturated fat, unsaturated fat, protein, alcohol); each macronutrient given a unique effect on fasting plasma glucose; path coefficients chosen to represent plausible causal effects, and mean ± SD values informed by the National Diet and Nutrition Survey. Runs both without and with a single common cause **U** of all macronutrient intakes (dietary confounding). **1000 observations × 100,000 iterations**; reported as median + 2.5th/97.5th centiles (95% **simulation interval, SI**). Effects in mg/dL per 100 kcal. Simulated **true total causal effect = 5.0 mg/dL/100 kcal**; **true average relative causal effect = 2.0 mg/dL/100 kcal** (= 0.4 mg/dL per 1% of total energy). Assumes each macronutrient has a linear, additive, mutually-independent effect.
 
 ### The six models
 0. **Unadjusted** ($`\widehat{GLUC}=\hat a_0+\hat a_1 NMES`$) — targets total causal effect.
@@ -70,7 +70,7 @@ Standardized data simulated via the **`dagitty` (0.2-3)** R package: total energ
 ## Identification
 
 This is a graphical-identification (Pearl-paradigm) analysis, not an applied-data identification. The identification logic:
-- **Confounding by common dietary causes** is represented by an unobserved $`U`$ causing all components; total energy is the best available *proxy*.
+- **Confounding by common dietary causes** is represented by an unobserved $`U`$ causing all components; total energy is often the best available *proxy*.
 - **Total energy is a collider** (fully determined by components), so adjusting for it does NOT block confounding cleanly — it opens component-to-component dependencies and changes the estimand to the substitution effect.
 - The **energy partition model** (adjust for remaining energy) targets the total causal effect but leaves **residual confounding** when remaining components have distinct effects (remaining energy is only their average).
 - The **all-components model** adjusts for each component separately, avoiding both collider-induced estimand-shift and composite-variable bias, so it identifies the total causal effect (and, by reweighting, the average relative causal effect) **regardless** of dietary confounding — under the stated assumptions (linear/additive/independent component effects, no measurement error, no standard confounding acting directly on the outcome independent of diet, no time-varying confounding).
@@ -86,13 +86,13 @@ Simulated effects: true total causal effect 5.0, true average relative causal ef
 | 0 Unadjusted | total causal | 5.0 (3.80, 6.21) | **8.22** (7.09, 9.35) — severely biased |
 | 1 Energy partition | total causal | 5.0 (3.95, 6.06) | **5.49** (4.53, 6.45) — more accurate but still biased |
 | 2 Standard | avg relative causal | 1.94 (0.83, 3.04) — slightly biased | 2.28 (1.22, 3.34) |
-| 3a Nutrient density | obscure (≈ rel., per %) | 0.14 (−0.11, 0.40) — severely biased | 0.47 (0.16, 0.75) |
-| 3b Multivariable nutrient density | obscure | 0.35 (0.14, 0.56) | 0.39 (0.18, 0.58) |
+| 3a Nutrient density | obscure (≈ rel., per %) | 0.14 (−0.11, 0.40) — severely biased | 0.47 (0.16, 0.75) — biased; close to 0.40 because of the direction of confounding |
+| 3b Multivariable nutrient density | obscure | 0.35 (0.14, 0.56) | 0.39 (0.18, 0.58) — biased; close to 0.40 because of the direction of confounding (Table 1, footnote 5) |
 | 4 Residual | avg relative causal | 1.94 (0.83, 3.04) — identical to standard | 2.28 (1.22, 3.34) |
 | 5 All-components | total causal ($`f_1`$) | **5.0** (3.95, 6.05) | **5.0** (3.95, 6.05) — unbiased |
 | 5 All-components | avg relative causal ($`g_1`$) | **2.0** (0.87, 3.13) | **2.0** (0.88, 3.11) — unbiased |
 
-(For nutrient-density rows, a couple of last-digit values differ between the Discussion text and Table 1, e.g. the model-3a upper SI bound 0.76 in text vs 0.75 in Table 1; Table 1 values are used here per the higher-tier-source rule.)
+(Table 1 values, with one exception. Model 3a without confounding: Table 1 prints the lower SI bound as 0.11, the Results text as −0.11, which is used here. With confounding, the upper bound is 0.75 in Table 1 and 0.76 in the text.)
 
 Key findings: (1) **only the all-components model** is unbiased for both estimands, even under confounding; (2) the standard and residual models are **biased even without confounding** (composite variable bias) and target the *relative* not the total effect; (3) the energy partition model targets the total effect but is unbiased only absent confounding (or with equal component effects); (4) the nutrient density model's coefficient is an **obscure quantity** conflating the exposure effect and the reciprocal of total energy.
 
@@ -123,7 +123,7 @@ The text layer labels three figures (Figure 1-3, pages 3-5); all three were extr
 
 ## Limitations
 
-Author-stated (Strengths and weaknesses):
+Author-stated (Strengths and weaknesses; item 5: Implications):
 
 1. **Simulation is an oversimplification** — variables multivariate normal, no measurement error, no interactions; effects assumed linear, additive, and mutually independent. The specific values were chosen to illustrate, not to be interpreted nutritionally.
 2. **Interactions / nonlinearity** — if the exposure's effect depends on other diet elements, *no* common energy-adjustment approach gives accurate estimates; more complex parameterizations are needed.
@@ -142,7 +142,7 @@ Author-stated (Strengths and weaknesses):
 - Concept: [collider](../concepts/collider.md) — total energy as a collider is the paper's core device
 - Concept (page not yet created): compositional-data — the data structure driving the collider behaviour
 - Related source (not yet ingested): Arnold KF, Berrie L, Tennant PWG, Gilthorpe MS (2020) "A causal inference perspective on the analysis of compositional data" *IJE* (ref 14) — the semiparametric-DAG basis
-- Related source (not yet ingested): Tennant PWG et al. (2021) "Use of DAGs to identify confounders" *IJE* (ref 24)
+- Related source (not yet ingested): Tennant PWG et al. (2021) "Use of directed acyclic graphs (DAGs) to identify confounders in applied health research: review and recommendations" *IJE* (ref 24)
 
 ## Common confusions
 
@@ -150,7 +150,7 @@ Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — the paper's central thesis: the four adjustment *models* (estimators) target *different estimands* (total causal effect vs average relative/substitution effect vs an obscure ratio quantity), producing different *estimates* — so comparing or pooling them as if estimating the same thing is a category error. "The inappropriate synthesis of estimates from different estimands may therefore render many meta-analyses meaningless."
 - **d-separation vs Statistical independence** — total energy is a **collider** on the path between its components; the components are marginally (statistically) associated through their common causes, but the key move is that *conditioning* on the collider (total energy) **opens** a path and induces a new dependency among components — the d-separation rule for colliders (conditioning on a collider unblocks, rather than blocks, the path).
-- **Confounding vs Selection bias** — the paper distinguishes **residual confounding** (common dietary causes not fully removed by an average-summary adjustment) from **composite variable bias** (a collider-/information-loss phenomenon present *even without confounding*). The latter is a selection-/collider-type structural bias, not confounding — a distinction the energy-adjustment literature had conflated.
+- **Confounding vs Selection bias** — the paper distinguishes **residual confounding** (common dietary causes not fully removed by an average-summary adjustment) from **composite variable bias** (an information-loss phenomenon present *even without confounding*).
 
 ## Quotes
 

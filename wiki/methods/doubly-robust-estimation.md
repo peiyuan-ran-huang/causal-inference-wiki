@@ -3,7 +3,7 @@ title: "Doubly robust estimation"
 type: method
 tags: [doubly-robust, AIPW, propensity-score, outcome-regression, IPW, TMLE, machine-learning, cross-fitting, ATE, ATT, g-methods, model-misspecification, observational]
 created: 2026-12-22
-last_updated: 2026-12-23
+last_updated: 2026-12-28
 status: draft
 sources: [hernan2020causalinferencewhat, li2024sta640causalinference, moccia2024machinelearningcausal, diaz2023nonparametriccausaleffects]
 paradigm: hybrid
@@ -186,7 +186,7 @@ The cited pages name several origins. STA640 Ch 3.5 credits the estimator to Rob
 
 Per vault `CLAUDE.md` § Disambiguation Dictionary:
 
-- **Doubly robust vs augmented** (no Dictionary row). STA640 Ch 3.5 notes that the augmented estimator is usually called the doubly robust estimator (slide 6). *What If* uses doubly robust for the whole class and AIPW for one member (Ch 13, Technical Point 13.2, p. 184). An augmented estimator need not be doubly robust: with overlap weights it is not (STA640 Ch 3.5, slides 33 and 36).
+- **Doubly robust vs augmented** (row 56). STA640 Ch 3.5 notes that the augmented estimator is usually called the doubly robust estimator (slide 6). *What If* uses doubly robust for the whole class and AIPW for one member (Ch 13, Technical Point 13.2, p. 184). An augmented estimator need not be doubly robust: with overlap weights it is not (STA640 Ch 3.5, slides 33 and 36).
 - **Doubly robust vs robust to confounding** (no Dictionary row). The word refers to two chances with the models, not to confounders that were not measured (§ Limitations and cautions).
 - **Identification vs Estimation (row 13).** Double robustness belongs to estimation (STA640 Ch 3.5 source page, § Common confusions).
 - **Estimand vs Estimator vs Estimate (row 12).** AIPW and TMLE are different estimators of the same estimand.

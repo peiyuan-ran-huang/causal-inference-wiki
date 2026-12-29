@@ -8,7 +8,7 @@ Every content page, grouped by page type, with its status.
 
 | Page | Title | Status |
 | --- | --- | --- |
-| [clone-censor-weight](methods/clone-censor-weight.md) | Clone-censor-weight | draft |
+| [clone-censor-weight](methods/clone-censor-weight.md) | Clone-censor-weight | cross-verified |
 | [doubly-robust-estimation](methods/doubly-robust-estimation.md) | Doubly robust estimation | draft |
 | [g-estimation](methods/g-estimation.md) | g-estimation of structural nested models | draft |
 | [g-formula](methods/g-formula.md) | g-formula (standardization and the parametric g-formula) | draft |

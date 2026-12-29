@@ -12,7 +12,7 @@ tags:
   - isocaloric
   - dietary-substitution
 created: 2026-06-21
-last_updated: 2026-06-21
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - chiu2022welldefinedinterventionsnutritional
@@ -26,7 +26,7 @@ audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ajcn/nqab343](https://doi.org/10.1093/ajcn/nqab343)
 
@@ -38,7 +38,7 @@ This editorial by Yu-Han Chiu uses a simulated nutritional example from Tomova e
 
 ## Background
 
-Tomova et al. (ref 1) discuss the implications of different modeling approaches (all-components model, standard multivariate model, residual model) for estimating total and average relative causal effects of dietary components on an outcome. This editorial expands on that discussion in the context of the target trial approach (refs 2, 3), linking each causal effect of a dietary strategy to a specific hypothetical randomized trial and then to statistical modeling. The editorial draws on the framework of compound treatments and multiple versions of treatment (refs 4, 5) and the call for well-defined hypothetical interventions in nutritional epidemiology (refs 6, 7).
+Tomova et al. (ref 1) discuss the implications of different modeling approaches (all-components model, standard multivariate model, residual model) for estimating total and average relative causal effects of dietary components on an outcome. This editorial expands on that discussion in the context of the target trial approach (refs 2, 3), linking each causal effect of a dietary strategy to a specific hypothetical randomized trial and then to statistical modeling. The editorial draws on the framework of compound treatments and multiple versions of treatment (refs 4, 5) and the call for well-defined hypothetical interventions (refs 6, 7).
 
 ## Methods
 
@@ -54,11 +54,11 @@ The editorial then links these target trials to statistical models:
 
 - **All-components model** (energy partition model, Equation 1): `Glucose = f0 + f1*sugar + f2*carbohydrates + f3*fiber + f4*saturated_fat + f5*unsaturated_fat + f6*protein + f7*alcohol`. Under this model, `f1` estimates the total effect of sugar (trial 1), `f7` estimates the total effect of alcohol (trial 2), and `f1 - f7` estimates the relative effect (trial 3).
 
-- **Simple model** (Equation 2): `Glucose = a0 + a1*sugar`. This model corresponds to an ill-defined nutritional exposure that specifies sugar only (ref 10), and in observational studies with unmeasured common causes between dietary components, it produces biased estimates.
+- **Simple model** (Equation 2): `Glucose = a0 + a1*sugar`. This model corresponds to an ill-defined nutritional exposure that specifies sugar only (ref 10), and in observational studies with unmeasured common causes between dietary components, it can result in biased estimates.
 
 ## Identification
 
-The editorial does not formally derive identification conditions but relies on several implicit assumptions within the simulated example: no unmeasured common causes between dietary components and outcomes, linear outcome model, no interactions among diets, and the key assumption that "different types of food within each of the 7 dietary components will produce the same effect on fasting glucose concentrations" (p. 3). This last assumption is what makes the specification of the 7 dietary components "sufficiently well defined" for fasting glucose (refs 6, 7) — i.e., the consistency assumption holds at the level of these 7 components.
+The editorial does not formally derive identification conditions but relies on several assumptions within the simulated example: no unmeasured common causes between dietary components and outcomes, linear outcome model, no interactions among diets, and the key assumption that "different types of food within each of the 7 dietary components will produce the same effect on fasting glucose concentrations" (p. 3). This last assumption is what makes the specification of the 7 dietary components "sufficiently well defined" for fasting glucose (refs 6, 7); in the wiki's terms, the consistency assumption holds at the level of these 7 components.
 
 The editorial notes that under the simplified conditions (no unmeasured confounding, linear model), "the estimated coefficients of the conditional outcome model can be used to estimate the average causal effects" (ref 9).
 
@@ -66,7 +66,7 @@ The editorial notes that under the simplified conditions (no unmeasured confound
 
 From Tomova et al.'s (ref 1) simulation data (Table 1):
 
-| Target trial | Causal effect | True estimate (mg/dL) | Model estimate (95% CI) in presence of unmeasured common causes |
+| Target trial | Causal effect | True estimate (mg/dL) | Model estimate (95% CI) in the presence of unmeasured common causes between dietary components |
 |---|---|---|---|
 | Trial 1 | Total effect of sugar | 5.00 | 5.00 (4.01--5.99) |
 | Trial 2 | Total effect of alcohol | 4.50 | 4.49 (2.03--6.96) |
@@ -74,7 +74,7 @@ From Tomova et al.'s (ref 1) simulation data (Table 1):
 
 Table 1 footnotes: 100 calories of sugar correspond to ~25 grams of sugar; 100 calories of alcohol corresponds ~250 ml of beer; all strategies are followed for 12 weeks; units are mg/dL for fasting glucose concentrations; simulation data were based on the data analysis provided by Tomova et al. (ref 1); the estimates were based on the all-components model.
 
-The relative effect (trial 3) equals the total effect of sugar (trial 1) minus the total effect of alcohol (trial 2): f1 - f7 = 5.0 - 4.49 = 0.50 (as stated in Table 1, column 2).
+The relative effect (trial 3) equals the total effect of sugar (trial 1) minus the total effect of alcohol (trial 2): the model gives f1 = 5.0, f7 = 4.49 and f1 - f7 = 0.50 (p. 4; Table 1).
 
 The editorial states that because the energy partition model can be rewritten as the standard multivariate model and residual model, the total and relative effects can also be estimated by those models "with an appropriate calculation of the estimates" (R code in Supplemental Materials).
 
@@ -91,23 +91,23 @@ The editorial acknowledges explicitly:
 
 ## Connections
 
-- [src-chiu-2021-estimating-effect-nutritional-interventions](src-chiu-2021-estimating-effect-nutritional-interventions.md) (uses) — Chiu et al. 2021 AJCN, the empirical nutritional TTE companion to this editorial (ref 3 in the source)
+- [src-chiu-2021-estimating-effect-nutritional-interventions](src-chiu-2021-estimating-effect-nutritional-interventions.md) (uses) — Chiu et al. 2021 AJCN, an empirical nutritional TTE by the same first author (ref 3 in the source)
 - [src-chiu-2025-dietary-substitution](src-chiu-2025-dietary-substitution.md) — later Chiu work on dietary substitution effects
 - [src-chiu-2020-intergenerational-exposure-interventions](src-chiu-2020-intergenerational-exposure-interventions.md) — earlier Chiu work on intergenerational TTE
 - [src-hernan-2016-using-big-data-to-emulate-a-target-trial](src-hernan-2016-using-big-data-to-emulate-a-target-trial.md) (depends-on) — Hernán & Robins 2016 AJE target trial emulation framework (ref 2)
 - [src-hernan-2016-does-water-kill](src-hernan-2016-does-water-kill.md) — Hernán 2016 "Does water kill?" on well-defined interventions (ref 6)
 - [src-vanderweele-2009-concerning-the-consistency-assumption](src-vanderweele-2009-concerning-the-consistency-assumption.md) — VanderWeele on consistency / multiple versions of treatment
-- [consistency](../assumptions/consistency.md) (assumes) — the consistency assumption (well-defined intervention) is central to this editorial
+- [consistency](../assumptions/consistency.md) (assumes) — the consistency assumption (well-defined intervention; the editorial does not use the term)
 - [vague-intervention](../pitfalls/vague-intervention.md) — the editorial argues that omitting dietary components amounts to an ill-defined (vague) intervention
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) — What If Ch 22 on target trial emulation
 
 ## Common confusions
 
-- **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary): The editorial carefully distinguishes the causal estimand (e.g., the total effect of sugar, the relative effect of sugar vs. alcohol) from the estimator (e.g., the all-components model coefficient f1, or the difference f1 - f7) and the numerical estimate (e.g., 5.00, 0.50). Different modeling approaches (all-components, standard multivariate, residual) are different estimators that can target the same estimand when the intervention is well defined.
+- **Estimand vs Estimator vs Estimate** (Disambiguation Dictionary): In the wiki's terms, not the editorial's, one can distinguish the causal estimand (e.g., the total effect of sugar, the relative effect of sugar vs. alcohol) from the estimator (e.g., the all-components model coefficient f1, or the difference f1 - f7) and the numerical estimate (e.g., 5.00, 0.50). Different modeling approaches (all-components, standard multivariate, residual) are different estimators that can target the same estimand when the intervention is well defined.
 
 - **Identification vs Estimation** (Disambiguation Dictionary): The editorial implicitly separates identification (the well-defined intervention + no unmeasured confounding assumptions that make the causal effect a function of observed data) from estimation (the regression model that recovers it from a finite sample).
 
-- **Well-defined intervention vs ill-defined (vague) intervention**: The editorial's central argument is that biased estimates from models omitting dietary components can be viewed as "a consequence of an ill-defined intervention" (refs 4, 5). A well-defined intervention specifies all dietary components sufficiently to satisfy the consistency assumption for the outcome of interest; an ill-defined intervention (e.g., specifying sugar alone, Equation 2) conflates multiple versions of treatment (varying levels of other dietary components), producing bias structurally similar to confounding from ignoring compound treatments (refs 6, 7).
+- **Well-defined intervention vs ill-defined (vague) intervention**: The editorial argues that biased estimates from models omitting dietary components can be viewed as "a consequence of an ill-defined intervention" (refs 4, 5). A well-defined intervention specifies all dietary components sufficiently to satisfy the consistency assumption (the wiki's term) for the outcome of interest; an ill-defined intervention (e.g., specifying sugar alone, Equation 2) conflates multiple versions of treatment (varying levels of other dietary components), which in observational studies can result in bias when there are unmeasured common causes between sugar and other dietary components; the editorial calls this structurally similar to confounding bias from ignoring multiple versions of treatment (refs 6, 7).
 
 ## Quotes
 

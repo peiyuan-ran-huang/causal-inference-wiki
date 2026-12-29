@@ -11,7 +11,7 @@ tags:
   - UK-Biobank
   - ALSPAC
 created: 2026-06-07
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-10
@@ -24,7 +24,7 @@ citation_key: munafo2017colliderscopewhen
 study_design: methods-paper
 doi: 10.1093/ije/dyx206
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ije/dyx206](https://doi.org/10.1093/ije/dyx206)
 
@@ -56,7 +56,7 @@ The paper does not estimate a causal effect per se; rather, it identifies the co
 
 **Simulation results (Table 2, causal effect of P on O, regression coefficient 0.1)**: Results are broadly similar, except that on the whole confidence intervals had lower coverage than for the equivalent null-association scenario. At OR = 1.8 and r = 0.10 (1% variance), only 23 out of 100 CIs contain the true value; at OR = 1.5 and r = 0.30 (9% variance), only 19 out of 100 CIs contain the true value.
 
-**Empirical illustration (Table 3)**: In the full ALSPAC sample, the smoking genetic risk score is associated with ever smoking (N = 7291, OR 1.07, 95% CI 1.02 to 1.12, P = 0.003). Smoking (ever vs never) is strongly associated with being in the ARIES sub-study (N = 13 249, OR 0.59, 95% CI 0.52 to 0.68, P < 0.001), while the smoking genetic risk score is not (N = 7837, OR 1.00, 95% CI 0.93 to 1.07, P = 0.92). Maternal education (degree vs no degree) is also strongly associated with ARIES selection (N = 12 493, OR 1.86, 95% CI 1.58 to 2.19, P < 0.001). In the full ALSPAC sample, the smoking genetic risk score is not associated with maternal education (N = 7046, OR 1.01, 95% CI 0.95 to 1.08, P = 0.74). However, in ARIES, the smoking genetic risk score is associated with maternal education (N = 791, OR 1.20, 95% CI 1.02 to 1.41, P = 0.03), demonstrating that selection into ARIES induced a spurious association.
+**Empirical illustration (Table 3; associations with the genetic risk score are per SD increase in the score)**: In the full ALSPAC sample, the smoking genetic risk score is associated with ever smoking (N = 7291, OR 1.07, 95% CI 1.02 to 1.12, P = 0.003). Smoking (ever vs never) is strongly associated with being in the ARIES sub-study (N = 13 249, OR 0.59, 95% CI 0.52 to 0.68, P < 0.001), while the smoking genetic risk score is not (N = 7837, OR 1.00, 95% CI 0.93 to 1.07, P = 0.92). Maternal education (degree vs no degree) is also strongly associated with ARIES selection (N = 12 493, OR 1.86, 95% CI 1.58 to 2.19, P < 0.001). In the full ALSPAC sample, the smoking genetic risk score is not associated with maternal education (N = 7046, OR 1.01, 95% CI 0.95 to 1.08, P = 0.74). However, in ARIES, the smoking genetic risk score is associated with maternal education (N = 791, OR 1.20, 95% CI 1.02 to 1.41, P = 0.03).
 
 **Multiple causal scenarios (Figure 3)**: The paper presents six DAG scenarios (panels A-F) illustrating different structural configurations where selection bias would or would not bias SNP-outcome associations. In panels A and B, the SNP is not causally associated with the outcome but selection induces an association. In panels C, D, and E, the SNP is causally associated with the outcome but selection biases the estimate. In panel F, selection biases the phenotype-outcome association but the SNP-outcome association remains unbiased.
 
@@ -110,7 +110,7 @@ Three figures were extracted from the source PDF via `extract-figures.py` (Docli
 The authors do not include a formal limitations section. However, several limitations are implicit or noted in passing:
 
 - The simulations assume phenotype and outcome have independent, equal effects on selection (no interaction on the additive scale), which may not hold in practice.
-- The simulation models only a subset of possible causal structures; the authors note they "have not attempted to outline every possible case here" (p. 234).
+- The paper covers only a subset of the situations that can lead to selection bias; the authors note they "have not attempted to outline every possible case here" (p. 234).
 - The empirical illustration in ARIES involves a small sample (N = 791 for the genetic risk score-maternal education association), limiting precision.
 - The paper notes an exception to collider bias for binary outcomes analyzed with logistic regression (citing Bartlett et al., 2015), but does not explore this in the simulations.
 
@@ -124,7 +124,7 @@ The authors do not include a formal limitations section. However, several limita
 - representativeness — the paper challenges the common assumption that representativeness does not matter for association estimates
 
 ## Common confusions
-- **Confounding vs Selection bias** (Disambiguation Dictionary) — this paper is centrally concerned with their distinction. The authors argue that selection bias is often underappreciated relative to confounding because it is assumed not to affect association estimates (only prevalence). Their key contribution is demonstrating that selection bias, operating through collider structures, can substantially bias associations, including genetic associations where conventional confounding is low. The two biases require different remediation: confounding is addressed by adjusting for common causes of exposure and outcome, whereas selection bias (collider bias) is addressed by understanding and adjusting for the selection mechanism (e.g., via IPW or multiple imputation when data on non-participants are available).
+- **Confounding vs Selection bias** (Disambiguation Dictionary) — the paper is about selection bias. The authors say that it is often assumed not to have a strong impact on association estimates (only on prevalence). Their key contribution is demonstrating that selection bias, operating through collider structures, can substantially bias associations, including genetic associations where conventional confounding is low. Where some data on non-participants are available, IPW or multiple imputation can be used, under untestable assumptions.
 
 ## Quotes
 > "it is often assumed that although selection bias will have a strong effect on prevalence estimates, it should not have a strong impact on observed associations between variables. This overlooks the fact that selection can induce collider bias" (p. 227)

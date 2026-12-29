@@ -10,7 +10,7 @@ tags:
   - triangulation
   - observational
 created: 2026-06-07
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
@@ -23,7 +23,7 @@ citation_key: hernan2018cwordmorewe
 study_design: commentary
 doi: 10.2105/ajph.2018.304392
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.2105/ajph.2018.304392](https://doi.org/10.2105/ajph.2018.304392)
 
@@ -38,9 +38,9 @@ This editorial is a response piece within a multi-author exchange in the same AJ
 ## Methods
 This is a short editorial (2 printed pages), not an empirical study. Its argumentative structure proceeds through three named sections that map a process for causal inference from observational data:
 
-1. **Specify the target trial** — articulate the scientific question, including definition of the causal parameter of interest, by specifying the protocol of the hypothetical randomized trial that would estimate it. "Some of us have argued" that causal questions that cannot be translated into a hypothetical experiment are ill defined, and that ill-defined questions lead to data analyses that yield numerical estimates "not easily interpretable as estimates of causal effect" (p. 625).
+1. **Specify the target trial** — in Ahern's words, "to articulate the scientific question, including definition of the causal parameter of interest." "One way of performing this step precisely" is to specify the protocol of the hypothetical randomized trial that would estimate it. "Some of us have argued" that causal questions that cannot be translated into a hypothetical experiment are ill defined, and that ill-defined questions lead to data analyses that yield numerical estimates "not easily interpretable as estimates of causal effect" (p. 625).
 
-2. **Emulate the target trial** — use a combination of data, empirically unverifiable assumptions, and statistical methods. Hernán acknowledges the concern (raised by Jones and Schooling) that emulation may drive too much attention to sophisticated statistical techniques (e.g., inverse probability weighting) for confounding adjustment at the expense of a thoughtful consideration of design issues and of expert knowledge summarized in causal theories, but counters that "Indeed, incorrect causal inferences from observational data are often the result of a flawed emulation of the basic design of the target trial (e.g., choice of time zero and classification of treatment groups) rather than of emulation of its randomized assignment (i.e., insufficient confounding adjustment)" (p. 625).
+2. **Emulate the target trial** — use a combination of data, empirically unverifiable assumptions, and statistical methods. Hernán acknowledges the concern (raised by Jones and Schooling) that emulation may drive too much attention to sophisticated statistical techniques (e.g., inverse probability weighting) for confounding adjustment at the expense of a thoughtful consideration of design issues and of expert knowledge summarized in causal theories. He grants that the process "can be misused", in which case they "will find me by their side fighting for sound design": "Indeed, incorrect causal inferences from observational data are often the result of a flawed emulation of the basic design of the target trial (e.g., choice of time zero and classification of treatment groups) rather than of emulation of its randomized assignment (i.e., insufficient confounding adjustment)" (p. 625).
 
 3. **Triangulate** — because no single study can produce uncontroversial estimates of causal effect, triangulation consists in explicitly emulating the target trial of interest using different methods and data sources. When some of those emulations are expected to be differentially affected by bias, investigators can use the imperfect estimates from each emulation to try to pinpoint or bound the magnitude of the true causal effect.
 
@@ -57,7 +57,7 @@ This is a commentary with no empirical results. The key normative claims are:
 
 <!-- no figures extracted; this source is text-only or figure-extract was skipped -->
 ## Limitations
-This is a short editorial response, not a systematic argument. The paper does not state formal limitations. Implicitly, the three-step process (specify, emulate, triangulate) is presented as a high-level framework without detailed guidance on implementation.
+This is a short editorial response, not a systematic argument. The paper does not state formal limitations. Hernán does caution that, because of systematic bias, "the association estimated from any data analysis is always causally suspect" (p. 625).
 
 ## Connections
 - [src-hernan-2016-using-big-data-to-emulate-a-target-trial](src-hernan-2016-using-big-data-to-emulate-a-target-trial.md) — the foundational paper defining the target trial emulation framework, cited here as reference 1.
@@ -72,7 +72,7 @@ This is a short editorial response, not a systematic argument. The paper does no
 - causal-language — the editorial's core topic: rehabilitating causal language in epidemiology (forward-ref).
 
 ## Common confusions
-- **Confounding vs Selection bias** (Disambiguation Dictionary) — Hernán lists "selection, confounding, or mismeasurement" as distinct sources of systematic bias that may affect any observational estimate, and notes that reverse causation "can often be viewed as a form of confounding in which an undetected outcome or its precursors confound the effect of treatment on the detected outcome" (p. 625). The paper's framing treats confounding and selection bias as separate mechanisms requiring separate assessment within the target trial emulation framework.
+- **Confounding vs Selection bias** (Disambiguation Dictionary) — Hernán lists "selection, confounding, or mismeasurement" as distinct sources of systematic bias that may affect any observational estimate, and notes that reverse causation "can often be viewed as a form of confounding in which an undetected outcome or its precursors confound the effect of treatment on the detected outcome" (p. 625).
 
 ## Quotes
 > "Indeed, incorrect causal inferences from observational data are often the result of a flawed emulation of the basic design of the target trial (e.g., choice of time zero and classification of treatment groups) rather than of emulation of its randomized assignment (i.e., insufficient confounding adjustment)." (p. 625)

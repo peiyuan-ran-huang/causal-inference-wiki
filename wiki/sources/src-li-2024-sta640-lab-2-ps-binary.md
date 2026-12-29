@@ -3,7 +3,7 @@ title: "STA 640 — Lab 2: Propensity-score matching and weighting (binary treat
 type: source
 tags: [slides, STA640, fan-li, duke, lab, R, propensity-score, matching, IPW, overlap-weights, AIPW, RHC, PSweight, ATE]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -20,7 +20,7 @@ deck_chapter: "lab-2"
 deck_title: "Lab: Propensity score matching and weighting (binary treatment)"
 deck_pages: 23
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -56,7 +56,30 @@ The lab is an **observational** analysis, so identification rests on the Chapter
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide/lab decks), no bitmaps are curated; the lab's figures are the **propensity-score density plots and histogram** (overlap by treatment arm) and the **balance (love) plots** of SMD before vs. after weighting, whose key numbers are reproduced under §Results.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The lab's figures are the **propensity-score density plots and histogram** (overlap by treatment arm) and the **balance (love) plots** of SMD before vs. after weighting, whose key numbers are reproduced under §Results.
+
+### Page 5, plot 1
+*STA 640, Lab 2, page 5, plot 1. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.rhc, type = 'density')`; heading of the plot: "Propensity score for group No RHC".* (figure not shown)
+
+### Page 5, plot 2
+*STA 640, Lab 2, page 5, plot 2. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.rhc, type = 'density')`; heading of the plot: "Propensity score for group RHC".* (figure not shown)
+
+### Page 6
+*STA 640, Lab 2, page 6. Command: `plot(bal.rhc, type = 'hist')`.* (figure not shown)
+
+### Page 10
+*STA 640, Lab 2, page 10. Comment in the lab: "Check covariates balance using the metric average standardized differences (ASD)"; command: `plot(bal.rhc, metric = 'ASD')`.* (figure not shown)
+
+### Page 16
+*STA 640, Lab 2, page 16. Comment in the lab: "Covariates balance after trimming"; command: `plot(bal.rhc.trim, metric = 'ASD')`.* (figure not shown)
+
+### Page 17, plot 1
+*STA 640, Lab 2, page 17, plot 1. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.rhc.trim, type = 'density')`; heading of the plot: "Propensity score for group No RHC".* (figure not shown)
+
+### Page 17, plot 2
+*STA 640, Lab 2, page 17, plot 2. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.rhc.trim, type = 'density')`; heading of the plot: "Propensity score for group RHC".* (figure not shown)
 
 ## Limitations
 

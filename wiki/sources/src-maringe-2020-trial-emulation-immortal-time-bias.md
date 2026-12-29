@@ -16,7 +16,7 @@ tags:
   - cloning
   - elderly
 created: 2026-07-19
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - maringe2020reflectionmodernmethods
@@ -29,10 +29,10 @@ pmid: 32386426
 audit_scope: facts-only
 audited_on: 2026-07-19
 audited_by: CI-wiki-audit-v0.1
-cross_model_verified_by: codex(gpt-6.1-sol)
-cross_model_verified_on: 2026-11-17
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-29
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-17 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-29 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1093/ije/dyaa057](https://doi.org/10.1093/ije/dyaa057) · [PubMed 32386426](https://pubmed.ncbi.nlm.nih.gov/32386426/)
 

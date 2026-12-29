@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 7: Regression discontinuity designs"
 type: source
 tags: [slides, STA640, fan-li, duke, regression-discontinuity, RDD, sharp-RD, fuzzy-RD, running-variable, LATE, CACE, local-randomization, bandwidth, ATE]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Regression Discontinuity Designs"
 deck_pages: 48
 deck_authored: 2024-03-28
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -75,12 +75,35 @@ A teaching deck with one fully-worked application.
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+Some of the figure slides are noted (slides 5 and 6 also carry figures):
 
 - **Lee (2008) incumbency-advantage RDD (slides 16–18)** — the deck's sharp-RD example (U.S. House elections): covariate-continuity plots against the Democratic vote share, with the threshold at 50% (slide 17; the deck's caption gives Lee (2008), but the reproduced page carries the running head "DO VOTERS AFFECT OR ELECT POLICIES?" and the page number 835, which do not fit the Lee (2008) reference of slide 47), and an outcome-discontinuity plot against the margin of victory, with the threshold at 0 (slide 18).
 - **Italian-grants graphical illustration (slide 27)** — application rate (left panel) and dropout rate (right panel) against the running variable, each with points, fitted curves on both sides and a vertical line at the €15,000 threshold; the fitted application rate drops visibly at the threshold, and the dropout panel separates applicants from non-applicants, with two fitted curves below the threshold and one above. (A viewer without the symbol font leaves out points and curves.)
 - **Effect against bandwidth (slide 28)** — the treatment effect in the Italian-grants example (fuzzy setting) as a function of $`h`$, with a band, from two separate OLS fits on each side.
 - **FRD results table (slide 44)** — the posterior summaries of the stratum proportions and of the CACE by bandwidth; §Results repeats those of the CACE, and the proportions as rounded medians.
+
+### Slide 5
+*STA 640, Chapter 7, slide 5. Slide title: "Sharp RD". Source: the header line in the picture, G.W. Imbens, T. Lemieux / Journal of Econometrics 142 (2008) 615-635.* (figure not shown)
+
+### Slide 6
+*STA 640, Chapter 7, slide 6. Slide title: "Fuzzy RD". The slide gives no source.* (figure not shown)
+
+### Slide 16
+*STA 640, Chapter 7, slide 16. Slide title: "SRD Example: Incumbency advantage in Elections". Source named on the slide: Lee (2008, JOE).* (figure not shown)
+
+### Slide 17
+*STA 640, Chapter 7, slide 17. Slide title: "SRD Example: Incumbency advantage in Elections". Caption on the slide: "Continuity of other covariates in Lee (2008)" Source named on the slide: Lee (2008, JOE).* (figure not shown)
+
+### Slide 18
+*STA 640, Chapter 7, slide 18. Slide title: "SRD Example: Incumbency advantage in Elections". Caption on the slide: "Discontinuity in outcome in Lee (2008)" Source named on the slide: Lee (2008, JOE).* (figure not shown)
+
+### Slide 27
+*STA 640, Chapter 7, slide 27. Slide title: "Graphical Illustration: Italian University Grants".* (figure not shown)
+
+### Slide 28
+*STA 640, Chapter 7, slide 28. Slide title: "Example of Fuzzy RD: Italian university grant". Caption on the slide: "treatment effects as a function of $`h`$ for the whole range of $`h`$ in the Italian college aid example (Fuzzy setting)"* (figure not shown)
 
 ## Limitations
 

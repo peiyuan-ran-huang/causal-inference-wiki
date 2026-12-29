@@ -3,7 +3,7 @@ title: "Epidemiological modeling in the age of artificial intelligence"
 type: source
 tags: [AI, epidemiology, prediction, surveillance, transfer-learning]
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-29
 status: draft
 sources: [lau2026epidemiologicalmodelingage]
 citation_key: lau2026epidemiologicalmodelingage
@@ -16,6 +16,8 @@ drafted_by: "codex(unreported)"
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s43588-026-01070-1](https://doi.org/10.1038/s43588-026-01070-1) · [PubMed 42855544](https://pubmed.ncbi.nlm.nih.gov/42855544/)
+
+# Epidemiological modeling in the age of artificial intelligence
 
 ## TL;DR
 

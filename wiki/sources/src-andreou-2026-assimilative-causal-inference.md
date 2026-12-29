@@ -3,7 +3,7 @@ title: Assimilative causal inference
 type: source
 tags: [causal-discovery, time-series, bayesian-data-assimilation]
 created: 2026-11-22
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [andreou2026assimilativecausalinference]
 citation_key: andreou2026assimilativecausalinference
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1038/s41467-026-68568-0](https://doi.org/10.1038/s41467-026-68568-0) · [PubMed 41571682](https://pubmed.ncbi.nlm.nih.gov/41571682/)
+
+# Assimilative causal inference
 
 ## TL;DR
 

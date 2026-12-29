@@ -3,7 +3,7 @@ title: "g-formula (standardization and the parametric g-formula)"
 type: method
 tags: [g-formula, g-methods, standardization, parametric-g-formula, g-computation, extended-g-formula, time-varying-treatment, treatment-confounder-feedback, g-null-paradox, observational]
 created: 2026-12-22
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 status: draft
 sources: [hernan2020causalinferencewhat, mcgrath2020gformulapackageestimating, young2014identificationestimationapproximation]
 paradigm: Robins
@@ -173,7 +173,7 @@ The parametric g-formula also needs correct models: the outcome model for a trea
 
 Per vault `CLAUDE.md` § Disambiguation Dictionary:
 
-- **g-formula vs g-computation vs g-estimation** (no Dictionary row). The first two name the same method, which *What If* prefers to call the g-formula; g-estimation is a different g-method, which estimates the parameters of a structural nested model (Ch 13, p. 181, side margin; Ch 14, p. 187; [g-estimation](g-estimation.md)).
+- **g-formula (g-computation) vs g-estimation** (row 53). The first two name the same method, which *What If* prefers to call the g-formula; g-estimation is a different g-method, which estimates the parameters of a structural nested model (Ch 13, p. 181, side margin; Ch 14, p. 187; [g-estimation](g-estimation.md)).
 - **Estimand vs Estimator vs Estimate (row 12).** The counterfactual contrast is the estimand, the g-formula the function of the observed data that identifies each mean in it, the parametric g-formula an estimator, and 3.5 kg an estimate.
 - **Identification vs Estimation (row 13).** Whether the formula equals the counterfactual mean depends on exchangeability, positivity and consistency, not on the estimator; the g-null paradox and model misspecification are problems of estimation (Young et al. 2014 source page, § Common confusions and § Limitations).
 - **Conditional vs Marginal effect measure (row 11).** The outcome model is conditional on $`L`$; averaging its predictions over the individuals gives a marginal mean, and averaging the survival worked out from them a marginal survival (Ch 17, § Common confusions of the chapter page, for survival; McGrath et al. 2020 source page, § Common confusions).

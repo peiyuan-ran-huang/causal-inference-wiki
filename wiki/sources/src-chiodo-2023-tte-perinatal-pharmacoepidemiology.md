@@ -17,13 +17,13 @@ tags:
   - causal-inference
   - observational
 created: 2026-06-16
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-16
 audited_by: opus-confirming-ci-audit-v1
-cross_model_verified_by: codex(gpt-6.1-sol)
-cross_model_verified_on: 2026-11-11
+cross_model_verified_by: codex(GPT-6)
+cross_model_verified_on: 2026-12-29
 sources:
   - chiodo2023emulatingtargettrial
 citation_key: chiodo2023emulatingtargettrial
@@ -31,7 +31,7 @@ study_design: methods-paper
 doi: 10.1007/s40471-023-00339-7
 paradigm: Robins
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-11 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-29 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1007/s40471-023-00339-7](https://doi.org/10.1007/s40471-023-00339-7)
 
@@ -76,7 +76,7 @@ The review's substantive output is a **challenge → mitigation** taxonomy with 
 - **Prevalent users of chronic medications** (e.g., antidepressants): time-zero alignment is more complex; risk of **prevalent-user bias** via **depletion of susceptibles** (higher-risk individuals removed from the at-risk population). Mitigations: stratified analysis of new vs prevalent users; the **treatment decision design** (Brookhart 2015, ref 25; described for pregnancy by Wood et al. 2023, ref 11) — anchoring time zero at clinical decision points (lab results, encounters) and aligning treatment assignment with the diagnostic criteria that make a person treatment-eligible; for the antihypertensive example, stratifying randomization by pre-pregnancy use.
 
 ### Immortal time bias
-Often arises from misalignment of treatment initiation and start of follow-up: the interval between time zero and treatment initiation is misclassified as "exposed" person-time, during which the exposed cannot (by design) experience the outcome (Fig. 1). Worked example — **Caniglia et al. (2023)** (antibiotic initiation 24-37-week gestation, preterm delivery): the authors emulated **a sequence of nested target trials at each gestational week from 24 to 36 weeks (13 sequential trials, 1-week enrolment each)**, pooling estimates. A **time-fixed** exposure definition (initiation any time in 24-37 weeks) produced a **spuriously protective** risk ratio; the sequential-nested approach instead suggested a small **increased** risk of preterm delivery (though likely confounded by indication, as bacterial-infection data were unavailable). General mitigations: align time zero with treatment initiation; sequential nested trials; an **intention-to-treat** approach (ignores post-baseline treatment changes), which, "particularly when treatment is anchored to time zero, can potentially mitigate the risk of immortal time bias"; the treatment decision design (assigns time zero independent of prescription-fill timing).
+Often arises from misalignment of treatment initiation and start of follow-up: the interval between time zero and treatment initiation is misclassified as "exposed" person-time, during which the exposed cannot (by design) experience the outcome (Fig. 1). Worked example — **Caniglia et al. (2023)** (antibiotic initiation 24-37-week gestation, preterm delivery): the authors emulated **a sequence of nested target trials at each gestational week from 24 to 36 weeks (13 sequential trials, 1-week enrolment each)**, pooling estimates. A **time-fixed** exposure definition (initiation any time in 24-37 weeks) produced a **spuriously protective** risk ratio; the sequential-nested approach instead suggested a small **increased** risk of preterm delivery (though likely prone to confounding by indication, as bacterial-infection data were unavailable). General mitigations: align time zero with treatment initiation; sequential nested trials; an **intention-to-treat** approach (ignores post-baseline treatment changes), which, "particularly when treatment is anchored to time zero, can potentially mitigate the risk of immortal time bias"; the treatment decision design (assigns time zero independent of prescription-fill timing).
 
 ### Exposure assessment
 Timing of medication initiation/discontinuation may be unrecorded; pregnant people self-discontinue and/or are less adherent than non-pregnant populations; **dynamic treatment regimens** (decision rules adjusting treatment to evolving health, e.g., HIV therapy) complicate exposure assignment. Worked example — **Caniglia et al. (2018)** (pre-conception ZDV/3TC/NVP vs TDF/FTC/EFV for HIV, adverse birth outcomes): used **historical and contemporaneous comparisons** to address time-varying confounding in dynamic treatment scenarios.

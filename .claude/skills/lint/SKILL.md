@@ -17,7 +17,7 @@ Read `CLAUDE.md` first. Its limits hold here without exception: work only inside
 
 | Check | What it looks at |
 |---|---|
-| 1 | frontmatter: required fields, allowed values, spelling of tags |
+| 1 | frontmatter: required fields, allowed values, spelling of tags; the page's title, a line `# <title>` above the text |
 | 2 | every source page has an identifier, its own or a parent's |
 | 3 | links between a method and what it assumes, uses or estimates go both ways |
 | 4 | pages that no other page links to |
@@ -42,7 +42,7 @@ Not checked here (numbers of the private working copy without a counterpart):
 | 6 | drift of terms: needs reading, so /audit does it (question 3) |
 | 8 | progress of the private wiki's own project plan: there is no such plan here |
 | 11 | age of the maintainer's own confidence ratings: the public pages do not carry them |
-| 12 | pages written under an older schema: the public rules have one version so far |
+| 12 | pages written under an older schema: no version of the public rules so far asks for a change of existing pages |
 | 15 | form of the index rows: part of check 14, which compares the index with a fresh one |
 | 17 | list of a page's extracted pictures: such lists are not published |
 | 18 | number of pictures against that list: the same |

@@ -17,13 +17,13 @@ tags:
   - targeted-learning
   - methods-paper
 created: 2026-06-25
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-26
 audited_by: opus-confirming-ci-audit-wf-v1
-cross_model_verified_by: codex(gpt-5.5)
-cross_model_verified_on: 2026-06-26
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-28
 sources:
   - diaz2023nonparametriccausaleffects
 citation_key: diaz2023nonparametriccausaleffects
@@ -31,7 +31,7 @@ study_design: methods-paper
 doi: 10.1080/01621459.2021.1955691
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-26 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1080/01621459.2021.1955691](https://doi.org/10.1080/01621459.2021.1955691)
 
@@ -66,7 +66,7 @@ This is a **methods/theory paper**; it is organised around notation, two effect 
 
 **Four estimators** (Section 5):
 1. **IPW** (inverse probability weighted) — extends Young, Hernán & Robins (2014), reweighting by the product over time of the density ratios `rt = g^d_t / gt`.
-2. **g-computation / substitution** — extends Robins, Hernán & Siebert (2004) and Taubman et al. (2009), plugging the recursively-estimated sequential regressions into Equation (2).
+2. **g-computation / substitution** — extends Robins, Hernán & Siebert (2004) and Taubman et al. (2009), plugging the recursively-estimated sequential regressions into Equation (2). Under data-adaptive estimation of the nuisance parameters, the IPW and substitution estimators generally cannot achieve √n-consistency, and the asymptotic distribution will generally be unknown, making it difficult to construct confidence intervals (pp. 851-852).
 3. **TMLE** (targeted minimum loss-based estimator) — a generalisation of van der Laan & Gruber (2012) / Díaz & van der Laan (2018); iteratively tilts the outcome regressions to solve the EIF estimating equation. **Locally efficient, √n-consistent, and (τ+1)-multiply robust consistent, under assumptions.**
 4. **SDR** (sequential regression estimator via SDR unbiased transformations) — generalises Luedtke et al. (2017) and Rotnitzky, Robins & Babino (2017). Same efficiency properties as the TMLE but **2^τ-multiply (sequentially doubly) robust consistent.**
 

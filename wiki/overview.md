@@ -13,7 +13,7 @@ This page lists a suggested reading order for target trial emulation, the conten
 5. [ITT vs per-protocol](comparisons/itt-vs-per-protocol.md) (cross-verified)
 6. [Intention-to-treat effect (ITT)](estimands/intention-to-treat.md) (cross-verified)
 7. [Per-protocol effect](estimands/per-protocol.md) (cross-verified)
-8. [Clone-censor-weight](methods/clone-censor-weight.md) (draft)
+8. [Clone-censor-weight](methods/clone-censor-weight.md) (cross-verified)
 9. [Sequential trial emulation](methods/sequential-trial-emulation.md) (draft)
 10. [TrialEmulation (R package)](entities/trial-emulation-r-package.md) (cross-verified)
 
@@ -29,7 +29,7 @@ Source pages to read alongside:
 
 ### Methods
 
-- [Clone-censor-weight](methods/clone-censor-weight.md) (draft)
+- [Clone-censor-weight](methods/clone-censor-weight.md) (cross-verified)
 - [Doubly robust estimation](methods/doubly-robust-estimation.md) (draft)
 - [g-estimation of structural nested models](methods/g-estimation.md) (draft)
 - [g-formula (standardization and the parametric g-formula)](methods/g-formula.md) (draft)

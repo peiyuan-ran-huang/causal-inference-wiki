@@ -3,13 +3,13 @@ title: "STA 640 — Chapter 3.5: Doubly robust estimation"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, doubly-robust, AIPW, propensity-score, outcome-regression, semiparametric, ATE, ATT]
 created: 2026-06-25
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
 audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(GPT-6)
-cross_model_verified_on: 2026-12-24
+cross_model_verified_on: 2026-12-28
 sources: [li2024sta640causalinference]
 citation_key: li2024sta640causalinference
 study_design: textbook-chapter
@@ -21,7 +21,7 @@ deck_title: "Doubly Robust Estimation"
 deck_pages: 46
 deck_authored: 2024-02-20 # not printed in the deck; date provenance not verified by cross-verify
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -93,10 +93,15 @@ A teaching deck; its numbers come from one simulation and one case study on surv
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted with their locations:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted with their locations (slide 2 also carries a DAG):
 
 - **Simulation RMSE/MAB tables (slides 15–16).** Numeric *tables* (not plots) of RMSE and mean absolute bias for outcome regression / IPW and doubly-robust (each ±trimming) / overlap weighting, by treatment prevalence (0.4, 0.1) and overlap ($`d=1`$ good, $`d=3`$ poor); representative values and the qualitative findings (DR's poor-overlap failure; outcome-model dominance) are under §Results.
 - **Case-study results table (slide 42).** The numeric PATT table is reproduced in full under §Results (a table, not a bitmap figure).
+
+### Slide 2
+*STA 640, Chapter 3.5, slide 2. Slide title: "Confounding".* (figure not shown)
 
 ## Limitations
 

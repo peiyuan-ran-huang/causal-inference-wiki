@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 6.1: Instrumental variables"
 type: source
 tags: [slides, STA640, fan-li, duke, instrumental-variables, IV, LATE, CACE, noncompliance, exclusion-restriction, monotonicity, 2SLS, ITT, MR]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Instrumental Variables"
 deck_pages: 45
 deck_authored: 2026-03-18
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -94,7 +94,12 @@ The ITT statistic is computed on the **mortality** (death-rate) scale (the numer
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted: the IV DAG ($`Z \to D \to Y`$, $`U \to D`$, $`U \to Y`$; slide 3), the Angrist–Pischke (2009, p. 190) "forbidden regression" **text excerpt** (slide 12 — a quoted prose-plus-equations passage, not a diagram), and the compliance-type $`2 \times 2`$ table (slide 22, reproduced in prose under §Methods). The Sommer–Zeger data table (slide 34) is reproduced under §Results.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted: the IV DAG ($`Z \to D \to Y`$, $`U \to D`$, $`U \to Y`$; slide 3), the Angrist–Pischke (2009, p. 190) "forbidden regression" **text excerpt** (slide 12 — a quoted prose-plus-equations passage, not a diagram), and the compliance-type $`2 \times 2`$ table (slide 22, reproduced in prose under §Methods). The Sommer–Zeger data table (slide 34) is reproduced under §Results.
+
+### Slide 3
+*STA 640, Chapter 6.1, slide 3. Slide title: "Instrumental Variables: DAG". The slide gives no source.* (figure not shown)
 
 ## Limitations
 

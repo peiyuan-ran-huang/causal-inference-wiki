@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 8: Causal inference with time — difference-in-diff
 type: source
 tags: [slides, STA640, fan-li, duke, difference-in-differences, DID, synthetic-control, panel-data, parallel-trends, ATT, staggered-adoption, lagged-dependent-variable, matrix-completion]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Causal Inference with time: Difference-in-Differences, Synthetic Co
 deck_pages: 90
 deck_authored: 2024-04-04
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -88,11 +88,37 @@ A teaching deck; two fully-worked DID-vs-LDV illustrations and the SC case study
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; some of the figure slides are noted (slides 61, 84 and 86 also carry figures):
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+Some of the figure slides are noted (slides 61, 84 and 86 also carry figures):
 
 - **DID schematic (slide 11; Angrist and Pischke, 2009)** — the parallel-trends / double-difference picture.
 - **DID-vs-LDV graphical checks (slides 37, 39)** — before-after scatterplots of the control group with linear and quadratic (slide 37) or linear (slide 39) fits, and the empirical CDFs $`F_t(y \mid G)`$ illustrating stochastic monotonicity.
 - **Synthetic-control trajectories (slides 42–43)** — California vs. the rest of the US, and California vs. synthetic California, per-capita cigarette sales over time.
+
+### Slide 11
+*STA 640, Chapter 8, slide 11. Slide title: "Graph Illustration". Caption on the slide: "Causal effects in the difference-in-differences design" Source named on the slide: Angrist and Pischke, 2009: Mostly Harmless Econometrics.* (figure not shown)
+
+### Slide 37
+*STA 640, Chapter 8, slide 37. Slide title: "Example: Graphical checks". Caption on the slide: "Left: linear and quadratic fitted lines of $`E(Y_{t+1} \mid G = 0, Y_t)`$. Right: empirical $`F_t(y \mid G = g)`$ $`(g = 0, 1)`$ satisfies Stochastic Monotonicity (1)." The slide gives no source.* (figure not shown)
+
+### Slide 39
+*STA 640, Chapter 8, slide 39. Slide title: "Example 2: Graphical checks". Caption on the slide: "Left: linear fitted lines of $`E(Y_{t+1} \mid G = 0, Y_t)`$. Right: empirical $`F_t(y \mid G = g)`$ $`(g = 0, 1)`$ satisfy Stochastic Monotonicity (1)." The slide gives no source.* (figure not shown)
+
+### Slide 42
+*STA 640, Chapter 8, slide 42. Slide title: "Cigarette Consumption: CA and Other US States". Caption on the slide: "Trends in per-capita cigarette sales: California vs. the rest of the United States." Source named on the slide: Abadie, Diamond, Hainmuller, 2010.* (figure not shown)
+
+### Slide 43
+*STA 640, Chapter 8, slide 43. Slide title: "Cigarette Consumption: CA and SC-CA". Caption on the slide: "Trends in per-capita cigarette sales: California vs. synthetic California." Source named on the slide: Abadie, Diamond, Hainmuller, 2010.* (figure not shown)
+
+### Slide 61
+*STA 640, Chapter 8, slide 61. Slide title: "Synthetic DID: Illustration". Source named on the slide: Arkhangelsky et al. (2021).* (figure not shown)
+
+### Slide 84
+*STA 640, Chapter 8, slide 84. Slide title: "Bayesian approaches and time series modeling". Source named on the slide: Brodersen, Kay H., et al. "Inferring causal impact using Bayesian structural time-series models." The Annals of Applied Statistics 9.1 (2015): 247-274.* (figure not shown)
+
+### Slide 86
+*STA 640, Chapter 8, slide 86. Slide title: "Placebo tests and lots of control periods". Source named on the slide: Brodersen, Kay H., et al. "Inferring causal impact using Bayesian structural time-series models." The Annals of Applied Statistics 9.1 (2015): 247-274.* (figure not shown)
 
 ## Limitations
 

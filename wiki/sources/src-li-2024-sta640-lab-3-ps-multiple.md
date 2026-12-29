@@ -3,7 +3,7 @@ title: "STA 640 — Lab 3: Propensity-score weighting with multiple treatments"
 type: source
 tags: [slides, STA640, fan-li, duke, lab, R, propensity-score, generalized-propensity-score, multiple-treatments, overlap-weights, IPW, health-disparities, PSweight, MEPS, ATE]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -20,7 +20,7 @@ deck_chapter: "lab-3"
 deck_title: "Lab: Propensity Score Weighting with Multiple Treatments"
 deck_pages: 15
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -61,7 +61,54 @@ The pattern: **Asian has the lowest adjusted health expenditure** — Black, His
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide/lab decks), no bitmaps are curated; the lab's figures are the **per-group generalized-PS density plots** (overlap diagnostics across the four race groups) and the **balance plots** across weighting schemes, whose substance (overlap adequacy, Asian/Black right-skew) is described under §Methods/§Results.
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The lab's figures are the **per-group generalized-PS density plots** (overlap diagnostics across the four race groups) and the **balance plots** across weighting schemes, whose substance (overlap adequacy, Asian/Black right-skew) is described under §Methods/§Results.
+
+### Page 3
+*STA 640, Lab 3, page 3. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.meps, type = 'density')`; heading of the plot: "Propensity score for group Asian".* (figure not shown)
+
+### Page 4, plot 1
+*STA 640, Lab 3, page 4, plot 1. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.meps, type = 'density')`; heading of the plot: "Propensity score for group Black".* (figure not shown)
+
+### Page 4, plot 2
+*STA 640, Lab 3, page 4, plot 2. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.meps, type = 'density')`; heading of the plot: "Propensity score for group Hispanic".* (figure not shown)
+
+### Page 4, plot 3
+*STA 640, Lab 3, page 4, plot 3. Comment in the lab: "Density plots of estimated propensity scores"; command: `plot(bal.meps, type = 'density')`; heading of the plot: "Propensity score for group White".* (figure not shown)
+
+### Page 5
+*STA 640, Lab 3, page 5. Comment in the lab: "Check covariates balance using the metric average standardized differences (ASD)"; command: `plot(bal.meps, metric = 'ASD')`.* (figure not shown)
+
+### Page 8
+*STA 640, Lab 3, page 8. Comment in the lab: "Covariates balance after trimming"; command: `plot(bal.meps.trim, metric = 'ASD')`.* (figure not shown)
+
+### Page 9, plot 1
+*STA 640, Lab 3, page 9, plot 1. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim, type = 'density')`; heading of the plot: "Propensity score for group Asian".* (figure not shown)
+
+### Page 9, plot 2
+*STA 640, Lab 3, page 9, plot 2. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim, type = 'density')`; heading of the plot: "Propensity score for group Black".* (figure not shown)
+
+### Page 9, plot 3
+*STA 640, Lab 3, page 9, plot 3. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim, type = 'density')`; heading of the plot: "Propensity score for group Hispanic".* (figure not shown)
+
+### Page 10
+*STA 640, Lab 3, page 10. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim, type = 'density')`; heading of the plot: "Propensity score for group White".* (figure not shown)
+
+### Page 11
+*STA 640, Lab 3, page 11. Comment in the lab: "Covariates balance after trimming"; command: `plot(bal.meps.trim.opt, metric = 'ASD')`.* (figure not shown)
+
+### Page 12, plot 1
+*STA 640, Lab 3, page 12, plot 1. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim.opt, type = 'density')`; heading of the plot: "Propensity score for group Asian".* (figure not shown)
+
+### Page 12, plot 2
+*STA 640, Lab 3, page 12, plot 2. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim.opt, type = 'density')`; heading of the plot: "Propensity score for group Black".* (figure not shown)
+
+### Page 12, plot 3
+*STA 640, Lab 3, page 12, plot 3. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim.opt, type = 'density')`; heading of the plot: "Propensity score for group Hispanic".* (figure not shown)
+
+### Page 13
+*STA 640, Lab 3, page 13. Comment in the lab: "Density plots of estimated propensity scores after trimming"; command: `plot(bal.meps.trim.opt, type = 'density')`; heading of the plot: "Propensity score for group White".* (figure not shown)
 
 ## Limitations
 

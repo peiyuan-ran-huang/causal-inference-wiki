@@ -3,7 +3,7 @@ title: "Positivity (experimental treatment assignment)"
 type: assumption
 tags: [positivity, experimental-treatment-assignment, ETA, identification, IPTW, overlap, observational, structural-violation, practical-violation]
 created: 2026-06-25
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -13,7 +13,7 @@ cross_model_verified_on: 2026-12-17
 sources: [hernan2020causalinferencewhat, petersen2010diagnosingrespondingviolations]
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-17 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-17 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # Positivity (experimental treatment assignment)
 
@@ -97,7 +97,7 @@ Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-re
 - **Identification vs Estimation ([Disambiguation row 13](../../_meta/constitution/disambiguation-dictionary.md#row-13)).** A **structural** positivity violation is an identification failure — when it fails, some of the conditional distributions in the G-computation formula are undefined, so without additional parametric assumptions a parameter that needs them is not identified, regardless of sample size (Petersen et al. 2010 source page, §Common confusions). A **practical** violation is an estimation-level concern (finite-sample bias) that the parametric bootstrap diagnoses even when the structural assumption holds.
 - **Identifiability vs Identifying assumption ([Disambiguation row 14](../../_meta/constitution/disambiguation-dictionary.md#row-14)).** Positivity is an identifying *assumption*; identifiability of the average causal effect is a joint property of the data and the full assumption-set (positivity together with exchangeability and consistency) — Fine Point 3.1's nonparametric-identifiability definition (Ch 3).
 - **Estimand vs Estimator vs Estimate ([Disambiguation row 12](../../_meta/constitution/disambiguation-dictionary.md#row-12)).** Petersen et al.'s responses change the estimand, not just the estimator: trimming, changing $`h(a, V)`$, or switching to a realistic rule each changes the causal effect being estimated, and restricting the adjustment set often results in a parameter that is not causal, although a smaller set may still be sufficient to control for confounding (Petersen et al. 2010, p. 49) — the explicit "trade-off between identifiability and proximity to the initial target of inference" (Petersen et al. 2010, p. 53). Conflating "we fixed the positivity problem" with "we still estimate the original estimand" is the error.
-- **Structural vs practical (random) non-positivity.** Structural zeros are theoretically impossible cells that do not improve with increasing sample size (Petersen et al. 2010 source page, §Background) and preclude causal inference about the entire population by IP weighting or standardization; practical zeros are finite-sample accidents that parametric models smooth over with the effective assumption of random nonpositivity (Ch 12, Fine Point 12.2, p. 169). Treating a structural zero as if it were random — extrapolating across it — is "particularly dangerous" (Petersen et al. 2010, p. 36).
+- **Structural vs practical (random) non-positivity (row 54).** Structural zeros are theoretically impossible cells that do not improve with increasing sample size (Petersen et al. 2010 source page, §Background) and preclude causal inference about the entire population by IP weighting or standardization; practical zeros are finite-sample accidents that parametric models smooth over with the effective assumption of random nonpositivity (Ch 12, Fine Point 12.2, p. 169). Treating a structural zero as if it were random — extrapolating across it — is "particularly dangerous" (Petersen et al. 2010, p. 36).
 
 ## Open Questions
 

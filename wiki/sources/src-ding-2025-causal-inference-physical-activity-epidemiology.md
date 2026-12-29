@@ -12,7 +12,7 @@ tags:
   - DAG
   - marginal-structural-model
 created: 2026-06-21
-last_updated: 2026-06-23
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - ding2025causalinferencephysical
@@ -25,7 +25,7 @@ audited_by: opus-confirming-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-23
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-23 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1136/bjsports-2024-109102](https://doi.org/10.1136/bjsports-2024-109102)
 
@@ -65,7 +65,7 @@ The editorial also cites:
 1. **Conceptualisation** -- confusion about research objective (descriptive vs predictive vs causal) and question-method mismatch (ref 20).
 2. **Defining exposure** -- ambiguous exposure definitions across participants or time points; recommends defining exposures analogously to a clinical trial, framed as a hypothetical intervention (ref 11).
 3. **Identifying causal structure** -- blindly selecting confounders leading to over-adjustment or collider bias; recommends DAGs (ref 14).
-4. **Selection of analytical sample** -- not excluding those who cannot perform PA (violating positivity); recommends explicitly defining the sample as in a clinical trial (ref 10).
+4. **Selection of analytical sample** -- not excluding those who cannot perform PA (in the wiki's terms, a positivity problem); recommends explicitly defining the sample as in a clinical trial (ref 10).
 5. **Analysis of the effect of complex exposures** -- using a single PA measurement for causal conclusions ignoring time-varying confounding; recommends marginal structural models under the counterfactual framework (ref 11).
 6. **Interpretation** -- findings interpreted beyond what methodology supports; recommends transparency about research question, hypothesis, estimates, and interpretive limits (refs 20, 21).
 
@@ -84,9 +84,9 @@ The authors acknowledge several limitations and scope boundaries:
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) (uses) -- TTE is the editorial's focal causal inference framework (ref 10)
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) (uses) -- Hernán & Robins What If textbook chapter on TTE (ref 11 in part)
 - [src-hernan-2018-c-word-scientific-euphemisms](src-hernan-2018-c-word-scientific-euphemisms.md) -- Hernán 2018 C-word editorial cited as ref 21, on scientific euphemisms and causal inference from observational data
-- [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) -- Dahabreh & Bibbins-Domingo 2024 JAMA editorial cited as ref 13, on journal acceptance of causal inference
+- [src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals](src-dahabreh-2024-causal-inference-effects-of-interventions-observational-studies-medical-journals.md) -- Dahabreh & Bibbins-Domingo 2024 JAMA article cited as ref 13, on journal acceptance of causal inference
 - [src-hernan-2020-what-if-ch7-confounding](src-hernan-2020-what-if-ch7-confounding.md) (uses) -- confounding discussion draws on standard framework
-- [src-hernan-2020-what-if-ch8-selection-bias](src-hernan-2020-what-if-ch8-selection-bias.md) (uses) -- collider bias / selection bias discussion
+- [src-hernan-2020-what-if-ch8-selection-bias](src-hernan-2020-what-if-ch8-selection-bias.md) (uses) -- collider bias discussion
 - [src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models](src-hernan-2020-what-if-ch12-ip-weighting-and-marginal-structural-models.md) -- Table 1 recommends marginal structural models under the counterfactual framework, citing ref 11 (Hernán & Robins 2020 *What If*); ding also cites the foundational Hernán et al 2000 MSM/zidovudine paper (ref 12) in the body text
 - [src-dickerman-2020-counterfactual-prediction](src-dickerman-2020-counterfactual-prediction.md) -- Dickerman is also represented in the vault; note that the Dickerman ref 16 in this editorial (Dickerman et al 2019 Am J Epidemiol, guideline-based PA and prostate cancer survival) is a different paper from this vault page
 - [src-labrecque-2026-how-and-when-to-use-causal-and-associational-language](src-labrecque-2026-how-and-when-to-use-causal-and-associational-language.md) -- thematically related: causal vs associational language in epidemiology
@@ -101,7 +101,7 @@ The authors acknowledge several limitations and scope boundaries:
 
 This editorial touches on several concepts that are frequently confused in the Disambiguation Dictionary:
 
-- **Confounding vs Selection bias**: The editorial distinguishes confounding bias (a third variable that is a common cause of both exposure and outcome) from collider bias (erroneously conditioning on a variable influenced by both exposure and outcome, or by another variable linked to the outcome), which is a form of selection bias. These are explicitly discussed as distinct mechanisms requiring different remediation strategies (pp. 963-964).
+- **Confounding vs Selection bias**: The editorial distinguishes confounding bias (a third variable that is a common cause of both exposure and outcome) from collider bias (erroneously conditioning on a variable influenced by both the exposure and the outcome (or another variable linked to the outcome)); the editorial does not use the term "selection bias".
 - **Identification vs Estimation**: The editorial implicitly invokes this distinction by noting that even when causal inference frameworks are not directly applied as analytical methods, they can serve as "guides to encourage researchers to rigorously and explicitly consider and address sources of biases at each stage of research" (p. 964) -- separating the conceptual identification step (framing the question correctly, specifying assumptions) from the estimation step (applying specific statistical methods).
 - **Estimand vs Estimator vs Estimate**: Table 1's "Conceptualisation" stage highlights the mismatch between descriptive, predictive, and causal research objectives and their corresponding methodologies, which maps onto the distinction between specifying the right estimand (causal question) versus applying the right estimator (analytical method) to obtain the right estimate.
 

@@ -11,7 +11,7 @@ distinction. Pages cite a pair by its number, as in "row 12"; the numbers never 
 - A row that says "alias to one canonical page" joins two names for the same thing. Every other row
   separates two different things.
 
-## The 52 pairs
+## The 57 pairs
 
 1. [Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)](#row-1)
 2. [ATE vs ATT](#row-2)
@@ -65,6 +65,11 @@ distinction. Pages cite a pair by its number, as in "row 12"; the numbers never 
 50. [Confounding by indication vs Channelling (channeling) bias](#row-50)
 51. [Confounding (common cause) vs Chance imbalance between randomised arms ("chance confounding")](#row-51)
 52. [Selection bias (conditioning on a common effect) vs "Selection bias" of trialists (systematic baseline differences between the groups compared)](#row-52)
+53. [g-formula (also called g-computation) vs g-estimation](#row-53)
+54. [Structural nonpositivity vs Random nonpositivity](#row-54)
+55. [Hazard ratio vs Contrast of risks (risk ratio, risk difference)](#row-55)
+56. [Targeted minimum loss-based estimation (TMLE) vs Augmented IP weighting (AIPW)](#row-56)
+57. [Ascertainment bias (who is in the sample) vs Ascertainment bias (how the outcome is determined)](#row-57)
 
 ## The rules
 
@@ -78,7 +83,7 @@ Operationally equivalent under potential outcomes; alias to one canonical page (
 
 **ATE** vs **ATT**
 
-Different estimands. ATE = `E[Y(1) − Y(0)]` over the population; ATT = `E[Y(1) − Y(0) | A=1]` restricted to the treated. Methods that target one do not necessarily target the other (e.g., matching-only → ATT).
+Different estimands. ATE = `E[Y(1) − Y(0)]` over the population; ATT = `E[Y(1) − Y(0) | A=1]` restricted to the treated. Methods that target one do not necessarily target the other (e.g., matching-only → ATT). With an instrumental variable the estimand can be a third one: if monotonicity is assumed and not homogeneity of the effect, a dichotomous causal instrument gives the effect in the compliers (LATE), in general not the ATE; in a trial where nobody can get the treatment without being assigned to it, that is the ATT (Hernán & Robins Ch 16, §16.3-§16.4, pp. 214-220).
 
 ### Row 3
 
@@ -90,7 +95,7 @@ Related but not identical. Exclusion restriction is the general IV assumption (i
 
 **ITT (TTE)** vs **Per-protocol (TTE)**
 
-Different estimands. ITT preserves randomization-style analysis (everyone analyzed in original assignment, regardless of adherence). Per-protocol estimates the effect under sustained adherence (requires g-methods or IV adjustment for time-varying confounding by adherence).
+Different estimands. ITT preserves randomization-style analysis (everyone analyzed in original assignment, regardless of adherence). Per-protocol estimates the effect under sustained adherence. Adherence is not randomized, so this generally requires adjustment for prognostic factors that also bear on adherence, at baseline and during follow-up, generally by g-methods if the strategies are sustained over time. Instrumental variable estimation can sometimes be used instead, under strong assumptions of its own (Hernán & Robins Ch 22, pp. 308, 319-320; Fu et al. 2026 source page, § Identification).
 
 ### Row 5
 
@@ -204,7 +209,7 @@ A **confounder** is a common cause on an open backdoor path ($`A \leftarrow C \t
 
 **Surrogate mediator** vs **True mediator**
 
-In the interventionist theory of mediation, a **true** mediator is one on which intervening to set $`M`$ is **well defined**; when no well-defined intervention on $`M`$ exists, $`M`$ is only a **surrogate** for an unknown variable $`H`$ for which such interventions exist — and the mediator-based direct effects (pure/natural and controlled) do **not exist**, leaving only the **separable-effects** framework (which intervenes on components of *treatment*, not on $`M`$). The distinction turns on the well-defined-intervention judgment, which is often unclear in applied work. (Hernán-Robins 2020 Ch 23 §23.4 and Fine Point 23.2, p. 330.)
+In the causal-diagram theory of *What If* (§9.5), a **true** mediator is one on which intervening to set $`M`$ is **well defined**; when no well-defined intervention on $`M`$ exists, $`M`$ is only a **surrogate** for an unknown variable $`H`$ for which such interventions exist — and the mediator-based direct effects (pure/natural and controlled) do **not exist**. **Separable effects**, which concern interventions on components of *treatment* rather than on $`M`$, can still exist if such components are substantively meaningful and can be intervened on. Interventions on a putative mediator are often not well defined. (Hernán-Robins 2020 Ch 23 §23.4 and Fine Point 23.2, p. 330.)
 
 ### Row 24
 
@@ -379,3 +384,33 @@ A **rung-2** query is $`P(Y \mid do(X = x))`$ — the distribution of the outcom
 **Selection bias (conditioning on a common effect)** vs **"Selection bias" of trialists (systematic baseline differences between the groups compared)**
 
 **One term, two vocabularies.** In this wiki **selection bias** is bias due to conditioning on a common effect of treatment, or a cause of it, and outcome, or a cause of it ([selection-bias](../../wiki/concepts/selection-bias.md)). In the Cochrane Risk of Bias Tool that Mansournia et al. (2017) describe, the term means the result of "systematic differences between baseline characteristics of the groups that are compared"; in structural terms that is confounding when knowledge of the treatment influences assignment, and selection bias when it influences recruitment ([src-mansournia-2017-biases-randomized-trials](../../wiki/sources/src-mansournia-2017-biases-randomized-trials.md), § Results). Differential loss to follow-up, which is selection bias here, is attrition bias there. Row 7 is a different question: it separates two structures, not two uses of one word. *Tell*: does the text define the term by how the groups differ at baseline, or by what the analysis conditions on?
+
+### Row 53
+
+**g-formula (also called g-computation)** vs **g-estimation**
+
+**Similar names, different methods.** **g-formula** and **g-computation** are synonyms; *What If* uses only the first, as the second is often confused with g-estimation (Hernán & Robins Ch 13, p. 181). Its parametric version models the outcome and standardizes over the confounders. **g-estimation** estimates the parameters of a structural nested model, which describes the treatment effect within levels of the confounders: it looks for the parameter value at which the outcome, with the modelled effect taken away, is no longer associated with treatment, given the confounders; in a mean model only its mean has to agree (Ch 14, §14.2-§14.5 and Technical Point 14.2, pp. 188-198). Without censoring and without time-varying confounders, the first needs a correct model for the outcome and none for the confounders (Ch 13, pp. 181-182); the second needs one for the effect and, in its basic form, one for the treatment (Ch 14, pp. 194-198). As described here, both assume exchangeability given the measured confounders. *Tell*: is the outcome predicted and averaged over the confounders, or is a parameter of a structural nested model sought?
+
+### Row 54
+
+**Structural nonpositivity** vs **Random nonpositivity**
+
+**Impossible, or absent by chance.** **Structural**: people with certain values of the confounders cannot receive one of the treatment levels. A larger sample does not help (Petersen et al. 2010 source page, § Background), and IP weighting or standardization cannot give the average effect in the whole population (Hernán & Robins Ch 12, Fine Point 12.2, p. 169). One can change the question, to the strata in which positivity holds (same place) or to treatment rules that the data support (Petersen, § Results), or add an assumption: an outcome model that extrapolates, which brings bias if it is wrong where there are no data (Ch 13, Fine Point 13.1, p. 176; p. 182, margin). **Random**: every level is possible in every stratum, but in a finite sample some strata happen to contain nobody at one level. A parametric model can smooth over these empty cells with data from other strata; for IP weights this assumes that the nonpositivity is random (Fine Point 12.2). An empty cell in the data does not say which kind it is; subject-matter knowledge has to. *Tell*: would the cell still be empty if the sample were unlimited?
+
+### Row 55
+
+**Hazard ratio** vs **Contrast of risks (risk ratio, risk difference)**
+
+**Different denominators.** The **risk** by a given time is a proportion of everybody present at baseline. The **hazard** at a given time, in discrete time, is the proportion who have the event then among those still event-free, so a hazard ratio compares survivors (Hernán & Robins Ch 17, p. 229). Two consequences (Fine Point 17.2, p. 231): hazard ratios generally change over time, and the single one that a Cox model reports is a weighted average of them; and once treatment has affected who is still event-free, the survivors of the two groups generally differ in other causes of the event, a selection bias that random assignment does not prevent. It is absent if treatment has no effect on the event at any time. A risk ratio is free of this bias under randomization (Ch 8, Technical Point 8.1). *Tell*: at a later time, does the denominator hold everybody who started, or only those who are left?
+
+### Row 56
+
+**Targeted minimum loss-based estimation (TMLE)** vs **Augmented IP weighting (AIPW)**
+
+**Two doubly robust estimators, not two names for one.** Both combine a model for the treatment with one for the outcome, and under the usual identifiability assumptions both are consistent if either model is correct. **AIPW** averages, for each treatment level, the predictions of the outcome model and adds a correction term, the IP weighted residuals of the people who had that level (Hernán & Robins Ch 13, Technical Point 13.2, p. 184). **TMLE**, in the form the book shows, puts a covariate made from the treatment model into the outcome model and averages the predictions; fitted so, the correction term for the effect is zero in every sample. The doubly robust plug-in estimator of Bang and Robins is one (Fine Point 13.2, p. 182; Technical Point 13.3, p. 185). "Doubly robust" names the class, not one member. Machine learning for the two models is possible with both (p. 184). *Tell*: is a correction term added to an average, or is the outcome model refitted so that this term is zero?
+
+### Row 57
+
+**Ascertainment bias (who is in the sample)** vs **Ascertainment bias (how the outcome is determined)**
+
+**One term, two senses, taken from different papers.** Griffith et al. (2020) give **ascertainment bias** as another name for collider bias: being in the sample depends on the risk factor and the outcome, or on their causes ([src-griffith-2020-collider-bias-covid](../../wiki/sources/src-griffith-2020-collider-bias-covid.md), § Background). Row 24 uses the word so. Mansournia et al. (2017) give it as another name for detection bias: the outcome is assessed differently because the treatment or the assignment is known, a measurement bias that masking the assessors can avoid ([src-mansournia-2017-biases-randomized-trials](../../wiki/sources/src-mansournia-2017-biases-randomized-trials.md)). The Catalogue of Bias defines the term by who is included, but also uses it for outcomes recorded differently (group 5 source page, § Limitations). The line between the two senses is this wiki's own; one study can have both. *Tell*: does the bias come from who is in the analysis, or from how the outcome was determined?

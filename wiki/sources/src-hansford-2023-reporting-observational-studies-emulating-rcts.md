@@ -22,10 +22,10 @@ doi: 10.1001/jamanetworkopen.2023.36023
 audit_scope: facts-only
 audited_on: 2026-06-21
 audited_by: opus-confirming-audit-v1
-cross_model_verified_by: codex(gpt-5.5)
-cross_model_verified_on: 2026-06-22
+cross_model_verified_by: codex(gpt-6)
+cross_model_verified_on: 2026-12-27
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-27 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jamanetworkopen.2023.36023](https://doi.org/10.1001/jamanetworkopen.2023.36023)
 
@@ -55,7 +55,7 @@ The review was reported according to PRISMA 2020 and prospectively registered on
 
 ## Identification
 
-This paper is a systematic review of reporting practices and does not itself rely on causal identification assumptions. The 7 predefined target-trial protocol components it assesses (eligibility criteria, treatment strategies, treatment assignment, outcomes, follow-up, causal contrasts, analysis plan) are the standard elements of the Hernán-Robins emulation framework that underpin causal identification in individual target trial emulation studies.
+This paper is a systematic review of reporting practices and does not itself rely on causal identification assumptions. The 7 predefined target-trial protocol components it assesses (eligibility criteria, treatment strategies, treatment assignment, outcomes, follow-up, causal contrasts, analysis plan) are the standard elements of the Hernán-Robins emulation framework, which the paper says may help reduce common biases in observational analyses.
 
 ## Results
 
@@ -136,16 +136,16 @@ Additional note from the Strengths and Limitations subsection: the framework is 
 - [src-hernan-2016-using-big-data-to-emulate-a-target-trial](src-hernan-2016-using-big-data-to-emulate-a-target-trial.md) (depends-on) — The foundational target trial framework paper (Hernán & Robins, 2016) that this review uses as the reference standard for its 7 protocol components
 - [src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data](src-hernan-2022-tte-target-trial-emulation-a-framework-for-causal-inference-from-observational-data.md) (depends-on) — Hernán (2022) JAMA paper on the TTE framework
 - [src-hernan-2020-what-if-ch22-target-trial-emulation](src-hernan-2020-what-if-ch22-target-trial-emulation.md) (depends-on) — What If Ch 22 on target trial emulation
-- [src-cashin-2025-target-statement-transparent-reporting-tte](src-cashin-2025-target-statement-transparent-reporting-tte.md) — The TARGET reporting guideline (Cashin et al., 2025) was directly informed by the findings of this systematic review (the present paper states "The findings of this review will be used to inform the development of a reporting guideline for studies explicitly aiming to emulate a target trial")
+- [src-cashin-2025-target-statement-transparent-reporting-tte](src-cashin-2025-target-statement-transparent-reporting-tte.md) — The TARGET reporting guideline (Cashin et al., 2025) cites this systematic review as the first step of its development (read in the TARGET article, not in this paper, and not cross-model verified; the present paper states "The findings of this review will be used to inform the development of a reporting guideline for studies explicitly aiming to emulate a target trial")
 - [src-dickerman-2020-counterfactual-prediction](src-dickerman-2020-counterfactual-prediction.md) — Dickerman is a co-author of this review
 - [src-keogh-2023-sequential-trials-and-msm](src-keogh-2023-sequential-trials-and-msm.md) — Related TTE methodology
 - [src-pearce-2023-tte-gold-standard-observational-studies](src-pearce-2023-tte-gold-standard-observational-studies.md) — TTE as a gold standard for observational research
 
 ## Common confusions
 
-**ITT vs Per-protocol** (Disambiguation Dictionary row 4): This review extracts whether studies reported their causal contrast(s)/estimand(s), finding that only 146 (73%) did so. The target trial framework requires explicit specification of whether the study targets an intention-to-treat effect or a per-protocol effect, and many studies in the review failed to make this distinction clear. The review operationalized the 7 protocol components (including the causal contrast) in eAppendix 4 in Supplement 1; in the target trial framework, the causal contrast corresponds to the estimand of interest, e.g., the intention-to-treat or per-protocol effect.
+**ITT vs Per-protocol** (Disambiguation Dictionary row 4): This review extracts whether studies reported their causal contrast(s)/estimand(s), finding that only 146 (73%) did so. The target trial framework requires explicit specification of whether the study targets an intention-to-treat effect or a per-protocol effect; the main article does not say how many studies made this distinction. The review operationalized the 7 protocol components (including the causal contrast) in eAppendix 4 in Supplement 1; in the target trial framework, the causal contrast corresponds to the estimand of interest, e.g., the intention-to-treat or per-protocol effect.
 
-**Identification vs Estimation** (Disambiguation Dictionary row 13): The review highlights a gap between identification (specifying the target trial protocol and the assumptions required for causal inference) and estimation (the statistical analysis plan). While 194 (97%) reported an analysis plan and 158 (79%) reported exchangeability, only 27 (14%) reported positivity and 13 (7%) reported consistency — suggesting that identification assumptions beyond exchangeability are underreported even when estimation methods are described.
+**Identification vs Estimation** (Disambiguation Dictionary row 13): The review's figures can be read as a gap between identification (specifying the target trial protocol and the assumptions required for causal inference) and estimation (the statistical analysis plan); this reading is the wiki's, not the authors'. While 194 (97%) reported an analysis plan and 158 (79%) reported exchangeability, only 27 (14%) reported positivity and 13 (7%) reported consistency — suggesting that identification assumptions beyond exchangeability are underreported even when estimation methods are described.
 
 ## Quotes
 
@@ -153,7 +153,7 @@ Additional note from the Strengths and Limitations subsection: the framework is 
 
 > "The aim to emulate a target trial was explicit in 70 study titles (35%)." (Abstract, p. 1)
 
-> "No established, consensus-based guidelines are available to support authors reporting studies emulating a target trial." (Discussion, p. 9)
+> "No established, consensus-based guidelines are available to support authors reporting studies emulating a target trial." (Discussion, p. 10)
 
 > "Using the target trial framework is neither necessary nor sufficient for obtaining valid causal effect estimates from observational analyses; however, the framework may guide the implementation of sound principles of causal inference and study design." (Strengths and Limitations, p. 10)
 

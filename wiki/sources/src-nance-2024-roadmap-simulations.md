@@ -13,7 +13,7 @@ tags:
   - estimator-selection
   - observational
 created: 2026-06-16
-last_updated: 2026-12-26
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - nance2024causalroadmapsimulations
@@ -27,9 +27,11 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000001773](https://doi.org/10.1097/EDE.0000000000001773)
+
+# The Causal Roadmap and simulations to improve the rigor and reproducibility of real-data applications
 
 ## TL;DR
 

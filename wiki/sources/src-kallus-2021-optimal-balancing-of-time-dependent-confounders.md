@@ -15,7 +15,7 @@ tags:
   - RKHS
   - informative-censoring
 created: 2026-06-06
-last_updated: 2026-06-12
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-09
@@ -30,13 +30,13 @@ doi: 10.1515/jci-2020-0033
 paradigm: Robins
 estimand: ATE
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1515/jci-2020-0033](https://doi.org/10.1515/jci-2020-0033)
 
 # Optimal Balancing of Time-Dependent Confounders for Marginal Structural Models
 
-**Kallus N, Santacatterina M.** *Journal of Causal Inference.* 2021;9(1):345-369. doi:10.1515/jci-2020-0033
+**Kallus N, Santacatterina M.** *Journal of Causal Inference.* 2021;9(1):345-369. doi:10.1515/jci-2020-0033. The version read is the preprint arXiv:1806.01083v2 (2019): all page, equation and figure locators, results and figures on this page are from it.
 
 ## TL;DR
 
@@ -69,11 +69,11 @@ Under the assumptions of consistency, positivity, and sequential ignorability, t
 E[W \mathbb{1}[\bar{A} = \bar{a}] Y] - E[Y(\bar{a})] = \sum_{t=1}^{T} \delta_{a_t}^{(t)}(W, g_{\bar{a}}^{(t)})
 ```
 
-where each discrepancy $`\delta_{a_t}^{(t)}`$ measures the imbalance at time $`t`$ between the weighted distribution of confounders among units treated at level $`a_t`$ and the overall population distribution. Imbalance is then defined as the average squared discrepancy over all treatment regimes (eq. 8, p. 12).
+where each discrepancy $`\delta_{a_t}^{(t)}`$ measures a discrepancy at time $`t`$ between the weighted units treated at level $`a_t`$ and the whole population: in the baseline confounders at $`t = 1`$, and in treatment and confounder histories, with the population weighted too, at $`t \geq 2`$ (p. 11). Imbalance is then defined as the average squared discrepancy over all treatment regimes (eq. 8, p. 12).
 
 ### Worst-case imbalance (Section 3.2)
 
-Since the discrepancy functions depend on unknown functions $`g_{\bar{a}}^{(t)}`$, the authors consider worst-case discrepancies by taking suprema over unit-norm functions (p. 14). A key result is that the worst-case imbalance depends only on the treatment at time $`t`$ ($`a_t`$), not on the entire treatment trajectory $`\bar{a}`$ (eq. 9, p. 14). This means the number of discrepancies to minimize grows **linearly** in $`T`$ rather than exponentially like the number of treatment regimes $`2^T`$. [The decomposition in eq. 9 yields $`2T`$ terms: $`\Delta_0^{(t)}`$ and $`\Delta_1^{(t)}`$ at each time point.]
+Since the discrepancy functions depend on unknown functions $`g_{\bar{a}}^{(t)}`$, the authors consider worst-case discrepancies by taking suprema over unit-norm functions (p. 14). A key result is that the worst-case discrepancy at time $`t`$ depends only on the treatment at that time ($`a_t`$), not on the entire treatment trajectory $`\bar{a}`$ (p. 14). This means the number of discrepancies to minimize grows **linearly** in $`T`$ rather than exponentially like the number of treatment regimes $`2^T`$. [The decomposition in eq. 9 yields $`2T`$ terms: $`\Delta_0^{(t)}`$ and $`\Delta_1^{(t)}`$ at each time point.]
 
 ### KOW optimization problem (Sections 3.3-3.4)
 
@@ -93,7 +93,7 @@ which can be solved with off-the-shelf quadratic programming solvers.
 
 ### Practical guidelines (Section 4)
 
-The authors recommend using product kernels $`\mathcal{K}_t = \mathcal{K}_t^{(1)} \cdot \mathcal{K}_t^{(2)}`$ with a linear kernel for the treatment history and a polynomial kernel for the confounder history (p. 17-18). In simulations, the product of a linear kernel and a quadratic kernel ($`d=2`$) outperformed all comparators. Hyperparameters ($`\theta`$, kernel degree $`d`$) and the penalization parameter $`\lambda`$ are tuned via Gaussian process marginal likelihood (p. 18-19).
+The authors recommend using product kernels $`\mathcal{K}_t = \mathcal{K}_t^{(1)} \cdot \mathcal{K}_t^{(2)}`$ with a linear kernel for the treatment history and a polynomial kernel for the confounder history (p. 17-18). In simulations, the product of a linear kernel and a quadratic kernel ($`d=2`$) outperformed all comparators with respect to MSE. Hyperparameters ($`\theta`$) and the penalization parameter $`\lambda`$ are tuned via Gaussian process marginal likelihood (p. 18-19).
 
 ### Extension to informative censoring (Section 6)
 
@@ -109,7 +109,7 @@ The paper explicitly states and relies on the following identifying assumptions 
 
 For the informative censoring extension (Section 6), an additional assumption is required:
 
-- **Sequentially ignorable censoring**: $`Y(\bar{a}) \perp\!\!\!\perp \bar{C}_t \mid \bar{A}_t, \bar{X}_t`$ (eq. 13, p. 33), citing Robins et al. (1999).
+- **Sequentially ignorable censoring**: $`Y(\bar{a}) \perp\!\!\!\perp \bar{C}_t \mid \bar{A}_t, \bar{X}_t`$ (eq. 13, p. 33).
 
 ## Results
 
@@ -132,8 +132,8 @@ The simulations used $`T = 3`$ time periods, 3 time-dependent confounders, sampl
 
 | Finding | Source location |
 |---|---|
-| KOW computation time grew linearly in $`T`$; CBPS-full grew exponentially | p. 31, Figure 5 |
-| KOW computation time remained constant as number of covariates increased; CBPS-full increased | p. 31, Figure 5 |
+| KOW was slower than both CBPS versions at small $`T`$; its time grew linearly in $`T`$, that of both CBPS versions exponentially | p. 31, Figure 5 |
+| KOW computation time remained constant as number of covariates increased; both CBPS versions increased, CBPS-full more rapidly (CBPS-approx stayed the fastest in the right panel) | p. 31, Figure 5 |
 | For $`T = 3`$: tuning parameters = 21% of KOW time, constructing matrices = 78.8%, solving QP = 0.2% | p. 31 |
 
 ### Application 1: HIV treatment and time to death (Section 7.1)
@@ -171,47 +171,47 @@ The full-PDF Docling extraction crashed with a Windows access violation (0xC0000
 ### Figure 1 (PDF p. 25)
 ![Figure 1](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-01-page-25.png)
 
-*Figure 1: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+*Figure 1: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Source: Kallus & Santacatterina, arXiv:1806.01083v2 (2019).*
 
 *Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ### Figure 2 (PDF p. 26)
 ![Figure 2](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-02-page-26.png)
 
-*Figure 2: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000, in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+*Figure 2: Bias and MSE of the estimated time-varying treatment effect using KOW (solid), IPTW (dashed), sIPTW (dotted) and CBPS (dashed-dotted) when increasing the sample size from n = 100 to n = 1,000, in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Source: Kallus & Santacatterina, arXiv:1806.01083v2 (2019).*
 
 *Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ### Figure 3 (PDF p. 28)
 ![Figure 3](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-03-page-28.png)
 
-*Figure 3: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 1500 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+*Figure 3: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 1500 in the linear-correct scenario (top panels) and in the linear-overspecified scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina, arXiv:1806.01083v2 (2019).*
 
 *Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ### Figure 4 (PDF p. 29)
 ![Figure 4](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-04-page-29.png)
 
-*Figure 4: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 3,000 in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ = 0, . . . , 3,000, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+*Figure 4: Ratios of squared biases and MSEs comparing KOW with IPTW (solid), sIPTW (dashed) and CBPS (dotted) across values of λ = 0, . . . , 3,000 in the nonlinear-misspecified scenario (top panels) and in the nonlinear-correct scenario (bottom panels). Ratios above 1 means that KOW had a lower bias or MSE. Vertical bars show the mean value of λ = 0, . . . , 3,000, across simulations, obtained as described in Section 5.2.1. Source: Kallus & Santacatterina, arXiv:1806.01083v2 (2019).*
 
 *Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ### Figure 5 (PDF p. 32)
 ![Figure 5](../source-figures/kallus-2021-optimal-balancing-of-time-dependent-confounders/raw/fig-05-page-32.png)
 
-*Figure 5: Mean computational time in seconds of KOW (solid), CBPS with full covariate matrix (dashed), and CBPS with the low-rank approximation of the full matrix (dotted) over time periods when n = 100, p = 3 and T = 2, . . . , 10 (left panel) and over number of covariates, when n = 100, T = 5 and p = 3, . . . , 8 (right panel). Source: Kallus & Santacatterina (2021), Journal of Causal Inference.*
+*Figure 5: Mean computational time in seconds of KOW (solid), CBPS with full covariate matrix (dashed), and CBPS with the low-rank approximation of the full matrix (dotted) over time periods when n = 100, p = 3 and T = 2, . . . , 10 (left panel) and over number of covariates, when n = 100, T = 5 and p = 3, . . . , 8 (right panel). Source: Kallus & Santacatterina, arXiv:1806.01083v2 (2019).*
 
 *Figure from Kallus and Santacatterina (2021), [original source](https://doi.org/10.1515/jci-2020-0033). © its authors or publisher; not covered by this repository's licence.*
 
 ## Limitations
 
-The paper's own stated limitations and caveats (Section 8, p. 42-43, faithful summary):
+Limitations and caveats drawn from the paper, which has no limitations section of its own:
 
-1. **Reliance on kernel choice.** The method's performance depends on the choice of kernel and its hyperparameters. The authors suggest using product kernels (linear for treatment history, polynomial for confounder history) and marginal likelihood tuning, but acknowledge "many other choices of kernel are also possible and may be more appropriate in a particular application" (p. 18).
-2. **Penalization parameter selection.** The choice of $`\lambda`$ controls the bias-variance trade-off; the authors use marginal likelihood but note that cross validation and other approaches may also be viable (p. 42-43). They also discuss reformulating the optimization as a constrained problem (bounded precision $`\xi`$ instead of penalized $`\lambda`$) following Santacatterina and Bottai (2018), which may be more interpretable for practitioners; the two formulations are equivalent via Lagrangian duality (p. 42).
+1. **Reliance on kernel choice.** The method's performance depends on the choice of kernel and its hyperparameters. The authors suggest using product kernels (linear for treatment history, polynomial for confounder history) and marginal likelihood tuning, but acknowledge "[m]any other choices of kernel are also possible and may be more appropriate in a particular application" (p. 18).
+2. **Penalization parameter selection.** The choice of $`\lambda`$ controls the bias-variance trade-off; larger biases of KOW in some simulated cases are put down to choosing $`\lambda`$ "with an eye toward minimizing MSE" (p. 24); the authors use marginal likelihood but note that cross validation and other approaches may also be viable (p. 42-43). They also discuss reformulating the optimization as a constrained problem (bounded precision $`\xi`$ instead of penalized $`\lambda`$) following Santacatterina and Bottai (2018), which may be more interpretable for practitioners; the two formulations are equivalent via Lagrangian duality (p. 42).
 3. **Quadratic penalty as a precision surrogate.** The squared distance from uniform weights serves as a convex surrogate for the variance of the WLS estimator (under homoskedasticity or bounded residual variances), but one may alternatively directly penalize the covariance matrix of the WLS estimator "at the cost of no longer being able to use convex-quadratic optimization" (p. 42).
 4. **CBPS comparison incomplete in the HIV application.** CBPS was not compared in the HIV application because "it does not handle informative censoring" and "CBPS requires a complete $`n \times T`$ matrix of observed time-dependent confounders, while in the MACS dataset many entries are missing" (p. 36).
-5. **Software dependencies.** The implementation required Gurobi (commercial QP solver) and Matlab's GPML toolbox for hyperparameter tuning, accessed from R via R.matlab (p. 22-23, 36-37).
+5. **Software dependencies.** The implementation used Gurobi as QP solver (the paper says that "off-the-shelf solvers" will do, p. 5) and Matlab's GPML toolbox for hyperparameter tuning, accessed from R via R.matlab (p. 22-23, 36-37).
 
 ## Connections
 
@@ -228,7 +228,7 @@ Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4 mandatory):
 
 - **Estimand vs Estimator vs Estimate** — The paper's estimand is the MSM parameter $`\boldsymbol{\beta}`$ defined through $`E[Y(\bar{a})] = g(\bar{a}, \boldsymbol{\beta})`$, which is a population-level causal quantity (the estimand). KOW is the estimator: it produces weights that are plugged into WLS to yield the point estimate $`\hat{\boldsymbol{\beta}}`$. The paper compares estimators (KOW, IPTW, sIPTW, CBPS) targeting the same estimand but differing in how they construct weights.
 - **Conditional exchangeability (Hernán-Robins) vs No unmeasured confounding (Rubin)** — The paper uses the term "sequential ignorability" (eq. 2, p. 7), citing both Imbens and Rubin (2015) and Hernán and Robins (2010). Sequential ignorability is the time-varying extension of conditional exchangeability: at each time point $`t`$, the potential outcome is independent of treatment assignment given the treatment and confounder history up to $`t`$.
-- **PSM vs IPW** — KOW bypasses the propensity score estimation step entirely. Rather than first estimating propensity scores and then inverting them (as IPTW does) or matching on them (as PSM does), KOW directly optimizes weights to minimize covariate imbalance. This makes it robust to propensity score model misspecification but at the cost of requiring a kernel specification and a QP solver.
+- **PSM vs IPW** — KOW bypasses the propensity score estimation step entirely. Rather than first estimating propensity scores and then inverting them (as IPTW does) or matching on them (as PSM does), KOW directly optimizes weights to minimize covariate imbalance. The authors report that KOW is "more robust to model misspecification compared with the other methods" (p. 5); it requires a kernel specification and a QP solver.
 
 ## Quotes
 

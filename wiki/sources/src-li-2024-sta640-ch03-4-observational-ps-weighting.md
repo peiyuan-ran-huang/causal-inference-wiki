@@ -3,13 +3,13 @@ title: "STA 640 — Chapter 3.4: Propensity score weighting"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, propensity-score, IPW, IPTW, balancing-weights, overlap-weights, ATO, covariate-balance, ATE]
 created: 2026-06-25
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
 audited_by: opus-confirming-audit-v1
-cross_model_verified_by: codex(gpt-6)
-cross_model_verified_on: 2026-12-24
+cross_model_verified_by: codex(GPT-6)
+cross_model_verified_on: 2026-12-28
 sources: [li2024sta640causalinference]
 citation_key: li2024sta640causalinference
 study_design: textbook-chapter
@@ -21,7 +21,7 @@ deck_title: "Propensity Score Weighting"
 deck_pages: 69
 deck_authored: 2026-02-11  # not printed on the deck
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-28 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -71,8 +71,8 @@ For a chosen $`h`$, the **balancing weights** (eq. 2) are $`w_1(x) \propto h(x)/
 | matching | $`\min\{e(x), 1-e(x)\}`$ | — | $`\big(\tfrac{\min\{e, 1-e\}}{e(x)}, \tfrac{\min\{e, 1-e\}}{1-e(x)}\big)`$ |
 
 **Overlap weights (slides 23–33).** *Theorem 2* gives the large-sample variance $`N\cdot\mathbb{E}_x\mathbb{V}[\hat\tau_h \mid X] \to \int f(x)h(x)^2[\tfrac{v_1(x)}{e(x)} + \tfrac{v_0(x)}{1-e(x)}]\mu(dx)/C_h^2`$ ($`v_z = \mathbb{V}[Y(z)\mid X]`$, $`C_h = \int h f\,\mu(dx)`$); *Corollary 1*: under homoscedasticity, $`h(x) \propto e(x)(1-e(x))`$ **minimizes** the asymptotic variance among all $`h`$. This motivates the **overlap weights** (Li, Morgan and Zaslavsky, 2018): $`h(x) = e(x)(1-e(x))`$, so $`w_1(x) \propto 1-e(x)`$ for $`Z=1`$ and $`w_0(x) \propto e(x)`$ for $`Z=0`$ — **each unit weighted by its probability of being assigned to the *opposite* group**. The function $`e(1-e)`$ peaks at $`e = 0.5`$ (value $`0.25`$), so the overlap target is the **most-overlap** subpopulation: the units whose characteristics could appear with substantial probability in either treatment group (slide 25); $`e(1-e)`$ is a harmonic mean (and the Gini index of classification-tree literature). The corresponding estimand is the **ATO** (average treatment effect in the overlap population).
-- **Exact balance (Theorem 3 and Corollary 2, slides 27–30).** When the PS is estimated by **maximum likelihood under a logistic model** $`\operatorname{logit}\{e(x_i)\} = \beta_0 + x_i'\beta`$, the overlap weights give **exact balance in the means** of every included covariate: $`\dfrac{\sum_i x_{ij}Z_i(1-\hat e_i)}{\sum_i Z_i(1-\hat e_i)} = \dfrac{\sum_i x_{ij}(1-Z_i)\hat e_i}{\sum_i (1-Z_i)\hat e_i}`$ for $`j = 1,\dots,p`$ (eq. 4). This follows algebraically from the logistic score equations $`S_k = \sum_i x_{ik}(Z_i - \hat e) = 0`$ (eq. 5), whose MLE satisfies $`\sum_i Z_i = \sum_i \hat e_i`$ and $`\sum_i x_{ik}Z_i = \sum_i x_{ik}\hat e_i`$. It extends to derived covariates (higher-order/interaction terms), and to subgroups defined by an interacted binary covariate (Corollary 2, Yang et al., 2022). Caveat: exact balance holds **regardless of whether the PS model is correct** — a "[d]ouble-edge sword", a math artifact of the GLM canonical link (logit for binary, identity for a linear $`e`$); it is a by-product, not the main motivation (which is minimum variance), so one should still fit a good PS model.
-- **Advantages (slide 31; conditions from slides 23 and 27):** minimum asymptotic variance among balancing weights under homoscedasticity; exact mean balance under a maximum-likelihood logistic PS; **bounded** weights (unlike IPW); a continuous version of trimming that avoids ad-hoc truncation/exclusion.
+- **Exact balance (Theorem 3 and Corollary 2, slides 27–30).** When the PS is estimated by **maximum likelihood under a logistic model** $`\operatorname{logit}\{e(x_i)\} = \beta_0 + x_i'\beta`$, the overlap weights give **exact balance in the means** of every included covariate: $`\dfrac{\sum_i x_{ij}Z_i(1-\hat e_i)}{\sum_i Z_i(1-\hat e_i)} = \dfrac{\sum_i x_{ij}(1-Z_i)\hat e_i}{\sum_i (1-Z_i)\hat e_i}`$ for $`j = 1,\dots,p`$ (eq. 4). This follows algebraically from the logistic score equations $`S_k = \sum_i x_{ik}(Z_i - \hat e) = 0`$ (eq. 5), whose MLE satisfies $`\sum_i Z_i = \sum_i \hat e_i`$ and $`\sum_i x_{ik}Z_i = \sum_i x_{ik}\hat e_i`$. It extends to derived covariates (higher-order/interaction terms), and to subgroups defined by an interacted binary covariate (Corollary 2, Yang et al., 2022). Caveat: exact balance holds **regardless of whether the PS model is correct** — a "[d]ouble-edge sword", a math artifact of the GLM canonical link (logit for binary, identity for a linear $`e`$); it is a by-product, not the main motivation (which is minimum variance), so one should still fit a good PS model, "even if this may break the exact balance" (slide 30).
+- **Advantages (slide 31; conditions from slides 23 and 27):** minimum asymptotic variance among balancing weights under homoscedasticity (an assumption the deck calls "not crucial in practice"); exact mean balance under a maximum-likelihood logistic PS; **bounded** weights (unlike IPW); a continuous version of trimming that avoids ad-hoc truncation/exclusion.
 - **Adaptive (slide 32):** the overlap weights adapt — the ATO approximates the ATE when groups are nearly balanced in size and distribution ($`e \approx 1/2`$), the ATT when treatment propensity is always small ($`e \approx 0`$), and the ATC when control propensity is small.
 - **Scientific relevance (slide 33):** the overlap population is the one closest to an RCT's (clinical-equipoise patients in medicine; in policy, the units whose treatment assignment would be most responsive to a policy shift as new information is obtained), emphasizing internal validity. Overlap weighting was first proposed by A. Zaslavsky and applied in medical journals since Schneider et al. (2001); useful when a large RCT is not immediately available (e.g. COVID-19, Thomas et al., 2020b).
 
@@ -89,7 +89,7 @@ For a chosen $`h`$, the **balancing weights** (eq. 2) are $`w_1(x) \propto h(x)/
 **Non-lecture asides (slides 53–66; flagged on slide 53 as "not covered in lectures").** Summarized for completeness:
 - *Aside 1 — clustered data (Li, Zaslavsky and Landrum, 2013).* With individually assigned treatments and patients clustered in hospitals/plans, incorporate clustering into at least one (preferably both) PS stages (cluster fixed/random/mixed effects); estimate by nonparametric weighting within clusters, averaged by the total weights in each cluster, or by augmenting with a multilevel outcome model (the DR estimator for IPW); SE by **cluster** bootstrap or, for augmented weighting, the sandwich (Lunceford and Davidian, 2004; slide 55 prints 2003). The augmented estimators with both SE methods are implemented in `PSweight` for IPW/OW/MW.
 - *Aside 2 — racial-disparities / controlled descriptive comparisons (Li and Li, 2022).* "[N]o causation without manipulation" (Holland, 1986): race is not manipulable, so racial-disparity analyses are **not** causal — but the PS is still usable because its **balancing property does not involve potential outcomes**. These are **controlled descriptive comparisons** (adjust pre-specified covariate differences without a causal interpretation); the estimand is an **average controlled difference (ACD)** $`\delta = \mathbb{E}_g[\delta(X)] = \mathbb{E}[\delta(X)h(X)]/\mathbb{E}[h(X)]`$ with $`\delta(x) = \mathbb{E}(Y \mid G=1, X=x) - \mathbb{E}(Y \mid G=0, X=x)`$ (eqs. 6–7; the deck writes these with $`\tau`$ and $`Z`$ — relabelled here as $`\delta`$ and $`G`$ to mark the descriptive, non-causal group contrast, and the middle expectation $`\mathbb{E}_g`$ is over the target population $`g`$, not the plain population). They need only **overlap** (operationally), not SUTVA or unconfoundedness. Different weights → different target populations (IPW = union, OW = overlap/intersection, ATT-weight = one group's distribution).
-- *Aside 3 — weighting vs. balancing / CBPS.* The deck says that balancing weights balance only **in expectation**, not in finite samples (slide 60); its own Theorem 3 is an exception, since overlap weights from a maximum-likelihood logistic PS balance the means of included covariates exactly in the sample (slide 27); a separate stream finds weights that **directly** balance covariates (minimize weight variation — entropy, CV — subject to balance constraints, usually via optimization), bypassing PS estimation: **entropy balancing** (Hainmueller, 2011), **CBPS** (Imai and Ratkovic, 2014), stabilized balancing weights (Zubizarreta, 2015), inverse-probability tilting (Graham, Pinto and Egel, 2012, 2016), approximate residual balancing (Athey, Imbens and Wager, 2016). **CBPS** fits a logistic PS *subject to* covariate-balancing moment constraints (eqs. 8–10), is "just-identified" with $`p+1`$ parameters/constraints (over-identified: essentially a GMM estimator, Newey and McFadden, 1994), largely avoids extreme propensities, and is called more robust; the imposed moments stay balanced even if the PS model is completely misspecified (slide 66).
+- *Aside 3 — weighting vs. balancing / CBPS.* The deck says that balancing weights balance only **in expectation**, not in finite samples (slide 60); its own Theorem 3 is an exception, since overlap weights from a maximum-likelihood logistic PS balance the means of included covariates exactly in the sample (slide 27); a separate stream finds weights that **directly** balance covariates (minimize weight variation — entropy, CV — subject to balance constraints, usually via optimization), bypassing PS estimation: **entropy balancing** (Hainmueller, 2011), **CBPS** (Imai and Ratkovic, 2014), stabilized balancing weights (Zubizarreta, 2015), inverse-probability tilting (Graham, Pinto and Egel, 2012, 2016), approximate residual balancing (Athey, Imbens and Wager, 2016). The deck says that these estimators sacrifice some efficiency for finite-sample balance (slide 61). **CBPS** fits a logistic PS *subject to* covariate-balancing moment constraints (eqs. 8–10), is "just-identified" with $`p+1`$ parameters/constraints (over-identified: essentially a GMM estimator, Newey and McFadden, 1994, which generally improves asymptotic efficiency at the cost of finite-sample properties, slide 65), largely avoids extreme propensities, and is called more robust; the imposed moments stay balanced even if the PS model is completely misspecified (slide 66).
 
 **Software.** The balancing-weights family is implemented in the R package **`PSweight`** (CRAN).
 
@@ -109,15 +109,53 @@ A teaching deck with two illustrative analyses; it does not say whether either i
   | $`\mathrm{SE}(\hat\tau)`$ | 0.054 | **0.038** | 0.386 | 0.402 |
 
   The **overlap** weights recover the truth ($`\hat\tau = 1.000`$) with the **smallest SE** (0.038); the unweighted estimate is far off (2.945); HT and ATT are off here (0.581, 0.640) with large SEs (0.386, 0.402) under this poor-overlap design — illustrating IPW's instability and the overlap weights' efficiency.
-- **Framingham application (slides 40–44).** Weighted distributions of the propensity score (slide 41) and the Framingham risk score (slide 42), and results for composite CV death and all-cause mortality (slides 43-44), are shown on figure slides (described under §Figures); these illustrate the method rather than report a standalone finding.
+- **Framingham application (slides 40–44).** Weighted distributions of the propensity score (slide 41) and the Framingham risk score (slide 42), and results for composite CV death and all-cause mortality (slides 43-44), are shown on figure slides (the outcome slides plot hazard ratios for overlap weighting and three IPW versions).
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are described here with their locations:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+Some of the figure slides are described here with their locations:
 
 - **Overlap-population densities and weight curves (slide 26).** Top panel: the treated/control covariate densities $`f_1(x)`$ (green), $`f_0(x)`$ (red), the overall $`f(x)`$ (black dashed), and the **overlap-population density** $`f(x)h(x)`$ (blue, centred between the two groups). Bottom panel: the propensity and weight curves with $`h(x) = e(x)(1-e(x))`$ (blue dashed, the inverted-U peaked in the middle). **Note:** the bottom-panel curves are labelled $`w_1(x) = e(x)`$ and $`w_0(x) = 1 - e(x)`$, which is **swapped** relative to the deck's own overlap-weight definition (slides 21, 24: $`w_1 \propto 1 - e(x)`$ for treated, $`w_0 \propto e(x)`$ for control) — the page uses the slide-21/24 definition.
 - **Simulation covariate distributions (slide 39).** Four panels (Unweighted / Overlap / HT / ATT) of the within-group covariate densities (Z=0 blue dashed, Z=1 red solid), showing how overlap weighting aligns the two groups' distributions while HT/ATT do so unstably. The accompanying numeric table is reproduced under §Results.
-- **Framingham balance and weighted-distribution / results plots (slides 10, 40–44).** Covariate-balance (love) plots and weighted-density / outcome plots for the statin example; the substantive content is summarized under §Background and §Results.
+- **Framingham balance and weighted-distribution / results plots (slides 10, 40–44).** Covariate-balance (love) plots and weighted-density / outcome plots for the statin example.
+
+### Slide 2
+*STA 640, Chapter 3.4, slide 2. Slide title: "Confounding".* (figure not shown)
+
+### Slide 10
+*STA 640, Chapter 3.4, slide 10. Slide title: "Balance in Framingham Study (Statins vs. Control)".* (figure not shown)
+
+### Slide 11
+*STA 640, Chapter 3.4, slide 11. Slide title: "Challenge to IPW: Poor overlap".* (figure not shown)
+
+### Slide 12
+*STA 640, Chapter 3.4, slide 12. Slide title: "Example: Poor Overlap (Brennen et al. 2016)". Source named on the slide: Brennen et al. 2016.* (figure not shown)
+
+### Slide 16
+*STA 640, Chapter 3.4, slide 16. Slide title: "Symmetric Trimming $`\alpha = 0.10`$".* (figure not shown)
+
+### Slide 26
+*STA 640, Chapter 3.4, slide 26. The slide has no title; headings in the picture: "Densities for two groups and overlap population" and "Propensity score overlap weights and $`h(x)=e(x)(1-e(x))`$".* (figure not shown)
+
+### Slide 39
+*STA 640, Chapter 3.4, slide 39. Slide title: "A Simulated Example". Caption on the slide: "Covariate distributions within each treatment group"* (figure not shown)
+
+### Slide 40
+*STA 640, Chapter 3.4, slide 40. Slide title: "Framingham revisited".* (figure not shown)
+
+### Slide 41
+*STA 640, Chapter 3.4, slide 41. Slide title: "Weighted Distribution".* (figure not shown)
+
+### Slide 42
+*STA 640, Chapter 3.4, slide 42. Slide title: "Weighted Distribution".* (figure not shown)
+
+### Slide 43
+*STA 640, Chapter 3.4, slide 43. Slide title: "Results: composite CV death".* (figure not shown)
+
+### Slide 44
+*STA 640, Chapter 3.4, slide 44. Slide title: "Results: all-cause mortality".* (figure not shown)
 
 ## Limitations
 
@@ -150,7 +188,7 @@ Forward-references in prose:
 
 Per CLAUDE.md § Disambiguation Dictionary (Tier 1 Q4):
 
-- **PSM vs IPW** — both adjust via the propensity score, but matching/subclassification **group** units while weighting **reweights** the whole sample for global balance; the deck shows that overlap weighting approaches many-to-many matching as the propensity score model becomes increasingly complex (slides 35–36), making the two a continuum rather than a dichotomy.
+- **PSM vs IPW** — both adjust via the propensity score, but matching/subclassification **group** units while weighting **reweights** the whole sample for global balance; the deck shows that overlap weighting approaches many-to-many matching as the propensity score model becomes increasingly complex (slides 35–36).
 - **Conditional vs marginal effect measure** — the WATE estimands (ATE/ATT/ATO) are **marginal** effects over a target population (the CATE $`\tau(x)`$ averaged against $`h(x)`$); the deck is careful that "ATE over *what* target population?" (slide 17) is the real question — a marginal effect is undefined until its population is named.
 - **ATE vs ATT** — two rows of the WATE table (slide 21): $`h = 1`$ vs. $`h = e(x)`$. The deck adds the **ATO** ($`h = e(1-e)`$), which in general is neither — a distinct estimand on the overlap population, not a robustness variant of the ATE.
 

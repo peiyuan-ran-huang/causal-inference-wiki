@@ -25,7 +25,7 @@ import pages as pg
 import wikilib as w
 
 CHECKS = {
-    1: "Frontmatter: fields and values",
+    1: "Frontmatter: fields and values; the title above the text",
     2: "Source pages have an identifier",
     3: "Links between methods and what they assume, use or estimate go both ways",
     4: "Pages that no other page links to",
@@ -48,7 +48,7 @@ LEFT_OUT = {
     6: "drift of terms: needs reading, so /audit does it (question 3)",
     8: "progress of the private wiki's own project plan: there is no such plan here",
     11: "age of the maintainer's own confidence ratings: the public pages do not carry them",
-    12: "pages written under an older schema: the public rules have one version so far",
+    12: "pages written under an older schema: no version of the public rules so far asks for a change of existing pages",
     15: "form of the index rows: part of check 14, which compares the index with a fresh one",
     17: "list of a page's extracted pictures: such lists are not published",
     18: "number of pictures against that list: the same",
@@ -144,6 +144,9 @@ class Lint:
                                       "upper case (a name keeps its own spelling)")
             if rel.startswith("wiki/sources/") and not posixpath.basename(rel).startswith("src-"):
                 self.error(1, rel, "the file name of a source page starts with src-")
+            if not any(k > p.body_at and re.match(r" {0,3}#[ \t]+\S", x)
+                       for k, x, _ in w.visible_lines(p.head)):
+                self.error(1, rel, "no title: a line `# <title>` stands above the text")
             if p.notes_at is None:
                 self.warn(1, rel, "no `## Personal Notes` heading at the end")
 

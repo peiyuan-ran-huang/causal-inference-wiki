@@ -60,7 +60,7 @@ where $`T_i(1), T_i(0)`$ are the potential survival outcomes in the two treatmen
 ```
 by supplying the argument `target = "survival.probability"`.
 
-**Algorithm (`causal_survival_forest`).** A flexible forest-based approach that extends Breiman's (2001) random forest. Two stages: (1) estimate a number of auxiliary **"nuisance" components** — propensity scores and survival curves for both the survival and the censoring process — using **regression forests** and **random survival forests** respectively; (2) train a **final forest** that directly targets the CATEs via a **Neyman-orthogonal construction** using those nuisance-component estimates. The full algorithm is referred to Cui et al. (2023).
+**Algorithm (`causal_survival_forest`).** A flexible forest-based approach that extends Breiman's (2001) random forest. Two stages: (1) estimate a number of auxiliary **"nuisance" components** — such as propensity scores and survival curves for both the survival and the censoring process — using **regression forests** and **random survival forests** respectively; (2) train a **final forest** that directly targets the CATEs via a **Neyman-orthogonal construction** using those nuisance-component estimates. The full algorithm is referred to Cui et al. (2023).
 
 **Data application.** The National Job Training Partnership Act employment-training **randomized controlled trial** (the source's prose abbreviates this "JPTA"; the dataset and code comments label it "JTPA"). It assessed the impact of eligibility for an employment-training program on employment outcomes; unemployed participants were interviewed at enrollment (before randomization) and re-interviewed between one and three years post-enrollment. The processed copy used (~11 000 entries) was made available on GitHub by Crommen et al. (2023). Variables: outcome `Y` = days of unemployment; event indicator `D` = 1 if the subject had a job by the second survey, 0 = censored; treatment `W` = 1 if eligible to enroll; covariates = age, high-school diploma (`hsged`), race (white), children, marital status, and gender (male).
 
@@ -75,7 +75,7 @@ The source states two identifying assumptions explicitly and one identification 
 - **Ignorable censoring.** "We assume that censoring is ignorable; see Cui et al. (2023) for a precise statement." In the worked example the censoring (driven by different survey delays post-enrollment) "appears plausibly ignorable here and so causal survival forests can be used to correct for it."
 - **RMST truncation for identification.** "Our estimand is the RMST, and so we need to choose some suitable truncation time for the mean survival time to be identified." A finite horizon $`h`$ is required so the (restricted) mean is identified despite censoring of long durations.
 
-Estimation uses a **Neyman-orthogonal** construction: the final forest targets the CATEs using the estimated nuisance components (propensity, survival, censoring). The source also calls its ATE and `best_linear_projection` estimates doubly robust.
+Estimation uses a **Neyman-orthogonal** construction: the final forest targets the CATEs using the estimated nuisance components (such as propensity, survival, censoring). The source also calls its ATE and `best_linear_projection` estimates doubly robust.
 
 ## Results
 All numbers below are copied verbatim from the source's output blocks.
@@ -101,7 +101,7 @@ All numbers below are copied verbatim from the source's output blocks.
   | married | 29.184 | 14.620 | 2.00 | 0.046 * |
   | male | −9.282 | 11.975 | −0.78 | 0.438 |
 
-  (Signif. codes: `0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1`.) The source reads this as treatment heterogeneity "largely explained by marital status here (married participants benefit more)", but cautions the significance "is not strong enough to withstand a multiple testing correction (e.g., a Bonferroni correction)."
+  (Signif. codes: `0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1`.) The source says that this analysis suggests that treatment heterogeneity is "largely explained by marital status here (married participants benefit more)", but cautions the significance "is not strong enough to withstand a multiple testing correction (e.g., a Bonferroni correction)."
 
 - **RATE / AUTOC.** Output: `"AUTOC: 13.87 +/- 11.58"` (the $`\pm`$ is $`1.96 \times`$ the standard error). A 95 % confidence interval for the area under the TOC "does not cover 0, which suggests that causal forests are in fact detecting real treatment heterogeneity here." The TOC curve indicates that the $`q = 20`$ percent of units with the largest estimated effect (as predicted by $`\hat\tau`$) have an unemployment duration "around on average 30 days longer than the overall ATE of 27 days." The TOC is defined as
 
@@ -116,7 +116,7 @@ All numbers below are copied verbatim from the source's output blocks.
   | full.sample | 29 | 0.48 | 0.56 | 0.49 | 0.23 | 0.43 |
   | top.20 | 27 | 0.45 | 0.50 | 0.63 | 0.38 | 0.41 |
 
-  The source reads this as indicating "there are a larger fraction of parents and married people in the group that is predicted to have a large effect."
+  According to the source, this "appears to indicate there are a larger fraction of parents and married people in the group that is predicted to have a large effect."
 
 ## Figures
 

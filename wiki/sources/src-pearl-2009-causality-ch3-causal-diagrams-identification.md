@@ -3,7 +3,7 @@ title: "Causality — Chapter 3: Causal diagrams and the identification of causa
 type: source
 tags: [DAG, identification, confounding, intervention, do-calculus]
 created: 2026-11-24
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [pearl2009causalitymodelsreasoning]
 citation_key: pearl2009causalitymodelsreasoning
@@ -17,6 +17,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1017/CBO9780511803161.005](https://doi.org/10.1017/CBO9780511803161.005)
+
+# Causality — Chapter 3: Causal diagrams and the identification of causal effects
 
 ## TL;DR
 

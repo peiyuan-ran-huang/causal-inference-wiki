@@ -3,7 +3,7 @@ title: "From cutoff to causality: regression discontinuity design for evaluating
 type: source
 tags: [regression-discontinuity, quasi-experimental, policy-evaluation, instrumental-variables]
 created: 2026-11-23
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [schaffer2026cutoffcausalityregression]
 citation_key: schaffer2026cutoffcausalityregression
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.kint.2026.02.011](https://doi.org/10.1016/j.kint.2026.02.011) · [PubMed 42020065](https://pubmed.ncbi.nlm.nih.gov/42020065/)
+
+# From cutoff to causality: regression discontinuity design for evaluating acute kidney injury e-alerts
 
 ## TL;DR
 

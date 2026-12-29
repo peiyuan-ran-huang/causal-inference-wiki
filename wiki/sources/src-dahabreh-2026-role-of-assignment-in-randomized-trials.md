@@ -22,7 +22,7 @@ tags:
   - blinding
   - methods-paper
 created: 2026-09-22
-last_updated: 2026-09-22
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - dahabreh2026roleassignmentdefining
@@ -40,7 +40,7 @@ audited_by: CI-wiki-audit-v0.11
 cross_model_verified_by: codex(gpt-5.6-sol)
 cross_model_verified_on: 2026-09-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-09-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0000000000002034](https://doi.org/10.1097/EDE.0000000000002034) · [PubMed 42573193](https://pubmed.ncbi.nlm.nih.gov/42573193/)
 
@@ -54,7 +54,7 @@ This page covers the **main article** (8 pp.) and the **full eAppendix** (eAppen
 
 ## Background
 
-The paper opens against a **definition in circulation**, not against a technique. The per-protocol effect "is often defined as the effect of receiving the assigned treatment strategies as specified in the trial protocol" (p. 1, refs 1-2 = Hernán & Hernández-Díaz 2012; Hernán & Robins 2017), but it "is sometimes interpreted as reflecting the effect of the treatment strategy itself, regardless of assignment" (Abstract). The paper's claim is that the second reading does not follow from the first: "Here, we argue by example that this is not necessarily the case."
+The paper opens against an **interpretation in circulation**, not against a technique. The per-protocol effect "is often defined as the effect of receiving the assigned treatment strategies as specified in the trial protocol" (p. 1, refs 1-2 = Hernán & Hernández-Díaz 2012; Hernán & Robins 2017), but it "is sometimes interpreted as reflecting the effect of the treatment strategy itself, regardless of assignment" (Abstract). The paper's claim is that the second reading does not follow from the first: "Here, we argue by example that this is not necessarily the case."
 
 Two mechanisms are given by which assignment can reach the outcome other than through the received treatment, and the paper offers them as distinct cases rather than as one. First, **awareness**: "in randomized trials without "blinded" assignment, trial participants are aware of the treatment strategy they were assigned to, which may influence the outcome through pathways that are separate from the treatment strategy itself" (p. 1). Second, and stated to survive blinding, **the stochastic character of assignment itself**: "Certain aspects of the assignment process, such as its stochastic nature, may also independently influence the outcome even when participants are blinded to the assigned treatments" (p. 1). The applied consequence is a transportability-flavoured one the paper states without using identification language for it: the interpretation of trial results matters "when the process of recommending treatments in practice is materially different from the process of assigning treatments in experimental settings; for example, blinding and randomization are not commonly used when making treatment recommendations in clinical practice" (p. 1, ref 3).
 
@@ -120,7 +120,7 @@ The model assumes consistency "for all possible interventions", but the argument
 | `θ(a)` | `E[E[Y \| Z, A = a]]` | Web Table 2 footnote; eApp 3 |
 | `μ(a)` | `E[Y \| A = a]` | Web Table 2 footnote; eApp 3 |
 
-The discriminating feature, and the paper's point: **`φ` and `χ` condition on `Z`; `ψ` does not.** `ψ` "and `δψ` do not involve adjustment for (conditioning on) assignment" (p. 6), which is why, **among the three functionals the main text develops**, the availability of `ψ` is what decides whether the analysis needs the assignment variable.
+The discriminating feature, and the paper's point: **`φ` and `χ` condition on `Z`; `ψ` does not.** `ψ` "and `δψ` do not involve adjustment for (conditioning on) assignment" (p. 6), which is why, **among the three functionals the main text develops**, the availability of `ψ` is what decides whether an analysis of the effect of treatment needs the assignment variable.
 
 `ψ` is **not** the only assignment-free route in the paper, and reading it as such gets DAG 8 wrong. Of the seven means, exactly two omit `Z` — `ψ(a)` and `μ(a)` — and of the eAppendix's three additional means only `μ` is one of them, since `ρ(z, a)` and `θ(a)` both condition on `Z`: under DAG 8, `E[Y^a]` is identified with `μ(a) = E[Y \| A = a]`, which involves neither `Z` nor `X` — while `ψ` fails there, because "because `Y^a ⊥̸⊥ A\|X`, `E[Y^a]` cannot be identified with `ψ(a)`" (eApp 3, p. 15). The general statement of when assignment may be omitted is eAppendix 6's, transcribed below, and it is phrased in terms of blocking the open `A`-`Y` path rather than in terms of any one functional.
 

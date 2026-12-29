@@ -18,7 +18,7 @@ tags:
   - pharmacoepidemiology
   - observational
 created: 2026-11-04
-last_updated: 2026-11-04
+last_updated: 2026-12-29
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-11-04
@@ -35,7 +35,7 @@ doi: 10.1016/j.eclinm.2026.104002
 pmid: 42306491
 drafted_by: claude(claude-opus-5-5)
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-04 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-11-04 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/j.eclinm.2026.104002](https://doi.org/10.1016/j.eclinm.2026.104002) · [PubMed 42306491](https://pubmed.ncbi.nlm.nih.gov/42306491/)
 
@@ -47,7 +47,7 @@ An applied **target trial emulation** (Atkinson, Lindquist, Tong, Hiscock, Forsy
 
 ## Background
 
-Hypertensive disorders of pregnancy are among the leading causes of maternal and neonatal morbidity and mortality. Labetalol (a combined alpha- and beta-blocker) and nifedipine (a dihydropyridine calcium channel blocker) are the most commonly prescribed oral antihypertensives in pregnancy in Australia, both subsidised under the Pharmaceutical Benefits Scheme (PBS). The few randomised trials comparing them in non-emergency hypertension (a 2017 pilot trial, a secondary analysis of the CHAP trial, a 2015 trial from India) could not assess hard endpoints such as serious morbidity and mortality as primary outcomes, and the authors argue that trials powered for these rare outcomes may not be feasible (pp. 2-3, Introduction). They propose target trial emulation of observational data as a solution (refs 16-17, among them Hernán, Wang and Leaf 2022, ref 17), cite refs 18-20, among them Hernán and Robins 2016 (ref 20), for how an emulation mimics a randomised trial, and refs 21-22 for the statement that "[w]hen applied appropriately, this approach has been shown to produce similar results to those of real-world randomised trials" (p. 2). The emulation's design was informed by the ongoing **Giant PANDA** randomised trial (UK), whose primary outcomes are changes in blood pressure, not severe morbidity or mortality (p. 3).
+Hypertensive disorders of pregnancy are among the leading causes of maternal and neonatal morbidity and mortality. Labetalol (a combined alpha- and beta-blocker) and nifedipine (a dihydropyridine calcium channel blocker) are the most commonly prescribed oral antihypertensives in pregnancy in Australia, both subsidised under the Pharmaceutical Benefits Scheme (PBS). The few randomised trials comparing them in non-emergency hypertension (a 2017 pilot trial, a secondary analysis of the CHAP trial, a 2015 trial from India) could not assess hard endpoints such as serious morbidity and mortality as primary outcomes, and the authors argue that trials powered for these rare outcomes may not be feasible (pp. 2-3, Introduction). They propose target trial emulation of observational data as a solution (refs 16-17, among them Hernán, Wang and Leaf 2022, ref 17), cite refs 18-20, among them Hernán and Robins 2016 (ref 20), for how an emulation mimics a randomised trial, and refs 21-22 for the statement that "[w]hen applied appropriately, this approach has been shown to produce similar results to those of real-world randomised trials" (p. 2). The emulation's design was informed by the ongoing **Giant PANDA** randomised trial (UK), whose primary outcomes the main text gives as changes in blood pressure, not severe morbidity or mortality (p. 3), whereas Supplement 1 (table Target Trial Emulation, row (E)) lists for it a primary neonatal composite of "stillbirth, neonatal death (until 28 days post-birth), and NICU admission requiring separation of infant and mother (until 28 days post-birth)".
 
 ## Methods
 
@@ -104,7 +104,7 @@ Identification rests on balancing measured covariates by inverse probability wei
 | Composite neonatal, preeclampsia | 1261 (53.2) | 159 (55.6) | 2.39 (−3.71, 8.49) | 1.04 (0.94, 1.17) | −1.94 (−5.80, 1.91) | 0.96 (0.89, 1.04) |
 | Composite neonatal, gestational or chronic hypertension | 1686 (37.6) | 159 (39.4) | 1.76 (−3.21, 6.73) | 1.05 (0.92, 1.19) | −1.09 (−6.70, 4.52) | 0.97 (0.83, 1.13) |
 
-Strata are by diagnosis at treatment initiation (randomisation). The authors describe the maternal result as "largely driven by" eclampsia (1.6% versus 3.0%), HELLP syndrome (3.0% versus 4.3%) and renal failure requiring dialysis (1.0% versus 1.5%) (p. 7, Table 4). Maternal components from **Table 4** (p. 8), labetalol versus nifedipine: maternal mortality 0 (0) versus 0 (0); eclampsia 105 (1.6) versus 20 (3.0); HELLP syndrome 200 (3.0) versus 29 (4.3); stroke 10 (0.2) versus 0 (0); placental abruption 99 (1.5) versus 8 (1.2); renal failure requiring dialysis 69 (1.0) versus 10 (1.5); cells with <6 individuals suppressed. For the neonatal composite, there was no difference between groups when stratifying by gestational age at birth (≤34 weeks: aRR 1.02, 95% CI 1.00, 1.05; >34 weeks: aRR 0.90, 95% CI 0.80, 1.02; Supplement 2, Table S4) (p. 8).
+Strata are by diagnosis at treatment initiation (randomisation). The authors describe the maternal result as "largely driven by" eclampsia (1.6% versus 3.0%), HELLP syndrome (3.0% versus 4.3%) and renal failure requiring dialysis (1.0% versus 1.5%) (p. 7, Table 4). Maternal components from **Table 4** (p. 8), labetalol versus nifedipine: maternal mortality 0 (0) versus 0 (0); eclampsia 105 (1.6) versus 20 (3.0); HELLP syndrome 200 (3.0) versus 29 (4.3); stroke 10 (0.2) versus 0 (0); placental abruption 99 (1.5) versus 8 (1.2); renal failure requiring dialysis 69 (1.0) versus 10 (1.5); cells with <6 individuals suppressed. For the neonatal composite, there was no difference between groups when stratifying by gestational age at birth (≤34 weeks: aRR 1.02, 95% CI 1.00, 1.05; >34 weeks: aRR 0.90, 95% CI 0.80, 1.02; Supplement 2, Table S4, which prints <34 and ≥34) (p. 8).
 
 **Table 5 — Secondary outcomes** (p. 9; nifedipine versus labetalol). n (%); adjusted by IPWRA.
 
@@ -122,7 +122,7 @@ Strata are by diagnosis at treatment initiation (randomisation). The authors des
 
 (Unadjusted estimates are also printed in Table 5 and are not transcribed here.)
 
-**Sensitivity analyses** (p. 9): the composite maternal outcome "remained similar" in complete-case and per-protocol analyses; the composite neonatal outcome remained unchanged in all sensitivity analyses (Tables S1-S4, S6-S8, S10). By timing of first exposure, the maternal composite showed no difference for 11+0 to 19+6 weeks (aRR 0.95, 95% CI 0.65, 1.37), a 57% increase for 20+0 to 27+6 weeks (aRR 1.57, 95% CI 1.44, 1.71) and a 19% increase for 28+0 to 36+6 weeks (aRR 1.19, 95% CI 1.07, 1.32) (Supplement 2, Table S3). Adjusting for year of birth (post hoc) gave "no significant differences" in the primary outcomes (Table S5), and the propensity-score-matched analysis "yielded similar results" (p. 11). **E-value** for the primary maternal aRR: 1.99 (1.34 for the confidence limit closest to the null) (p. 9, Table S10).
+**Sensitivity analyses** (p. 9): the composite maternal outcome "remained similar" in complete-case and per-protocol analyses; the composite neonatal outcome remained unchanged in all sensitivity analyses (Tables S1-S4, S6-S8, S10). By timing of first exposure, the maternal composite showed no difference for 11+0 to 19+6 weeks (aRR 0.95, 95% CI 0.65, 1.37), a 57% increase for 20+0 to 27+6 weeks (aRR 1.57, 95% CI 1.44, 1.71) and a 19% increase for 28+0 to 36+6 weeks (aRR 1.19, 95% CI 1.07, 1.32) (Supplement 2, Table S3). Adjusting for year of birth (post hoc) made "little difference" to the primary findings (maternal aRR 1.40, 95% CI 1.05, 1.87; p. 11; Table S5), and the propensity-score-matched analysis "yielded similar results" (p. 11). **E-value** for the primary maternal aRR: 1.99 (1.34 for the confidence limit closest to the null) (p. 9, Table S10).
 
 ## Figures
 
@@ -165,7 +165,7 @@ Source-internal inconsistencies, recorded as printed (not corrected):
 
 Not stated by the authors (vault reading):
 
-- **Inclusion conditioned on the pregnancy continuing past 20 weeks**: "All pregnancies continuing beyond 20 weeks' gestation are captured in the VPDC registry" (pp. 3-4); the analysis plan defines the source population as women who gave birth in Victoria in 2009-2020 (Supplement 1, Statistical Analysis Plan v2.3; as read at ingest, not cross-model verified), and pregnancy episodes with a missing birth date were excluded (p. 4), while eligibility and time zero open at first dispensation from 11+0 weeks (Table 1, p. 3). In the vault's reading, an exposed pregnancy that ended between first dispensation and 20 weeks cannot enter the cohort, so inclusion depends on an event after time zero; of the timing strata, only first exposure at 11+0 to 19+6 weeks is open to this. A keyword search of the main text and both supplements (the supplements as read at ingest; the cross-model gate checked the main-text half only) found no discussion of pregnancy loss before 20 weeks.
+- **Inclusion conditioned on the pregnancy continuing past 20 weeks**: "All pregnancies continuing beyond 20 weeks' gestation are captured in the VPDC registry" (pp. 3-4); the analysis plan defines the source population as women who gave birth in Victoria in 2009-2020 (Supplement 1, Statistical Analysis Plan v2.3; as read at ingest, not cross-model verified), and pregnancy episodes with a missing birth date were excluded (p. 4), while eligibility and time zero open at first dispensation from 11+0 weeks (Table 1, p. 3). In the vault's reading, an exposed pregnancy that ended between first dispensation and 20 weeks cannot enter the cohort, so inclusion depends on an event after time zero; of the timing strata, only first exposure at 11+0 to 19+6 weeks is open to this.
 
 ## Connections
 

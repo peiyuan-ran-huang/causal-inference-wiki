@@ -3,7 +3,7 @@ title: "Changes in opioid prescribing during the COVID-19 pandemic in England: a
 type: source
 tags: [ITS, observational, opioid-prescribing]
 created: 2026-11-23
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [schaffer2024changesopioidprescribing]
 citation_key: schaffer2024changesopioidprescribing
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1016/S2468-2667(24)00100-2](https://doi.org/10.1016/S2468-2667%2824%2900100-2) · [PubMed 38942555](https://pubmed.ncbi.nlm.nih.gov/38942555/)
+
+# Changes in opioid prescribing during the COVID-19 pandemic in England: an interrupted time-series analysis in the OpenSAFELY-TPP cohort
 
 ## TL;DR
 

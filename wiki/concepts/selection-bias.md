@@ -3,7 +3,7 @@ title: "Selection bias"
 type: concept
 tags: [selection-bias, collider, common-effect, conditioning, censoring, loss-to-follow-up, healthy-worker-bias, case-control, self-selection, confounding, DAG, observational]
 created: 2026-07-02
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-07-02
@@ -13,7 +13,7 @@ cross_model_verified_on: 2026-07-02
 sources: [hernan2020causalinferencewhat, griffith2020colliderbiasundermines]
 paradigm: hybrid
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-02 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-07-02 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-28, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 # Selection bias
 
@@ -115,7 +115,7 @@ Per vault `CLAUDE.md` § Disambiguation Dictionary (Tier 1 Q4 mandatory cross-re
 - **d-separation vs Statistical independence ([Disambiguation row 9](../../_meta/constitution/disambiguation-dictionary.md#row-9)).** Selection bias is read off the graph via **d-separation** — a purely topological criterion — where conditioning on collider $`C`$ opens $`A \to C \leftarrow L \leftarrow U \to Y`$; the resulting *statistical* association follows under faithfulness (Ch 8, §8.1; faithfulness per Ch 6). Figure 8.13's augmented DAG shows d-separation predicting conditional independence of two causes given survival ($`Y=0`$, path blocked by non-colliders) but dependence given $`Y=1`$.
 - **Conditional vs Marginal effect measure ([Disambiguation row 11](../../_meta/constitution/disambiguation-dictionary.md#row-11)).** §8.5 turns on this: IP weighting targets the **marginal** (pseudo-population) effect and is valid across Figures 8.3–8.6; stratification targets the **conditional** (within-$`L`$) effect and can be valid under Figure 8.3 and, under the null, Figure 8.5, but fails under 8.4 and 8.6 where conditioning on $`L`$ opens a collider path. The two are not always interchangeable in the presence of selection.
 - **Collider stratification vs Selection bias (§8.6).** Conditioning on a collider always induces association in *at least one* stratum, but *not necessarily* every stratum; under a multiplicative-survival model the causes remain conditionally independent within the survival stratum. So collider conditioning is the structural mechanism of selection bias, but it does not always realise as bias — the induced association need not appear within a given restricted stratum of the common effect (Ch 8, §8.6).
-- **Hazard ratio vs Risk ratio (built-in selection bias) (Technical Point 8.1).** Under randomization the risk ratio at each time is unbiased, but the time-2 **hazard** ratio is biased because it conditions on survival to time 1 — a collider between treatment and an unmeasured frailty — so in the chapter's example the hazards cross as an artifact; this is also an instance of the **noncollapsibility** of the hazard ratio.
+- **Hazard ratio vs Risk ratio (built-in selection bias) (row 55; Technical Point 8.1).** Under randomization the risk ratio at each time is unbiased, but the time-2 **hazard** ratio is biased because it conditions on survival to time 1 — a collider between treatment and an unmeasured frailty — so in the chapter's example the hazards cross as an artifact; this is also an instance of the **noncollapsibility** of the hazard ratio.
 
 ## Open Questions
 

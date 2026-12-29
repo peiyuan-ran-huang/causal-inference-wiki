@@ -84,6 +84,8 @@ Relative Markdown links from the page's own folder, such as `[positivity](../ass
 
 - Word for word, with the source's spelling. Every quotation has a place.
 - Quotation marks are always straight (`"`, `'`), whatever the source prints. That is a matter of typing and not a fault in the quotation.
-- If the first letter changes case, the changed letter stands in square brackets: `"[T]he …"` for a source that has `"the …"`. A check names it as harmless. Any other change of case, and any change of a word, is a fault.
+- If the first letter changes case, the changed letter stands in square brackets: `"[T]he …"` for a source that has `"the …"`. A check names it as harmless.
+- Square brackets may also add words or a word ending, change the case of a later letter (`"… [w]e …"`), or stand for the source's own words or word ending (`"align[ing]"` for a source that has `"aligns"`). The change is a short adjustment and no paraphrase; everything outside the brackets is the source's, in its order and with left-out words marked; the meaning is unchanged (what it is about, negation, strength, quantity); and the brackets do not join two passages. A check names it as harmless.
+- Any other change of case, and any other change of a word, is a fault. Left-out words marked `[…]` are an omission, not a change in brackets.
 - Left-out words are marked `…`, and what remains must not say something else.
 - On a page that is not a source page, quotation marks stand only around words that also stand as a quotation on the source page.

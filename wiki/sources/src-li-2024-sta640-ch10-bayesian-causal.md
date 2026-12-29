@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 10: Bayesian causal inference"
 type: source
 tags: [slides, STA640, fan-li, duke, bayesian, potential-outcomes, BART, propensity-score, PATE, SATE, posterior-predictive, prior-dogmatism, ATE]
 created: 2026-06-25
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Bayesian Causal Inference"
 deck_pages: 47
 deck_authored: 2024-04-19
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-26, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-25 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -82,7 +82,15 @@ A review/teaching deck; the quantitative content is illustrative, not empirical.
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmaps are curated; the figure slides are noted: the LM/GP/BART counterfactual-and-CATE comparison plot (slide 41), illustrating prior sensitivity under poor overlap, summarized under §Results; and the histograms of $`\Delta`$ for $`P = 1`$, $`10`$ and $`50`$, which get narrower around 0 (slide 43).
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The figure slides are noted: the LM/GP/BART counterfactual-and-CATE comparison plot (slide 41), illustrating prior sensitivity under poor overlap, summarized under §Results; and the histograms of $`\Delta`$ for $`P = 1`$, $`10`$ and $`50`$, which get narrower around 0 (slide 43).
+
+### Slide 41
+*STA 640, Chapter 10, slide 41. Slide title: "Choice of nonparametric priors: A toy example". Caption on the slide: "Estimates of counterfactuals and CATE and corresponding uncertainty band as a function of the single covariate 'Age' by: linear model (LM), Gaussian Process (GP), BART. $`\times`$: treated; $`\circ`$: control." The slide gives no source.* (figure not shown)
+
+### Slide 43
+*STA 640, Chapter 10, slide 43. Slide title: "Prior Dogmaticism as $`p`$ increases". The slide gives no source.* (figure not shown)
 
 ## Limitations
 

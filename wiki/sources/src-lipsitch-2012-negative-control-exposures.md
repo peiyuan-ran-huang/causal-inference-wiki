@@ -11,7 +11,7 @@ tags:
   - observational
   - causal-inference
 created: 2026-06-16
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: cross-verified
 sources:
   - lipsitch2012negativecontrolexposures
@@ -27,13 +27,15 @@ audited_by: opus-confirming-ci-audit-v1
 cross_model_verified_by: codex(gpt-5.5)
 cross_model_verified_on: 2026-06-22
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-06-22 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-29, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1097/EDE.0b013e3182460c23](https://doi.org/10.1097/EDE.0b013e3182460c23)
 
+# Negative control exposures in epidemiologic studies (the authors respond)
+
 ## TL;DR
 
-Lipsitch, Tchetgen Tchetgen & Cohen's reply (*Epidemiology* 2012;23(2):351–352) to George Davey Smith's letter ([src-smith-2012-negative-control-exposures](src-smith-2012-negative-control-exposures.md)). They **agree** that paternal smoking is a valid negative control exposure example, and use it to make three methodological points: (1) a negative control exposure **B** should be evaluated in a model that **includes the exposure of interest A** — conditioning on A closes the path B ← U → A → Y, so that a residual B–Y association signals a U → Y arrow; (2) **subject-matter knowledge** is essential — paternal smoking *causes* maternal passive smoking, so a paternal–birth-weight association would not by itself invalidate the in-utero interpretation (the observed *lack* of such association is reassuring); (3) the later-life **BMI** outcome is more complicated, with three non-mutually-exclusive explanations for a paternal-smoking association after adjusting for maternal smoking.
+Lipsitch, Tchetgen Tchetgen & Cohen's reply (*Epidemiology* 2012;23(2):351–352) to George Davey Smith's letter ([src-smith-2012-negative-control-exposures](src-smith-2012-negative-control-exposures.md)). They **agree** that the lack of association of paternal smoking with birth weight strengthens the causal interpretation of the maternal association, and use the example to make three methodological points: (1) a negative control exposure **B** should be evaluated in a model that **includes the exposure of interest A** — conditioning on A closes the path B ← U → A → Y, so that a residual B–Y association can be evidence of a U → Y arrow; (2) **subject-matter knowledge** is essential — paternal smoking *causes* maternal passive smoking, so a paternal–birth-weight association would not by itself invalidate the in-utero interpretation (the observed *lack* of such association is reassuring); (3) the later-life **BMI** outcome is possibly more complicated, with three non-mutually-exclusive explanations for a paternal-smoking association after adjusting for maternal smoking.
 
 ## Background
 
@@ -45,13 +47,13 @@ The reply reasons on a **causal diagram** for an ideal negative control exposure
 
 ## Identification
 
-The central identification point: a negative control exposure **B** should be evaluated **in a model that includes the exposure of interest A**. Even if there is no U → Y arrow, B will still be associated with Y under the alternative hypothesis (A → Y) through the path **B ← U → A → Y**; **conditioning on A** (by including it in the model) **closes this path**, so that any *remaining* B–Y association is evidence of a causal arrow from the unobserved confounders **U** to the outcome **Y** (i.e., evidence of confounding of the A–Y association). In Davey Smith's data, paternal smoking has a univariate association with low birth weight that **disappears** in a model including maternal smoking — the pattern expected when there is no U → Y confounding of the maternal effect.
+The central identification point: a negative control exposure **B** should be evaluated **in a model that includes the exposure of interest A**. Even if there is no U → Y arrow, B will still be associated with Y under the alternative hypothesis (A → Y) through the path **B ← U → A → Y**; **conditioning on A** (by including it in the model) **closes this path**, so that a *remaining* B–Y association can be evidence of a causal arrow from the unobserved confounders **U** to the outcome **Y** (i.e., evidence of confounding of the A–Y association), unless B itself affects Y (see the caveat below). In Davey Smith's data, paternal smoking has a univariate association with low birth weight that **disappears** in a model including maternal smoking — the pattern expected when there is no U → Y confounding of the maternal effect.
 
 A **validity caveat** requiring subject-matter knowledge: paternal smoking *causes* maternal passive smoking, so paternal smoking might be associated with the outcome **causally** (not merely as a negative control); observing such an association would therefore not invalidate the in-utero interpretation. Here the **lack** of a paternal-smoking association on birth weight is reassuring.
 
 ## Results
 
-For the later-life **BMI** outcome, the authors note it is more complicated because postnatal outcomes can be associated with both in-utero and postnatal exposures. A finding of an association with paternal smoking during pregnancy (**B**) after adjustment for in-utero maternal smoking (**A**) could reflect any combination of three non-mutually-exclusive possibilities:
+For the later-life **BMI** outcome, the authors note it is possibly more complicated because postnatal outcomes could be associated with both in-utero and postnatal exposures. A finding of an association with paternal smoking during pregnancy (**B**) after adjustment for in-utero maternal smoking (**A**) could reflect any combination of three non-mutually-exclusive possibilities:
 
 1. **(i)** uncontrolled confounding of the A → Y association;
 2. **(ii)** an additional causal link B → Y via in-utero exposure to passive smoke;
@@ -73,7 +75,7 @@ Causal diagram (DAG).
 ## Limitations
 
 - A short **reply / commentary**, not a primary analysis.
-- The later-life BMI interpretation is deliberately left **underdetermined** — three non-mutually-exclusive explanations are offered for a paternal-smoking association after adjustment, so the negative control does not, on its own, identify which mechanism operates (consistent with the parent paper's "sensitive but blunt tool" caveat).
+- The later-life BMI interpretation is left **underdetermined** — three non-mutually-exclusive explanations are offered for a paternal-smoking association after adjustment, so the negative control does not, on its own, identify which mechanism operates (consistent with the parent paper's "sensitive but blunt tool" caveat).
 - The supplied PDF covers pp.350–351; the reply's own formal reference list (its refs 1–2) would appear on p.352 and is not in the provided extract — the in-text citations are unambiguous (ref 1 = Davey Smith's commentary; ref 2 = Lipsitch et al. 2010).
 
 ## Connections
@@ -86,7 +88,7 @@ Causal diagram (DAG).
 
 Per CLAUDE.md Disambiguation Dictionary (Tier 1 Q4):
 
-- **Why a negative control exposure must be conditioned on the exposure of interest (A)** — an unconditioned B–Y association is *expected even with no U → Y confounding*, because B is associated with A (and hence Y) through B ← U → A → Y. Reading an unconditioned B–Y association as evidence of confounding is a mistake; only the B–Y association **after conditioning on A** is informative about a U → Y arrow.
+- **Why a negative control exposure should be evaluated conditional on the exposure of interest (A)** — if A affects Y, an unconditioned B–Y association is *expected even with no U → Y confounding*, because B is associated with A (and hence Y) through B ← U → A → Y. An unconditioned B–Y association is therefore not by itself evidence of confounding; the B–Y association **after conditioning on A** is the one to look at for a U → Y arrow.
 - **A "valid" negative control vs one with its own causal route to Y** — paternal smoking is a *candidate* negative control, but it is not guaranteed valid: it can affect Y causally (paternal smoking → maternal passive smoking → outcome), so a non-null B–Y association need not indicate confounding of the maternal effect. Distinguishing a confounding-only control from one with an independent causal path requires subject-matter knowledge — the same "assumption-dependence" caveat as the parent paper ([src-lipsitch-2010-negative-controls](src-lipsitch-2010-negative-controls.md)).
 
 ## Quotes

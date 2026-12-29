@@ -3,7 +3,7 @@ title: "Interrupted Time Series Analysis for Policy Evaluation"
 type: source
 tags: [interrupted-time-series, quasi-experimental, policy-evaluation, negative-controls]
 created: 2026-11-23
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 status: draft
 sources: [schaffer2026interruptedtimeseries]
 citation_key: schaffer2026interruptedtimeseries
@@ -15,6 +15,8 @@ drafted_by: codex(unreported)
 > **Status: draft.** This page was drafted by an AI model. It has not yet passed this wiki's AI audit or its cross-model check. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [doi:10.1001/jamainternmed.2026.0827](https://doi.org/10.1001/jamainternmed.2026.0827) · [PubMed 42008247](https://pubmed.ncbi.nlm.nih.gov/42008247/)
+
+# Interrupted Time Series Analysis for Policy Evaluation
 
 ## TL;DR
 

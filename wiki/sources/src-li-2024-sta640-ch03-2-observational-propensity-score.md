@@ -3,7 +3,7 @@ title: "STA 640 — Chapter 3.2: Propensity score"
 type: source
 tags: [slides, STA640, fan-li, duke, observational, propensity-score, balancing-score, unconfoundedness, covariate-balance, overlap, IPW, stratification, matching]
 created: 2026-06-25
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 status: cross-verified
 audit_scope: facts-only
 audited_on: 2026-06-25
@@ -21,7 +21,7 @@ deck_title: "Propensity Score"
 deck_pages: 15
 deck_authored: 2026-01-28
 ---
-> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
+> **Status: cross-verified.** This page was drafted by an AI model. It passed an AI audit of its facts, citations, attributions, classifications and terminology, run by a Claude model, and on 2026-12-24 a cross-model check by a GPT model run through Codex, whose last full pass had no confirmed findings. It was last updated on 2026-12-27, after that check, so later changes may not have been checked again. The maintainer has not reviewed it. See [About this reader edition](../../README.md).
 
 **Original source:** [web page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html)
 
@@ -99,10 +99,18 @@ This is a teaching deck with no original empirical results. The methods are illu
 
 ## Figures
 
-Per the per-deck figure policy (Convention 11; default skip for slide decks), no bitmap figures are curated; the two figure slides are described here in prose with their slide locations:
+> The pictures from the slides and labs of this lecture course are not shown in this public edition, because they are teaching material of the course and carry no open licence that we found. The captions are kept, and the originals can be seen through the [course page](https://www2.stat.duke.edu/~fl35/CausalInferenceClass.html).
+
+The two figure slides are described here in prose with their slide locations:
 
 - **Framingham propensity-score density plot (slide 11).** Titled "All Patients", it overlays four densities of the estimated propensity score across patients (x-axis 0–1, y-axis density 0–10): **Among Statins** and **Among Control** (the raw treated/control PS distributions, showing their imbalance and the region of overlap), and **Overlap** and **IPW** (the propensity-score densities after overlap-weighting and inverse-probability-weighting). It visualizes the overlap diagnostic — the treated/control PS densities and how the overlap/IPW weighting schemes reshape the PS distribution (the weighting is meant to balance the covariates, which slide 10 says to check, but the plot's axis is the propensity score).
 - **Propensity-score analysis workflow flowchart (slide 13).** A schematic loop: *Calculate the propensity score* → *Subclassification, matching, or weighting* → *Check balance* → if **No**, *Revise the propensity-score model* and return to the top ("[m]ay go through multiple cycles without data snooping problem"); if **Yes**, *Compare outcomes between the two groups* ("[p]articularly useful for multiple covariates and/or outcomes"). The same loop is captured step-by-step in prose under §Methods (Stage-1 estimation flow).
+
+### Slide 11
+*STA 640, Chapter 3.2, slide 11. Slide title: "Visualization: Density Plot of PS in Framingham Study".* (figure not shown)
+
+### Slide 13
+*STA 640, Chapter 3.2, slide 13. Slide title: "Propensity Score Analysis Workflow".* (figure not shown)
 
 ## Limitations
 
